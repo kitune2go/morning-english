@@ -13,6 +13,10 @@ CEG+ v2.1 English learning cards and literary reading cards.
 
 ---
 
+## エージェントの必読ルール
+
+通常版・文学版の生成・修正前に [`AGENTS.md`](AGENTS.md) と [`docs/DAILY_ESSAY_TRANSLATION_QA.md`](docs/DAILY_ESSAY_TRANSLATION_QA.md) を必ず読む。新規カードは全単語の品詞・活用・文脈訳を確認し、一般辞書への意図しないフォールバックを0件にする。既存の一般語義表示は過去教材の暫定状態であり、新規教材の合格条件ではない。
+
 ## 1. 毎朝の英語にカードを追加する場合
 
 毎朝の英語は `cards-index.json` が読み込みファイル一覧です。新しいカードJSONを作成しただけでは反映されません。必ず `cards-index.json` の `cards` 配列へ登録してください。
