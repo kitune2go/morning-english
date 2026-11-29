@@ -245,6 +245,17 @@
   }
   .notice.error { border-color: #b91c1c; background: #fef2f2; color: #7f1d1d; }
   .notice strong { color: #92400e; }
+
+  /* ── Context glossary (normal cards) ── */
+  .hero-word { appearance:none; border:0; border-bottom:2px dotted #b91c1c; background:transparent; color:inherit; font:inherit; font-weight:inherit; line-height:inherit; padding:0 1px; cursor:pointer; }
+  .hero-word:hover,.hero-word:focus-visible { color:#b91c1c; background:#fef2f2; outline:none; }
+  .context-glossary { display:none; margin-top:12px; padding:12px; border:2px solid #1c1917; background:#fffbeb; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+  .context-glossary.is-open { display:block; }
+  .context-glossary-head { display:flex; align-items:baseline; flex-wrap:wrap; gap:8px; }
+  .context-glossary-word { font-size:18px; font-weight:800; color:#b91c1c; }
+  .context-glossary-ja { font-size:15px; font-weight:700; }
+  .context-glossary-meta { margin-top:6px; color:#57534e; font-size:11px; line-height:1.6; }
+  .context-glossary-phrases { margin:8px 0 0; padding-left:18px; font-size:11px; line-height:1.6; }
 </style>
 </head>
 <body>
@@ -392,6 +403,7 @@ const HISTORY_KEY = 'cegplus-v2-history';
 const CARD_INDEX_PATHS = ['cards-index.json', 'cards-manifest.json'];
 const DEFAULT_CARD_FILES = ['cards.json'];
 const CARD_CATALOG_PATH = 'cards-catalog.json';
+const CARD_GLOSSARY_PATH = 'cards-context-glossary.json';
 const cardFilePromises = new Map();
 let selectionToken = 0;
 
@@ -404,6 +416,7 @@ let openSections = { generate: true, chunks: false, grammar: false, errors: fals
 let speechSupported = 'speechSynthesis' in window;
 let speakingId = null;
 let readCounts = {}; // {cardNo: count}
+let contextGlossary = { version: 1, cards: {} };
 
 // ─── Date helpers ──────────────────────────
 function getDateKey(d) {
@@ -506,6 +519,55 @@ async function fetchJsonFresh(path, metadata = true) {
   const res = await fetch(path, { cache: metadata ? 'no-cache' : 'default' });
   if (!res.ok) throw new Error(`${path}: ${res.status}`);
   return res.json();
+}
+
+async function loadContextGlossary() {
+  try {
+    const data = await fetchJsonFresh(CARD_GLOSSARY_PATH);
+    contextGlossary = data && typeof data === 'object' && data.cards ? data : { version: 1, cards: {} };
+  } catch (error) {
+    contextGlossary = { version: 1, cards: {} };
+    console.warn('Context glossary skipped:', error);
+  }
+}
+
+function renderContextSentence(card) {
+  const sentence = card.sentence || '';
+  const entry = contextGlossary.cards?.[String(card._no)];
+  if (!entry || entry.sentence !== sentence || !Array.isArray(entry.tokens)) return escape(sentence);
+  let cursor = 0, html = '';
+  for (const token of entry.tokens) {
+    const at = sentence.indexOf(token.surface, cursor);
+    if (at < 0) return escape(sentence);
+    html += escape(sentence.slice(cursor, at));
+    html += `<button type="button" class="hero-word" data-gloss-token="${token.index}" aria-label="${escape(token.surface)}の文脈訳">${escape(token.surface)}</button>`;
+    cursor = at + token.surface.length;
+  }
+  return html + escape(sentence.slice(cursor));
+}
+
+function renderContextGlossaryPanel(card) {
+  const entry = contextGlossary.cards?.[String(card._no)];
+  if (!entry || entry.sentence !== card.sentence) return '';
+  return '<div id="contextGlossaryPanel" class="context-glossary" aria-live="polite"></div>';
+}
+
+function openContextGlossary(tokenIndex) {
+  const entry = contextGlossary.cards?.[String(currentCard?._no ?? '')];
+  const token = entry?.tokens?.find(item => item.index === tokenIndex);
+  const panel = document.getElementById('contextGlossaryPanel');
+  if (!entry || !token || !panel) return;
+  const surface = token.surface.toLocaleLowerCase(), lemma = token.lemma.toLocaleLowerCase();
+  const phrases = (entry.phrases || []).filter(phrase => {
+    const text = phrase.text.toLocaleLowerCase();
+    return text.includes(surface) || text.includes(lemma);
+  });
+  panel.innerHTML = `
+    <div class="context-glossary-head"><span class="context-glossary-word">${escape(token.surface)}</span><span class="context-glossary-ja">${escape(token.ja)}</span></div>
+    <div class="context-glossary-meta">原形: ${escape(token.lemma)} ／ 品詞: ${escape(token.pos)} ／ 活用・機能: ${escape(token.inflection)}</div>
+    ${phrases.length ? `<ul class="context-glossary-phrases">${phrases.map(phrase => `<li><b>${escape(phrase.text)}</b> — ${escape(phrase.ja)}（${escape(phrase.note)}）</li>`).join('')}</ul>` : ''}
+  `;
+  panel.classList.add('is-open');
 }
 
 function normalizeCardFileList(indexData) {
@@ -757,7 +819,8 @@ function renderCardHTML(card) {
         <span class="tag-mini">Phase 6 · 完成文</span>
         <span class="tag-mini gray">${escape(c.theme || '')} · ${escape(c.coreVerb || '')}</span>
       </div>
-      <p class="hero-sentence serif">${escape(c.sentence || '')}</p>
+      <p class="hero-sentence serif">${renderContextSentence(c)}</p>
+      ${renderContextGlossaryPanel(c)}
       ${c.phonetic ? `<p class="hero-phonetic">${escape(c.phonetic)}</p>` : ''}
       <p class="hero-trans">${escape(c.japaneseTranslation || '')}</p>
       <div class="hero-actions">
@@ -1019,6 +1082,10 @@ function renderScores(s) {
 
 // ─── Event bindings ─────────────────────────
 function bindCardEvents() {
+  document.querySelectorAll('[data-gloss-token]').forEach(btn => {
+    btn.addEventListener('click', () => openContextGlossary(Number(btn.dataset.glossToken)));
+  });
+
   document.querySelectorAll('[data-section]').forEach(btn => {
     btn.addEventListener('click', (e) => {
       const key = btn.dataset.section;
@@ -1378,6 +1445,7 @@ async function init() {
     window.speechSynthesis.addEventListener('voiceschanged', () => {});
   }
 
+  await loadContextGlossary();
   const ok = await loadCards();
   if (ok) {
     loadDate(getDateKey());
