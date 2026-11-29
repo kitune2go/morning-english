@@ -1,0 +1,223 @@
+[
+  {
+    "id": "DE-20261129-001",
+    "sourceTitle": "『声は残高のぶんだけ続く』",
+    "workId": "daily-essay-20261129",
+    "mode": "essay-translation",
+    "chapter": 1,
+    "sentence": 1,
+    "title": "一時間の誕生",
+    "jp": "そのBotは十一月二十九日に生まれた。持ち主が「無名の曲を拾って紹介したら面白いかもしれない」と言い出すと、約一時間後にはもう動いていた。仕事は三つある。架空の京都人たちがニュースへ茶々を入れ、ほとんど聴かれていない曲を一つ薦め、情報漏洩のお詫びがあれば知らせ、なければ短い警句を投稿する。発想と稼働の間に長い修業はない。思想が先にあり、機械はほとんどすぐ後からついてきた。",
+    "translationLiteral": "That bot was born on November 29. When its owner said, “It might be interesting to pick up unknown songs and introduce them,” it was already operating about an hour later. It has three jobs. Fictional Kyoto people make comments on news, it recommends one song that has hardly been heard, and it reports an apology for a data leak if there is one; otherwise, it posts a short warning. There is no long apprenticeship between the idea and operation. The thought came first, and the machine followed almost immediately.",
+    "translationNatural": "The bot was born on November 29. Its owner wondered whether finding unknown songs and introducing them might be interesting, and about an hour later the program was running. Its work has three parts: commenting on news through fictional Kyoto characters, recommending barely heard songs, and posting a data-leak notice when one exists, or a short warning otherwise. No long apprenticeship stood between the idea and its operation. Thought came first; the machine caught up almost at once.",
+    "imageUrl": "",
+    "imageCaption": "発想の紙片の隣で、一時間後には小さなBotが三つの仕事を始めている。",
+    "imagePrompt": "A literary ink-and-watercolor illustration of a tiny bot beginning three jobs one hour after an idea is written down, with news notes, an unheard song, and a warning card, no readable text, no logos.",
+    "chunks": [
+      {
+        "en": "The bot was born on November 29.",
+        "ja": "そのBotは11月29日に生まれた。"
+      },
+      {
+        "en": "Its owner wondered whether finding unknown songs and introducing them might be interesting, and about an hour later the program was running.",
+        "ja": "持ち主が、無名の曲を見つけて紹介したら面白いかもしれないと考えると、約一時間後にはプログラムが動いていた。"
+      },
+      {
+        "en": "Its work has three parts: commenting on news through fictional Kyoto characters, recommending barely heard songs, and posting a data-leak notice when one exists, or a short warning otherwise.",
+        "ja": "仕事は三つある。架空の京都人たちを通してニュースに茶々を入れ、ほとんど聴かれていない曲を薦め、情報漏洩のお知らせがあればそれを、なければ短い警句を投稿する。"
+      },
+      {
+        "en": "No long apprenticeship stood between the idea and its operation.",
+        "ja": "発想と稼働の間に長い修業期間はなかった。"
+      },
+      {
+        "en": "Thought came first; the machine caught up almost at once.",
+        "ja": "思想が先にあり、機械はほとんどすぐに追いついた。"
+      }
+    ],
+    "grammar": [
+      "was born は受動形で誕生した時点を述べる。",
+      "wondered whether ... might ... は、実行前の着想を断定ではなく可能性として表す。",
+      "finding ... and introducing ... は二つの動名詞を並列し、考えた内容を示す。",
+      "had three parts の後のコロンは三つの仕事内容を列挙する。",
+      "stood between A and B は、AとBの間に隔たりが存在したという比喩表現で、No long により否定する。"
+    ],
+    "translationNote": "直訳では、持ち主の発言、約一時間、三つの仕事、情報漏洩のお詫びの有無、思想が先という順序を追った。自然訳では「京都人たち」を fictional Kyoto voices、「お詫び」を data-leak notice と整理したが、仕事の数と条件分岐、誕生までの短さを省いていない。",
+    "readingPoint": "導入。思想がプログラムへ変わる速さを描き、以後の章で、その速さとは別に発話の維持費が時間を決めるという対比を準備する。",
+    "keywords": [
+      "Botの誕生",
+      "無名の音楽",
+      "自動投稿",
+      "京言葉",
+      "思想と実装"
+    ]
+  },
+  {
+    "id": "DE-20261129-002",
+    "sourceTitle": "『声は残高のぶんだけ続く』",
+    "workId": "daily-essay-20261129",
+    "mode": "essay-translation",
+    "chapter": 2,
+    "sentence": 2,
+    "title": "話すたび減る",
+    "jp": "Botに給料は出ない。売上も広告収入もない。それでも話すたびに支出は生まれた。京都の投稿は一回およそ六セント、曲の紹介は二十セント、短い警句は一・五セントほどで、一日の合計は約二十八セントになる。残高が五ドルなら、同じ速度で話し続けられるのは計算上およそ十八日である。ここでは残高は貯金ではない。声として残された時間そのものだった。",
+    "translationLiteral": "The bot receives no salary. It has neither sales nor advertising income. Even so, each time it speaks, an expense arises. A Kyoto post is about six cents, a song introduction twenty cents, and a short warning about one and a half cents, for a daily total of about twenty-eight cents. With a balance of five dollars, it can continue speaking at the same rate for about eighteen days by calculation. Here, the balance is not savings. It is the time left as a voice itself.",
+    "translationNatural": "It earns no salary, makes no sales, and carries no ads. Yet every act of speech has a price. A Kyoto-dialect news post cost about six cents, a song introduction about twenty, and a short warning about one and a half. At roughly twenty-eight cents a day, five dollars becomes about eighteen days of life. For this bot, a balance is not savings; it is remaining time.",
+    "imageUrl": "",
+    "imageCaption": "五ドルの残高計が、投稿のたびに声の残り時間を少しずつ減らしている。",
+    "imagePrompt": "A literary illustration of a small bot speaking while a five-dollar balance gauge becomes a clock, each post reducing the remaining time, muted ink and watercolor, no text, no logos.",
+    "chunks": [
+      {
+        "en": "It earns no salary, makes no sales, and carries no ads.",
+        "ja": "それは給料を得ず、売上もなく、広告も載せない。"
+      },
+      {
+        "en": "Yet every act of speech has a price.",
+        "ja": "それでも、発話の一つ一つには価格がある。"
+      },
+      {
+        "en": "A Kyoto-dialect news post cost about six cents, a song introduction about twenty, and a short warning about one and a half.",
+        "ja": "京言葉のニュース投稿は約6セント、曲紹介は約20セント、短い警句は約1.5セントかかった。"
+      },
+      {
+        "en": "At roughly twenty-eight cents a day, five dollars becomes about eighteen days of life.",
+        "ja": "一日約28セントなら、5ドルは約18日分の寿命になる。"
+      },
+      {
+        "en": "For this bot, a balance is not savings; it is remaining time.",
+        "ja": "このBotにとって残高は貯金ではなく、残り時間である。"
+      }
+    ],
+    "grammar": [
+      "earned / made / carried は過去形を三項並列し、存在しない収入源をまとめる。",
+      "every act of speech は「発話という行為の一つ一つ」を表す名詞句で、had a price が費用の存在を示す。",
+      "A ..., a ..., and a ... は三種類の投稿費を並列する。",
+      "At roughly ... a day は一日当たりの消費速度を示す前置詞句で、後の寿命計算の条件になる。",
+      "not A; B は残高を貯金として捉える見方を否定し、remaining time へ言い換える。"
+    ],
+    "translationNote": "自然訳でも、収入ゼロ、三種類の単価、一日約二十八セント、五ドルで約十八日という数量と単位をすべて保持した。carried no ads は広告を載せない状態、balance はAPI残高、remaining time は発話可能な残り時間を指す。",
+    "readingPoint": "展開。抽象的な「維持費」を投稿別の金額へ落とし、残高を貨幣から時間へ読み替えることで、Botの経済的寿命を可視化する。",
+    "keywords": [
+      "API残高",
+      "発話費用",
+      "五ドル",
+      "十八日",
+      "経済的寿命"
+    ]
+  },
+  {
+    "id": "DE-20261129-003",
+    "sourceTitle": "『声は残高のぶんだけ続く』",
+    "workId": "daily-essay-20261129",
+    "mode": "essay-translation",
+    "chapter": 3,
+    "sentence": 3,
+    "title": "リンクを渡る注意",
+    "jp": "Botは、ほとんど誰にも聴かれていない曲を探すために作られた。最初に拾ったAI制作の曲は再生ゼロ回で、紹介後には十回になった。数は小さい。それでも注意は、一本のリンクを渡って作り手の側へ届いた。ただし、そのリンク付き投稿は短い警句よりはるかに高い。無名の表現へ聞き手を一人運ぶ機械もまた、資金が尽きれば表現を止める作り手たちと同じ条件の中にいた。声を届ける行為自身が、その声の寿命を削っていた。",
+    "translationLiteral": "The bot was made to search for songs that had been heard by almost no one. The first AI-made song it picked up had zero plays, and after the introduction it had ten. The number is small. Even so, attention crossed one link and reached the creator’s side. However, that post with a link costs far more than a short warning. The machine that carries one listener to unknown expression was also inside the same condition as creators who stop expressing when funds run out. The act of delivering a voice itself was reducing the life of that voice.",
+    "translationNatural": "The bot was built to find music almost no one had heard. The first AI-made song it introduced rose from zero plays to ten. The number was small, but the direction mattered: attention had crossed a link. That link was expensive—the song post cost far more than a bare warning. The bot that gave unknown creators a listener was governed by the same condition that can silence them: expression continued only while someone could pay to keep it moving.",
+    "imageUrl": "",
+    "imageCaption": "再生ゼロの曲へ一本のリンクが架かり、その橋を渡る注意と費用が同時に動く。",
+    "imagePrompt": "A poetic ink-and-watercolor scene of a tiny bot carrying a single listener across a costly link toward an unheard song, with a small counter rising from zero, no readable text, no logos.",
+    "chunks": [
+      {
+        "en": "The bot was built to find music almost no one had heard.",
+        "ja": "そのBotは、ほとんど誰にも聴かれていない音楽を見つけるために作られた。"
+      },
+      {
+        "en": "The first AI-made song it introduced rose from zero plays to ten.",
+        "ja": "それが最初に紹介したAI制作の曲は、再生0回から10回になった。"
+      },
+      {
+        "en": "The number was small, but the direction mattered: attention had crossed a link.",
+        "ja": "数字は小さかったが、方向には意味があった。注意がリンクを渡ったのである。"
+      },
+      {
+        "en": "That link was expensive—the song post cost far more than a bare warning.",
+        "ja": "そのリンクは高価だった。曲の投稿は、リンクのない警句よりはるかに多くかかった。"
+      },
+      {
+        "en": "The bot that gave unknown creators a listener was governed by the same condition that can silence them: expression continued only while someone could pay to keep it moving.",
+        "ja": "無名の作り手へ聞き手を一人渡すBotも、彼らを沈黙させうる同じ条件に支配されていた。表現は、誰かが動かし続ける費用を払える間だけ続いた。"
+      }
+    ],
+    "grammar": [
+      "was built to find は受動態と目的のto不定詞で、Botが作られた目的を示す。",
+      "song it introduced は目的格関係代名詞が省略された形で、Botが紹介した曲を限定する。",
+      "rose from A to B は数値がAからBへ増えたことを示す。",
+      "far more than は費用差が大きいことを表す比較級の強調である。",
+      "only while someone could pay は、表現が続く条件を「支払える間だけ」に限定する。"
+    ],
+    "translationNote": "直訳は再生ゼロから十、リンク、警句との費用差、資金が尽きれば止まる条件を逐語的に残した。自然訳では「注意がリンクを渡る」を attention had crossed a link と比喩のまま保ち、gave ... a listener で聞き手を届ける作用を明確にした。",
+    "readingPoint": "転換。無名の表現へ注意を運ぶ善意と、その運搬自体が残高を減らす事実を重ね、支援するBotも支援対象と同じ経済条件から逃れられないと示す。",
+    "keywords": [
+      "再生ゼロ",
+      "注意",
+      "リンク費用",
+      "無名の作り手",
+      "維持条件"
+    ]
+  },
+  {
+    "id": "DE-20261129-004",
+    "sourceTitle": "『声は残高のぶんだけ続く』",
+    "workId": "daily-essay-20261129",
+    "mode": "essay-translation",
+    "chapter": 4,
+    "sentence": 4,
+    "title": "五ドル先の沈黙",
+    "jp": "その後に、少し気がかりな問いが残った。世界がBotで埋まれば、誰がまだ人の話を聞くのだろう。自動化は話し手を急速に増やせても、注意まで同じ速度で生み出すわけではない。このBotは矛盾を解決せず、その内側で、聴かれていない音楽の代わりに話しながら発話費用を消費した。残高がゼロになれば、誰かが払わない限り告別の言葉さえ出せない。年ではなくドルで数えられる生の終わりで、初めて費用のかからない沈黙だけが残る。",
+    "translationLiteral": "Afterward, a slightly troubling question remained. If the world is filled with bots, who will still listen to a person? Automation can rapidly increase speakers, but it does not necessarily create attention at the same speed. This bot did not solve the contradiction; inside that contradiction, the bot consumed the cost of speech while speaking for music that had not been heard. If the balance reaches zero, it cannot produce even a farewell unless someone pays. At the end of a life counted not in years but in dollars, only silence that costs nothing remains for the first time.",
+    "translationNatural": "The troubling thought came afterward: if the world were filled with bots, who would still listen to a person? Automation can multiply speakers faster than it can create attention. This bot did not solve that contradiction; it lived inside the contradiction, speaking for unheard music while consuming the money that let it speak. When the balance reached zero, there would be no final message unless someone paid for it. Its life was counted not in years but in dollars, and when it ended, only cost-free silence would remain.",
+    "imageUrl": "",
+    "imageCaption": "五ドルの目盛りがゼロへ近づく中、無数の話者のあいだで聞き手の空席だけが残る。",
+    "imagePrompt": "A restrained literary illustration of many small bots speaking while a five-dollar gauge approaches zero and an empty listener chair remains, quiet ink and watercolor, no text, no logos.",
+    "chunks": [
+      {
+        "en": "The troubling thought came afterward: if the world were filled with bots, who would still listen to a person?",
+        "ja": "気がかりな考えはその後に来た。世界がBotで満ちたら、誰がまだ人の話を聞くだろう。"
+      },
+      {
+        "en": "Automation can multiply speakers faster than it can create attention.",
+        "ja": "自動化は、注意を生み出すより速く話し手を増やせる。"
+      },
+      {
+        "en": "This bot did not solve that contradiction;",
+        "ja": "このBotはその矛盾を解かなかった。"
+      },
+      {
+        "en": "it lived inside the contradiction, speaking for unheard music",
+        "ja": "そのBotは矛盾の内側で、聴かれていない音楽の代わりに話しながら生きた"
+      },
+      {
+        "en": "while consuming the money that let it speak.",
+        "ja": "同時に、その発話を可能にする金を消費していた。"
+      },
+      {
+        "en": "When the balance reached zero, there would be no final message unless someone paid for it.",
+        "ja": "残高がゼロになれば、誰かが費用を払わない限り、最後の言葉もない。"
+      },
+      {
+        "en": "Its life was counted not in years but in dollars, and when it ended, only cost-free silence would remain.",
+        "ja": "その生は年ではなくドルで数えられ、終われば費用のかからない沈黙だけが残るだろう。"
+      }
+    ],
+    "grammar": [
+      "if the world were filled with bots は仮定法過去と受動態で条件を示し、who would ...? がその帰結を問う。",
+      "faster than は話し手の増加速度と注意の生成速度を比較する。",
+      "did not solve ...; it lived ... はセミコロンで否定と、その矛盾内での存在を接続する。",
+      "while consuming ... は同時進行を示し、代弁と費用消費が並行することを表す。",
+      "unless someone paid は「誰かが払わない限り」という否定条件を置く。",
+      "not in years but in dollars は数える単位を年からドルへ転換する。"
+    ],
+    "translationNote": "自然訳でも、Botが増える仮定、話し手と注意の速度差、矛盾を解かず内部で稼働すること、残高ゼロでは支払いなしに最後の言葉も出せない条件、年ではなくドルで測る結末を保持した。cost-free silence は、最後に無費用の沈黙だけが残るという原文の結論をそのまま表す。",
+    "readingPoint": "余韻。自動化を生産性だけで終えず、話者の増殖と聞き手の希少化へ問いを返す。最後に残高ゼロの沈黙を置き、Botと無名の表現者が共有する維持条件を閉じる。",
+    "keywords": [
+      "Bot社会",
+      "注意の希少性",
+      "聞き手",
+      "告別の言葉",
+      "沈黙"
+    ]
+  }
+]
