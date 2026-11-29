@@ -1,0 +1,87 @@
+{
+  "id": "card-DE-20261129-004",
+  "title": "声は残高のぶんだけ続く：五ドル先の沈黙",
+  "scenes": [
+    {
+      "id": "de-1129-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "Bot全員、発言開始！"
+        },
+        {
+          "swarm": "pink",
+          "count": 12,
+          "every": 0.08,
+          "at": "screen",
+          "say": [
+            "聞いて！",
+            "投稿！",
+            "自動！"
+          ]
+        },
+        {
+          "enter": "cat",
+          "at": "textBottom"
+        },
+        {
+          "who": "cat",
+          "say": "聞き手はどこ？"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-004-zero",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "残高ゼロまであと一幕です"
+        },
+        {
+          "who": "pink2",
+          "say": "告別の言葉は有料オプションです"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        },
+        {
+          "who": "pink",
+          "say": "では無料の沈黙へ移行します",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "享年、五ドル"
+        },
+        {
+          "who": "pink",
+          "exit": true
+        },
+        {
+          "who": "cat",
+          "exit": true
+        }
+      ]
+    }
+  ]
+}
