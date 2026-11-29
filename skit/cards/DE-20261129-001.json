@@ -1,0 +1,80 @@
+{
+  "id": "card-DE-20261129-001",
+  "title": "声は残高のぶんだけ続く：一時間の誕生",
+  "scenes": [
+    {
+      "id": "de-1129-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "思想を一個ください、一時間でBotにします"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "修業期間は？",
+          "act": "wobble"
+        },
+        {
+          "who": "pink",
+          "say": "ダウンロード中に終わりました"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-001-jobs",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.15,
+          "at": "screen",
+          "say": [
+            "京言葉！",
+            "無名曲！",
+            "警句！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "仕事が三つ、給料はゼロ！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "誕生祝いはAPIクレジットでお願いします"
+        },
+        {
+          "who": "pink",
+          "exit": true
+        }
+      ]
+    }
+  ]
+}
