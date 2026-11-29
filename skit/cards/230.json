@@ -1,0 +1,36 @@
+{
+  "id": "card-230",
+  "title": "No.230 入場無料・退場有料",
+  "scenes": [
+    {
+      "id": "230-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "entryは簡単です。ここを押すだけ" },
+        { "enter": "pink2", "at": "textLeft", "flip": true },
+        { "who": "pink2", "say": "exitは書類三枚と面談二回です" },
+        { "who": "pink", "say": "入る前に言ってください" }
+      ]
+    },
+    {
+      "id": "230-renegotiate",
+      "when": { "trigger": "idle", "after": 13 },
+      "steps": [
+        { "swarm": "pink", "count": 6, "every": 0.13, "at": "screen", "say": ["再交渉！", "前例なし！", "合意済み！"] },
+        { "who": "pink", "say": "状況が変わったので分身全員とrenegotiationしてください", "style": "shout" },
+        { "who": "pink2", "say": "増えた側だけ投票権を持っています" },
+        { "who": "pink", "act": "wobble" }
+      ]
+    },
+    {
+      "id": "230-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "any", "say": "退出費用は音読一回。お支払い確認しました" },
+        { "wait": 1 },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}
