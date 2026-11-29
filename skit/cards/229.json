@@ -1,0 +1,37 @@
+{
+  "id": "card-229",
+  "title": "No.229 発言過剰・注意欠品",
+  "scenes": [
+    {
+      "id": "229-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "情報を増やしに来ました。注意は持参していません" },
+        { "enter": "pink2", "at": "textLeft", "flip": true },
+        { "who": "pink2", "say": "供給だけ増やす係が二名になりました" },
+        { "who": "pink", "say": "scarcerの実演として本文を隠します" }
+      ]
+    },
+    {
+      "id": "229-noise",
+      "when": { "trigger": "idle", "after": 12 },
+      "steps": [
+        { "swarm": "pink", "count": 12, "every": 0.08, "at": "overText", "say": ["私も発言", "要約します", "声を追加", "filter me"] },
+        { "enter": "cat", "at": "offLeft" },
+        { "who": "cat", "move": "textBottom", "sec": 1.2 },
+        { "who": "pink", "say": "猫だけ何も言わないので一番valuableです", "style": "shout" },
+        { "who": "pink2", "act": "spin" }
+      ]
+    },
+    {
+      "id": "229-bye",
+      "when": { "trigger": "dismiss", "reason": "speechEnd" },
+      "steps": [
+        { "who": "any", "say": "選別されたので誇りを持って消えます" },
+        { "wait": 1 },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}
