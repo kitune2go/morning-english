@@ -9,6 +9,7 @@ on:
       - "scripts/build-lazy-indexes.mjs"
       - "card-template.json"
       - "scripts/validate-cards.mjs"
+      - "scripts/validate-card-glossary.mjs"
       - ".github/workflows/validate-cards.yml"
   pull_request:
     paths:
@@ -17,6 +18,7 @@ on:
       - "scripts/build-lazy-indexes.mjs"
       - "card-template.json"
       - "scripts/validate-cards.mjs"
+      - "scripts/validate-card-glossary.mjs"
       - ".github/workflows/validate-cards.yml"
 
 permissions:
@@ -38,3 +40,5 @@ jobs:
           fi
       - name: Validate card JSON
         run: node scripts/validate-cards.mjs
+      - name: Validate contextual word glosses
+        run: node scripts/validate-card-glossary.mjs
