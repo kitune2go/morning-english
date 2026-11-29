@@ -1,0 +1,81 @@
+{
+  "id": "card-DE-20261129-003",
+  "title": "声は残高のぶんだけ続く：リンクを渡る注意",
+  "scenes": [
+    {
+      "id": "de-1129-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "再生ゼロの曲、発見しました！"
+        },
+        {
+          "enter": "pink2",
+          "at": "textRight"
+        },
+        {
+          "who": "pink2",
+          "say": "リンク代のほうが人気者です"
+        },
+        {
+          "who": "pink",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-003-link",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 10,
+          "every": 0.1,
+          "at": "screen",
+          "say": [
+            "ゼロ！",
+            "十！",
+            "リンク！",
+            "注意！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "聞き手を一名お届けしました",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "react": "pink2",
+          "say": "送料は二十セント"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "無名曲の次は無名Botを紹介してください"
+        },
+        {
+          "who": "pink",
+          "exit": true
+        }
+      ]
+    }
+  ]
+}
