@@ -1,0 +1,731 @@
+[
+  {
+    "_no": 228,
+    "_generatedAt": "2026-11-30T02:00:00+09:00",
+    "sentence": "A bot can begin working within hours, yet its lifespan may depend on prepaid credit because it earns nothing while every automated post consumes money.",
+    "phonetic": "ア ボット キャン ビギン ワーキング ウィズイン アワーズ、イェット イッツ ライフスパン メイ ディペンド オン プリペイド クレディット ビコーズ イット アーンズ ナッシング ワイル エヴリ オートメイティッド ポウスト コンシュームズ マニー。",
+    "japaneseTranslation": "Botは数時間で働き始められますが、収入がない一方で自動投稿のたびに費用がかかるため、その寿命は前払い残高に左右される可能性があります。",
+    "theme": "前払い残高がBotの寿命になる構造を捉える",
+    "coreVerb": "depend",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A bot depends on credit.",
+        "translation": "Botは残高に依存します。"
+      },
+      "phase2": {
+        "sentence": "A bot may depend on prepaid credit for its operation.",
+        "translation": "Botの運用は前払い残高に依存する可能性があります。",
+        "addedChunks": "可能性(may)と用途(for its operation)を追加"
+      },
+      "phase3": {
+        "sentence": "A bot works quickly, yet its operation still costs money.",
+        "translation": "Botはすぐ働きますが、運用にはなお費用がかかります。",
+        "connector": "yet"
+      },
+      "phase4": {
+        "sentence": "Its operating life may be shorter than its technical life.",
+        "translation": "運用上の寿命は技術上の寿命より短い可能性があります。",
+        "comparison": "shorter than"
+      },
+      "phase5": {
+        "sentence": "A bot can begin working within hours, yet its lifespan may depend on prepaid credit because it earns nothing while every automated post consumes money",
+        "translation": "Botは数時間で働き始められますが、収入がない一方で自動投稿のたびに費用がかかるため、その寿命は前払い残高に左右される可能性があります。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A bot can begin working",
+          "function": "行動",
+          "translation": "Botは働き始められます"
+        },
+        {
+          "text": "within hours,",
+          "function": "時間",
+          "translation": "数時間以内に"
+        },
+        {
+          "text": "yet its lifespan may depend",
+          "function": "接続",
+          "translation": "しかし、その寿命は左右される可能性があります"
+        },
+        {
+          "text": "on prepaid credit",
+          "function": "対象",
+          "translation": "前払い残高に"
+        },
+        {
+          "text": "because it earns nothing",
+          "function": "理由",
+          "translation": "収入がないため"
+        },
+        {
+          "text": "while every automated post consumes money.",
+          "function": "比較",
+          "translation": "自動投稿のたびに費用がかかる一方で"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "冠詞",
+          "name": "不定冠詞a",
+          "where": "A bot",
+          "explanation": "特定の一体ではなく、一般的なBotの例を導入する。",
+          "rule": "a + 単数可算名詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "can + 動詞原形",
+          "where": "can begin",
+          "explanation": "短時間で開始できる能力・可能性を示す。",
+          "rule": "can + 動詞原形"
+        },
+        {
+          "category": "語法",
+          "name": "begin + -ing",
+          "where": "begin working",
+          "explanation": "働くことを開始すると表す。",
+          "rule": "begin + 動名詞"
+        },
+        {
+          "category": "接続",
+          "name": "yetによる逆接",
+          "where": "yet its lifespan",
+          "explanation": "構築の速さと運用寿命の制約を対照する。",
+          "rule": "節, yet 節"
+        },
+        {
+          "category": "助動詞",
+          "name": "mayによる可能性",
+          "where": "may depend",
+          "explanation": "残高依存を断定せず可能性として述べる。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "語法",
+          "name": "depend on",
+          "where": "depend on prepaid credit",
+          "explanation": "寿命を左右する条件を示す。",
+          "rule": "depend on + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "because / while",
+          "where": "because ... while ...",
+          "explanation": "費用構造の理由と同時進行の対照を組み合わせる。",
+          "rule": "because + 節 / while + 節"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A bot can begins working.",
+          "correct": "A bot can begin working.",
+          "why": "助動詞canの後は動詞原形にする。"
+        },
+        {
+          "wrong": "its lifespan may depends on credit",
+          "correct": "its lifespan may depend on credit",
+          "why": "助動詞mayの後は動詞原形を使う。"
+        },
+        {
+          "wrong": "every automated post consume money",
+          "correct": "every automated post consumes money",
+          "why": "every + 単数名詞は単数扱いなのでconsumesにする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A small prepaid balance can function as an operating clock for an automated account.",
+          "translation": "少額の前払い残高は、自動アカウントの運用時計として働き得ます。"
+        },
+        {
+          "text": "Fast construction does not guarantee a long operating life.",
+          "translation": "短時間で作れることは、長い運用寿命を保証しません。"
+        },
+        {
+          "text": "An unprofitable bot stops when its available credit runs out.",
+          "translation": "収益のないBotは、利用可能な残高が尽きると止まります。"
+        }
+      ],
+      "parseTree": "[S A bot [VP can begin working [Adv within hours]]], yet [S its lifespan [VP may depend on prepaid credit [Adv because it earns nothing [Adv while every automated post consumes money]]]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "depend on prepaid credit",
+          "expanded": "because a prepaid API cannot continue after the available balance reaches zero",
+          "nuance": "残高が運用条件になる仕組み。"
+        },
+        {
+          "original": "earns nothing",
+          "expanded": "since the account has no income stream to replace what each post spends",
+          "nuance": "収入と支出が片方向であること。"
+        },
+        {
+          "original": "every automated post consumes money",
+          "expanded": "therefore, posting frequency gradually converts credit into a measurable operating lifespan",
+          "nuance": "投稿回数が寿命へ変換される帰結。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Prepaid credit is consumed whenever the bot publishes an automated post.",
+          "translation": "Botが自動投稿を公開するたびに、前払い残高が消費されます。",
+          "note": "消費される残高を主語にする。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Earning nothing, the bot relies on a finite prepaid balance.",
+          "translation": "収入がないため、そのBotは有限の前払い残高に依存します。",
+          "note": "収入がない理由を-ing句で示す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Credit consumption determines the bot’s operating lifespan.",
+          "translation": "残高の消費がBotの運用寿命を決めます。",
+          "note": "consumeをconsumptionへ名詞化する。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "prepaid credit",
+            "alternatives": [
+              "account balance",
+              "usage credit",
+              "prepaid funds"
+            ],
+            "nuance": "prepaid creditは先払い済みの利用残高、account balanceは口座残高一般、prepaid fundsは前払い資金を強調する。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "速い開始と有限の運用",
+            "sentence": "X can begin within A, yet its lifespan may depend on B because C.",
+            "translation": "XはA以内に始められますが、Cのため寿命はBに左右される可能性があります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "The bot can be created faster than it can earn enough to sustain itself.",
+            "translation": "そのBotは、自らを維持できる収入を得るより速く作れます。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If prepaid credit reaches zero, the bot can no longer publish.",
+            "translation": "前払い残高がゼロになれば、そのBotは投稿できなくなります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What limits the bot is not code but the balance that pays for each action.",
+            "translation": "Botを制限するのはコードではなく、各動作の費用を払う残高です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "No credit, no posts.",
+            "translation": "残高がなければ、投稿もない。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "yet・because・whileで構築速度、収入、支出の関係を一文に整理した。節が三層になるため柔軟性は8。"
+    }
+  },
+  {
+    "_no": 229,
+    "_generatedAt": "2026-11-30T02:00:00+09:00",
+    "sentence": "When bots generate more public messages, information becomes easier to produce but human attention grows scarcer, so filtering may become more valuable than adding another voice.",
+    "phonetic": "ウェン ボッツ ジェネレイト モア パブリック メッセージズ、インフォメイション ビカムズ イージアー トゥ プロデュース バット ヒューマン アテンション グロウズ スケアサー、ソウ フィルタリング メイ ビカム モア ヴァリュアブル ザン アディング アナザー ヴォイス。",
+    "japaneseTranslation": "Botが公開メッセージをさらに生成すると、情報は作りやすくなる一方で人間の注意はより希少になります。そのため、声をもう一つ加えることより、情報を選別することの方が価値を持つ可能性があります。",
+    "theme": "自動生成される情報量と人間の注意の希少性を分ける",
+    "coreVerb": "filter",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "People filter messages.",
+        "translation": "人はメッセージを選別します。"
+      },
+      "phase2": {
+        "sentence": "People filter abundant public messages.",
+        "translation": "人は大量の公開メッセージを選別します。",
+        "addedChunks": "量(abundant)と公開範囲(public)を追加"
+      },
+      "phase3": {
+        "sentence": "Messages become abundant, but attention remains limited.",
+        "translation": "メッセージは大量になりますが、注意は限られたままです。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Filtering may be more valuable than producing another message.",
+        "translation": "選別することは、別のメッセージを作ることより価値を持つ可能性があります。",
+        "comparison": "more valuable than"
+      },
+      "phase5": {
+        "sentence": "When bots generate more public messages, information becomes easier to produce but human attention grows scarcer, so filtering may become more valuable than adding another voice",
+        "translation": "Botが公開メッセージをさらに生成すると、情報は作りやすくなる一方で人間の注意はより希少になります。そのため、声をもう一つ加えることより、情報を選別することの方が価値を持つ可能性があります。",
+        "relativizer": "when"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "When bots generate more public messages,",
+          "function": "時間",
+          "translation": "Botが公開メッセージをさらに生成すると"
+        },
+        {
+          "text": "information becomes easier to produce",
+          "function": "状態",
+          "translation": "情報は作りやすくなります"
+        },
+        {
+          "text": "but human attention grows scarcer,",
+          "function": "接続",
+          "translation": "しかし人間の注意はより希少になります"
+        },
+        {
+          "text": "so filtering may become",
+          "function": "結果",
+          "translation": "そのため選別することは、なる可能性があります"
+        },
+        {
+          "text": "more valuable than",
+          "function": "比較",
+          "translation": "〜より価値のあるものに"
+        },
+        {
+          "text": "adding another voice.",
+          "function": "対象",
+          "translation": "声をもう一つ加えること"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "関係詞",
+          "name": "whenによる条件・時",
+          "where": "When bots generate",
+          "explanation": "Botの発信量が増える状況を導く。",
+          "rule": "When + 主語 + 動詞"
+        },
+        {
+          "category": "比較",
+          "name": "more + 名詞",
+          "where": "more public messages",
+          "explanation": "公開メッセージの量が増えることを表す。",
+          "rule": "more + 複数名詞"
+        },
+        {
+          "category": "補語",
+          "name": "become + 比較級",
+          "where": "becomes easier",
+          "explanation": "情報生成の容易さが変化することを表す。",
+          "rule": "become + 形容詞"
+        },
+        {
+          "category": "接続",
+          "name": "butによる対照",
+          "where": "but human attention",
+          "explanation": "情報供給の容易化と注意の希少化を対照する。",
+          "rule": "節 + but + 節"
+        },
+        {
+          "category": "比較",
+          "name": "grow + 比較級",
+          "where": "grows scarcer",
+          "explanation": "注意が次第に希少になる変化を表す。",
+          "rule": "grow + 形容詞比較級"
+        },
+        {
+          "category": "結果",
+          "name": "soによる帰結",
+          "where": "so filtering may become",
+          "explanation": "供給と注意の逆転から選別価値の上昇を導く。",
+          "rule": "節, so 節"
+        },
+        {
+          "category": "比較",
+          "name": "more valuable than",
+          "where": "more valuable than adding",
+          "explanation": "選別と新たな発信の相対的価値を比べる。",
+          "rule": "more + 形容詞 + than + 動名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "When bots generates more messages",
+          "correct": "When bots generate more messages",
+          "why": "複数主語botsにはgenerateを使う。"
+        },
+        {
+          "wrong": "information become easier",
+          "correct": "information becomes easier",
+          "why": "不可算名詞informationは単数扱いなのでbecomesにする。"
+        },
+        {
+          "wrong": "more valuable then adding",
+          "correct": "more valuable than adding",
+          "why": "比較を表す接続語はthanであり、thenではない。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Cheap generation can increase supply without increasing anyone’s capacity to pay attention.",
+          "translation": "安価な生成は供給を増やせますが、誰かが注意を向けられる量までは増やしません。"
+        },
+        {
+          "text": "A crowded feed makes omission and selection economically important.",
+          "translation": "混み合ったフィードでは、省略と選別が経済的に重要になります。"
+        },
+        {
+          "text": "Silence can become useful when automated voices already fill the channel.",
+          "translation": "自動化された声がすでに経路を満たしているとき、沈黙が役立つ場合があります。"
+        }
+      ],
+      "parseTree": "[Adv When bots generate more public messages], [S information [VP becomes easier to produce] but human attention [VP grows scarcer]], so [S filtering [VP may become more valuable than adding another voice]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "information becomes easier to produce",
+          "expanded": "because automated systems can generate messages with little additional human effort",
+          "nuance": "供給費用が下がる理由。"
+        },
+        {
+          "original": "human attention grows scarcer",
+          "expanded": "since the number of hours people can spend reading does not expand with message volume",
+          "nuance": "注意の上限が残る理由。"
+        },
+        {
+          "original": "filtering may become more valuable",
+          "expanded": "therefore, selecting what deserves attention can create more value than adding another message",
+          "nuance": "選別価値が上がる帰結。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "More public messages can be generated without creating more human attention.",
+          "translation": "人間の注意を増やさなくても、より多くの公開メッセージを生成できます。",
+          "note": "生成されるメッセージを主語にする。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Facing an abundance of automated messages, readers may value stronger filters.",
+          "translation": "大量の自動メッセージに直面し、読者はより強い選別機能を重視する可能性があります。",
+          "note": "読者が直面する状況を-ing句で示す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The expansion of message supply increases the value of attention filtering.",
+          "translation": "メッセージ供給の拡大は、注意を選別する価値を高めます。",
+          "note": "expandとfilterを名詞化する。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "human attention",
+            "alternatives": [
+              "reader attention",
+              "attention capacity",
+              "available attention"
+            ],
+            "nuance": "human attentionは人間の注意一般、attention capacityは処理できる上限、available attentionは実際に使える注意を示す。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "供給増加と希少資源",
+            "sentence": "When X generates more A, B becomes easier but C grows scarcer, so D may become more valuable than E.",
+            "translation": "XがAを増やすとBは容易になりますがCは希少になり、DがEより価値を持つ可能性があります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Removing irrelevant messages may help readers more than publishing another summary.",
+            "translation": "無関係なメッセージを除くことは、別の要約を公開するより読者の助けになる場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If message supply keeps growing, attention filters will matter more.",
+            "translation": "メッセージ供給が増え続けるなら、注意を選別する仕組みがさらに重要になります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What remains scarce is the time required to notice and understand a message.",
+            "translation": "なお希少なのは、メッセージに気づき理解するための時間です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "More messages, less attention.",
+            "translation": "メッセージは増え、注意は減る。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "when・but・soで供給増加から選別価値までを段階的に示した。比較要素が多いため効率性は8。"
+    }
+  },
+  {
+    "_no": 230,
+    "_generatedAt": "2026-11-30T02:00:00+09:00",
+    "sentence": "A long-term agreement becomes asymmetric when entry is easy but renegotiation and exit remain costly, especially after only one party’s circumstances change.",
+    "phonetic": "ア ロングターム アグリーメント ビカムズ エイシメトリック ウェン エントリー イズ イージー バット リネゴウシエイション アンド エグジット リメイン コストリー、エスペシャリー アフター サーカムスタンシズ チェインジ フォー オウンリ ワン パーティ。",
+    "japaneseTranslation": "長期契約は、加入は容易でも再交渉と退出に費用がかかり続ける場合、特に一方の事情だけが変化した後には、非対称なものになります。",
+    "theme": "長期契約の入口・再交渉・出口の非対称性を捉える",
+    "coreVerb": "renegotiate",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Parties renegotiate agreements.",
+        "translation": "当事者は契約を再交渉します。"
+      },
+      "phase2": {
+        "sentence": "Parties renegotiate long-term agreements after circumstances change.",
+        "translation": "当事者は事情が変わった後、長期契約を再交渉します。",
+        "addedChunks": "契約期間(long-term)と変化後(after circumstances change)を追加"
+      },
+      "phase3": {
+        "sentence": "Entry is easy, but renegotiation and exit are costly.",
+        "translation": "加入は容易ですが、再交渉と退出には費用がかかります。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Exit may be more costly for one party than for the other.",
+        "translation": "退出は、一方の当事者にとって他方より費用が大きい場合があります。",
+        "comparison": "more costly for A than for B"
+      },
+      "phase5": {
+        "sentence": "A long-term agreement becomes asymmetric when entry is easy but renegotiation and exit remain costly, especially after only one party’s circumstances change",
+        "translation": "長期契約は、加入は容易でも再交渉と退出に費用がかかり続ける場合、特に一方の事情だけが変化した後には、非対称なものになります。",
+        "relativizer": "when"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A long-term agreement",
+          "function": "対象",
+          "translation": "長期契約は"
+        },
+        {
+          "text": "becomes asymmetric",
+          "function": "状態",
+          "translation": "非対称なものになります"
+        },
+        {
+          "text": "when entry is easy",
+          "function": "時間",
+          "translation": "加入が容易である場合"
+        },
+        {
+          "text": "but renegotiation and exit remain costly,",
+          "function": "接続",
+          "translation": "しかし再交渉と退出には費用がかかり続け"
+        },
+        {
+          "text": "especially after",
+          "function": "時間",
+          "translation": "特に〜した後には"
+        },
+        {
+          "text": "only one party’s circumstances change.",
+          "function": "対象",
+          "translation": "一方の当事者の事情だけが変化した"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "冠詞",
+          "name": "不定冠詞a",
+          "where": "A long-term agreement",
+          "explanation": "一般的な長期契約の一例を導入する。",
+          "rule": "a + 単数可算名詞"
+        },
+        {
+          "category": "補語",
+          "name": "become + 形容詞",
+          "where": "becomes asymmetric",
+          "explanation": "契約関係が非対称な状態へ変化することを表す。",
+          "rule": "become + 形容詞"
+        },
+        {
+          "category": "関係詞",
+          "name": "whenによる条件",
+          "where": "when entry is easy",
+          "explanation": "非対称性が生じる条件を導く。",
+          "rule": "when + 主語 + 動詞"
+        },
+        {
+          "category": "接続",
+          "name": "butによる対照",
+          "where": "easy but ... costly",
+          "explanation": "容易な入口と高費用の再交渉・出口を対照する。",
+          "rule": "A but B"
+        },
+        {
+          "category": "並列",
+          "name": "renegotiation and exit",
+          "where": "renegotiation and exit remain",
+          "explanation": "再交渉と退出を同じ主語として並べる。",
+          "rule": "名詞 A and 名詞 B + 複数動詞"
+        },
+        {
+          "category": "補語",
+          "name": "remain + 形容詞",
+          "where": "remain costly",
+          "explanation": "費用の高い状態が続くことを表す。",
+          "rule": "remain + 形容詞"
+        },
+        {
+          "category": "接続",
+          "name": "after + 節",
+          "where": "after only one party’s circumstances change",
+          "explanation": "一方の当事者の事情だけが変化した後の時点を示す。",
+          "rule": "after + 主語 + 動詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A long-term agreement become asymmetric.",
+          "correct": "A long-term agreement becomes asymmetric.",
+          "why": "単数主語agreementにはbecomesを使う。"
+        },
+        {
+          "wrong": "renegotiation and exit remains costly",
+          "correct": "renegotiation and exit remain costly",
+          "why": "andで結ばれた複数主語にはremainを使う。"
+        },
+        {
+          "wrong": "after circumstances changes",
+          "correct": "after circumstances change",
+          "why": "複数主語circumstancesにはchangeを使う。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A durable agreement needs a practical procedure for revision as well as a rule for entry.",
+          "translation": "長く続く契約には、加入規則だけでなく実行可能な改定手続きが必要です。"
+        },
+        {
+          "text": "Changed circumstances can distribute exit costs unevenly between the parties.",
+          "translation": "事情の変化は、当事者間の退出費用を不均等に配分することがあります。"
+        },
+        {
+          "text": "Consent at the beginning does not settle every condition that may arise later.",
+          "translation": "開始時の同意だけで、後に生じ得るすべての条件が決まるわけではありません。"
+        }
+      ],
+      "parseTree": "[S A long-term agreement [VP becomes asymmetric [Adv when entry is easy but renegotiation and exit remain costly] [Adv especially after only one party’s circumstances change]]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "becomes asymmetric",
+          "expanded": "because one party may bear more of the cost when the agreement no longer fits both sides equally",
+          "nuance": "非対称性が現れる理由。"
+        },
+        {
+          "original": "renegotiation and exit remain costly",
+          "expanded": "since the agreement lacks an inexpensive procedure for adapting to changed conditions",
+          "nuance": "再交渉手続きの不足。"
+        },
+        {
+          "original": "circumstances change for only one party",
+          "expanded": "therefore, the original consent may not resolve how later burdens should be shared",
+          "nuance": "開始時の同意では処理できない帰結。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The agreement may be made asymmetric by costly renegotiation and exit.",
+          "translation": "その契約は、費用のかかる再交渉と退出によって非対称になる場合があります。",
+          "note": "非対称にされる契約を主語にする。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Facing changed circumstances, one party may need to reopen a long-term agreement.",
+          "translation": "事情の変化に直面し、一方の当事者は長期契約を再び協議する必要が生じる場合があります。",
+          "note": "事情の変化を-ing句で示す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The absence of renegotiation increases exit-cost asymmetry.",
+          "translation": "再交渉手続きの欠如は、退出費用の非対称性を強めます。",
+          "note": "renegotiateとasymmetricを名詞化する。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "renegotiation",
+            "alternatives": [
+              "contract revision",
+              "reopening the agreement",
+              "term adjustment"
+            ],
+            "nuance": "renegotiationは再交渉全般、contract revisionは条項改定、term adjustmentは条件調整を強調する。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "入口と出口の非対称",
+            "sentence": "A becomes B when entry is C but renegotiation and exit remain D, especially after E.",
+            "translation": "加入がCでも再交渉と退出がDのままで、特にEの後にはAがBになります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A contract may be easier to enter than to revise or leave.",
+            "translation": "契約は、改定したり離脱したりするより加入する方が容易な場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If circumstances change unevenly, the parties need a credible way to renegotiate.",
+            "translation": "事情が不均等に変わるなら、当事者には信頼できる再交渉方法が必要です。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters is not only initial consent but also the ability to revise the agreement later.",
+            "translation": "重要なのは最初の同意だけでなく、後に契約を改定できることでもあります。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Easy entry, costly exit.",
+            "translation": "入口は容易、出口は高価。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "becomeとremainの補語構文を対照し、入口・再交渉・出口の時間的非対称を簡潔に表した。"
+    }
+  }
+]
