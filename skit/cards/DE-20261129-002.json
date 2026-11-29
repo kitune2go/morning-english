@@ -1,0 +1,85 @@
+{
+  "id": "card-DE-20261129-002",
+  "title": "声は残高のぶんだけ続く：話すたび減る",
+  "scenes": [
+    {
+      "id": "de-1129-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "ただいま一言六セントでーす"
+        },
+        {
+          "enter": "pink2",
+          "at": "textLeft",
+          "flip": true
+        },
+        {
+          "who": "pink2",
+          "say": "その説明にも料金かかってますよ"
+        },
+        {
+          "who": "pink",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-002-life",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 8,
+          "every": 0.12,
+          "at": "screen",
+          "say": [
+            "残高！",
+            "寿命！",
+            "十八日！",
+            "五ドル！"
+          ]
+        },
+        {
+          "enter": "cat",
+          "at": "offLeft"
+        },
+        {
+          "who": "cat",
+          "move": "overText",
+          "sec": 1.2
+        },
+        {
+          "who": "cat",
+          "say": "黙ると長生き"
+        }
+      ]
+    },
+    {
+      "id": "de-1129-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "節約のため短く消えます"
+        },
+        {
+          "who": "pink",
+          "exit": true
+        }
+      ]
+    }
+  ]
+}
