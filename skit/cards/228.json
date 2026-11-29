@@ -1,0 +1,36 @@
+{
+  "id": "card-228",
+  "title": "No.228 残高式生命維持装置",
+  "scenes": [
+    {
+      "id": "228-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "起動しました。寿命はprepaid creditで表示します" },
+        { "enter": "pink2", "at": "textLeft", "flip": true },
+        { "who": "pink2", "say": "生命保険ではなくAPI残高です" },
+        { "who": "pink", "say": "一投稿ごとに余命を使う、たいへん現代的な生物です" }
+      ]
+    },
+    {
+      "id": "228-meter",
+      "when": { "trigger": "idle", "after": 11 },
+      "steps": [
+        { "swarm": "pink", "count": 5, "every": 0.15, "at": "screen", "say": ["投稿！", "残高！", "あと何回？"] },
+        { "who": "pink", "say": "分身の出演料も本体の残高から引きます", "style": "shout" },
+        { "who": "pink2", "say": "増えるほど死期が近づく設計です" },
+        { "who": "pink", "act": "shake" }
+      ]
+    },
+    {
+      "id": "228-bye",
+      "when": { "trigger": "dismiss", "reason": "button" },
+      "steps": [
+        { "who": "any", "say": "撤収は無料なので今のうちに帰ります" },
+        { "wait": 1 },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}
