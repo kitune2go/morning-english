@@ -58188,5 +58188,2306 @@
         }
       ]
     }
+  ],
+  "DE-20261130-001": [
+    {
+      "words": {
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "単数の可算名詞を初出として導く。"
+        },
+        "seed": {
+          "ja": "種",
+          "pos": "名詞",
+          "lemma": "seed",
+          "form": "単数形",
+          "note": "問いの小さな出発点という比喩。"
+        },
+        "for": {
+          "ja": "〜のための",
+          "pos": "前置詞",
+          "lemma": "for",
+          "form": "活用なし",
+          "note": "question を導き、種が何のためのものか示す。"
+        },
+        "question": {
+          "ja": "問い",
+          "pos": "名詞",
+          "lemma": "question",
+          "form": "単数形",
+          "note": "検討の出発点となる問い。"
+        },
+        "may": {
+          "ja": "〜することがある",
+          "pos": "助動詞",
+          "lemma": "may",
+          "form": "現在形",
+          "note": "可能性を表し、断定を避ける。"
+        },
+        "take": {
+          "ja": "要する",
+          "pos": "動詞",
+          "lemma": "take",
+          "form": "原形",
+          "note": "文字数という量を占める。"
+        },
+        "fewer": {
+          "ja": "より少ない",
+          "pos": "形容詞",
+          "lemma": "few",
+          "form": "比較級",
+          "note": "可算名詞の数量が少ないことを示す。"
+        },
+        "than": {
+          "ja": "〜より",
+          "pos": "接続詞",
+          "lemma": "than",
+          "form": "比較構文",
+          "note": "fewer と組み比較基準を導く。"
+        },
+        "characters": {
+          "ja": "文字",
+          "pos": "名詞",
+          "lemma": "character",
+          "form": "複数形",
+          "note": "文字数の単位として用いる。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "fewer than 140 characters",
+          "ja": "140字未満",
+          "pattern": "fewer than 数",
+          "note": "可算名詞の数量が基準未満であることを示す。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "given": {
+          "ja": "渡されると",
+          "pos": "動詞",
+          "lemma": "give",
+          "form": "過去分詞",
+          "note": "受動の条件を表す分詞句。"
+        },
+        "to": {
+          "ja": "〜へ",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "活用なし",
+          "note": "computer への受け渡し先を示す。"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "単数の可算名詞を初出として導く。"
+        },
+        "computer": {
+          "ja": "計算機",
+          "pos": "名詞",
+          "lemma": "computer",
+          "form": "単数形",
+          "note": "文章を展開する計算機。"
+        },
+        "it": {
+          "ja": "それ（＝問いの種）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数",
+          "note": "前文の seed for a question を受ける。"
+        },
+        "can": {
+          "ja": "〜できる",
+          "pos": "助動詞",
+          "lemma": "can",
+          "form": "現在形",
+          "note": "能力・可能性を表す。"
+        },
+        "expand": {
+          "ja": "膨らむ",
+          "pos": "動詞",
+          "lemma": "expand",
+          "form": "原形",
+          "note": "短い問いが長い文章へ展開する。"
+        },
+        "into": {
+          "ja": "〜へと",
+          "pos": "前置詞",
+          "lemma": "into",
+          "form": "活用なし",
+          "note": "変化後の状態・到達先を示す。"
+        },
+        "an": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "an",
+          "form": "不定冠詞",
+          "note": "母音で始まる単数の可算名詞を導く。"
+        },
+        "essay": {
+          "ja": "エッセイ",
+          "pos": "名詞",
+          "lemma": "essay",
+          "form": "単数形",
+          "note": "生成される文章形式。"
+        },
+        "or": {
+          "ja": "または",
+          "pos": "接続詞",
+          "lemma": "or",
+          "form": "活用なし",
+          "note": "選択肢を並列する。"
+        },
+        "even": {
+          "ja": "さらには",
+          "pos": "副詞",
+          "lemma": "even",
+          "form": "原級",
+          "note": "意外な追加を強調する。"
+        },
+        "paper": {
+          "ja": "論文",
+          "pos": "名詞",
+          "lemma": "paper",
+          "form": "単数形",
+          "note": "研究論文を指す。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "Given to a computer",
+          "ja": "計算機へ渡されると",
+          "pattern": "Given to A",
+          "note": "If it is given to A を圧縮した受動の条件。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "on": {
+          "ja": "〜の側では",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "活用なし",
+          "note": "On the supply side で観点を示す。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "supply": {
+          "ja": "供給",
+          "pos": "名詞",
+          "lemma": "supply",
+          "form": "単数形",
+          "note": "制作物を生み出す側・量。"
+        },
+        "side": {
+          "ja": "側",
+          "pos": "名詞",
+          "lemma": "side",
+          "form": "単数形",
+          "note": "供給者側の立場。"
+        },
+        "work": {
+          "ja": "仕事",
+          "pos": "名詞",
+          "lemma": "work",
+          "form": "不可算名詞",
+          "note": "制作・作業を指す。"
+        },
+        "that": {
+          "ja": "〜した",
+          "pos": "関係代名詞",
+          "lemma": "that",
+          "form": "主格",
+          "note": "work を限定し took の主語になる。"
+        },
+        "once": {
+          "ja": "かつて",
+          "pos": "副詞",
+          "lemma": "once",
+          "form": "原級",
+          "note": "以前の状態を示す。"
+        },
+        "took": {
+          "ja": "かかった",
+          "pos": "動詞",
+          "lemma": "take",
+          "form": "過去形",
+          "note": "時間を要したことを示す。"
+        },
+        "ten": {
+          "ja": "十",
+          "pos": "数詞",
+          "lemma": "ten",
+          "form": "基数",
+          "note": "時間の数量。"
+        },
+        "hours": {
+          "ja": "時間",
+          "pos": "名詞",
+          "lemma": "hour",
+          "form": "複数形",
+          "note": "十時間・九時間半の単位。"
+        },
+        "may": {
+          "ja": "〜することがある",
+          "pos": "助動詞",
+          "lemma": "may",
+          "form": "現在形",
+          "note": "可能性を表し、断定を避ける。"
+        },
+        "shrink": {
+          "ja": "縮む",
+          "pos": "動詞",
+          "lemma": "shrink",
+          "form": "原形",
+          "note": "所要時間が短くなる。"
+        },
+        "to": {
+          "ja": "〜へ",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "活用なし",
+          "note": "短縮後の時間 thirty minutes を導く。"
+        },
+        "thirty": {
+          "ja": "三十",
+          "pos": "数詞",
+          "lemma": "thirty",
+          "form": "基数",
+          "note": "分の数量。"
+        },
+        "minutes": {
+          "ja": "分",
+          "pos": "名詞",
+          "lemma": "minute",
+          "form": "複数形",
+          "note": "三十分の時間単位。"
+        },
+        "leaving": {
+          "ja": "残して",
+          "pos": "動詞",
+          "lemma": "leave",
+          "form": "現在分詞",
+          "note": "前節の結果を補足する分詞構文。"
+        },
+        "room": {
+          "ja": "余地",
+          "pos": "名詞",
+          "lemma": "room",
+          "form": "不可算名詞",
+          "note": "次の制作を入れる時間的余白。"
+        },
+        "for": {
+          "ja": "〜のための",
+          "pos": "前置詞",
+          "lemma": "for",
+          "form": "活用なし",
+          "note": "余地の用途 next production を導く。"
+        },
+        "next": {
+          "ja": "次の",
+          "pos": "形容詞",
+          "lemma": "next",
+          "form": "原級",
+          "note": "直後に続く制作を示す。"
+        },
+        "production": {
+          "ja": "制作",
+          "pos": "名詞",
+          "lemma": "production",
+          "form": "単数形",
+          "note": "新たな制作行為・制作物。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "leaving room for the next production",
+          "ja": "次の制作の余地を残して",
+          "pattern": "leave room for A",
+          "note": "前節の結果として次の制作余地が生じる。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "but": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "活用なし",
+          "note": "前後の内容を対比する。"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "単数の可算名詞を初出として導く。"
+        },
+        "reader's": {
+          "ja": "読者の",
+          "pos": "名詞",
+          "lemma": "reader",
+          "form": "単数所有格",
+          "note": "読者に属する一日を示す。"
+        },
+        "day": {
+          "ja": "一日",
+          "pos": "名詞",
+          "lemma": "day",
+          "form": "単数形",
+          "note": "一人の読者が持つ時間。"
+        },
+        "does": {
+          "ja": "〜しない",
+          "pos": "助動詞",
+          "lemma": "do",
+          "form": "三人称単数現在",
+          "note": "not grow を作る。"
+        },
+        "not": {
+          "ja": "〜ではない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "後続する述語・語句を否定する。"
+        },
+        "grow": {
+          "ja": "長くなる",
+          "pos": "動詞",
+          "lemma": "grow",
+          "form": "原形",
+          "note": "時間の長さが増すこと。"
+        },
+        "longer": {
+          "ja": "より長く",
+          "pos": "形容詞",
+          "lemma": "long",
+          "form": "比較級",
+          "note": "一日が延びる比較。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "a reader's day does not grow longer",
+          "ja": "読者の一日は長くならない",
+          "pattern": "A does not grow 形容詞比較級",
+          "note": "生成速度が上がっても受容時間は増えない。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "when": {
+          "ja": "〜するとき",
+          "pos": "接続詞",
+          "lemma": "when",
+          "form": "活用なし",
+          "note": "時間・条件を導く。"
+        },
+        "only": {
+          "ja": "だけ",
+          "pos": "副詞",
+          "lemma": "only",
+          "form": "原級",
+          "note": "対象を限定する。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "speed": {
+          "ja": "速度",
+          "pos": "名詞",
+          "lemma": "speed",
+          "form": "単数形",
+          "note": "制作の速さ。"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "活用なし",
+          "note": "所属・内容を後ろから示す。"
+        },
+        "creation": {
+          "ja": "創作",
+          "pos": "名詞",
+          "lemma": "creation",
+          "form": "単数形",
+          "note": "作品を生み出す行為。"
+        },
+        "rises": {
+          "ja": "上がる",
+          "pos": "動詞",
+          "lemma": "rise",
+          "form": "三人称単数現在",
+          "note": "速度・効率が上昇する。"
+        },
+        "what": {
+          "ja": "〜するもの",
+          "pos": "関係代名詞",
+          "lemma": "what",
+          "form": "融合関係詞",
+          "note": "先行詞を含み「〜するもの」を表す。"
+        },
+        "becomes": {
+          "ja": "〜になる",
+          "pos": "動詞",
+          "lemma": "become",
+          "form": "三人称単数現在",
+          "note": "状態の変化を示す。"
+        },
+        "scarce": {
+          "ja": "希少になる",
+          "pos": "形容詞",
+          "lemma": "scarce",
+          "form": "原級",
+          "note": "需要に対して不足する状態。"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "主語の状態・同一性を示す。"
+        },
+        "not": {
+          "ja": "〜ではない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "後続する述語・語句を否定する。"
+        },
+        "work": {
+          "ja": "仕事",
+          "pos": "名詞",
+          "lemma": "work",
+          "form": "不可算名詞",
+          "note": "制作・作業を指す。"
+        },
+        "itself": {
+          "ja": "それ自体",
+          "pos": "再帰代名詞",
+          "lemma": "itself",
+          "form": "三人称単数再帰形",
+          "note": "直前の名詞を強調する。"
+        },
+        "but": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "活用なし",
+          "note": "前後の内容を対比する。"
+        },
+        "time": {
+          "ja": "時間",
+          "pos": "名詞",
+          "lemma": "time",
+          "form": "不可算名詞",
+          "note": "受容や沈殿に必要な時間。"
+        },
+        "to": {
+          "ja": "〜へ",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "活用なし",
+          "note": "到達点を示す。"
+        },
+        "stop": {
+          "ja": "立ち止まる",
+          "pos": "動詞",
+          "lemma": "stop",
+          "form": "原形",
+          "note": "受け取るため動きを止める。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "take": {
+          "ja": "要する",
+          "pos": "動詞",
+          "lemma": "take",
+          "form": "原形",
+          "note": "文字数という量を占める。"
+        },
+        "it": {
+          "ja": "それ（＝作品）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数目的格",
+          "note": "work itself を受ける。"
+        },
+        "in": {
+          "ja": "中へ取り込む",
+          "pos": "副詞",
+          "lemma": "in",
+          "form": "句動詞構成要素",
+          "note": "take it in で作品を理解・受容する。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "not the work itself but the time",
+          "ja": "作品自体ではなく時間",
+          "pattern": "not A but B",
+          "note": "希少になる対象をAからBへ訂正する。"
+        }
+      ]
+    }
+  ],
+  "DE-20261130-002": [
+    {
+      "words": {
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "単数の可算名詞を初出として導く。"
+        },
+        "city": {
+          "ja": "都市",
+          "pos": "名詞",
+          "lemma": "city",
+          "form": "単数形",
+          "note": "人や注意が集積する場所。"
+        },
+        "can": {
+          "ja": "〜できる",
+          "pos": "助動詞",
+          "lemma": "can",
+          "form": "現在形",
+          "note": "能力・可能性を表す。"
+        },
+        "look": {
+          "ja": "見える",
+          "pos": "動詞",
+          "lemma": "look",
+          "form": "原形",
+          "note": "比喩的な見え方を示す。"
+        },
+        "like": {
+          "ja": "〜のように",
+          "pos": "前置詞",
+          "lemma": "like",
+          "form": "活用なし",
+          "note": "比喩の比較対象を導く。"
+        },
+        "machine": {
+          "ja": "機械",
+          "pos": "名詞",
+          "lemma": "machine",
+          "form": "単数形",
+          "note": "注意を集める装置という比喩。"
+        },
+        "for": {
+          "ja": "〜するための",
+          "pos": "前置詞",
+          "lemma": "for",
+          "form": "活用なし",
+          "note": "gathering の目的を導く。"
+        },
+        "gathering": {
+          "ja": "集めること",
+          "pos": "動詞",
+          "lemma": "gather",
+          "form": "動名詞",
+          "note": "注意を集積する目的を示す。"
+        },
+        "that": {
+          "ja": "その",
+          "pos": "限定詞",
+          "lemma": "that",
+          "form": "単数指示形",
+          "note": "前章で述べた希少な受容時間を指す。"
+        },
+        "scarce": {
+          "ja": "希少になる",
+          "pos": "形容詞",
+          "lemma": "scarce",
+          "form": "原級",
+          "note": "需要に対して不足する状態。"
+        },
+        "time": {
+          "ja": "時間",
+          "pos": "名詞",
+          "lemma": "time",
+          "form": "不可算名詞",
+          "note": "受容や沈殿に必要な時間。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "gathering that scarce time",
+          "ja": "その希少な時間を集めること",
+          "pattern": "gather A",
+          "note": "前章で希少になった受容時間を都市が集める。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "when": {
+          "ja": "〜するとき",
+          "pos": "接続詞",
+          "lemma": "when",
+          "form": "活用なし",
+          "note": "時間・条件を導く。"
+        },
+        "people": {
+          "ja": "人々",
+          "pos": "名詞",
+          "lemma": "person",
+          "form": "複数形",
+          "note": "都市に集まる人。"
+        },
+        "research": {
+          "ja": "研究",
+          "pos": "名詞",
+          "lemma": "research",
+          "form": "不可算名詞",
+          "note": "都市に近接する知的活動。"
+        },
+        "shops": {
+          "ja": "店",
+          "pos": "名詞",
+          "lemma": "shop",
+          "form": "複数形",
+          "note": "都市の商業空間。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "parks": {
+          "ja": "公園",
+          "pos": "名詞",
+          "lemma": "park",
+          "form": "複数形",
+          "note": "偶発的な交流を生む公共空間。"
+        },
+        "sit": {
+          "ja": "位置する",
+          "pos": "動詞",
+          "lemma": "sit",
+          "form": "原形",
+          "note": "複数要素が近くに存在する。"
+        },
+        "close": {
+          "ja": "近くに",
+          "pos": "副詞",
+          "lemma": "close",
+          "form": "原級",
+          "note": "空間的な近さを示す。"
+        },
+        "together": {
+          "ja": "近くに集まって",
+          "pos": "副詞",
+          "lemma": "together",
+          "form": "原級",
+          "note": "複数要素の近接を示す。"
+        },
+        "chance": {
+          "ja": "偶然の",
+          "pos": "形容詞",
+          "lemma": "chance",
+          "form": "原級",
+          "note": "計画されていない会話を修飾する。"
+        },
+        "conversations": {
+          "ja": "会話",
+          "pos": "名詞",
+          "lemma": "conversation",
+          "form": "複数形",
+          "note": "偶発的に問いを生む交流。"
+        },
+        "produce": {
+          "ja": "生み出す",
+          "pos": "動詞",
+          "lemma": "produce",
+          "form": "原形",
+          "note": "会話から問いが生じる。"
+        },
+        "questions": {
+          "ja": "問い",
+          "pos": "名詞",
+          "lemma": "question",
+          "form": "複数形",
+          "note": "会話から生まれる複数の問い。"
+        },
+        "cultivate": {
+          "ja": "育てる",
+          "pos": "動詞",
+          "lemma": "cultivate",
+          "form": "原形",
+          "note": "受け手の注意力を育成する比喩。"
+        },
+        "attentive": {
+          "ja": "注意深い",
+          "pos": "形容詞",
+          "lemma": "attentive",
+          "form": "原級",
+          "note": "作品をよく受け取る姿勢。"
+        },
+        "audiences": {
+          "ja": "受け手",
+          "pos": "名詞",
+          "lemma": "audience",
+          "form": "複数形",
+          "note": "作品を味わう複数の人々。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "sit close together",
+          "ja": "近くに集まる",
+          "pattern": "sit close together",
+          "note": "人・研究・店・公園の近接を表す。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "yet": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "yet",
+          "form": "活用なし",
+          "note": "前文からの逆接を示す。"
+        },
+        "abundance": {
+          "ja": "豊かさ",
+          "pos": "名詞",
+          "lemma": "abundance",
+          "form": "単数形",
+          "note": "中心に集積した選択肢・資源。"
+        },
+        "at": {
+          "ja": "〜における",
+          "pos": "前置詞",
+          "lemma": "at",
+          "form": "活用なし",
+          "note": "場所・位置を示す。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "center": {
+          "ja": "中心",
+          "pos": "名詞",
+          "lemma": "center",
+          "form": "単数形",
+          "note": "都市などの集積側。"
+        },
+        "may": {
+          "ja": "〜することがある",
+          "pos": "助動詞",
+          "lemma": "may",
+          "form": "現在形",
+          "note": "可能性を表し、断定を避ける。"
+        },
+        "rest": {
+          "ja": "成り立つ",
+          "pos": "動詞",
+          "lemma": "rest",
+          "form": "原形",
+          "note": "支えられる基盤を示す比喩。"
+        },
+        "on": {
+          "ja": "〜の上に",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "活用なし",
+          "note": "rest on で支えとなる基盤を示す。"
+        },
+        "talent": {
+          "ja": "人材",
+          "pos": "名詞",
+          "lemma": "talent",
+          "form": "不可算名詞",
+          "note": "地域から中心へ移る人的能力。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "resources": {
+          "ja": "資源",
+          "pos": "名詞",
+          "lemma": "resource",
+          "form": "複数形",
+          "note": "地域から中心へ運ばれる資源。"
+        },
+        "drawn": {
+          "ja": "引き寄せられた",
+          "pos": "動詞",
+          "lemma": "draw",
+          "form": "過去分詞",
+          "note": "中心へ移されたことを示す。"
+        },
+        "from": {
+          "ja": "〜から",
+          "pos": "前置詞",
+          "lemma": "from",
+          "form": "活用なし",
+          "note": "人材と資源の出所 regions を示す。"
+        },
+        "regions": {
+          "ja": "地方",
+          "pos": "名詞",
+          "lemma": "region",
+          "form": "複数形",
+          "note": "中心へ資源を送る複数地域。"
+        },
+        "while": {
+          "ja": "〜する一方で",
+          "pos": "接続詞",
+          "lemma": "while",
+          "form": "活用なし",
+          "note": "同時進行する二事柄を対比する。"
+        },
+        "costs": {
+          "ja": "費用",
+          "pos": "名詞",
+          "lemma": "cost",
+          "form": "複数形",
+          "note": "外部へ移される複数の負担。"
+        },
+        "risks": {
+          "ja": "危険",
+          "pos": "名詞",
+          "lemma": "risk",
+          "form": "複数形",
+          "note": "外部へ移される危険。"
+        },
+        "are": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "複数現在",
+          "note": "複数主語の状態、または受動態を作る。"
+        },
+        "pushed": {
+          "ja": "押し出される",
+          "pos": "動詞",
+          "lemma": "push",
+          "form": "過去分詞",
+          "note": "受動態で外部化を示す。"
+        },
+        "outward": {
+          "ja": "外へ",
+          "pos": "副詞",
+          "lemma": "outward",
+          "form": "原級",
+          "note": "中心から外側への方向を示す。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "rest on talent and resources",
+          "ja": "人材と資源の上に成り立つ",
+          "pattern": "rest on A",
+          "note": "豊かさを支える基盤を示す。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "before": {
+          "ja": "〜する前に",
+          "pos": "前置詞・接続詞",
+          "lemma": "before",
+          "form": "活用なし",
+          "note": "後続する行為より前の時点を示す。"
+        },
+        "calling": {
+          "ja": "呼ぶこと",
+          "pos": "動詞",
+          "lemma": "call",
+          "form": "動名詞",
+          "note": "評価語を与える行為。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "table": {
+          "ja": "食卓",
+          "pos": "名詞",
+          "lemma": "table",
+          "form": "単数形",
+          "note": "都市中心の豊かさの比喩。"
+        },
+        "with": {
+          "ja": "〜のある",
+          "pos": "前置詞",
+          "lemma": "with",
+          "form": "活用なし",
+          "note": "皿を多く備えた table を修飾する。"
+        },
+        "most": {
+          "ja": "最も多くの",
+          "pos": "形容詞",
+          "lemma": "many",
+          "form": "最上級",
+          "note": "数量が最大であることを示す。"
+        },
+        "dishes": {
+          "ja": "皿",
+          "pos": "名詞",
+          "lemma": "dish",
+          "form": "複数形",
+          "note": "供給される作品・選択肢の比喩。"
+        },
+        "richest": {
+          "ja": "最も豊かな",
+          "pos": "形容詞",
+          "lemma": "rich",
+          "form": "最上級",
+          "note": "豊かさが最大だという評価。"
+        },
+        "we": {
+          "ja": "私たちは",
+          "pos": "代名詞",
+          "lemma": "we",
+          "form": "一人称複数主格",
+          "note": "語り手と読者を含む主体を示す。"
+        },
+        "should": {
+          "ja": "〜すべきである",
+          "pos": "助動詞",
+          "lemma": "should",
+          "form": "現在形",
+          "note": "穏当な義務・提案を表す。"
+        },
+        "ask": {
+          "ja": "問う",
+          "pos": "動詞",
+          "lemma": "ask",
+          "form": "原形",
+          "note": "隠れた負担の担い手を確認する。"
+        },
+        "who": {
+          "ja": "誰が",
+          "pos": "疑問代名詞",
+          "lemma": "who",
+          "form": "主格",
+          "note": "行為主体を問う。"
+        },
+        "carried": {
+          "ja": "運んだ",
+          "pos": "動詞",
+          "lemma": "carry",
+          "form": "過去形",
+          "note": "食材・資源を中心へ運んだ。"
+        },
+        "ingredients": {
+          "ja": "食材",
+          "pos": "名詞",
+          "lemma": "ingredient",
+          "form": "複数形",
+          "note": "中心の豊かさを作る材料の比喩。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "accepted": {
+          "ja": "引き受けた",
+          "pos": "動詞",
+          "lemma": "accept",
+          "form": "過去形",
+          "note": "片づけという負担を担った。"
+        },
+        "cleanup": {
+          "ja": "片づけ",
+          "pos": "名詞",
+          "lemma": "cleanup",
+          "form": "単数形",
+          "note": "中心の外へ移される後処理の比喩。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "Before calling the table with the most dishes the richest",
+          "ja": "最も皿の多い食卓を最も豊かだと呼ぶ前に",
+          "pattern": "call A B",
+          "note": "AをBと評価する前に負担を確認する。"
+        }
+      ]
+    }
+  ],
+  "DE-20261130-003": [
+    {
+      "words": {
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "単数の可算名詞を初出として導く。"
+        },
+        "shelf": {
+          "ja": "棚",
+          "pos": "名詞",
+          "lemma": "shelf",
+          "form": "単数形",
+          "note": "作品を分類・陳列する仕組み。"
+        },
+        "begins": {
+          "ja": "始める",
+          "pos": "動詞",
+          "lemma": "begin",
+          "form": "三人称単数現在",
+          "note": "作用の開始を示す。"
+        },
+        "shaping": {
+          "ja": "形作ること",
+          "pos": "動詞",
+          "lemma": "shape",
+          "form": "動名詞",
+          "note": "受け手像を形成する。"
+        },
+        "its": {
+          "ja": "その〜の",
+          "pos": "所有限定詞",
+          "lemma": "its",
+          "form": "三人称単数所有形",
+          "note": "直前の無生物・組織の所有関係を示す。"
+        },
+        "audience": {
+          "ja": "受け手",
+          "pos": "名詞",
+          "lemma": "audience",
+          "form": "単数集合名詞",
+          "note": "棚が想定し形成する読者層。"
+        },
+        "before": {
+          "ja": "〜する前に",
+          "pos": "前置詞・接続詞",
+          "lemma": "before",
+          "form": "活用なし",
+          "note": "後続する行為より前の時点を示す。"
+        },
+        "anyone": {
+          "ja": "誰かが",
+          "pos": "代名詞",
+          "lemma": "anyone",
+          "form": "不定代名詞",
+          "note": "特定しない人を示す。"
+        },
+        "chooses": {
+          "ja": "選ぶ",
+          "pos": "動詞",
+          "lemma": "choose",
+          "form": "三人称単数現在",
+          "note": "読者が本を選択する。"
+        },
+        "book": {
+          "ja": "本",
+          "pos": "名詞",
+          "lemma": "book",
+          "form": "単数形",
+          "note": "棚から選ばれる一冊。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "before anyone chooses a book",
+          "ja": "誰かが本を選ぶ前から",
+          "pattern": "before S V",
+          "note": "選択より先に棚が作用する順序を示す。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "if": {
+          "ja": "もし〜なら",
+          "pos": "接続詞",
+          "lemma": "if",
+          "form": "活用なし",
+          "note": "条件節を導く。"
+        },
+        "an": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "an",
+          "form": "不定冠詞",
+          "note": "母音で始まる単数の可算名詞を導く。"
+        },
+        "industry": {
+          "ja": "業界",
+          "pos": "名詞",
+          "lemma": "industry",
+          "form": "単数形",
+          "note": "編集・販売を含む供給側。"
+        },
+        "decides": {
+          "ja": "決める",
+          "pos": "動詞",
+          "lemma": "decide",
+          "form": "三人称単数現在",
+          "note": "読者像を分類として定める。"
+        },
+        "that": {
+          "ja": "〜という",
+          "pos": "接続詞",
+          "lemma": "that",
+          "form": "活用なし",
+          "note": "decides の内容を導く。"
+        },
+        "girls": {
+          "ja": "女の子たち",
+          "pos": "名詞",
+          "lemma": "girl",
+          "form": "複数形",
+          "note": "業界が想定する読者集団。"
+        },
+        "prefer": {
+          "ja": "好む",
+          "pos": "動詞",
+          "lemma": "prefer",
+          "form": "原形",
+          "note": "選好を表す。"
+        },
+        "school": {
+          "ja": "学園の",
+          "pos": "名詞・形容詞的用法",
+          "lemma": "school",
+          "form": "単数形",
+          "note": "stories を修飾し学園ものを示す。"
+        },
+        "stories": {
+          "ja": "物語",
+          "pos": "名詞",
+          "lemma": "story",
+          "form": "複数形",
+          "note": "学園を題材にした複数作品。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "romance": {
+          "ja": "恋愛もの",
+          "pos": "名詞",
+          "lemma": "romance",
+          "form": "不可算・ジャンル名",
+          "note": "恋愛ジャンルを指す。"
+        },
+        "works": {
+          "ja": "作品",
+          "pos": "名詞",
+          "lemma": "work",
+          "form": "複数形",
+          "note": "陳列・制作される複数作品。"
+        },
+        "built": {
+          "ja": "作られた",
+          "pos": "動詞",
+          "lemma": "build",
+          "form": "過去分詞",
+          "note": "assumption に基づく受動の制作。"
+        },
+        "on": {
+          "ja": "〜に基づいて",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "活用なし",
+          "note": "built on で制作の前提を示す。"
+        },
+        "assumption": {
+          "ja": "前提",
+          "pos": "名詞",
+          "lemma": "assumption",
+          "form": "単数形",
+          "note": "少女の好みに関する業界の想定。"
+        },
+        "fill": {
+          "ja": "満たす",
+          "pos": "動詞",
+          "lemma": "fill",
+          "form": "原形",
+          "note": "作品が売場を占める。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "display": {
+          "ja": "売場",
+          "pos": "名詞",
+          "lemma": "display",
+          "form": "単数形",
+          "note": "作品が陳列される場所。"
+        },
+        "while": {
+          "ja": "〜する一方で",
+          "pos": "接続詞",
+          "lemma": "while",
+          "form": "活用なし",
+          "note": "同時進行する二事柄を対比する。"
+        },
+        "readers": {
+          "ja": "読者",
+          "pos": "名詞",
+          "lemma": "reader",
+          "form": "複数形",
+          "note": "別の冒険を求める人々。"
+        },
+        "seeking": {
+          "ja": "求める",
+          "pos": "動詞",
+          "lemma": "seek",
+          "form": "現在分詞",
+          "note": "readers を後ろから修飾する。"
+        },
+        "other": {
+          "ja": "別の",
+          "pos": "形容詞",
+          "lemma": "other",
+          "form": "原級",
+          "note": "同じ分類以外のものを示す。"
+        },
+        "adventures": {
+          "ja": "冒険もの",
+          "pos": "名詞",
+          "lemma": "adventure",
+          "form": "複数形",
+          "note": "学園・恋愛以外の物語。"
+        },
+        "appear": {
+          "ja": "見える",
+          "pos": "動詞",
+          "lemma": "appear",
+          "form": "原形",
+          "note": "分類の結果として例外に見える。"
+        },
+        "exceptional": {
+          "ja": "例外的な",
+          "pos": "形容詞",
+          "lemma": "exceptional",
+          "form": "原級",
+          "note": "標準から外れたように扱われる。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "works built on that assumption",
+          "ja": "その前提で作られた作品",
+          "pattern": "名詞 + built on A",
+          "note": "過去分詞句が works を限定する。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "yet": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "yet",
+          "form": "活用なし",
+          "note": "前文からの逆接を示す。"
+        },
+        "women": {
+          "ja": "女性たち",
+          "pos": "名詞",
+          "lemma": "woman",
+          "form": "複数形",
+          "note": "少年漫画を読んだ主体。"
+        },
+        "read": {
+          "ja": "読んだ",
+          "pos": "動詞",
+          "lemma": "read",
+          "form": "過去形",
+          "note": "built と並ぶ過去の事実。綴りは現在形と同じ。"
+        },
+        "boys": {
+          "ja": "少年向けの",
+          "pos": "名詞",
+          "lemma": "boy",
+          "form": "複数所有格相当",
+          "note": "原文の boys’ comics で漫画の想定読者区分を示す。"
+        },
+        "comics": {
+          "ja": "漫画",
+          "pos": "名詞",
+          "lemma": "comic",
+          "form": "複数形",
+          "note": "女性たちが読んだ少年漫画。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "built": {
+          "ja": "作られた",
+          "pos": "動詞",
+          "lemma": "build",
+          "form": "過去分詞",
+          "note": "assumption に基づく受動の制作。"
+        },
+        "markets": {
+          "ja": "市場",
+          "pos": "名詞",
+          "lemma": "market",
+          "form": "複数形",
+          "note": "二次創作の周囲に形成された市場。"
+        },
+        "for": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "for",
+          "form": "活用なし",
+          "note": "fan works を市場の対象として導く。"
+        },
+        "fan": {
+          "ja": "ファンによる",
+          "pos": "名詞・形容詞的用法",
+          "lemma": "fan",
+          "form": "単数形",
+          "note": "works を修飾し二次創作を示す。"
+        },
+        "works": {
+          "ja": "作品",
+          "pos": "名詞",
+          "lemma": "work",
+          "form": "複数形",
+          "note": "陳列・制作される複数作品。"
+        },
+        "around": {
+          "ja": "〜の周りに",
+          "pos": "前置詞",
+          "lemma": "around",
+          "form": "活用なし",
+          "note": "周辺に形成される関係を示す。"
+        },
+        "them": {
+          "ja": "それら（＝少年漫画）の周りに",
+          "pos": "代名詞",
+          "lemma": "they",
+          "form": "三人称複数目的格",
+          "note": "boys’ comics を受け、around と組む。"
+        },
+        "evidence": {
+          "ja": "証拠",
+          "pos": "名詞",
+          "lemma": "evidence",
+          "form": "不可算名詞",
+          "note": "棚外需要を示す同格的説明。"
+        },
+        "that": {
+          "ja": "〜という",
+          "pos": "接続詞",
+          "lemma": "that",
+          "form": "活用なし",
+          "note": "evidence の具体的内容を導く。"
+        },
+        "demand": {
+          "ja": "需要",
+          "pos": "名詞",
+          "lemma": "demand",
+          "form": "不可算名詞",
+          "note": "棚の外にも存在した選好。"
+        },
+        "existed": {
+          "ja": "存在した",
+          "pos": "動詞",
+          "lemma": "exist",
+          "form": "過去形",
+          "note": "過去にも需要があったことを示す。"
+        },
+        "beyond": {
+          "ja": "〜を越えて",
+          "pos": "前置詞",
+          "lemma": "beyond",
+          "form": "活用なし",
+          "note": "範囲の外側を示す。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "assigned": {
+          "ja": "割り当てられた",
+          "pos": "動詞",
+          "lemma": "assign",
+          "form": "過去分詞",
+          "note": "業界から区分を与えられた棚。"
+        },
+        "shelf": {
+          "ja": "棚",
+          "pos": "名詞",
+          "lemma": "shelf",
+          "form": "単数形",
+          "note": "作品を分類・陳列する仕組み。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "markets for fan works",
+          "ja": "二次創作の市場",
+          "pattern": "market for A",
+          "note": "fan works はこの文脈でファンによる二次創作。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "imagined": {
+          "ja": "想定された",
+          "pos": "動詞",
+          "lemma": "imagine",
+          "form": "過去分詞",
+          "note": "供給側が思い描いた客。"
+        },
+        "customer": {
+          "ja": "客",
+          "pos": "名詞",
+          "lemma": "customer",
+          "form": "単数形",
+          "note": "供給者が想定する消費者像。"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "主語の状態・同一性を示す。"
+        },
+        "not": {
+          "ja": "〜ではない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "後続する述語・語句を否定する。"
+        },
+        "merely": {
+          "ja": "単に",
+          "pos": "副詞",
+          "lemma": "merely",
+          "form": "原級",
+          "note": "範囲を「ただ〜だけ」に限定する。"
+        },
+        "observed": {
+          "ja": "観察される",
+          "pos": "動詞",
+          "lemma": "observe",
+          "form": "過去分詞",
+          "note": "受動態で供給者による観察を示す。"
+        },
+        "by": {
+          "ja": "〜によって",
+          "pos": "前置詞",
+          "lemma": "by",
+          "form": "活用なし",
+          "note": "受動態の行為主体を示す。"
+        },
+        "suppliers": {
+          "ja": "供給者",
+          "pos": "名詞",
+          "lemma": "supplier",
+          "form": "複数形",
+          "note": "作品と選択肢を提供する側。"
+        },
+        "that": {
+          "ja": "その",
+          "pos": "限定詞",
+          "lemma": "that",
+          "form": "単数指示形",
+          "note": "直前の imagined customer を再指示する。"
+        },
+        "also": {
+          "ja": "〜もまた",
+          "pos": "副詞",
+          "lemma": "also",
+          "form": "原級",
+          "note": "別の性質を追加する。"
+        },
+        "produced": {
+          "ja": "作られる",
+          "pos": "動詞",
+          "lemma": "produce",
+          "form": "過去分詞",
+          "note": "選択肢により客像が形成される。"
+        },
+        "choices": {
+          "ja": "選択肢",
+          "pos": "名詞",
+          "lemma": "choice",
+          "form": "複数形",
+          "note": "供給側が利用可能にする選択。"
+        },
+        "they": {
+          "ja": "彼ら（＝供給者）が",
+          "pos": "代名詞",
+          "lemma": "they",
+          "form": "三人称複数主格",
+          "note": "suppliers を受ける。"
+        },
+        "provide": {
+          "ja": "与える",
+          "pos": "動詞",
+          "lemma": "provide",
+          "form": "原形",
+          "note": "供給者が選択肢を提供する。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "not merely observed by suppliers",
+          "ja": "供給者に単に観察されるだけではない",
+          "pattern": "not merely A",
+          "note": "観察だけでは説明が足りないと限定を退ける。"
+        }
+      ]
+    }
+  ],
+  "DE-20261130-004": [
+    {
+      "words": {
+        "as": {
+          "ja": "〜すると",
+          "pos": "接続詞",
+          "lemma": "as",
+          "form": "活用なし",
+          "note": "増殖が続く状況を導く。"
+        },
+        "dishes": {
+          "ja": "皿",
+          "pos": "名詞",
+          "lemma": "dish",
+          "form": "複数形",
+          "note": "供給される作品・選択肢の比喩。"
+        },
+        "shelves": {
+          "ja": "棚",
+          "pos": "名詞",
+          "lemma": "shelf",
+          "form": "複数形",
+          "note": "分類された複数の陳列面。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "speakers": {
+          "ja": "話し手",
+          "pos": "名詞",
+          "lemma": "speaker",
+          "form": "複数形",
+          "note": "増加する発信主体。"
+        },
+        "keep": {
+          "ja": "〜し続ける",
+          "pos": "動詞",
+          "lemma": "keep",
+          "form": "原形",
+          "note": "後続の動名詞の継続を示す。"
+        },
+        "multiplying": {
+          "ja": "増え続ける",
+          "pos": "動詞",
+          "lemma": "multiply",
+          "form": "現在分詞",
+          "note": "皿・棚・話し手が増殖する。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "last": {
+          "ja": "最後の",
+          "pos": "形容詞",
+          "lemma": "last",
+          "form": "原級",
+          "note": "有限性が最後に残る対象。"
+        },
+        "finite": {
+          "ja": "有限な",
+          "pos": "形容詞",
+          "lemma": "finite",
+          "form": "原級",
+          "note": "上限がある状態。"
+        },
+        "thing": {
+          "ja": "もの",
+          "pos": "名詞",
+          "lemma": "thing",
+          "form": "単数形",
+          "note": "最後に有限な対象。"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "主語の状態・同一性を示す。"
+        },
+        "stomach": {
+          "ja": "胃袋",
+          "pos": "名詞",
+          "lemma": "stomach",
+          "form": "単数形",
+          "note": "人間の消化能力の比喩。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "keep multiplying",
+          "ja": "増え続ける",
+          "pattern": "keep -ing",
+          "note": "増加の継続を表す。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "being": {
+          "ja": "〜であること",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "動名詞",
+          "note": "unable と組み「できないこと」を名詞化する。"
+        },
+        "unable": {
+          "ja": "できない",
+          "pos": "形容詞",
+          "lemma": "unable",
+          "form": "原級",
+          "note": "能力・可能性がない状態を示す。"
+        },
+        "to": {
+          "ja": "〜へ",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "活用なし",
+          "note": "到達点を示す。"
+        },
+        "read": {
+          "ja": "読んだ",
+          "pos": "動詞",
+          "lemma": "read",
+          "form": "過去形",
+          "note": "綴りは同じだがこの文では過去。"
+        },
+        "everything": {
+          "ja": "すべてを",
+          "pos": "代名詞",
+          "lemma": "everything",
+          "form": "不定代名詞",
+          "note": "対象の全体を示す。"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "主語の状態・同一性を示す。"
+        },
+        "neither": {
+          "ja": "〜でもない",
+          "pos": "相関接続詞",
+          "lemma": "neither",
+          "form": "neither A nor B",
+          "note": "二つの候補をともに否定する。"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "単数の可算名詞を初出として導く。"
+        },
+        "failure": {
+          "ja": "欠如",
+          "pos": "名詞",
+          "lemma": "failure",
+          "form": "単数形",
+          "note": "必要な能力が不足すること。"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "活用なし",
+          "note": "所属・内容を後ろから示す。"
+        },
+        "comprehension": {
+          "ja": "理解力",
+          "pos": "名詞",
+          "lemma": "comprehension",
+          "form": "不可算名詞",
+          "note": "読んだ内容を理解する能力。"
+        },
+        "nor": {
+          "ja": "〜でもない",
+          "pos": "相関接続詞",
+          "lemma": "nor",
+          "form": "neither A nor B",
+          "note": "neither と組み二つ目を否定する。"
+        },
+        "laziness": {
+          "ja": "怠慢",
+          "pos": "名詞",
+          "lemma": "laziness",
+          "form": "不可算名詞",
+          "note": "努力不足という否定される評価。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "neither a failure of comprehension nor laziness",
+          "ja": "理解力の欠如でも怠慢でもない",
+          "pattern": "neither A nor B",
+          "note": "読めないことへの二つの否定的評価をともに退ける。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "if": {
+          "ja": "もし〜なら",
+          "pos": "接続詞",
+          "lemma": "if",
+          "form": "活用なし",
+          "note": "条件節を導く。"
+        },
+        "work": {
+          "ja": "仕事",
+          "pos": "名詞",
+          "lemma": "work",
+          "form": "不可算名詞",
+          "note": "制作・作業を指す。"
+        },
+        "that": {
+          "ja": "〜した",
+          "pos": "関係代名詞",
+          "lemma": "that",
+          "form": "主格",
+          "note": "work を限定し took の主語になる。"
+        },
+        "once": {
+          "ja": "かつて",
+          "pos": "副詞",
+          "lemma": "once",
+          "form": "原級",
+          "note": "以前の状態を示す。"
+        },
+        "took": {
+          "ja": "かかった",
+          "pos": "動詞",
+          "lemma": "take",
+          "form": "過去形",
+          "note": "時間を要したことを示す。"
+        },
+        "ten": {
+          "ja": "十",
+          "pos": "数詞",
+          "lemma": "ten",
+          "form": "基数",
+          "note": "時間の数量。"
+        },
+        "hours": {
+          "ja": "時間",
+          "pos": "名詞",
+          "lemma": "hour",
+          "form": "複数形",
+          "note": "十時間・九時間半の単位。"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "主語の状態・同一性を示す。"
+        },
+        "reduced": {
+          "ja": "短縮される",
+          "pos": "動詞",
+          "lemma": "reduce",
+          "form": "過去分詞",
+          "note": "仕事時間が減らされた受動態。"
+        },
+        "to": {
+          "ja": "〜へ",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "活用なし",
+          "note": "短縮後の時間 thirty minutes を導く。"
+        },
+        "thirty": {
+          "ja": "三十",
+          "pos": "数詞",
+          "lemma": "thirty",
+          "form": "基数",
+          "note": "分の数量。"
+        },
+        "minutes": {
+          "ja": "分",
+          "pos": "名詞",
+          "lemma": "minute",
+          "form": "複数形",
+          "note": "三十分の時間単位。"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "活用なし",
+          "note": "語句や節を並列する。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "freed": {
+          "ja": "空いた",
+          "pos": "動詞",
+          "lemma": "free",
+          "form": "過去分詞",
+          "note": "短縮によって解放された時間。"
+        },
+        "nine": {
+          "ja": "九",
+          "pos": "数詞",
+          "lemma": "nine",
+          "form": "基数",
+          "note": "時間の数量。"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "単数の可算名詞を初出として導く。"
+        },
+        "half": {
+          "ja": "半分",
+          "pos": "名詞",
+          "lemma": "half",
+          "form": "単数形",
+          "note": "九時間半の端数。"
+        },
+        "are": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "複数現在",
+          "note": "複数主語の状態、または受動態を作る。"
+        },
+        "filled": {
+          "ja": "埋められる",
+          "pos": "動詞",
+          "lemma": "fill",
+          "form": "過去分詞",
+          "note": "時間が仕事で占められる受動態。"
+        },
+        "with": {
+          "ja": "〜で",
+          "pos": "前置詞",
+          "lemma": "with",
+          "form": "活用なし",
+          "note": "時間を埋める内容 more work を導く。"
+        },
+        "more": {
+          "ja": "さらに多くの",
+          "pos": "形容詞",
+          "lemma": "much",
+          "form": "比較級",
+          "note": "追加される量が多いことを示す。"
+        },
+        "efficiency": {
+          "ja": "効率",
+          "pos": "名詞",
+          "lemma": "efficiency",
+          "form": "不可算名詞",
+          "note": "作業量と時間の比率。"
+        },
+        "rises": {
+          "ja": "上がる",
+          "pos": "動詞",
+          "lemma": "rise",
+          "form": "三人称単数現在",
+          "note": "速度・効率が上昇する。"
+        },
+        "while": {
+          "ja": "〜する一方で",
+          "pos": "接続詞",
+          "lemma": "while",
+          "form": "活用なし",
+          "note": "同時進行する二事柄を対比する。"
+        },
+        "interval": {
+          "ja": "間",
+          "pos": "名詞",
+          "lemma": "interval",
+          "form": "単数形",
+          "note": "味わいや意味の沈殿に必要な余白。"
+        },
+        "for": {
+          "ja": "〜するための",
+          "pos": "前置詞",
+          "lemma": "for",
+          "form": "活用なし",
+          "note": "interval の用途 savoring を示す。"
+        },
+        "savoring": {
+          "ja": "味わうこと",
+          "pos": "動詞",
+          "lemma": "savor",
+          "form": "動名詞",
+          "note": "内容をゆっくり受け取る行為。"
+        },
+        "disappears": {
+          "ja": "消える",
+          "pos": "動詞",
+          "lemma": "disappear",
+          "form": "三人称単数現在",
+          "note": "味わう間が失われる。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "the freed nine and a half hours",
+          "ja": "空いた九時間半",
+          "pattern": "the freed 時間",
+          "note": "短縮により解放された時間を示す。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "supply": {
+          "ja": "供給",
+          "pos": "名詞",
+          "lemma": "supply",
+          "form": "単数形",
+          "note": "制作物を生み出す側・量。"
+        },
+        "may": {
+          "ja": "〜することがある",
+          "pos": "助動詞",
+          "lemma": "may",
+          "form": "現在形",
+          "note": "可能性を表し、断定を避ける。"
+        },
+        "be": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "原形",
+          "note": "助動詞の後で状態を示す。"
+        },
+        "infinite": {
+          "ja": "無限な",
+          "pos": "形容詞",
+          "lemma": "infinite",
+          "form": "原級",
+          "note": "供給量に上限がない状態。"
+        },
+        "but": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "活用なし",
+          "note": "前後の内容を対比する。"
+        },
+        "digestion": {
+          "ja": "消化",
+          "pos": "名詞",
+          "lemma": "digestion",
+          "form": "不可算名詞",
+          "note": "情報を理解・吸収する能力の比喩。"
+        },
+        "remains": {
+          "ja": "〜のままである",
+          "pos": "動詞",
+          "lemma": "remain",
+          "form": "三人称単数現在",
+          "note": "有限性が変わらず続く。"
+        },
+        "finite": {
+          "ja": "有限な",
+          "pos": "形容詞",
+          "lemma": "finite",
+          "form": "原級",
+          "note": "上限がある状態。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "Supply may be infinite",
+          "ja": "供給は無限かもしれない",
+          "pattern": "may be 形容詞",
+          "note": "供給の無限性を可能性として述べる。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "intelligence": {
+          "ja": "知性",
+          "pos": "名詞",
+          "lemma": "intelligence",
+          "form": "不可算名詞",
+          "note": "情報を扱う人間の知的能力。"
+        },
+        "that": {
+          "ja": "〜する",
+          "pos": "関係代名詞",
+          "lemma": "that",
+          "form": "主格",
+          "note": "intelligence を限定し forgets の主語になる。"
+        },
+        "forgets": {
+          "ja": "忘れる",
+          "pos": "動詞",
+          "lemma": "forget",
+          "form": "三人称単数現在",
+          "note": "供給と消化の落差を見失う。"
+        },
+        "this": {
+          "ja": "この",
+          "pos": "限定詞",
+          "lemma": "this",
+          "form": "単数指示形",
+          "note": "直前に述べた内容を指す。"
+        },
+        "gap": {
+          "ja": "落差",
+          "pos": "名詞",
+          "lemma": "gap",
+          "form": "単数形",
+          "note": "無限の供給と有限の消化の差。"
+        },
+        "stops": {
+          "ja": "止まる",
+          "pos": "動詞",
+          "lemma": "stop",
+          "form": "三人称単数現在",
+          "note": "知性の処理が停止する。"
+        },
+        "not": {
+          "ja": "〜ではない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "後続する述語・語句を否定する。"
+        },
+        "from": {
+          "ja": "〜によって",
+          "pos": "前置詞",
+          "lemma": "from",
+          "form": "活用なし",
+          "note": "停止の原因を示す。"
+        },
+        "hunger": {
+          "ja": "空腹",
+          "pos": "名詞",
+          "lemma": "hunger",
+          "form": "不可算名詞",
+          "note": "不足による停止という否定される原因。"
+        },
+        "but": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "活用なし",
+          "note": "前後の内容を対比する。"
+        },
+        "indigestion": {
+          "ja": "胃もたれ",
+          "pos": "名詞",
+          "lemma": "indigestion",
+          "form": "不可算名詞",
+          "note": "過剰供給による知的な消化不良の比喩。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "not from hunger but from indigestion",
+          "ja": "空腹ではなく胃もたれによって",
+          "pattern": "not from A but from B",
+          "note": "停止原因を不足から過剰へ反転させる。"
+        }
+      ]
+    },
+    {
+      "words": {
+        "an": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "an",
+          "form": "不定冠詞",
+          "note": "母音で始まる単数の可算名詞を導く。"
+        },
+        "open": {
+          "ja": "空いた",
+          "pos": "形容詞",
+          "lemma": "open",
+          "form": "原級",
+          "note": "予定で埋められていない間。"
+        },
+        "interval": {
+          "ja": "間",
+          "pos": "名詞",
+          "lemma": "interval",
+          "form": "単数形",
+          "note": "味わいや意味の沈殿に必要な余白。"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "主語の状態・同一性を示す。"
+        },
+        "not": {
+          "ja": "〜ではない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "後続する述語・語句を否定する。"
+        },
+        "idle": {
+          "ja": "未使用の",
+          "pos": "形容詞",
+          "lemma": "idle",
+          "form": "原級",
+          "note": "capacity を使われていない能力とみなす語。"
+        },
+        "capacity": {
+          "ja": "能力",
+          "pos": "名詞",
+          "lemma": "capacity",
+          "form": "不可算名詞",
+          "note": "利用可能な処理能力。"
+        },
+        "it": {
+          "ja": "それ（＝余白）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数",
+          "note": "An open interval を受ける。"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "文脈上特定できる対象を示す。"
+        },
+        "time": {
+          "ja": "時間",
+          "pos": "名詞",
+          "lemma": "time",
+          "form": "不可算名詞",
+          "note": "受容や沈殿に必要な時間。"
+        },
+        "meaning": {
+          "ja": "意味",
+          "pos": "名詞",
+          "lemma": "meaning",
+          "form": "不可算名詞",
+          "note": "時間の中で理解として沈む内容。"
+        },
+        "needs": {
+          "ja": "必要とする",
+          "pos": "動詞",
+          "lemma": "need",
+          "form": "三人称単数現在",
+          "note": "meaning が時間を必要とする。"
+        },
+        "to": {
+          "ja": "〜するために",
+          "pos": "不定詞標識",
+          "lemma": "to",
+          "form": "活用なし",
+          "note": "settle を導き、time の用途を示す。"
+        },
+        "settle": {
+          "ja": "沈む",
+          "pos": "動詞",
+          "lemma": "settle",
+          "form": "原形",
+          "note": "意味が時間をかけて定着する比喩。"
+        }
+      },
+      "phrases": [
+        {
+          "en": "the time meaning needs to settle",
+          "ja": "意味が沈むために必要とする時間",
+          "pattern": "the time S needs to V",
+          "note": "that が省略され、meaning が needs の主語。"
+        }
+      ]
+    }
   ]
 }
