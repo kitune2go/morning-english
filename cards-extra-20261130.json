@@ -1,0 +1,731 @@
+[
+  {
+    "_no": 231,
+    "_generatedAt": "2026-12-01T02:00:00+09:00",
+    "sentence": "Tokyo benefits from electricity, water, labor, and goods supplied by other regions, so fiscal transfers cannot be understood as support flowing in only one direction.",
+    "phonetic": "トウキョウ ベネフィッツ フロム イレクトリシティ、ウォーター、レイバー、アンド グッズ サプライド バイ アザー リージョンズ、ソウ フィスカル トランスファーズ キャノット ビー アンダーストゥッド アズ サポート フロウイング イン オウンリー ワン ダイレクション。",
+    "japaneseTranslation": "東京は他地域から供給される電力、水、労働力、商品から便益を得ているため、財政移転を一方向に流れる支援として理解することはできません。",
+    "theme": "東京の便益を支える地域間供給と財政移転の双方向性を捉える",
+    "coreVerb": "benefit",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Tokyo benefits from regional supplies.",
+        "translation": "東京は地域からの供給によって便益を得ています。"
+      },
+      "phase2": {
+        "sentence": "Tokyo benefits from electricity, water, labor, and goods.",
+        "translation": "東京は電力、水、労働力、商品から便益を得ています。",
+        "addedChunks": "便益を支える四つの供給要素を追加"
+      },
+      "phase3": {
+        "sentence": "Other regions supply essential goods, so fiscal relations run both ways.",
+        "translation": "他地域が不可欠な物資を供給するため、財政関係は双方向に働きます。",
+        "connector": "so"
+      },
+      "phase4": {
+        "sentence": "Regional exchange is more reciprocal than a one-way support model suggests.",
+        "translation": "地域間の交換は、一方向の支援モデルが示すより相互的です。",
+        "comparison": "more reciprocal than"
+      },
+      "phase5": {
+        "sentence": "Tokyo benefits from electricity, water, labor, and goods supplied by other regions, so fiscal transfers cannot be understood as support flowing in only one direction",
+        "translation": "東京は他地域から供給される電力、水、労働力、商品から便益を得ているため、財政移転を一方向に流れる支援として理解することはできません。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Tokyo benefits from",
+          "function": "主節",
+          "translation": "東京は〜から便益を得ています"
+        },
+        {
+          "text": "electricity, water, labor, and goods",
+          "function": "対象",
+          "translation": "電力、水、労働力、商品から"
+        },
+        {
+          "text": "supplied by other regions,",
+          "function": "修飾",
+          "translation": "他地域から供給される"
+        },
+        {
+          "text": "so fiscal transfers cannot be understood",
+          "function": "結果",
+          "translation": "そのため財政移転を理解することはできません"
+        },
+        {
+          "text": "as support flowing",
+          "function": "補語",
+          "translation": "流れる支援として"
+        },
+        {
+          "text": "in only one direction.",
+          "function": "方向",
+          "translation": "一方向だけに"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "語法",
+          "name": "benefit from",
+          "where": "benefits from",
+          "explanation": "便益の源をfromで示す。",
+          "rule": "benefit from + 名詞"
+        },
+        {
+          "category": "並列",
+          "name": "列挙とand",
+          "where": "electricity, water, labor, and goods",
+          "explanation": "四つの供給物を並列する。",
+          "rule": "A, B, C, and D"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞による後置修飾",
+          "where": "goods supplied by other regions",
+          "explanation": "供給される物資を過去分詞句で説明する。",
+          "rule": "名詞 + 過去分詞句"
+        },
+        {
+          "category": "接続",
+          "name": "soによる結果",
+          "where": "so fiscal transfers",
+          "explanation": "地域供給の事実から解釈上の帰結を導く。",
+          "rule": "節, so 節"
+        },
+        {
+          "category": "受動態",
+          "name": "cannot be understood",
+          "where": "cannot be understood",
+          "explanation": "理解の対象である財政移転を主語に置く。",
+          "rule": "cannot be + 過去分詞"
+        },
+        {
+          "category": "補語",
+          "name": "understand A as B",
+          "where": "understood as support",
+          "explanation": "AをBとして理解するという枠組みを示す。",
+          "rule": "understand A as B"
+        },
+        {
+          "category": "分詞",
+          "name": "現在分詞による後置修飾",
+          "where": "support flowing",
+          "explanation": "支援が流れる様子を現在分詞で説明する。",
+          "rule": "名詞 + 現在分詞句"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Tokyo benefit from electricity.",
+          "correct": "Tokyo benefits from electricity.",
+          "why": "単数主語Tokyoには三単現のbenefitsを使う。"
+        },
+        {
+          "wrong": "goods supplying by other regions",
+          "correct": "goods supplied by other regions",
+          "why": "供給される物資なので受動の過去分詞suppliedを使う。"
+        },
+        {
+          "wrong": "transfers cannot understood as support",
+          "correct": "transfers cannot be understood as support",
+          "why": "受動態にはbe動詞が必要である。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Cities rely on regional flows of energy, water, workers, and goods.",
+          "translation": "都市は地域から流れるエネルギー、水、労働者、商品に依存しています。"
+        },
+        {
+          "text": "Fiscal transfers are only one part of a wider regional exchange.",
+          "translation": "財政移転は、より広い地域間交換の一部にすぎません。"
+        },
+        {
+          "text": "A one-way model overlooks the material inputs that sustain the capital.",
+          "translation": "一方向のモデルは、首都を支える物的投入を見落とします。"
+        }
+      ],
+      "parseTree": "[S Tokyo [VP benefits from [NP electricity, water, labor, and goods [PartP supplied by other regions]]]], so [S fiscal transfers [VP cannot be understood [PP as support [PartP flowing in only one direction]]]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "benefits from electricity, water, labor, and goods",
+          "expanded": "because urban activity depends on material and human inputs arriving from beyond the city",
+          "nuance": "都市便益を可能にする供給条件。"
+        },
+        {
+          "original": "supplied by other regions",
+          "expanded": "since production sites and resource infrastructure are distributed across multiple regions",
+          "nuance": "供給拠点が都市外にもあること。"
+        },
+        {
+          "original": "cannot be understood as support flowing in only one direction",
+          "expanded": "therefore, fiscal flows should be interpreted within a broader two-way exchange of resources and benefits",
+          "nuance": "財政だけを切り取らない解釈。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Tokyo is supplied with electricity, water, labor, and goods by other regions.",
+          "translation": "東京には他地域から電力、水、労働力、商品が供給されています。",
+          "note": "供給を受ける東京を主語にする。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Relying on regional supplies, Tokyo participates in a two-way exchange.",
+          "translation": "地域からの供給に依存し、東京は双方向の交換に参加しています。",
+          "note": "依存関係を-ing句で示す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Regional supply complicates a one-way interpretation of fiscal transfers.",
+          "translation": "地域からの供給は、財政移転の一方向的な解釈を複雑にします。",
+          "note": "supplyとinterpretationを名詞として用いる。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "fiscal transfers",
+            "alternatives": [
+              "intergovernmental transfers",
+              "public funding flows",
+              "regional redistribution"
+            ],
+            "nuance": "fiscal transfersは政府間の財政移転、regional redistributionは地域間の再分配を強調する。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "供給事実から解釈を修正",
+            "sentence": "X benefits from A supplied by Y, so B cannot be understood as C.",
+            "translation": "XはYから供給されるAの便益を得るため、BをCとして理解することはできません。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Regional exchange is more reciprocal than a simple donor-recipient model implies.",
+            "translation": "地域間交換は、単純な提供者・受領者モデルが示すより相互的です。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If regional supplies stopped, urban benefits would quickly contract.",
+            "translation": "地域からの供給が止まれば、都市の便益は急速に縮小するでしょう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What the one-way account misses is the continuous inflow of material resources.",
+            "translation": "一方向の説明が見落とすのは、物的資源の絶え間ない流入です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "No regional supply, no urban surplus.",
+            "translation": "地域供給なくして、都市の余剰なし。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "列挙、分詞修飾、受動態を用いて双方向性を一文で明示した。要素が多いため柔軟性は8。"
+    }
+  },
+  {
+    "_no": 232,
+    "_generatedAt": "2026-12-01T02:00:00+09:00",
+    "sentence": "When generated content becomes abundant, human attention remains finite, and consuming more than we can digest may cause intellectual indigestion instead of deeper understanding.",
+    "phonetic": "ウェン ジェネレイティッド コンテント ビカムズ アバンダント、ヒューマン アテンション リメインズ ファイナイト、アンド コンシューミング モア ザン ウィー キャン ダイジェスト メイ コーズ インテレクチュアル インダイジェスチョン インステッド オブ ディーパー アンダースタンディング。",
+    "japaneseTranslation": "生成コンテンツが豊富になると、人間の注意は有限なままであり、消化できる量を超えて取り込むことは、理解を深める代わりに知的な胃もたれを招く可能性があります。",
+    "theme": "無限に増える情報供給と有限な注意・消化能力を対比する",
+    "coreVerb": "digest",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "People digest content.",
+        "translation": "人はコンテンツを消化します。"
+      },
+      "phase2": {
+        "sentence": "People can digest only a finite amount of content.",
+        "translation": "人が消化できるコンテンツの量には限りがあります。",
+        "addedChunks": "能力(can)と有限量(a finite amount)を追加"
+      },
+      "phase3": {
+        "sentence": "Content becomes abundant, but human attention remains finite.",
+        "translation": "コンテンツは豊富になりますが、人間の注意は有限なままです。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Consuming more can produce less understanding than careful reading.",
+        "translation": "多く取り込むことは、丁寧に読むことより理解を少なくする場合があります。",
+        "comparison": "less understanding than"
+      },
+      "phase5": {
+        "sentence": "When generated content becomes abundant, human attention remains finite, and consuming more than we can digest may cause intellectual indigestion instead of deeper understanding",
+        "translation": "生成コンテンツが豊富になると、人間の注意は有限なままであり、消化できる量を超えて取り込むことは、理解を深める代わりに知的な胃もたれを招く可能性があります。",
+        "relativizer": "when"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "When generated content becomes abundant,",
+          "function": "条件",
+          "translation": "生成コンテンツが豊富になると"
+        },
+        {
+          "text": "human attention remains finite,",
+          "function": "状態",
+          "translation": "人間の注意は有限なままであり"
+        },
+        {
+          "text": "and consuming more",
+          "function": "並列",
+          "translation": "さらに多く取り込むことは"
+        },
+        {
+          "text": "than we can digest",
+          "function": "比較",
+          "translation": "私たちが消化できる量を超えて"
+        },
+        {
+          "text": "may cause intellectual indigestion",
+          "function": "帰結",
+          "translation": "知的な胃もたれを招く可能性があり"
+        },
+        {
+          "text": "instead of deeper understanding.",
+          "function": "対照",
+          "translation": "理解を深める代わりに"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "接続",
+          "name": "whenによる条件",
+          "where": "When generated content becomes abundant",
+          "explanation": "情報供給が豊富になる状況を導く。",
+          "rule": "When + 主語 + 動詞"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞の形容詞用法",
+          "where": "generated content",
+          "explanation": "生成されたコンテンツを表す。",
+          "rule": "過去分詞 + 名詞"
+        },
+        {
+          "category": "補語",
+          "name": "become + 形容詞",
+          "where": "becomes abundant",
+          "explanation": "豊富な状態への変化を示す。",
+          "rule": "become + 形容詞"
+        },
+        {
+          "category": "補語",
+          "name": "remain + 形容詞",
+          "where": "remains finite",
+          "explanation": "注意の有限性が続くことを示す。",
+          "rule": "remain + 形容詞"
+        },
+        {
+          "category": "動名詞",
+          "name": "動名詞主語",
+          "where": "consuming more",
+          "explanation": "多く取り込む行為を主語にする。",
+          "rule": "動名詞句 + 単数動詞"
+        },
+        {
+          "category": "比較",
+          "name": "more than",
+          "where": "more than we can digest",
+          "explanation": "消化可能量を超えることを表す。",
+          "rule": "more than + 節"
+        },
+        {
+          "category": "語法",
+          "name": "instead of",
+          "where": "instead of deeper understanding",
+          "explanation": "期待される理解との置き換わりを示す。",
+          "rule": "instead of + 名詞句"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "content become abundant",
+          "correct": "content becomes abundant",
+          "why": "不可算名詞contentは単数扱いなのでbecomesを使う。"
+        },
+        {
+          "wrong": "attention remain finite",
+          "correct": "attention remains finite",
+          "why": "単数主語attentionにはremainsを使う。"
+        },
+        {
+          "wrong": "may causes intellectual indigestion",
+          "correct": "may cause intellectual indigestion",
+          "why": "助動詞mayの後は動詞原形を使う。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "An endless feed can exceed the reader’s capacity to absorb meaning.",
+          "translation": "終わりのないフィードは、読者が意味を吸収する能力を超え得ます。"
+        },
+        {
+          "text": "More material does not automatically produce better understanding.",
+          "translation": "素材が増えても、理解が自動的に深まるわけではありません。"
+        },
+        {
+          "text": "Selective reading may protect attention from informational overload.",
+          "translation": "選択的に読むことは、情報過多から注意を守る場合があります。"
+        }
+      ],
+      "parseTree": "[Adv When generated content becomes abundant], [S human attention [VP remains finite]], and [S consuming more than we can digest [VP may cause intellectual indigestion [PP instead of deeper understanding]]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "generated content becomes abundant",
+          "expanded": "because automated production can create text faster than people can read it",
+          "nuance": "供給速度が消化速度を上回る理由。"
+        },
+        {
+          "original": "human attention remains finite",
+          "expanded": "since each reader still has limited time and cognitive capacity",
+          "nuance": "注意が増産できない制約。"
+        },
+        {
+          "original": "may cause intellectual indigestion",
+          "expanded": "therefore, excessive intake can leave ideas insufficiently processed rather than deeply understood",
+          "nuance": "胃もたれの比喩が示す帰結。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "More content can be generated than human attention can absorb.",
+          "translation": "人間の注意が吸収できる量を超えるコンテンツが生成され得ます。",
+          "note": "生成されるコンテンツを主語にする。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Facing an endless supply, readers may consume more than they can digest.",
+          "translation": "終わりのない供給に直面し、読者は消化できる以上を取り込む場合があります。",
+          "note": "供給過多の状況を-ing句で示す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Overconsumption of generated content can impede comprehension.",
+          "translation": "生成コンテンツの過剰摂取は理解を妨げることがあります。",
+          "note": "consumeとunderstandを名詞化して圧縮する。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "intellectual indigestion",
+            "alternatives": [
+              "cognitive overload",
+              "information fatigue",
+              "shallow processing"
+            ],
+            "nuance": "intellectual indigestionは未消化感を胃もたれにたとえる表現、cognitive overloadは処理能力超過を直接表す。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "供給増加と処理限界",
+            "sentence": "When X becomes abundant, Y remains finite, and doing more than Z may cause A instead of B.",
+            "translation": "Xが豊富になるとYは有限なままで、Zを超えて行うことはBの代わりにAを招く場合があります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Careful selection may yield deeper understanding than indiscriminate consumption.",
+            "translation": "丁寧な選別は、無差別な摂取より深い理解をもたらす場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If intake exceeds our capacity to digest ideas, comprehension may decline.",
+            "translation": "取り込む量が考えを消化する能力を超えれば、理解は低下する場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What remains scarce is not content but the attention needed to digest it.",
+            "translation": "希少なままなのはコンテンツではなく、それを消化するための注意です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Infinite feed, finite stomach.",
+            "translation": "供給は無限、胃袋は有限。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 8,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "情報摂取を胃もたれにたとえる表現は印象的だが比喩理解を要するため明瞭性は8。論理関係は明示した。"
+    }
+  },
+  {
+    "_no": 233,
+    "_generatedAt": "2026-12-01T02:00:00+09:00",
+    "sentence": "Publishing categories do not merely predict demand; they also shape what gets produced, while broader access can reveal readers whose preferences were previously hidden.",
+    "phonetic": "パブリシング カテゴリーズ ドゥ ノット ミアリー プリディクト ディマンド、ゼイ オールソウ シェイプ ワット ゲッツ プロデュースト、ワイル ブローダー アクセス キャン リヴィール リーダーズ フーズ プレファレンシズ ワー プリーヴィアスリー ヒドゥン。",
+    "japaneseTranslation": "出版上の分類は需要を予測するだけではありません。何が作られるかも形作る一方、より広いアクセスは、以前は隠れていた嗜好を持つ読者を明らかにすることがあります。",
+    "theme": "出版分類が需要を予測するだけでなく形成する作用を捉える",
+    "coreVerb": "shape",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Categories shape publishing.",
+        "translation": "分類は出版を形作ります。"
+      },
+      "phase2": {
+        "sentence": "Publishing categories shape what gets produced.",
+        "translation": "出版上の分類は、何が作られるかを形作ります。",
+        "addedChunks": "対象をwhat節で追加"
+      },
+      "phase3": {
+        "sentence": "Categories predict demand, while access reveals readers.",
+        "translation": "分類は需要を予測する一方、アクセスは読者を明らかにします。",
+        "connector": "while"
+      },
+      "phase4": {
+        "sentence": "Broader access can reveal more preferences than narrow distribution permits.",
+        "translation": "より広いアクセスは、狭い流通が許すより多くの嗜好を明らかにできます。",
+        "comparison": "more preferences than"
+      },
+      "phase5": {
+        "sentence": "Publishing categories do not merely predict demand; they also shape what gets produced, while broader access can reveal readers whose preferences were previously hidden",
+        "translation": "出版上の分類は需要を予測するだけではありません。何が作られるかも形作る一方、より広いアクセスは、以前は隠れていた嗜好を持つ読者を明らかにすることがあります。",
+        "relativizer": "whose"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Publishing categories do not merely predict demand;",
+          "function": "主張",
+          "translation": "出版上の分類は需要を予測するだけではありません"
+        },
+        {
+          "text": "they also shape",
+          "function": "追加",
+          "translation": "それらはさらに形作ります"
+        },
+        {
+          "text": "what gets produced,",
+          "function": "対象",
+          "translation": "何が作られるかを"
+        },
+        {
+          "text": "while broader access can reveal",
+          "function": "対照",
+          "translation": "一方、より広いアクセスは明らかにできます"
+        },
+        {
+          "text": "readers whose preferences",
+          "function": "関係詞",
+          "translation": "嗜好が〜である読者を"
+        },
+        {
+          "text": "were previously hidden.",
+          "function": "状態",
+          "translation": "以前は隠れていた"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "語法",
+          "name": "not merely ... also",
+          "where": "do not merely predict ... also shape",
+          "explanation": "予測だけでなく形成もするという追加を示す。",
+          "rule": "not merely A; also B"
+        },
+        {
+          "category": "助動詞",
+          "name": "doによる否定",
+          "where": "do not merely predict",
+          "explanation": "複数主語categoriesの一般動詞を否定する。",
+          "rule": "do not + 動詞原形"
+        },
+        {
+          "category": "名詞節",
+          "name": "what節",
+          "where": "what gets produced",
+          "explanation": "作られるもの全体をshapeの目的語にする。",
+          "rule": "what + 受動態"
+        },
+        {
+          "category": "受動態",
+          "name": "get受動態",
+          "where": "gets produced",
+          "explanation": "実際に作られる結果に焦点を当てる。",
+          "rule": "get + 過去分詞"
+        },
+        {
+          "category": "接続",
+          "name": "whileによる対照",
+          "where": "while broader access",
+          "explanation": "分類の作用とアクセス拡大の作用を対照する。",
+          "rule": "節, while 節"
+        },
+        {
+          "category": "関係詞",
+          "name": "所有格whose",
+          "where": "readers whose preferences",
+          "explanation": "嗜好の持ち主がreadersであることを示す。",
+          "rule": "名詞 + whose + 名詞"
+        },
+        {
+          "category": "受動態",
+          "name": "過去受動態",
+          "where": "were previously hidden",
+          "explanation": "以前は嗜好が見えなかった状態を示す。",
+          "rule": "were + 過去分詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "categories does not merely predict",
+          "correct": "categories do not merely predict",
+          "why": "複数主語categoriesにはdoを使う。"
+        },
+        {
+          "wrong": "what get produced",
+          "correct": "what gets produced",
+          "why": "what節の主語は単数扱いなのでgetsを使う。"
+        },
+        {
+          "wrong": "readers who preferences were hidden",
+          "correct": "readers whose preferences were hidden",
+          "why": "所有関係を表す関係詞はwhoseである。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Market labels influence both expectations and the works offered to readers.",
+          "translation": "市場のラベルは、期待と読者に提供される作品の両方に影響します。"
+        },
+        {
+          "text": "Wider distribution can expose demand that older channels failed to register.",
+          "translation": "より広い流通は、従来の経路が捉えられなかった需要を明らかにできます。"
+        },
+        {
+          "text": "Observed sales reflect available choices as well as underlying preferences.",
+          "translation": "観測される売上は、潜在的な嗜好だけでなく利用可能な選択肢も反映します。"
+        }
+      ],
+      "parseTree": "[S Publishing categories [VP do not merely predict demand]]; [S they [VP also shape [CP what gets produced]]], while [S broader access [VP can reveal readers [Rel whose preferences were previously hidden]]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "do not merely predict demand",
+          "expanded": "because a category influences how publishers, sellers, and readers interpret a market",
+          "nuance": "分類が中立な観測だけではない理由。"
+        },
+        {
+          "original": "shape what gets produced",
+          "expanded": "since expected audiences affect which proposals receive resources and distribution",
+          "nuance": "分類が供給内容へ及ぼす作用。"
+        },
+        {
+          "original": "reveal readers whose preferences were previously hidden",
+          "expanded": "therefore, broader access can make demand visible when older channels offered too few choices",
+          "nuance": "流通拡大で潜在需要が表れる帰結。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Production choices are shaped by publishing categories and expected audiences.",
+          "translation": "制作上の選択は、出版分類と想定読者によって形作られます。",
+          "note": "形作られる選択を主語にする。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Reaching a broader audience, publishers may discover previously hidden preferences.",
+          "translation": "より広い読者に届くことで、出版社は以前は隠れていた嗜好を発見する場合があります。",
+          "note": "アクセス拡大を-ing句で示す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The expansion of access can expose the limits of earlier demand estimates.",
+          "translation": "アクセスの拡大は、従来の需要推計の限界を明らかにできます。",
+          "note": "expandとestimateを名詞化する。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "publishing categories",
+            "alternatives": [
+              "market segments",
+              "editorial labels",
+              "audience classifications"
+            ],
+            "nuance": "publishing categoriesは出版上の分類一般、audience classificationsは想定読者による区分を強調する。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "予測と形成の二重作用",
+            "sentence": "X does not merely predict Y; it also shapes Z, while A can reveal B whose C was hidden.",
+            "translation": "XはYを予測するだけでなくZも形作る一方、AはCが隠れていたBを明らかにできます。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Broader access can reveal more varied preferences than a narrow channel can measure.",
+            "translation": "より広いアクセスは、狭い経路が測れるより多様な嗜好を明らかにできます。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If readers receive more choices, recorded demand may change.",
+            "translation": "読者がより多くの選択肢を得れば、記録される需要は変化する場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What categories shape is not only description but also production.",
+            "translation": "分類が形作るのは記述だけでなく制作でもあります。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Labels predict—and produce.",
+            "translation": "ラベルは予測し、そして生み出す。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "not merely、what節、while、whoseを用いて分類とアクセスの二作用を示した。情報密度が高いため効率性は8。"
+    }
+  }
+]
