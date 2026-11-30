@@ -1,0 +1,36 @@
+{
+  "id": "card-231",
+  "title": "No.231 東京円・現物払い",
+  "scenes": [
+    {
+      "id": "231-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "東京円を発行しました。電気と水は別売りです" },
+        { "enter": "cat", "at": "textLeft", "flip": true },
+        { "who": "pink", "say": "猫はgoodsではなく監査役です" },
+        { "who": "cat", "act": "poke" }
+      ]
+    },
+    {
+      "id": "231-invoice",
+      "when": { "trigger": "idle", "after": 11 },
+      "steps": [
+        { "swarm": "pink", "count": 8, "every": 0.12, "at": "screen", "say": ["電力です", "水です", "労働力です", "商品です"] },
+        { "who": "pink", "say": "一方向と言うたび請求書が四方向から来ます", "style": "shout" },
+        { "who": "cat", "move": "textBottom", "sec": 1.1 },
+        { "who": "pink", "act": "shake" }
+      ]
+    },
+    {
+      "id": "231-bye",
+      "when": { "trigger": "dismiss", "reason": "button" },
+      "steps": [
+        { "who": "any", "say": "撤収も地域間物流に含めておきます" },
+        { "wait": 1 },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}
