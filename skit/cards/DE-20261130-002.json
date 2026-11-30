@@ -1,0 +1,9 @@
+{
+  "id": "card-DE-20261130-002",
+  "title": "味わう前に皿が増える：中心の食卓",
+  "scenes": [
+    {"id":"de-1130-002-open","when":{"trigger":"cardOpen"},"steps":[{"enter":"pink","at":"textRight"},{"who":"pink","say":"中心の食卓、皿だけ増量中です"},{"enter":"cat","at":"textLeft"},{"who":"cat","say":"食材はどこから？"},{"who":"pink","say":"画面の外からです"}]},
+    {"id":"de-1130-002-table","when":{"trigger":"idle","after":10},"steps":[{"swarm":"pink","count":8,"every":0.11,"at":"screen","say":["人材！","資源！","公園！","偶然！"]},{"who":"pink2","say":"片づけは外側へお願いしまーす","style":"shout"},{"who":"cat","move":"overText","sec":1.2}]},
+    {"id":"de-1130-002-dismiss","when":{"trigger":"dismiss"},"steps":[{"who":"pink","say":"お皿は中央、請求書は周縁へ"},{"who":"pink","exit":true},{"who":"cat","exit":true}]}
+  ]
+}
