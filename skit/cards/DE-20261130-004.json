@@ -1,0 +1,9 @@
+{
+  "id": "card-DE-20261130-004",
+  "title": "味わう前に皿が増える：知的な胃もたれ",
+  "scenes": [
+    {"id":"de-1130-004-open","when":{"trigger":"cardOpen"},"steps":[{"enter":"pink","at":"textRight"},{"who":"pink","say":"供給無限コース、おかわり自由です！"},{"swarm":"pink","count":6,"every":0.12,"at":"screen","say":["皿！","棚！","話し手！"]},{"enter":"cat","at":"textBottom"},{"who":"cat","say":"胃袋は一個"}]},
+    {"id":"de-1130-004-full","when":{"trigger":"idle","after":10},"steps":[{"who":"pink","say":"まだ余白がありますね、仕事を詰めます"},{"who":"pink2","say":"それ余白じゃなくて消化時間です"},{"swarm":"pink","count":10,"every":0.08,"at":"overText","say":["もっと！","次！","効率！"]},{"who":"cat","act":"sleep"}]},
+    {"id":"de-1130-004-dismiss","when":{"trigger":"dismiss"},"steps":[{"who":"pink","say":"知性、胃もたれにつき閉店です"},{"who":"pink","exit":true},{"who":"cat","exit":true}]}
+  ]
+}
