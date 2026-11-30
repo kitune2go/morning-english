@@ -1402,6 +1402,676 @@
           "note": "onlyは変化が一方だけに生じることを限定する。"
         }
       ]
+    },
+    "231": {
+      "sentence": "Tokyo benefits from electricity, water, labor, and goods supplied by other regions, so fiscal transfers cannot be understood as support flowing in only one direction.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Tokyo",
+          "lemma": "Tokyo",
+          "pos": "proper noun",
+          "ja": "東京",
+          "inflection": "固有名詞"
+        },
+        {
+          "index": 1,
+          "surface": "benefits",
+          "lemma": "benefit",
+          "pos": "verb",
+          "ja": "便益を得る",
+          "inflection": "三人称単数現在"
+        },
+        {
+          "index": 2,
+          "surface": "from",
+          "lemma": "from",
+          "pos": "preposition",
+          "ja": "〜から",
+          "inflection": "便益の源を示す前置詞"
+        },
+        {
+          "index": 3,
+          "surface": "electricity",
+          "lemma": "electricity",
+          "pos": "noun",
+          "ja": "電力",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 4,
+          "surface": "water",
+          "lemma": "water",
+          "pos": "noun",
+          "ja": "水",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 5,
+          "surface": "labor",
+          "lemma": "labor",
+          "pos": "noun",
+          "ja": "労働力",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 6,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "coordinating conjunction",
+          "ja": "〜と〜",
+          "inflection": "等位接続詞"
+        },
+        {
+          "index": 7,
+          "surface": "goods",
+          "lemma": "good",
+          "pos": "noun",
+          "ja": "商品",
+          "inflection": "複数形"
+        },
+        {
+          "index": 8,
+          "surface": "supplied",
+          "lemma": "supply",
+          "pos": "verb",
+          "ja": "供給される",
+          "inflection": "過去分詞・受動の後置修飾"
+        },
+        {
+          "index": 9,
+          "surface": "by",
+          "lemma": "by",
+          "pos": "preposition",
+          "ja": "〜によって",
+          "inflection": "行為者を示す前置詞"
+        },
+        {
+          "index": 10,
+          "surface": "other",
+          "lemma": "other",
+          "pos": "adjective",
+          "ja": "ほかの",
+          "inflection": "名詞を修飾"
+        },
+        {
+          "index": 11,
+          "surface": "regions",
+          "lemma": "region",
+          "pos": "noun",
+          "ja": "地域",
+          "inflection": "複数形"
+        },
+        {
+          "index": 12,
+          "surface": "so",
+          "lemma": "so",
+          "pos": "coordinating conjunction",
+          "ja": "そのため",
+          "inflection": "結果を導く等位接続詞"
+        },
+        {
+          "index": 13,
+          "surface": "fiscal",
+          "lemma": "fiscal",
+          "pos": "adjective",
+          "ja": "財政上の",
+          "inflection": "名詞を修飾"
+        },
+        {
+          "index": 14,
+          "surface": "transfers",
+          "lemma": "transfer",
+          "pos": "noun",
+          "ja": "移転",
+          "inflection": "複数形"
+        },
+        {
+          "index": 15,
+          "surface": "cannot",
+          "lemma": "can",
+          "pos": "modal verb",
+          "ja": "〜することはできない",
+          "inflection": "can + notの否定形"
+        },
+        {
+          "index": 16,
+          "surface": "be",
+          "lemma": "be",
+          "pos": "verb",
+          "ja": "〜される",
+          "inflection": "受動態を作る原形"
+        },
+        {
+          "index": 17,
+          "surface": "understood",
+          "lemma": "understand",
+          "pos": "verb",
+          "ja": "理解される",
+          "inflection": "過去分詞"
+        },
+        {
+          "index": 18,
+          "surface": "as",
+          "lemma": "as",
+          "pos": "preposition",
+          "ja": "〜として",
+          "inflection": "解釈上の役割を示す"
+        },
+        {
+          "index": 19,
+          "surface": "support",
+          "lemma": "support",
+          "pos": "noun",
+          "ja": "支援",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 20,
+          "surface": "flowing",
+          "lemma": "flow",
+          "pos": "verb",
+          "ja": "流れる",
+          "inflection": "現在分詞・後置修飾"
+        },
+        {
+          "index": 21,
+          "surface": "in",
+          "lemma": "in",
+          "pos": "preposition",
+          "ja": "〜の方向に",
+          "inflection": "方向表現を作る前置詞"
+        },
+        {
+          "index": 22,
+          "surface": "only",
+          "lemma": "only",
+          "pos": "adverb",
+          "ja": "〜だけに",
+          "inflection": "限定副詞"
+        },
+        {
+          "index": 23,
+          "surface": "one",
+          "lemma": "one",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "単数名詞を限定"
+        },
+        {
+          "index": 24,
+          "surface": "direction",
+          "lemma": "direction",
+          "pos": "noun",
+          "ja": "方向",
+          "inflection": "単数形"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "benefits from",
+          "ja": "〜から便益を得る",
+          "note": "benefit fromは利益・便益の源を示す。"
+        },
+        {
+          "text": "goods supplied by other regions",
+          "ja": "他地域から供給される商品",
+          "note": "supplied以下がgoodsを受動の意味で修飾する。"
+        },
+        {
+          "text": "cannot be understood as",
+          "ja": "〜として理解することはできない",
+          "note": "understand A as Bの受動態。"
+        },
+        {
+          "text": "flowing in only one direction",
+          "ja": "一方向だけに流れる",
+          "note": "flowingがsupportを後ろから修飾する。"
+        }
+      ]
+    },
+    "232": {
+      "sentence": "When generated content becomes abundant, human attention remains finite, and consuming more than we can digest may cause intellectual indigestion instead of deeper understanding.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "When",
+          "lemma": "when",
+          "pos": "subordinating conjunction",
+          "ja": "〜すると",
+          "inflection": "条件を導く従属接続詞"
+        },
+        {
+          "index": 1,
+          "surface": "generated",
+          "lemma": "generate",
+          "pos": "verb",
+          "ja": "生成された",
+          "inflection": "過去分詞・形容詞用法"
+        },
+        {
+          "index": 2,
+          "surface": "content",
+          "lemma": "content",
+          "pos": "noun",
+          "ja": "コンテンツ",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 3,
+          "surface": "becomes",
+          "lemma": "become",
+          "pos": "verb",
+          "ja": "〜になる",
+          "inflection": "三人称単数現在"
+        },
+        {
+          "index": 4,
+          "surface": "abundant",
+          "lemma": "abundant",
+          "pos": "adjective",
+          "ja": "豊富な",
+          "inflection": "原級"
+        },
+        {
+          "index": 5,
+          "surface": "human",
+          "lemma": "human",
+          "pos": "adjective",
+          "ja": "人間の",
+          "inflection": "名詞を修飾"
+        },
+        {
+          "index": 6,
+          "surface": "attention",
+          "lemma": "attention",
+          "pos": "noun",
+          "ja": "注意",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 7,
+          "surface": "remains",
+          "lemma": "remain",
+          "pos": "verb",
+          "ja": "〜のままである",
+          "inflection": "三人称単数現在"
+        },
+        {
+          "index": 8,
+          "surface": "finite",
+          "lemma": "finite",
+          "pos": "adjective",
+          "ja": "有限な",
+          "inflection": "原級"
+        },
+        {
+          "index": 9,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "coordinating conjunction",
+          "ja": "そして",
+          "inflection": "等位接続詞"
+        },
+        {
+          "index": 10,
+          "surface": "consuming",
+          "lemma": "consume",
+          "pos": "verb",
+          "ja": "取り込むこと",
+          "inflection": "動名詞"
+        },
+        {
+          "index": 11,
+          "surface": "more",
+          "lemma": "more",
+          "pos": "pronoun",
+          "ja": "より多くの量を",
+          "inflection": "比較を表す代名詞的用法"
+        },
+        {
+          "index": 12,
+          "surface": "than",
+          "lemma": "than",
+          "pos": "conjunction",
+          "ja": "〜よりも",
+          "inflection": "比較接続詞"
+        },
+        {
+          "index": 13,
+          "surface": "we",
+          "lemma": "we",
+          "pos": "pronoun",
+          "ja": "私たちが",
+          "inflection": "一人称複数主格"
+        },
+        {
+          "index": 14,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "modal verb",
+          "ja": "〜できる",
+          "inflection": "能力を表す法助動詞"
+        },
+        {
+          "index": 15,
+          "surface": "digest",
+          "lemma": "digest",
+          "pos": "verb",
+          "ja": "消化する",
+          "inflection": "原形・比喩的用法"
+        },
+        {
+          "index": 16,
+          "surface": "may",
+          "lemma": "may",
+          "pos": "modal verb",
+          "ja": "〜する可能性がある",
+          "inflection": "可能性を表す法助動詞"
+        },
+        {
+          "index": 17,
+          "surface": "cause",
+          "lemma": "cause",
+          "pos": "verb",
+          "ja": "引き起こす",
+          "inflection": "原形"
+        },
+        {
+          "index": 18,
+          "surface": "intellectual",
+          "lemma": "intellectual",
+          "pos": "adjective",
+          "ja": "知的な",
+          "inflection": "名詞を修飾"
+        },
+        {
+          "index": 19,
+          "surface": "indigestion",
+          "lemma": "indigestion",
+          "pos": "noun",
+          "ja": "胃もたれ",
+          "inflection": "不可算名詞・比喩"
+        },
+        {
+          "index": 20,
+          "surface": "instead",
+          "lemma": "instead",
+          "pos": "adverb",
+          "ja": "その代わりに",
+          "inflection": "ofと句を作る副詞"
+        },
+        {
+          "index": 21,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "preposition",
+          "ja": "〜ではなく",
+          "inflection": "instead ofを作る前置詞"
+        },
+        {
+          "index": 22,
+          "surface": "deeper",
+          "lemma": "deep",
+          "pos": "adjective",
+          "ja": "より深い",
+          "inflection": "比較級"
+        },
+        {
+          "index": 23,
+          "surface": "understanding",
+          "lemma": "understanding",
+          "pos": "noun",
+          "ja": "理解",
+          "inflection": "不可算名詞"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "generated content",
+          "ja": "生成コンテンツ",
+          "note": "generatedは「生成された」でcontentを限定する。"
+        },
+        {
+          "text": "human attention remains finite",
+          "ja": "人間の注意は有限なままである",
+          "note": "remain + 形容詞で状態の継続を表す。"
+        },
+        {
+          "text": "more than we can digest",
+          "ja": "私たちが消化できる量を超えて",
+          "note": "moreは取り込む量を指し、digestは理解・吸収の比喩。"
+        },
+        {
+          "text": "intellectual indigestion",
+          "ja": "知的な胃もたれ",
+          "note": "情報を十分に消化できない状態を身体感覚にたとえる。"
+        },
+        {
+          "text": "instead of deeper understanding",
+          "ja": "理解を深める代わりに",
+          "note": "期待される結果との置き換わりを示す。"
+        }
+      ]
+    },
+    "233": {
+      "sentence": "Publishing categories do not merely predict demand; they also shape what gets produced, while broader access can reveal readers whose preferences were previously hidden.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Publishing",
+          "lemma": "publishing",
+          "pos": "noun",
+          "ja": "出版",
+          "inflection": "名詞の限定用法"
+        },
+        {
+          "index": 1,
+          "surface": "categories",
+          "lemma": "category",
+          "pos": "noun",
+          "ja": "分類",
+          "inflection": "複数形"
+        },
+        {
+          "index": 2,
+          "surface": "do",
+          "lemma": "do",
+          "pos": "auxiliary verb",
+          "ja": "〜する",
+          "inflection": "否定文を作る現在形・複数主語"
+        },
+        {
+          "index": 3,
+          "surface": "not",
+          "lemma": "not",
+          "pos": "adverb",
+          "ja": "〜ない",
+          "inflection": "否定副詞"
+        },
+        {
+          "index": 4,
+          "surface": "merely",
+          "lemma": "merely",
+          "pos": "adverb",
+          "ja": "単に〜だけ",
+          "inflection": "限定副詞"
+        },
+        {
+          "index": 5,
+          "surface": "predict",
+          "lemma": "predict",
+          "pos": "verb",
+          "ja": "予測する",
+          "inflection": "原形"
+        },
+        {
+          "index": 6,
+          "surface": "demand",
+          "lemma": "demand",
+          "pos": "noun",
+          "ja": "需要",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 7,
+          "surface": "they",
+          "lemma": "they",
+          "pos": "pronoun",
+          "ja": "それらの分類は",
+          "inflection": "三人称複数主格"
+        },
+        {
+          "index": 8,
+          "surface": "also",
+          "lemma": "also",
+          "pos": "adverb",
+          "ja": "〜もまた",
+          "inflection": "追加を示す副詞"
+        },
+        {
+          "index": 9,
+          "surface": "shape",
+          "lemma": "shape",
+          "pos": "verb",
+          "ja": "形作る",
+          "inflection": "現在形・複数主語"
+        },
+        {
+          "index": 10,
+          "surface": "what",
+          "lemma": "what",
+          "pos": "fused relative pronoun",
+          "ja": "何が〜するかを",
+          "inflection": "先行詞を含む関係代名詞"
+        },
+        {
+          "index": 11,
+          "surface": "gets",
+          "lemma": "get",
+          "pos": "auxiliary verb",
+          "ja": "〜される",
+          "inflection": "get受動態・三人称単数現在"
+        },
+        {
+          "index": 12,
+          "surface": "produced",
+          "lemma": "produce",
+          "pos": "verb",
+          "ja": "作られる",
+          "inflection": "過去分詞"
+        },
+        {
+          "index": 13,
+          "surface": "while",
+          "lemma": "while",
+          "pos": "subordinating conjunction",
+          "ja": "一方で",
+          "inflection": "対照を導く従属接続詞"
+        },
+        {
+          "index": 14,
+          "surface": "broader",
+          "lemma": "broad",
+          "pos": "adjective",
+          "ja": "より広い",
+          "inflection": "比較級"
+        },
+        {
+          "index": 15,
+          "surface": "access",
+          "lemma": "access",
+          "pos": "noun",
+          "ja": "アクセス",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 16,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "modal verb",
+          "ja": "〜できる",
+          "inflection": "可能性を表す法助動詞"
+        },
+        {
+          "index": 17,
+          "surface": "reveal",
+          "lemma": "reveal",
+          "pos": "verb",
+          "ja": "明らかにする",
+          "inflection": "原形"
+        },
+        {
+          "index": 18,
+          "surface": "readers",
+          "lemma": "reader",
+          "pos": "noun",
+          "ja": "読者",
+          "inflection": "複数形"
+        },
+        {
+          "index": 19,
+          "surface": "whose",
+          "lemma": "whose",
+          "pos": "relative determiner",
+          "ja": "その人たちの",
+          "inflection": "所有格関係詞"
+        },
+        {
+          "index": 20,
+          "surface": "preferences",
+          "lemma": "preference",
+          "pos": "noun",
+          "ja": "嗜好",
+          "inflection": "複数形"
+        },
+        {
+          "index": 21,
+          "surface": "were",
+          "lemma": "be",
+          "pos": "verb",
+          "ja": "〜であった",
+          "inflection": "過去形・複数主語"
+        },
+        {
+          "index": 22,
+          "surface": "previously",
+          "lemma": "previously",
+          "pos": "adverb",
+          "ja": "以前は",
+          "inflection": "副詞"
+        },
+        {
+          "index": 23,
+          "surface": "hidden",
+          "lemma": "hide",
+          "pos": "verb",
+          "ja": "隠されていた",
+          "inflection": "過去分詞"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "do not merely predict",
+          "ja": "単に予測するだけではない",
+          "note": "merelyがpredictを限定し、後続のalsoと呼応する。"
+        },
+        {
+          "text": "shape what gets produced",
+          "ja": "何が作られるかを形作る",
+          "note": "what節全体がshapeの目的語。"
+        },
+        {
+          "text": "broader access",
+          "ja": "より広いアクセス",
+          "note": "broaderはbroadの比較級で流通・接触範囲の拡大を表す。"
+        },
+        {
+          "text": "readers whose preferences were previously hidden",
+          "ja": "以前は嗜好が隠れていた読者",
+          "note": "whoseがreadersとpreferencesの所有関係を示す。"
+        }
+      ]
     }
   }
 }
