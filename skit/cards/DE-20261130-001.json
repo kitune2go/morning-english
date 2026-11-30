@@ -1,0 +1,9 @@
+{
+  "id": "card-DE-20261130-001",
+  "title": "味わう前に皿が増える：百四十字から一篇",
+  "scenes": [
+    {"id":"de-1130-001-open","when":{"trigger":"cardOpen"},"steps":[{"enter":"pink","at":"textRight"},{"who":"pink","say":"百四十字ください、論文サイズに膨らませます"},{"enter":"cat","at":"textLeft"},{"who":"cat","say":"読む時間も膨らみますか？"},{"who":"pink","act":"shake"}]},
+    {"id":"de-1130-001-speed","when":{"trigger":"idle","after":9},"steps":[{"swarm":"pink","count":7,"every":0.12,"at":"screen","say":["十時間！","三十分！","次いこ！"]},{"who":"pink2","say":"空いた九時間半、予約で埋めました！","style":"shout"},{"who":"cat","say":"読者の一日は据え置き"}]},
+    {"id":"de-1130-001-dismiss","when":{"trigger":"dismiss"},"steps":[{"who":"pink","say":"受け取る時間は生成できませんでした"},{"who":"pink","exit":true}]}
+  ]
+}
