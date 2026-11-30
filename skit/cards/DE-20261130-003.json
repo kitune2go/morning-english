@@ -1,0 +1,9 @@
+{
+  "id": "card-DE-20261130-003",
+  "title": "味わう前に皿が増える：棚が好みを決める",
+  "scenes": [
+    {"id":"de-1130-003-open","when":{"trigger":"cardOpen"},"steps":[{"enter":"pink","at":"textLeft"},{"who":"pink","say":"あなたの好み、棚が先に決めておきました"},{"enter":"pink2","at":"textRight","flip":true},{"who":"pink2","say":"学園と恋愛だけでよろしいですね？"},{"who":"cat","act":"shake"}]},
+    {"id":"de-1130-003-shelf","when":{"trigger":"idle","after":9},"steps":[{"swarm":"pink","count":9,"every":0.1,"at":"screen","say":["少女向け！","例外！","想定読者！"]},{"who":"pink2","say":"棚の外に市場ができてます！","style":"shout"},{"who":"cat","say":"分類、敗走"}]},
+    {"id":"de-1130-003-dismiss","when":{"trigger":"dismiss"},"steps":[{"who":"pink","say":"次回は客を見てから棚を作ります"},{"who":"pink","exit":true}]}
+  ]
+}
