@@ -1,0 +1,37 @@
+{
+  "id": "card-232",
+  "title": "No.232 知的食べ放題・胃薬なし",
+  "scenes": [
+    {
+      "id": "232-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "生成コンテンツ食べ放題です。咀嚼は各自で" },
+        { "enter": "pink2", "at": "textLeft", "flip": true },
+        { "who": "pink2", "say": "おすすめは要約の要約の要約です" },
+        { "who": "pink", "say": "味はほぼ見出しです" }
+      ]
+    },
+    {
+      "id": "232-buffet",
+      "when": { "trigger": "idle", "after": 12 },
+      "steps": [
+        { "swarm": "pink", "count": 10, "every": 0.09, "at": "overText", "say": ["もう一皿", "次の記事", "全部重要", "digest me"] },
+        { "enter": "cat", "at": "offLeft" },
+        { "who": "cat", "move": "textBottom", "sec": 1.2 },
+        { "who": "pink", "say": "猫は有限を理解して寝ました。優勝です", "style": "shout" },
+        { "who": "pink2", "act": "wobble" }
+      ]
+    },
+    {
+      "id": "232-bye",
+      "when": { "trigger": "dismiss", "reason": "speechEnd" },
+      "steps": [
+        { "who": "any", "say": "胃もたれ前に閉店します。続きは消化後に" },
+        { "wait": 1 },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}
