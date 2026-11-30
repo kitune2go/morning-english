@@ -1,0 +1,37 @@
+{
+  "id": "card-233",
+  "title": "No.233 読者分類・越境検問",
+  "scenes": [
+    {
+      "id": "233-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "こちら少女向け、こちら少年向け。猫は分類不能です" },
+        { "enter": "cat", "at": "textLeft", "flip": true },
+        { "who": "pink", "say": "箱から出ないでください、需要予測が乱れます" },
+        { "who": "cat", "act": "hop" }
+      ]
+    },
+    {
+      "id": "233-labels",
+      "when": { "trigger": "idle", "after": 13 },
+      "steps": [
+        { "swarm": "pink", "count": 7, "every": 0.14, "at": "screen", "say": ["分類済み", "想定読者", "売り場はこちら", "越境禁止"] },
+        { "who": "cat", "move": "textRight", "sec": 1.0 },
+        { "who": "pink", "say": "broader accessが勝手に読者を発見しました", "style": "shout" },
+        { "who": "pink2", "say": "予測対象が予測から脱走しています" },
+        { "who": "pink", "act": "spin" }
+      ]
+    },
+    {
+      "id": "233-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "any", "say": "退場区分は『また読む人向け』です" },
+        { "wait": 1 },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}
