@@ -1,0 +1,716 @@
+[
+  {
+    "_no": 234,
+    "_generatedAt": "2026-12-02T02:00:00+09:00",
+    "sentence": "Bears may enter human settlements more often when hunting activity declines and neglected satoyama loses its buffer function, but food availability, population size, and local conditions also influence their movement.",
+    "phonetic": "ベアーズ メイ エンター ヒューマン セトルメンツ モア オフン ウェン ハンティング ディクラインズ アンド ニグレクティッド サトヤマ ルージズ イッツ バファー ファンクション、バット フード アヴェイラビリティ、ポピュレイション サイズ、アンド ローカル コンディションズ オールソー インフルエンス ゼア ムーヴメント。",
+    "japaneseTranslation": "狩猟活動が衰え、手入れされない里山が緩衝機能を失うと、クマが人の居住地へ入る頻度は高まり得ます。しかし、餌の量、個体数、地域条件もクマの移動に影響します。",
+    "theme": "里山管理の後退をクマの進出要因の一つとして捉える",
+    "coreVerb": "influence",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Bears enter settlements.",
+        "translation": "クマが居住地へ入ります。"
+      },
+      "phase2": {
+        "sentence": "Bears may enter human settlements more often.",
+        "translation": "クマが人の居住地へ入る頻度は高まり得ます。",
+        "addedChunks": "可能性(may)・対象(human settlements)・頻度(more often)を追加"
+      },
+      "phase3": {
+        "sentence": "Bears may enter settlements because the buffer zone has weakened.",
+        "translation": "緩衝地帯が弱まったため、クマが居住地へ入ることがあります。",
+        "connector": "because"
+      },
+      "phase4": {
+        "sentence": "Bears may enter human settlements more often than before.",
+        "translation": "クマが以前より頻繁に人の居住地へ入ることがあります。",
+        "comparison": "more often than before"
+      },
+      "phase5": {
+        "sentence": "Bears may enter human settlements more often when hunting activity declines and neglected satoyama loses its buffer function, but food availability, population size, and local conditions also influence their movement.",
+        "translation": "狩猟活動が衰え、手入れされない里山が緩衝機能を失うと、クマが人の居住地へ入る頻度は高まり得ますが、餌の量、個体数、地域条件もクマの移動に影響します。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Bears may enter human settlements more often",
+          "function": "行動",
+          "translation": "クマが人の居住地へ入る頻度は高まり得ます"
+        },
+        {
+          "text": "when hunting activity declines",
+          "function": "時間",
+          "translation": "狩猟活動が衰えると"
+        },
+        {
+          "text": "and neglected satoyama loses its buffer function,",
+          "function": "接続",
+          "translation": "そして手入れされない里山が緩衝機能を失うと"
+        },
+        {
+          "text": "but food availability, population size, and local conditions",
+          "function": "接続",
+          "translation": "しかし餌の量、個体数、地域条件も"
+        },
+        {
+          "text": "also influence their movement.",
+          "function": "行動",
+          "translation": "クマの移動に影響します"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "mayによる可能性",
+          "where": "may enter",
+          "explanation": "人里への進出が起こり得ることを断定せず示す。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "比較",
+          "name": "比較級を含む頻度表現",
+          "where": "more often",
+          "explanation": "進入頻度が高まる可能性を表す。",
+          "rule": "more + 副詞"
+        },
+        {
+          "category": "接続",
+          "name": "when節",
+          "where": "when hunting activity declines",
+          "explanation": "進入が増え得る状況を導く。",
+          "rule": "when + 主語 + 動詞"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞の形容詞用法",
+          "where": "neglected satoyama",
+          "explanation": "管理されず放置された里山を表す。",
+          "rule": "過去分詞 + 名詞"
+        },
+        {
+          "category": "所有",
+          "name": "所有格its",
+          "where": "its buffer function",
+          "explanation": "itsは直前のsatoyamaを受ける。",
+          "rule": "所有格 + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "butによる限定",
+          "where": "but food availability ...",
+          "explanation": "単一原因では説明できないという限定を加える。",
+          "rule": "節, but 節"
+        },
+        {
+          "category": "語法",
+          "name": "influence + 目的語",
+          "where": "influence their movement",
+          "explanation": "複数の地域条件がクマの移動に影響することを示す。",
+          "rule": "influence + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Bears may enters human settlements.",
+          "correct": "Bears may enter human settlements.",
+          "why": "助動詞mayの後は動詞原形を使います。"
+        },
+        {
+          "wrong": "Hunting activity decline.",
+          "correct": "Hunting activity declines.",
+          "why": "単数主語activityにはdeclinesを使います。"
+        },
+        {
+          "wrong": "Local conditions also influences their movement.",
+          "correct": "Local conditions also influence their movement.",
+          "why": "複数主語conditionsには動詞原形influenceを合わせます。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Neglected buffer zones may allow bears to move closer to settlements.",
+          "translation": "放置された緩衝地帯によって、クマが居住地へ近づきやすくなる場合があります。"
+        },
+        {
+          "text": "Declining hunting pressure is one factor, not a complete explanation.",
+          "translation": "狩猟圧の低下は一つの要因であり、完全な説明ではありません。"
+        },
+        {
+          "text": "Local food supplies and bear populations also shape encounters.",
+          "translation": "地域の餌資源とクマの個体数も遭遇のあり方を左右します。"
+        }
+      ],
+      "parseTree": "S(Bears) VP(may enter O(human settlements) Adv(more often) [when S(hunting activity) V(declines) and S(neglected satoyama) V(loses) O(its buffer function)]), but S(food availability, population size, and local conditions) Adv(also) V(influence) O(their movement)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "when hunting activity declines",
+          "expanded": "because fewer hunters remain active around the buffer zone",
+          "nuance": "狩猟者減少を理由として具体化する。"
+        },
+        {
+          "original": "satoyama loses its buffer function",
+          "expanded": "as unmanaged vegetation reduces the separation between forests and settlements",
+          "nuance": "緩衝地帯の喪失を空間的に説明する。"
+        },
+        {
+          "original": "local conditions also influence their movement",
+          "expanded": "therefore, each region requires evidence about food, population, and habitat",
+          "nuance": "地域別の検証が必要だという帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Bear movement is influenced by food availability, population size, and local conditions.",
+          "translation": "クマの移動は、餌の量、個体数、地域条件の影響を受けます。",
+          "note": "影響を受ける対象を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Losing their buffer zones, settlements may face more frequent bear visits.",
+          "translation": "緩衝地帯を失うことで、居住地はより頻繁なクマの来訪に直面する場合があります。",
+          "note": "緩衝地帯の喪失を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The decline of hunting and the neglect of satoyama may increase bear encounters.",
+          "translation": "狩猟の衰退と里山の放置は、クマとの遭遇を増やす場合があります。",
+          "note": "declineとneglectを名詞としてまとめます。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "buffer function",
+            "alternatives": [
+              "buffer zone",
+              "protective boundary",
+              "managed transition area"
+            ],
+            "nuance": "buffer functionは里山が森林と居住地の間で果たす緩衝作用を指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "複合要因",
+            "sentence": "X may increase when A and B occur, but C and D also influence the result.",
+            "translation": "AとBが起こるとXは増え得ますが、CとDも結果に影響します。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Loss of a managed buffer may matter more than hunter numbers alone.",
+            "translation": "管理された緩衝地帯の喪失は、狩猟者数だけより重要な場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If satoyama is left unmanaged, bears may move closer to settlements.",
+            "translation": "里山が管理されずに残されると、クマが居住地へ近づく場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters is not one cause but the interaction of habitat, food, and human activity.",
+            "translation": "重要なのは一つの原因ではなく、生息環境、餌、人間活動の相互作用です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Human retreat can become bear expansion.",
+            "translation": "人間の後退がクマの進出になり得ます。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "単一原因論を避け、里山の緩衝機能と地域条件を29語で整理しています。列挙が多いため簡潔さは8です。"
+    }
+  },
+  {
+    "_no": 235,
+    "_generatedAt": "2026-12-02T02:00:00+09:00",
+    "sentence": "Tradition adds value when craftsmanship, durability, or design is embodied in a product; a famous name or long history alone does not excuse poor quality.",
+    "phonetic": "トラディション アッズ ヴァリュー ウェン クラフツマンシップ、デュラビリティ、オア デザイン イズ エンボディード インナ プロダクト；ア フェイマス ネイム オア ロング ヒストリー アローン ダズ ノット イクスキューズ ウィーク クオリティ。",
+    "japaneseTranslation": "伝統は、職人技、耐久性、または意匠として製品に具現化されると価値を加えます。著名な名前や長い歴史だけでは、低い品質の言い訳にはなりません。",
+    "theme": "製品に宿る伝統と看板だけの伝統を分ける",
+    "coreVerb": "embody",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Tradition adds value.",
+        "translation": "伝統は価値を加えます。"
+      },
+      "phase2": {
+        "sentence": "Tradition adds value to a product.",
+        "translation": "伝統は製品に価値を加えます。",
+        "addedChunks": "対象(to a product)を追加"
+      },
+      "phase3": {
+        "sentence": "Tradition adds value because craftsmanship improves the product.",
+        "translation": "職人技が製品を良くするため、伝統は価値を加えます。",
+        "connector": "because"
+      },
+      "phase4": {
+        "sentence": "Craftsmanship matters more than a famous name alone.",
+        "translation": "職人技は、著名な名前だけより重要です。",
+        "comparison": "more than"
+      },
+      "phase5": {
+        "sentence": "Tradition adds value when craftsmanship, durability, or design is embodied in a product; a famous name or long history alone does not excuse poor quality.",
+        "translation": "伝統は、職人技、耐久性、または意匠として製品に具現化されると価値を加えます。著名な名前や長い歴史だけでは、低い品質の言い訳にはなりません。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Tradition adds value",
+          "function": "行動",
+          "translation": "伝統は価値を加えます"
+        },
+        {
+          "text": "when craftsmanship, durability, or design",
+          "function": "時間",
+          "translation": "職人技、耐久性、または意匠が"
+        },
+        {
+          "text": "is embodied in a product;",
+          "function": "状態",
+          "translation": "製品に具現化されると"
+        },
+        {
+          "text": "a famous name or long history alone",
+          "function": "内容",
+          "translation": "著名な名前や長い歴史だけでは"
+        },
+        {
+          "text": "does not excuse poor quality.",
+          "function": "行動",
+          "translation": "低い品質の言い訳にはなりません"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "時制",
+          "name": "一般的事実を表す現在形",
+          "where": "Tradition adds value",
+          "explanation": "伝統と製品価値の一般的関係を述べる。",
+          "rule": "主語 + 現在形"
+        },
+        {
+          "category": "接続",
+          "name": "whenによる条件",
+          "where": "when craftsmanship ... is embodied",
+          "explanation": "伝統が価値になる条件を示す。",
+          "rule": "when + 主語 + 動詞"
+        },
+        {
+          "category": "列挙",
+          "name": "A, B, or C",
+          "where": "craftsmanship, durability, or design",
+          "explanation": "製品に実装され得る三つの価値を列挙する。",
+          "rule": "A, B, or C"
+        },
+        {
+          "category": "受動",
+          "name": "be embodied in",
+          "where": "is embodied in a product",
+          "explanation": "抽象的な伝統が製品に具体化されることを表す。",
+          "rule": "be embodied in + 名詞"
+        },
+        {
+          "category": "強調",
+          "name": "aloneの限定",
+          "where": "long history alone",
+          "explanation": "名前や歴史だけでは不十分だと限定する。",
+          "rule": "名詞句 + alone"
+        },
+        {
+          "category": "否定",
+          "name": "does not + 動詞原形",
+          "where": "does not excuse",
+          "explanation": "伝統の看板が品質不良を正当化しないことを示す。",
+          "rule": "does not + 動詞原形"
+        },
+        {
+          "category": "語法",
+          "name": "excuse + 目的語",
+          "where": "excuse poor quality",
+          "explanation": "低い品質を容認する理由にはならないという意味。",
+          "rule": "excuse + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Tradition add value.",
+          "correct": "Tradition adds value.",
+          "why": "単数主語Traditionにはaddsを使います。"
+        },
+        {
+          "wrong": "Design is embody in a product.",
+          "correct": "Design is embodied in a product.",
+          "why": "受動態には過去分詞embodiedが必要です。"
+        },
+        {
+          "wrong": "A long history does not excuses poor quality.",
+          "correct": "A long history does not excuse poor quality.",
+          "why": "does notの後は動詞原形excuseを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A tradition matters when customers can experience it in the product.",
+          "translation": "伝統は、顧客が製品の中で体験できるときに意味を持ちます。"
+        },
+        {
+          "text": "Heritage cannot substitute for durability or good design.",
+          "translation": "伝統的な来歴は、耐久性や良い意匠の代わりにはなりません。"
+        },
+        {
+          "text": "A famous label should not shield a weak product from criticism.",
+          "translation": "有名な看板が、弱い製品を批判から守るべきではありません。"
+        }
+      ],
+      "parseTree": "S(Tradition) V(adds) O(value) [when S(craftsmanship, durability, or design) VP(is embodied in a product)]; S(a famous name or long history alone) VP(does not excuse O(poor quality))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "Tradition adds value",
+          "expanded": "because accumulated skill can improve how a product works and lasts",
+          "nuance": "伝統が価値になる実質的理由を示す。"
+        },
+        {
+          "original": "is embodied in a product",
+          "expanded": "when users can see or feel the craft in its function, durability, or design",
+          "nuance": "製品内で伝統を経験できる条件を具体化する。"
+        },
+        {
+          "original": "does not excuse poor quality",
+          "expanded": "therefore, heritage claims should remain open to product evaluation",
+          "nuance": "伝統も製品評価を免れないという帰結。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Traditional skill is valued when it is embodied in a durable, well-designed product.",
+          "translation": "伝統的な技能は、耐久性があり設計の良い製品に具現化されると評価されます。",
+          "note": "評価される技能を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Embodied in the product, tradition becomes a usable quality rather than a slogan.",
+          "translation": "製品に具現化されることで、伝統は標語ではなく利用できる品質になります。",
+          "note": "具現化された条件を過去分詞句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The embodiment of tradition in a product strengthens its practical value.",
+          "translation": "製品への伝統の具現化は、その実用価値を高めます。",
+          "note": "embodyをembodimentへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "embodied",
+            "alternatives": [
+              "expressed",
+              "realized",
+              "built into"
+            ],
+            "nuance": "embodiedは抽象的な価値が製品の具体的性質として現れることを示します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "評価条件",
+            "sentence": "X adds value when A is embodied in B; reputation alone does not excuse C.",
+            "translation": "AがBに具現化されるとXは価値を加えます。評判だけではCの言い訳になりません。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Visible craftsmanship carries more weight than an old name alone.",
+            "translation": "目に見える職人技は、古い名前だけより重みがあります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If tradition cannot be experienced in the product, it risks becoming mere branding.",
+            "translation": "伝統を製品の中で体験できなければ、単なるブランド表示になるおそれがあります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the quality embodied in the product that gives tradition practical value.",
+            "translation": "伝統に実用的価値を与えるのは、製品に具現化された品質です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Tradition must live in the product.",
+            "translation": "伝統は製品の中に生きなければなりません。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "伝統の実装条件と看板による免責の否定を二つの独立節で明確に分けています。"
+    }
+  },
+  {
+    "_no": 236,
+    "_generatedAt": "2026-12-02T02:00:00+09:00",
+    "sentence": "Posting praise for one's own cells beside a meal made from other organisms exposes selective empathy: some forms of life become subjects of care, while others become resources.",
+    "phonetic": "ポウスティング プレイズ フォー ワンズ オウン セルズ ビサイド ア ミール メイド フロム アザー オーガニズムズ イクスポウジズ セレクティヴ エンパシー：サム フォームズ オヴ ライフ ビカム サブジェクツ オヴ ケア、ワイル アザーズ ビカム リソーシズ。",
+    "japaneseTranslation": "自分の細胞を称える投稿を、別の生物から作られた食事と並べると、選択的な共感が露わになります。ある生命は配慮の対象となる一方、別の生命は資源となります。",
+    "theme": "自分の細胞と食材の生命に向ける選択的な共感を捉える",
+    "coreVerb": "expose",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "The contrast exposes empathy.",
+        "translation": "その対比は共感のあり方を露わにします。"
+      },
+      "phase2": {
+        "sentence": "The contrast exposes selective empathy.",
+        "translation": "その対比は選択的な共感を露わにします。",
+        "addedChunks": "性質(selective)を追加"
+      },
+      "phase3": {
+        "sentence": "The contrast appears because different forms of life receive different moral attention.",
+        "translation": "異なる生命が異なる道徳的関心を受けるため、その対比が現れます。",
+        "connector": "because"
+      },
+      "phase4": {
+        "sentence": "Some forms of life receive more care than others.",
+        "translation": "ある生命は別の生命より多くの配慮を受けます。",
+        "comparison": "more care than"
+      },
+      "phase5": {
+        "sentence": "Posting praise for one's own cells beside a meal made from other organisms exposes selective empathy: some forms of life become subjects of care, while others become resources.",
+        "translation": "自分の細胞を称える投稿を、別の生物から作られた食事と並べると、選択的な共感が露わになります。ある生命は配慮の対象となる一方、別の生命は資源となります。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Posting praise for one's own cells",
+          "function": "行動",
+          "translation": "自分の細胞を称える投稿をすることは"
+        },
+        {
+          "text": "beside a meal made from other organisms",
+          "function": "場所",
+          "translation": "別の生物から作られた食事の隣に"
+        },
+        {
+          "text": "exposes selective empathy:",
+          "function": "行動",
+          "translation": "選択的な共感を露わにします"
+        },
+        {
+          "text": "some forms of life become subjects of care,",
+          "function": "状態",
+          "translation": "ある生命は配慮の対象となる一方"
+        },
+        {
+          "text": "while others become resources.",
+          "function": "接続",
+          "translation": "別の生命は資源となります"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "動名詞",
+          "name": "動名詞句主語",
+          "where": "Posting praise ...",
+          "explanation": "投稿する行為全体を文の主語にする。",
+          "rule": "V-ing句 + 単数動詞"
+        },
+        {
+          "category": "所有",
+          "name": "one'sによる一般的所有",
+          "where": "one's own cells",
+          "explanation": "特定の性別を限定せず、自分自身の細胞を表す。",
+          "rule": "one's own + 名詞"
+        },
+        {
+          "category": "前置詞",
+          "name": "besideによる並置",
+          "where": "beside a meal",
+          "explanation": "投稿と食事が同じ画面上で隣り合うことを表す。",
+          "rule": "beside + 名詞句"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞の後置修飾",
+          "where": "a meal made from other organisms",
+          "explanation": "食事が別の生物を材料として作られたことを説明する。",
+          "rule": "名詞 + 過去分詞句"
+        },
+        {
+          "category": "語法",
+          "name": "expose + 目的語",
+          "where": "exposes selective empathy",
+          "explanation": "隠れていた価値づけの偏りを明らかにする。",
+          "rule": "expose + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "コロンによる説明",
+          "where": "empathy: some forms",
+          "explanation": "selective empathyの具体的な中身を後続節で示す。",
+          "rule": "抽象的主張: 具体的説明"
+        },
+        {
+          "category": "対比",
+          "name": "whileによる対照",
+          "where": "while others become resources",
+          "explanation": "配慮の対象と資源という異なる扱いを対比する。",
+          "rule": "節, while 節"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Posting praise expose selective empathy.",
+          "correct": "Posting praise exposes selective empathy.",
+          "why": "動名詞句主語は単数扱いなのでexposesを使います。"
+        },
+        {
+          "wrong": "A meal made by other organisms.",
+          "correct": "A meal made from other organisms.",
+          "why": "材料を表すため、製作者を示すbyではなくfromを使います。"
+        },
+        {
+          "wrong": "Some forms becomes subjects of care.",
+          "correct": "Some forms become subjects of care.",
+          "why": "複数主語formsには動詞原形becomeを合わせます。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Moral attention often follows identification rather than biological similarity.",
+          "translation": "道徳的関心は、生物学的な近さよりも同一化に従うことがよくあります。"
+        },
+        {
+          "text": "A meal can hide the living origin of its ingredients.",
+          "translation": "食事は、材料の生きた起源を見えにくくすることがあります。"
+        },
+        {
+          "text": "The contrast reveals whose cells are treated as lives and whose are treated as materials.",
+          "translation": "その対比は、誰の細胞が生命として扱われ、誰の細胞が材料として扱われるかを明らかにします。"
+        }
+      ],
+      "parseTree": "S(Posting praise for one's own cells [beside NP(a meal [made from other organisms])]) V(exposes) O(selective empathy): S(some forms of life) V(become) C(subjects of care), while S(others) V(become) C(resources)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "exposes selective empathy",
+          "expanded": "because the two images assign different moral meanings to living cells",
+          "nuance": "並置が共感の偏りを示す理由。"
+        },
+        {
+          "original": "become subjects of care",
+          "expanded": "since identification makes one's own cells feel personally significant",
+          "nuance": "自分の細胞に配慮が集まる背景。"
+        },
+        {
+          "original": "others become resources",
+          "expanded": "therefore, the meal can obscure the living origin of what is consumed",
+          "nuance": "食材化によって生命の起源が見えにくくなる帰結。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Different moral meanings are assigned to one's own cells and to cells consumed as food.",
+          "translation": "自分の細胞と食物として消費される細胞には、異なる道徳的意味が割り当てられます。",
+          "note": "意味を割り当てられる対象を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Placed beside a meal, praise for one's own cells reveals a moral contrast.",
+          "translation": "食事の隣に置かれると、自分の細胞への称賛は道徳的な対比を示します。",
+          "note": "画像の並置を過去分詞句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The juxtaposition of self-care and consumption reveals selective empathy.",
+          "translation": "自己への配慮と消費の並置は、選択的な共感を明らかにします。",
+          "note": "postとconsumeの内容を名詞句に圧縮します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "selective empathy",
+            "alternatives": [
+              "uneven moral concern",
+              "partial identification",
+              "asymmetric care"
+            ],
+            "nuance": "selective empathyは対象によって共感の強さや扱いが変わることを指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "並置と解釈",
+            "sentence": "Placing X beside Y exposes Z: A becomes B, while C becomes D.",
+            "translation": "XをYの隣に置くとZが露わになります。AはBになる一方、CはDになります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "People may feel more concern for familiar cells than for the organisms behind a meal.",
+            "translation": "人は食事の背後にいる生物より、身近に感じる細胞へ強い関心を向ける場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the living origin of food becomes visible, the moral contrast may become harder to ignore.",
+            "translation": "食物の生きた起源が見えるようになれば、道徳的な対比は無視しにくくなる場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the difference in moral attention, not the existence of cells, that creates the contrast.",
+            "translation": "対比を生むのは細胞の存在ではなく、道徳的関心の違いです。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Some cells receive care; others become food.",
+            "translation": "配慮される細胞もあれば、食物になる細胞もあります。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 8,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "並置された投稿が示す価値づけを28語で表現しています。倫理的な比喩解釈を要するため明瞭性は8です。"
+    }
+  }
+]

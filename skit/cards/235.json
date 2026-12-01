@@ -1,0 +1,91 @@
+{
+  "id": "card-235",
+  "title": "No.235 伝統シール・品質免許証",
+  "scenes": [
+    {
+      "id": "235-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "創業一万年シールを貼れば品質は二万点です"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫さん、耐久試験より家柄を提出してください"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "235-embody",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 8,
+          "every": 0.13,
+          "at": "screen",
+          "say": [
+            "老舗です",
+            "格式です",
+            "由緒です",
+            "品質は未確認です"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "伝統を製品にembodyする工程だけ欠品しました",
+          "style": "shout"
+        },
+        {
+          "who": "pink2",
+          "say": "看板で弱い品質を包んでおきます"
+        },
+        {
+          "who": "cat",
+          "act": "poke"
+        },
+        {
+          "who": "pink",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "235-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "any",
+          "say": "音読は製品に実装済みなので合格です"
+        },
+        {
+          "wait": 1
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

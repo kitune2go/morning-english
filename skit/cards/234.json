@@ -1,0 +1,93 @@
+{
+  "id": "card-234",
+  "title": "No.234 里山・緩衝地帯・クマ会議",
+  "scenes": [
+    {
+      "id": "234-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "クマが進撃？ いいえ、人間側の前線が下がりました"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft",
+          "flip": true
+        },
+        {
+          "who": "pink",
+          "say": "なお猫は緩衝地帯を無断通過します"
+        },
+        {
+          "who": "cat",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "234-buffer",
+      "when": {
+        "trigger": "idle",
+        "after": 14
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.16,
+          "at": "screen",
+          "say": [
+            "狩猟者減少！",
+            "里山放置！",
+            "餌事情！",
+            "個体数！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "単一原因で説明すると、地域条件が抗議に来ます",
+          "style": "shout"
+        },
+        {
+          "who": "pink2",
+          "say": "buffer functionを返してください"
+        },
+        {
+          "who": "cat",
+          "move": "overText",
+          "sec": 1.1
+        },
+        {
+          "who": "pink",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "234-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "any",
+          "say": "音読で人間の緩衝機能が回復しました"
+        },
+        {
+          "wait": 1
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

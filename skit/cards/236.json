@@ -1,0 +1,93 @@
+{
+  "id": "card-236",
+  "title": "No.236 細胞共感・食材会議",
+  "scenes": [
+    {
+      "id": "236-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "わたしの細胞ちゃん、今日もえらい！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft",
+          "flip": true
+        },
+        {
+          "who": "pink",
+          "say": "食材側の細胞はただいまコメントを控えています"
+        },
+        {
+          "who": "cat",
+          "act": "wobble"
+        }
+      ]
+    },
+    {
+      "id": "236-empathy",
+      "when": {
+        "trigger": "idle",
+        "after": 13
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "共感対象です",
+            "資源扱いです",
+            "同じ細胞です",
+            "配置で意味が変わります"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "selective empathy審査会、全員わたしなので可決です",
+          "style": "shout"
+        },
+        {
+          "who": "pink2",
+          "say": "subjects of care席は満席です"
+        },
+        {
+          "who": "cat",
+          "move": "overText",
+          "sec": 1
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "236-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "any",
+          "say": "読んだ人は生命分類委員に任命されました"
+        },
+        {
+          "wait": 1
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
