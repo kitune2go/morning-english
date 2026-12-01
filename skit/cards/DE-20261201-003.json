@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261201-003",
+  "title": "拍手は位置を選ぶ：拍手の配線",
+  "scenes": [
+    {
+      "id": "de-1201-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "いいねの配線、東京方面へ直通でーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "歌はどこ？"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "数百いいね！",
+            "既存回路！",
+            "無名席は端です！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "技能測定器ではありません",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "拍手メーター、校正中です"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

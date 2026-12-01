@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261201-004",
+  "title": "拍手は位置を選ぶ：見えない位置を描く",
+  "scenes": [
+    {
+      "id": "de-1201-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "拍手の経路、私が全部ピンクに塗りました！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "透明とは？"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "位置！",
+            "回路！",
+            "拍手は配送中！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "見えない配線ほど盛れます",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "回路図は置いて帰ります"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261201-001",
+  "title": "拍手は位置を選ぶ：細胞の食卓",
+  "scenes": [
+    {
+      "id": "de-1201-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "細胞のみなさーん、拍手の席順を発表します！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "食べ物側の席は？"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "私の細胞！",
+            "あなたの細胞！",
+            "皿の細胞は省略！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "全生命平等、ただし座席指定です",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "資源席から異議が出ました"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

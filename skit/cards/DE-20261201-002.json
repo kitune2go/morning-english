@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261201-002",
+  "title": "拍手は位置を選ぶ：製品に宿る伝統",
+  "scenes": [
+    {
+      "id": "de-1201-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "伝統です！製品を見ずに拍手してください！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "製品の中身は？"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "創業百年！",
+            "格式！",
+            "現物確認は後日！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "伝統は看板席へ移動しました",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1201-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "現在の製品も見てください"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
