@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261202-001",
+  "title": "街は音で働いていた：箒からバキュームへ",
+  "scenes": [
+    {
+      "id": "de-1202-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "レレレのおじさん、雇用契約はこちらです！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "箒にタイムカード付けるの？"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "落ち葉一枚！",
+            "見積もり一円！",
+            "善意は別料金！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "善意は別料金！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "清潔な歩道、請求書付きでーす"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

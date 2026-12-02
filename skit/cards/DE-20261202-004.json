@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261202-004",
+  "title": "街は音で働いていた：名のないインスタレーション",
+  "scenes": [
+    {
+      "id": "de-1202-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "無人の街、作品登録しました！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "勝手に作者になるな"
+        },
+        {
+          "who": "pink",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 9,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "不在！",
+            "労働！",
+            "バキューム音！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "バキューム音！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "作者欄は『街のみなさん』です"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

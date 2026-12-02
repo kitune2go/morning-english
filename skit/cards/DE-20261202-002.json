@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261202-002",
+  "title": "街は音で働いていた：歩行者の消えた通り",
+  "scenes": [
+    {
+      "id": "de-1202-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "歩行者さーん、貸切商店街です！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "店は全部閉まってるけどね"
+        },
+        {
+          "who": "pink",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "車道へどうぞ！",
+            "モールへ移動！",
+            "徒歩ルート消去！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "徒歩ルート消去！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "通り道まで閉店しました"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

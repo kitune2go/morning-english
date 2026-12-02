@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261202-003",
+  "title": "街は音で働いていた：熊と光のあいだ",
+  "scenes": [
+    {
+      "id": "de-1202-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "作品鑑賞のお客様、熊は演出に含まれません！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "含まれてたら帰る"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 8,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "光る！",
+            "鳴る！",
+            "熊は見えない！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "熊は見えない！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1202-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "題名のない方が怖かったね"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
