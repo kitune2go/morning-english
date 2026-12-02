@@ -1,0 +1,90 @@
+{
+  "id": "card-238",
+  "title": "No.238 丸の内原発・数値審議会",
+  "scenes": [
+    {
+      "id": "238-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "安全ならここへ！はい、立地決定！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft",
+          "flip": true
+        },
+        {
+          "who": "pink",
+          "say": "費用と実現可能性は次の会議で考えます"
+        },
+        {
+          "who": "cat",
+          "act": "wobble"
+        }
+      ]
+    },
+    {
+      "id": "238-hearing",
+      "when": {
+        "trigger": "idle",
+        "after": 13
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "便益は誰へ？",
+            "リスクは誰へ？",
+            "安全性を数値で",
+            "費用も数値で",
+            "風刺だけでは建ちません"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "定量比較委員会、委員が全員わたしです",
+          "style": "shout"
+        },
+        {
+          "who": "pink3",
+          "say": "feasibilityは雰囲気で可決します"
+        },
+        {
+          "who": "cat",
+          "act": "poke"
+        }
+      ]
+    },
+    {
+      "id": "238-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "any",
+          "say": "風刺は問い、証拠が決める。たぶん"
+        },
+        {
+          "wait": 1
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
+

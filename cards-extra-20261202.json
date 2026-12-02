@@ -1,0 +1,478 @@
+[
+  {
+    "_no": 237,
+    "_generatedAt": "2026-12-03T02:00:00+09:00",
+    "sentence": "A bot may complete every assigned action yet still fail operationally when its timing is wrong; reliable automation requires both correct behavior and correct scheduling.",
+    "phonetic": "ア ボット メイ コンプリート エヴリ アサインド アクション イェット スティル フェイル オペレイショナリー ウェン イッツ タイミング イズ ローング；リライアブル オートメイション リクワイアズ ボウス コレクト ビヘイヴィア アンド コレクト スケジューリング。",
+    "japaneseTranslation": "Botは割り当てられた動作をすべて完了しても、実行時刻が誤っていれば運用上は失敗し得ます。信頼できる自動化には、正しい動作と正しいスケジュールの両方が必要です。",
+    "theme": "動作の正しさと実行時刻の正しさを分けて自動化を評価する",
+    "coreVerb": "require",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A bot completes actions.",
+        "translation": "Botは動作を完了します。"
+      },
+      "phase2": {
+        "sentence": "A bot may complete every assigned action.",
+        "translation": "Botは割り当てられた動作をすべて完了する場合があります。",
+        "addedChunks": "可能性(may)・範囲(every)・修飾(assigned)を追加"
+      },
+      "phase3": {
+        "sentence": "A bot may complete every action yet fail operationally.",
+        "translation": "Botはすべての動作を完了しても、運用上は失敗する場合があります。",
+        "connector": "yet"
+      },
+      "phase4": {
+        "sentence": "Correct timing is as important as correct behavior.",
+        "translation": "正しい時刻は正しい動作と同じくらい重要です。",
+        "comparison": "as important as"
+      },
+      "phase5": {
+        "sentence": "A bot may complete every assigned action yet still fail operationally when its timing is wrong; reliable automation requires both correct behavior and correct scheduling.",
+        "translation": "Botは割り当てられた動作をすべて完了しても、実行時刻が誤っていれば運用上は失敗し得ます。信頼できる自動化には、正しい動作と正しいスケジュールの両方が必要です。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A bot may complete every assigned action",
+          "function": "行動",
+          "translation": "Botは割り当てられた動作をすべて完了する場合があります"
+        },
+        {
+          "text": "yet still fail operationally",
+          "function": "接続",
+          "translation": "それでも運用上は失敗し得ます"
+        },
+        {
+          "text": "when its timing is wrong;",
+          "function": "時間",
+          "translation": "実行時刻が誤っているときは"
+        },
+        {
+          "text": "reliable automation requires",
+          "function": "行動",
+          "translation": "信頼できる自動化には必要です"
+        },
+        {
+          "text": "both correct behavior and correct scheduling.",
+          "function": "対象",
+          "translation": "正しい動作と正しいスケジュールの両方が"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "mayによる可能性",
+          "where": "may complete",
+          "explanation": "完了する可能性を断定せずに示す。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "限定",
+          "name": "every + 単数名詞",
+          "where": "every assigned action",
+          "explanation": "割り当てられた各動作を漏れなく指す。",
+          "rule": "every + 単数可算名詞"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞の形容詞用法",
+          "where": "assigned action",
+          "explanation": "actionが割り当て済みであることを表す。",
+          "rule": "過去分詞 + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "yetによる逆接",
+          "where": "yet still fail",
+          "explanation": "動作完了と運用失敗が両立する意外性を示す。",
+          "rule": "節 + yet + 動詞句"
+        },
+        {
+          "category": "接続",
+          "name": "whenによる条件・時",
+          "where": "when its timing is wrong",
+          "explanation": "運用失敗が起こる条件を示す。",
+          "rule": "when + 主語 + 動詞"
+        },
+        {
+          "category": "一致",
+          "name": "単数主語とrequires",
+          "where": "automation requires",
+          "explanation": "不可算名詞automationを単数として扱う。",
+          "rule": "単数主語 + 三人称単数現在"
+        },
+        {
+          "category": "相関",
+          "name": "both A and B",
+          "where": "both correct behavior and correct scheduling",
+          "explanation": "必要な二要素を同等に並べる。",
+          "rule": "both A and B"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A bot may completes every action.",
+          "correct": "A bot may complete every action.",
+          "why": "助動詞mayの後は動詞原形を使います。"
+        },
+        {
+          "wrong": "Its timing are wrong.",
+          "correct": "Its timing is wrong.",
+          "why": "単数名詞timingにはisを合わせます。"
+        },
+        {
+          "wrong": "Reliable automation require correct scheduling.",
+          "correct": "Reliable automation requires correct scheduling.",
+          "why": "単数主語automationにはrequiresを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Correct output at the wrong time is still an operational failure.",
+          "translation": "正しい出力でも時刻が誤っていれば、やはり運用上の失敗です。"
+        },
+        {
+          "text": "Automation must do the right task at the right time.",
+          "translation": "自動化は正しい作業を正しい時刻に実行しなければなりません。"
+        },
+        {
+          "text": "A successful action does not guarantee a successful schedule.",
+          "translation": "動作の成功はスケジュールの成功を保証しません。"
+        }
+      ],
+      "parseTree": "S(A bot) VP(may complete O(every assigned action) yet still fail Adv(operationally) [when S(its timing) V(is) C(wrong)]); S(reliable automation) V(requires) O(both correct behavior and correct scheduling)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "when its timing is wrong",
+          "expanded": "because a correct task can still miss the moment when it is needed",
+          "nuance": "時刻ずれが失敗になる理由を具体化する。"
+        },
+        {
+          "original": "fail operationally",
+          "expanded": "therefore, task completion alone is not a sufficient success criterion",
+          "nuance": "完了判定だけでは不十分だという帰結を示す。"
+        },
+        {
+          "original": "requires both correct behavior and correct scheduling",
+          "expanded": "since users depend on both the action and its delivery time",
+          "nuance": "利用者側の依存関係から二要素の必要性を説明する。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Operational reliability is determined by both behavior and scheduling.",
+          "translation": "運用上の信頼性は、動作とスケジュールの両方によって決まります。",
+          "note": "評価対象のreliabilityを主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Running at the wrong time, a correct bot can still fail its users.",
+          "translation": "誤った時刻に動くと、正しいBotでも利用者にとって失敗となり得ます。",
+          "note": "時刻条件を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The mistiming of an otherwise correct task creates an operational failure.",
+          "translation": "それ以外は正しい作業でも、実行時刻の誤りが運用上の失敗を生みます。",
+          "note": "mistimeをmistimingとして名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "operationally",
+            "alternatives": [
+              "in practice",
+              "in operation",
+              "at the service level"
+            ],
+            "nuance": "operationallyはコード内部ではなく実際の運用結果に焦点を当てます。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "成功条件の分離",
+            "sentence": "X may complete A yet still fail when B is wrong; reliable C requires both D and E.",
+            "translation": "XはAを完了しても、Bが誤っていれば失敗し得ます。信頼できるCにはDとEの両方が必要です。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Correct timing is as important as correct behavior.",
+            "translation": "正しい時刻は正しい動作と同じくらい重要です。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the schedule is wrong, a correct action may arrive too late.",
+            "translation": "スケジュールが誤っていれば、正しい動作も遅すぎる場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the combination of behavior and timing that makes automation reliable.",
+            "translation": "自動化を信頼できるものにするのは、動作と時刻の組み合わせです。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Right task, wrong time, failed operation.",
+            "translation": "正しい作業でも、時刻を誤れば運用失敗です。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "動作成功と運用成功をセミコロンで分け、二つの合格条件を25語で明確に示しています。"
+    }
+  },
+  {
+    "_no": 238,
+    "_generatedAt": "2026-12-03T02:00:00+09:00",
+    "sentence": "Satire can reveal who receives the benefits and who bears the risks of an energy policy, but a real siting decision still requires quantitative comparisons of safety, cost, and feasibility.",
+    "phonetic": "サタイア キャン リヴィール フー リスィーヴズ ザ ベネフィッツ アンド フー ベアーズ ザ リスクス オヴ アン エナジー ポリシー、バット ア リアル サイティング ディシジョン スティル リクワイアズ クウォンティテイティヴ コンパリスンズ オヴ セイフティ、コスト、アンド フィージビリティ。",
+    "japaneseTranslation": "風刺は、エネルギー政策の便益を誰が受け取り、リスクを誰が負うのかを明らかにできます。しかし、実際の立地判断には、安全性、費用、実現可能性の定量的な比較がなお必要です。",
+    "theme": "政策風刺が示す負担配分と実際の立地判断を分ける",
+    "coreVerb": "compare",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Satire reveals distribution.",
+        "translation": "風刺は配分を明らかにします。"
+      },
+      "phase2": {
+        "sentence": "Satire can reveal the distribution of benefits and risks.",
+        "translation": "風刺は便益とリスクの配分を明らかにできます。",
+        "addedChunks": "可能性(can)・対象(the distribution of benefits and risks)を追加"
+      },
+      "phase3": {
+        "sentence": "Satire can reveal distribution, but policy still needs evidence.",
+        "translation": "風刺は配分を明らかにできますが、政策にはなお証拠が必要です。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "A siting decision requires more than rhetorical force.",
+        "translation": "立地判断には修辞的な力以上のものが必要です。",
+        "comparison": "more than"
+      },
+      "phase5": {
+        "sentence": "Satire can reveal who receives the benefits and who bears the risks of an energy policy, but a real siting decision still requires quantitative comparisons of safety, cost, and feasibility.",
+        "translation": "風刺は、エネルギー政策の便益を誰が受け取り、リスクを誰が負うのかを明らかにできますが、実際の立地判断には、安全性、費用、実現可能性の定量的な比較がなお必要です。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Satire can reveal",
+          "function": "行動",
+          "translation": "風刺は明らかにできます"
+        },
+        {
+          "text": "who receives the benefits",
+          "function": "内容",
+          "translation": "誰が便益を受け取るのかを"
+        },
+        {
+          "text": "and who bears the risks of an energy policy,",
+          "function": "接続",
+          "translation": "そして誰がエネルギー政策のリスクを負うのかを"
+        },
+        {
+          "text": "but a real siting decision still requires",
+          "function": "接続",
+          "translation": "しかし実際の立地判断にはなお必要です"
+        },
+        {
+          "text": "quantitative comparisons of safety, cost, and feasibility.",
+          "function": "対象",
+          "translation": "安全性、費用、実現可能性の定量的な比較が"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "canによる可能性",
+          "where": "can reveal",
+          "explanation": "風刺が担い得る分析的役割を表す。",
+          "rule": "can + 動詞原形"
+        },
+        {
+          "category": "内容節",
+          "name": "whoによる間接疑問",
+          "where": "who receives the benefits",
+          "explanation": "便益を受ける主体が誰かという内容をrevealの目的語にする。",
+          "rule": "動詞 + who + 動詞句"
+        },
+        {
+          "category": "一致",
+          "name": "whoと三人称単数現在",
+          "where": "who receives",
+          "explanation": "不特定の一主体を表すwhoにreceivesを合わせる。",
+          "rule": "who + 三人称単数現在"
+        },
+        {
+          "category": "語法",
+          "name": "bear + risk",
+          "where": "bears the risks",
+          "explanation": "riskを負担するという意味でbearを使う。",
+          "rule": "bear + risk"
+        },
+        {
+          "category": "接続",
+          "name": "butによる転換",
+          "where": "but a real siting decision",
+          "explanation": "風刺の役割から実務判断の要件へ転換する。",
+          "rule": "節, but 節"
+        },
+        {
+          "category": "語形成",
+          "name": "sitingの名詞修飾",
+          "where": "siting decision",
+          "explanation": "施設をどこに置くかという立地判断を表す。",
+          "rule": "動名詞由来語 + 名詞"
+        },
+        {
+          "category": "列挙",
+          "name": "A, B, and C",
+          "where": "safety, cost, and feasibility",
+          "explanation": "比較すべき三つの評価軸を並べる。",
+          "rule": "A, B, and C"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Satire can reveals the distribution.",
+          "correct": "Satire can reveal the distribution.",
+          "why": "助動詞canの後は動詞原形を使います。"
+        },
+        {
+          "wrong": "Who receive the benefits matters.",
+          "correct": "Who receives the benefits matters.",
+          "why": "主語となるwhoには三人称単数現在receivesを合わせます。"
+        },
+        {
+          "wrong": "A siting decision require comparisons.",
+          "correct": "A siting decision requires comparisons.",
+          "why": "単数主語decisionにはrequiresを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Satire exposes the distribution of benefits and risks.",
+          "translation": "風刺は便益とリスクの配分を露わにします。"
+        },
+        {
+          "text": "A provocative proposal is not a substitute for a feasibility study.",
+          "translation": "挑発的な提案は実現可能性調査の代わりにはなりません。"
+        },
+        {
+          "text": "Real policy choices require measurable comparisons.",
+          "translation": "実際の政策選択には測定可能な比較が必要です。"
+        }
+      ],
+      "parseTree": "S(Satire) VP(can reveal O([who receives the benefits] and [who bears the risks of an energy policy])), but S(a real siting decision) Adv(still) V(requires) O(quantitative comparisons of safety, cost, and feasibility)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "reveal who receives the benefits",
+          "expanded": "because satire can make an unequal distribution visible",
+          "nuance": "便益配分を可視化する機能を理由として示す。"
+        },
+        {
+          "original": "who bears the risks",
+          "expanded": "since a policy may separate its users from the people exposed to its hazards",
+          "nuance": "便益享受者とリスク負担者が異なり得る点を説明する。"
+        },
+        {
+          "original": "requires quantitative comparisons",
+          "expanded": "therefore, rhetoric must be followed by evidence about safety, cost, and feasibility",
+          "nuance": "風刺から実務検証へ進む必要を帰結として示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The distribution of benefits and risks can be exposed by satire.",
+          "translation": "便益とリスクの配分は風刺によって露わにされ得ます。",
+          "note": "可視化される配分を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Exposing unequal burdens, satire can begin a debate that evidence must complete.",
+          "translation": "不均等な負担を露わにすることで、風刺は議論を始められますが、その議論を完成させるには証拠が必要です。",
+          "note": "風刺の働きを-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The quantitative comparison of safety, cost, and feasibility supports a real siting decision.",
+          "translation": "安全性、費用、実現可能性の定量比較が実際の立地判断を支えます。",
+          "note": "compareをcomparisonとして名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "siting decision",
+            "alternatives": [
+              "location decision",
+              "facility placement decision",
+              "site-selection decision"
+            ],
+            "nuance": "siting decisionは施設の立地場所を選ぶ実務判断を指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "問題提起と実務要件",
+            "sentence": "X can reveal who gains and who bears the risk, but a real Y still requires evidence about A, B, and C.",
+            "translation": "Xは誰が利益を得て誰がリスクを負うかを示せますが、実際のYにはA・B・Cの証拠がなお必要です。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A feasibility study carries more decision-making weight than satire alone.",
+            "translation": "実現可能性調査は、風刺だけより大きな判断上の重みを持ちます。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If benefits and risks fall on different groups, the policy requires closer scrutiny.",
+            "translation": "便益とリスクが異なる集団に及ぶなら、その政策にはより慎重な検討が必要です。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What satire reveals is the distribution that official summaries may hide.",
+            "translation": "風刺が明らかにするのは、公式の要約が隠し得る配分です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Satire asks; evidence decides.",
+            "translation": "風刺が問い、証拠が決めます。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "風刺の分析的価値と立地判断の証拠要件を一文で分離しています。列挙を含むため簡潔さは8です。"
+    }
+  }
+]

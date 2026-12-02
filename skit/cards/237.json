@@ -1,0 +1,90 @@
+{
+  "id": "card-237",
+  "title": "No.237 時刻ずれBot・定時会議",
+  "scenes": [
+    {
+      "id": "237-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "全部できました！なお時刻は違います"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft",
+          "flip": true
+        },
+        {
+          "who": "pink",
+          "say": "成功判定、動作だけ見て満点です"
+        },
+        {
+          "who": "cat",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "237-clock",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.16,
+          "at": "screen",
+          "say": [
+            "定刻です（違う）",
+            "完了ログは緑です",
+            "時計は赤です",
+            "運用上は失敗です"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "正しいことを間違った時刻にやる専門Botです",
+          "style": "shout"
+        },
+        {
+          "who": "pink2",
+          "act": "spin"
+        },
+        {
+          "who": "cat",
+          "move": "overText",
+          "sec": 1
+        }
+      ]
+    },
+    {
+      "id": "237-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "any",
+          "say": "次回は予定どおり遅れます"
+        },
+        {
+          "wait": 1
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
+
