@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261203-001",
+  "title": "請求書は駅前を通らない：顔を失った駅",
+  "scenes": [
+    {
+      "id": "de-1203-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "駅前が暗い！街、終了でーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "モールは満車だけどね"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.15,
+          "at": "screen",
+          "say": [
+            "シャッター一枚！",
+            "モール一軒！",
+            "顔だけ置いてくね！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "人流、郊外便に乗り換えました！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "街は終点じゃなくて経路変更！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

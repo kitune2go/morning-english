@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261203-002",
+  "title": "請求書は駅前を通らない：困っていないが、困っている",
+  "scenes": [
+    {
+      "id": "de-1203-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "困ってないので困ってまーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textRight"
+        },
+        {
+          "who": "cat",
+          "say": "日本語まで渋滞してる"
+        },
+        {
+          "who": "pink",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.13,
+          "at": "screen",
+          "say": [
+            "駐車場は？",
+            "徒歩ルートは？",
+            "活性化って旗だけ？"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "まず道！次に店！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "say": "順番は大事"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "未来の困りごと、現在仕込み中！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

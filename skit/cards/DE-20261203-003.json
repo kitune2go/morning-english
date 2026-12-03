@@ -1,0 +1,79 @@
+{
+  "id": "card-DE-20261203-003",
+  "title": "請求書は駅前を通らない：自由を貸す車",
+  "scenes": [
+    {
+      "id": "de-1203-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "自由の月額プランへようこそ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "say": "保険と燃料は別料金？"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.12,
+          "at": "screen",
+          "say": [
+            "車検！",
+            "ガソリン！",
+            "タイヤ！",
+            "免許！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "自由、維持費込みでお願いしまーす！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "老後へ請求先を変更しました！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

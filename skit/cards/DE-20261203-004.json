@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261203-004",
+  "title": "請求書は駅前を通らない：請求書の停車場",
+  "scenes": [
+    {
+      "id": "de-1203-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "未来さーん、着払いでーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textRight"
+        },
+        {
+          "who": "cat",
+          "say": "受取拒否されるよ"
+        },
+        {
+          "who": "pink",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.16,
+          "at": "screen",
+          "say": [
+            "道路代！",
+            "駐車場代！",
+            "空き店舗代！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "車なしルートも同封してください！",
+          "style": "shout"
+        },
+        {
+          "who": "cat",
+          "say": "それなら受け取る"
+        }
+      ]
+    },
+    {
+      "id": "de-1203-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "再生は点灯より経路！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
