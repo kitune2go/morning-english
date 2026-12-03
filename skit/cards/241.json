@@ -1,0 +1,32 @@
+{
+  "id": "card-241",
+  "title": "No.241 お酒濃縮・製薬ごっこ",
+  "scenes": [
+    {
+      "id": "241-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "お酒を煮詰めれば薬です！ 製薬完了！", "act": "wobble" },
+        { "enter": "cat", "at": "textLeft" },
+        { "who": "cat", "say": "それは濃いお酒です。", "act": "poke" }
+      ]
+    },
+    {
+      "id": "241-idle",
+      "when": { "trigger": "idle", "after": 13 },
+      "steps": [
+        { "swarm": "pink", "count": 4, "every": 0.2, "at": "screen", "say": ["合成！", "精製！", "製剤化！", "試験は省略！"] },
+        { "who": "cat", "say": "省略してはいけない工程を全部言いました。", "act": "poke" }
+      ]
+    },
+    {
+      "id": "241-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "pink", "say": "原料と完成品、今日は別人でした！" },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}

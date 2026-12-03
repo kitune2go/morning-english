@@ -1,0 +1,32 @@
+{
+  "id": "card-239",
+  "title": "No.239 シャッター街・移動費請求書",
+  "scenes": [
+    {
+      "id": "239-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "駅前が静か！ 都市機能、死亡判定です！", "act": "wobble" },
+        { "enter": "cat", "at": "textLeft" },
+        { "who": "cat", "say": "郊外の店は営業中です。判定が早い。", "act": "poke" }
+      ]
+    },
+    {
+      "id": "239-idle",
+      "when": { "trigger": "idle", "after": 13 },
+      "steps": [
+        { "swarm": "pink", "count": 5, "every": 0.18, "at": "screen", "say": ["車があれば便利！", "全員ある前提で！"] },
+        { "who": "cat", "say": "運転できない人の移動費は誰持ち？", "act": "poke" }
+      ]
+    },
+    {
+      "id": "239-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "pink", "say": "請求書だけ駅前に置いて帰ります！" },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}

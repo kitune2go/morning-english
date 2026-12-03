@@ -1,0 +1,716 @@
+[
+  {
+    "_no": 239,
+    "_generatedAt": "2026-12-04T02:00:00+09:00",
+    "sentence": "A shuttered station district does not prove that a regional city has stopped functioning; commerce may have shifted to car-oriented centers, while the costs of mobility remain unevenly distributed.",
+    "phonetic": "ア シャタード ステイション ディストリクト ダズ ノット プルーヴ ザット ア リージョナル シティ ハズ ストップト ファンクショニング；コマース メイ ハヴ シフティッド トゥ カー・オリエンティッド センターズ、ワイル ザ コスツ オヴ モビリティ リメイン アンイーヴンリー ディストリビューティッド。",
+    "japaneseTranslation": "駅前地区がシャッター街になっていても、地方都市が機能を停止した証拠にはなりません。商業は車中心の拠点へ移った可能性がある一方、移動にかかる費用は不均等に負担されたままです。",
+    "theme": "駅前の衰退と地方都市全体の機能を分け、車依存の費用まで見る",
+    "coreVerb": "prove",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A station district declines.",
+        "translation": "駅前地区は衰退します。"
+      },
+      "phase2": {
+        "sentence": "A shuttered station district does not prove urban failure.",
+        "translation": "シャッター街になった駅前地区だけでは都市の失敗を証明できません。",
+        "addedChunks": "状態(shuttered)・否定(does not)・判断(prove)を追加"
+      },
+      "phase3": {
+        "sentence": "Commerce may shift, while mobility costs remain.",
+        "translation": "商業が移る一方、移動費用は残る場合があります。",
+        "connector": "while"
+      },
+      "phase4": {
+        "sentence": "Car-oriented commerce is less accessible than rail-centered commerce for people who cannot drive.",
+        "translation": "車中心の商業は、運転できない人には鉄道中心の商業より利用しにくいです。",
+        "comparison": "less accessible than"
+      },
+      "phase5": {
+        "sentence": "A shuttered station district does not prove that a regional city has stopped functioning; commerce may have shifted to car-oriented centers, while the costs of mobility remain unevenly distributed.",
+        "translation": "駅前地区がシャッター街になっていても、地方都市が機能を停止した証拠にはなりません。商業は車中心の拠点へ移った可能性がある一方、移動にかかる費用は不均等に負担されたままです。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A shuttered station district does not prove",
+          "function": "判断",
+          "translation": "シャッター街になった駅前地区だけでは証明できません"
+        },
+        {
+          "text": "that a regional city has stopped functioning;",
+          "function": "内容",
+          "translation": "地方都市が機能を停止したことを"
+        },
+        {
+          "text": "commerce may have shifted",
+          "function": "変化",
+          "translation": "商業は移った可能性があります"
+        },
+        {
+          "text": "to car-oriented centers,",
+          "function": "移動先",
+          "translation": "車中心の拠点へ"
+        },
+        {
+          "text": "while the costs of mobility remain unevenly distributed.",
+          "function": "対比",
+          "translation": "一方、移動にかかる費用は不均等に負担されたままです"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "分詞",
+          "name": "過去分詞の形容詞用法",
+          "where": "shuttered station district",
+          "explanation": "店が閉じた状態の地区を表す。",
+          "rule": "過去分詞 + 名詞"
+        },
+        {
+          "category": "否定",
+          "name": "does not + 動詞原形",
+          "where": "does not prove",
+          "explanation": "単数主語districtにdoesを用い、proveは原形にする。",
+          "rule": "does not + 動詞原形"
+        },
+        {
+          "category": "内容節",
+          "name": "that節",
+          "where": "prove that a regional city has stopped functioning",
+          "explanation": "何を証明しないのかをthat節で示す。",
+          "rule": "prove + that節"
+        },
+        {
+          "category": "時制",
+          "name": "現在完了",
+          "where": "has stopped functioning",
+          "explanation": "現在までに機能停止へ至ったという想定を表す。",
+          "rule": "has + 過去分詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "may have + 過去分詞",
+          "where": "may have shifted",
+          "explanation": "過去に移った可能性を断定せず示す。",
+          "rule": "may have + 過去分詞"
+        },
+        {
+          "category": "複合語",
+          "name": "car-oriented",
+          "where": "car-oriented centers",
+          "explanation": "車利用を前提にした拠点を表す。",
+          "rule": "名詞 + -oriented"
+        },
+        {
+          "category": "接続",
+          "name": "whileによる対比",
+          "where": "while the costs of mobility remain",
+          "explanation": "商業の移動と費用負担の残存を対比する。",
+          "rule": "節, while 節"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A shuttered district do not prove failure.",
+          "correct": "A shuttered district does not prove failure.",
+          "why": "単数主語districtにはdoesを使います。"
+        },
+        {
+          "wrong": "Commerce may has shifted.",
+          "correct": "Commerce may have shifted.",
+          "why": "mayの後はhaveの原形を使います。"
+        },
+        {
+          "wrong": "Mobility costs remains unequal.",
+          "correct": "Mobility costs remain unequal.",
+          "why": "複数主語costsにはremainを合わせます。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A quiet station does not mean that the entire city is inactive.",
+          "translation": "静かな駅前だからといって、都市全体が機能していないとは限りません。"
+        },
+        {
+          "text": "Retail activity may move from rail hubs to roadside centers.",
+          "translation": "小売活動は鉄道の拠点から郊外型の拠点へ移る場合があります。"
+        },
+        {
+          "text": "Car dependence places different burdens on different residents.",
+          "translation": "車への依存は住民ごとに異なる負担を課します。"
+        }
+      ],
+      "parseTree": "S(A shuttered station district) Aux(does not) V(prove) O(that S(a regional city) VP(has stopped functioning)); S(commerce) VP(may have shifted PP(to car-oriented centers)), while S(the costs of mobility) VP(remain C(unevenly distributed))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not prove that a regional city has stopped functioning",
+          "expanded": "because commercial activity may have moved away from the station",
+          "nuance": "駅前以外へ商業が移った可能性を理由として示す。"
+        },
+        {
+          "original": "may have shifted to car-oriented centers",
+          "expanded": "since households with cars can reach dispersed retail sites",
+          "nuance": "車保有世帯が分散した店舗へ到達できる条件を説明する。"
+        },
+        {
+          "original": "costs of mobility remain unevenly distributed",
+          "expanded": "therefore, apparent convenience for drivers can create burdens for nondrivers",
+          "nuance": "運転者の便利さと非運転者の負担の差を帰結として示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Commercial activity may have been shifted away from the station by car-oriented development.",
+          "translation": "商業活動は車中心の開発によって駅前から移された可能性があります。",
+          "note": "移された商業活動を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Moving toward roadside centers, commerce can leave nondrivers with fewer options.",
+          "translation": "郊外型拠点へ移ることで、商業は運転しない人の選択肢を減らし得ます。",
+          "note": "商業の移動を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The relocation of commerce does not eliminate the unequal cost of mobility.",
+          "translation": "商業の移転は、移動費用の不平等をなくしません。",
+          "note": "relocateをrelocationとして名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "car-oriented",
+            "alternatives": [
+              "car-dependent",
+              "roadside",
+              "automobile-centered"
+            ],
+            "nuance": "car-orientedは車での到達を前提に配置された商業や都市構造を表します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "局所的な衰退と機能移転",
+            "sentence": "A does not prove that B has stopped; C may have shifted to D, while E remains unevenly distributed.",
+            "translation": "AだけではBの停止を証明できません。CはDへ移った可能性がある一方、Eは不均等なまま残ります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A roadside mall may be easier for drivers to reach than an old station district.",
+            "translation": "郊外型モールは、運転者には古い駅前地区より行きやすい場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a resident cannot drive, dispersed retail may reduce practical access.",
+            "translation": "住民が運転できなければ、分散した小売は実質的なアクセスを悪化させる場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What changes is not only where people shop but also who pays for mobility.",
+            "translation": "変わるのは買い物の場所だけでなく、移動費用を誰が負うかでもあります。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Commerce moved; mobility costs did not disappear.",
+            "translation": "商業は移りましたが、移動費用は消えませんでした。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "駅前の見た目から都市全体を断定せず、商業移転と移動費用を29語で対比しています。"
+    }
+  },
+  {
+    "_no": 240,
+    "_generatedAt": "2026-12-04T02:00:00+09:00",
+    "sentence": "Loophole-free Bell tests rule out local hidden-variable explanations of quantum correlations, but entanglement does not permit controllable messages to travel faster than light.",
+    "phonetic": "ループホール・フリー ベル テスツ ルール アウト ローカル ヒドゥン・ヴェアリアブル エクスプラネイションズ オヴ クウォンタム コリレイションズ、バット エンタグルメント ダズ ノット パーミット コントローラブル メッセジズ トゥ トラヴェル ファスター ザン ライト。",
+    "japaneseTranslation": "抜け穴をふさいだベル実験は、量子相関を局所的な隠れた変数で説明する考えを退けます。しかし、量子もつれによって制御可能なメッセージを光より速く送れるわけではありません。",
+    "theme": "ベル実験が退ける説明と量子もつれで可能になる通信を区別する",
+    "coreVerb": "permit",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Bell tests constrain explanations.",
+        "translation": "ベル実験は説明を制約します。"
+      },
+      "phase2": {
+        "sentence": "Bell tests rule out local hidden-variable explanations.",
+        "translation": "ベル実験は局所的な隠れた変数による説明を退けます。",
+        "addedChunks": "句動詞(rule out)・対象(local hidden-variable explanations)を追加"
+      },
+      "phase3": {
+        "sentence": "Bell tests constrain explanations, but entanglement does not transmit messages.",
+        "translation": "ベル実験は説明を制約しますが、量子もつれがメッセージを伝送するわけではありません。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "A controllable signal cannot travel faster than light through entanglement.",
+        "translation": "制御可能な信号は、量子もつれによって光より速く進むことはできません。",
+        "comparison": "faster than"
+      },
+      "phase5": {
+        "sentence": "Loophole-free Bell tests rule out local hidden-variable explanations of quantum correlations, but entanglement does not permit controllable messages to travel faster than light.",
+        "translation": "抜け穴をふさいだベル実験は、量子相関を局所的な隠れた変数で説明する考えを退けます。しかし、量子もつれによって制御可能なメッセージを光より速く送れるわけではありません。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Loophole-free Bell tests rule out",
+          "function": "検証",
+          "translation": "抜け穴をふさいだベル実験は退けます"
+        },
+        {
+          "text": "local hidden-variable explanations",
+          "function": "対象",
+          "translation": "局所的な隠れた変数による説明を"
+        },
+        {
+          "text": "of quantum correlations,",
+          "function": "修飾",
+          "translation": "量子相関についての"
+        },
+        {
+          "text": "but entanglement does not permit",
+          "function": "転換",
+          "translation": "しかし量子もつれは可能にしません"
+        },
+        {
+          "text": "controllable messages to travel faster than light.",
+          "function": "内容",
+          "translation": "制御可能なメッセージが光より速く進むことを"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "複合形容詞",
+          "name": "loophole-free",
+          "where": "Loophole-free Bell tests",
+          "explanation": "主要な実験上の抜け穴を閉じたベル実験を表す。",
+          "rule": "名詞 + -free"
+        },
+        {
+          "category": "句動詞",
+          "name": "rule out",
+          "where": "rule out local hidden-variable explanations",
+          "explanation": "説明を候補から除外する意味。",
+          "rule": "rule out + 名詞"
+        },
+        {
+          "category": "複合形容詞",
+          "name": "hidden-variable",
+          "where": "hidden-variable explanations",
+          "explanation": "隠れた変数に基づく説明を修飾する。",
+          "rule": "名詞 + 名詞 + 名詞"
+        },
+        {
+          "category": "前置詞",
+          "name": "ofによる対象",
+          "where": "explanations of quantum correlations",
+          "explanation": "何についての説明かを示す。",
+          "rule": "名詞 + of + 名詞"
+        },
+        {
+          "category": "否定",
+          "name": "does not permit",
+          "where": "entanglement does not permit",
+          "explanation": "単数主語entanglementにdoesを用いる。",
+          "rule": "does not + 動詞原形"
+        },
+        {
+          "category": "動詞型",
+          "name": "permit + O + to不定詞",
+          "where": "permit controllable messages to travel",
+          "explanation": "目的語が行うことを可能にする型。",
+          "rule": "permit + O + to V"
+        },
+        {
+          "category": "比較",
+          "name": "副詞比較級 faster than",
+          "where": "travel faster than light",
+          "explanation": "移動速度を光と比較する。",
+          "rule": "動詞 + 比較級 + than"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Bell tests rules out local explanations.",
+          "correct": "Bell tests rule out local explanations.",
+          "why": "複数主語testsにはruleを使います。"
+        },
+        {
+          "wrong": "Entanglement does not permits messages.",
+          "correct": "Entanglement does not permit messages.",
+          "why": "does notの後は動詞原形です。"
+        },
+        {
+          "wrong": "Messages travel more fast than light.",
+          "correct": "Messages travel faster than light.",
+          "why": "fastの比較級はfasterです。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Bell correlations cannot be reproduced by a local hidden-variable model.",
+          "translation": "ベル相関は局所的な隠れた変数モデルでは再現できません。"
+        },
+        {
+          "text": "Entanglement produces strong correlations without providing a faster-than-light communication channel.",
+          "translation": "量子もつれは強い相関を生みますが、超光速の通信路を提供しません。"
+        },
+        {
+          "text": "The telepathy metaphor is vivid, but it can misrepresent what the experiment demonstrates.",
+          "translation": "テレパシーという比喩は鮮やかですが、実験が示す内容を誤って伝えることがあります。"
+        }
+      ],
+      "parseTree": "S(Loophole-free Bell tests) VP(rule out O(local hidden-variable explanations PP(of quantum correlations))), but S(entanglement) Aux(does not) V(permit) O(controllable messages) Inf(to travel Adv(faster than light))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "rule out local hidden-variable explanations",
+          "expanded": "because the observed correlations violate Bell inequalities",
+          "nuance": "観測相関がベル不等式に反することを理由として示す。"
+        },
+        {
+          "original": "does not permit controllable messages",
+          "expanded": "since measurement outcomes cannot be chosen to encode a message",
+          "nuance": "測定結果を通信内容として任意に選べない点を説明する。"
+        },
+        {
+          "original": "faster than light",
+          "expanded": "therefore, entanglement does not create a usable superluminal communication channel",
+          "nuance": "利用可能な超光速通信路にはならないという帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Local hidden-variable explanations are ruled out by loophole-free Bell tests.",
+          "translation": "局所的な隠れた変数による説明は、抜け穴をふさいだベル実験によって退けられます。",
+          "note": "退けられる説明を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Violating Bell inequalities, the observed correlations resist local hidden-variable accounts.",
+          "translation": "ベル不等式に反するため、観測された相関は局所的な隠れた変数による説明に収まりません。",
+          "note": "相関の特徴を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The exclusion of local hidden-variable explanations does not imply superluminal communication.",
+          "translation": "局所的な隠れた変数による説明の排除は、超光速通信を意味しません。",
+          "note": "excludeをexclusionとして名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "rule out",
+            "alternatives": [
+              "exclude",
+              "eliminate",
+              "show to be incompatible"
+            ],
+            "nuance": "rule outは実験結果と両立しない説明を候補から外す意味です。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "実験結果と誤解の分離",
+            "sentence": "X rules out A, but B does not permit C to do D.",
+            "translation": "XはAを退けますが、BがCにDを可能にするわけではありません。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Quantum correlations are stronger than any local hidden-variable account allowed by Bell inequalities.",
+            "translation": "量子相関は、ベル不等式が許す局所的な隠れた変数の説明より強いものです。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If outcomes cannot be controlled, they cannot encode a chosen message.",
+            "translation": "結果を制御できなければ、選んだメッセージを符号化できません。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What Bell tests challenge is local hidden-variable explanation, not the speed limit for usable signals.",
+            "translation": "ベル実験が揺さぶるのは局所的な隠れた変数による説明であり、利用可能な信号の速度制限ではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Nonlocal correlation is not superluminal communication.",
+            "translation": "非局所的な相関は超光速通信ではありません。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "ベル実験の含意と超光速通信の否定を23語で分離し、テレパシー比喩の誤読を避けています。"
+    }
+  },
+  {
+    "_no": 241,
+    "_generatedAt": "2026-12-04T02:00:00+09:00",
+    "sentence": "Alcohols can serve as chemical building blocks in pharmaceutical manufacturing, but a medicine is not simply made by concentrating the alcohol found in drinks.",
+    "phonetic": "アルコホールズ キャン サーヴ アズ ケミカル ビルディング ブロックス イン ファーマスーティカル マニュファクチャリング、バット ア メディスン イズ ノット シンプリー メイド バイ コンセントレイティング ジ アルコホール ファウンド イン ドリンクス。",
+    "japaneseTranslation": "アルコール類は医薬品製造で化学的な構成材料として使えますが、薬は飲料に含まれるアルコールを濃縮するだけで作られるものではありません。",
+    "theme": "化学原料としてのアルコール類と飲料アルコールの単純濃縮を区別する",
+    "coreVerb": "serve",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Alcohols serve as materials.",
+        "translation": "アルコール類は材料として使われます。"
+      },
+      "phase2": {
+        "sentence": "Alcohols can serve as chemical building blocks.",
+        "translation": "アルコール類は化学的な構成材料として使えます。",
+        "addedChunks": "可能性(can)・役割(as chemical building blocks)を追加"
+      },
+      "phase3": {
+        "sentence": "Alcohols can be feedstocks, but medicines require controlled synthesis.",
+        "translation": "アルコール類は原料になれますが、医薬品には管理された合成が必要です。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Drug synthesis is more complex than concentrating beverage alcohol.",
+        "translation": "医薬品合成は飲料アルコールの濃縮より複雑です。",
+        "comparison": "more complex than"
+      },
+      "phase5": {
+        "sentence": "Alcohols can serve as chemical building blocks in pharmaceutical manufacturing, but a medicine is not simply made by concentrating the alcohol found in drinks.",
+        "translation": "アルコール類は医薬品製造で化学的な構成材料として使えますが、薬は飲料に含まれるアルコールを濃縮するだけで作られるものではありません。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Alcohols can serve as",
+          "function": "役割",
+          "translation": "アルコール類は〜として使えます"
+        },
+        {
+          "text": "chemical building blocks",
+          "function": "補語",
+          "translation": "化学的な構成材料"
+        },
+        {
+          "text": "in pharmaceutical manufacturing,",
+          "function": "分野",
+          "translation": "医薬品製造で"
+        },
+        {
+          "text": "but a medicine is not simply made",
+          "function": "転換",
+          "translation": "しかし薬は単純に作られるものではありません"
+        },
+        {
+          "text": "by concentrating the alcohol found in drinks.",
+          "function": "手段",
+          "translation": "飲料に含まれるアルコールを濃縮することによって"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "数",
+          "name": "複数形 alcohols",
+          "where": "Alcohols",
+          "explanation": "化学物質の種類として複数のアルコール類を指す。",
+          "rule": "可算的用法の複数名詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "can + 動詞原形",
+          "where": "can serve",
+          "explanation": "用途になり得ることを示す。",
+          "rule": "can + 動詞原形"
+        },
+        {
+          "category": "語法",
+          "name": "serve as",
+          "where": "serve as chemical building blocks",
+          "explanation": "ある役割や用途を果たすことを表す。",
+          "rule": "serve as + 名詞"
+        },
+        {
+          "category": "前置詞",
+          "name": "inによる分野",
+          "where": "in pharmaceutical manufacturing",
+          "explanation": "利用される製造分野を示す。",
+          "rule": "in + 分野"
+        },
+        {
+          "category": "受動態",
+          "name": "is not made",
+          "where": "a medicine is not simply made",
+          "explanation": "薬が作られる側であることを示す。",
+          "rule": "be + 過去分詞"
+        },
+        {
+          "category": "手段",
+          "name": "by + 動名詞",
+          "where": "by concentrating",
+          "explanation": "作る手段を表す。",
+          "rule": "by + -ing"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞による後置修飾",
+          "where": "the alcohol found in drinks",
+          "explanation": "飲料に含まれるalcoholをfound以下で説明する。",
+          "rule": "名詞 + 過去分詞句"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Alcohols can serves as materials.",
+          "correct": "Alcohols can serve as materials.",
+          "why": "canの後は動詞原形です。"
+        },
+        {
+          "wrong": "A medicine is not make by concentrating alcohol.",
+          "correct": "A medicine is not made by concentrating alcohol.",
+          "why": "受動態には過去分詞madeが必要です。"
+        },
+        {
+          "wrong": "The alcohol find in drinks is ethanol.",
+          "correct": "The alcohol found in drinks is ethanol.",
+          "why": "後置修飾には過去分詞foundを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Some alcohols are useful intermediates in chemical synthesis.",
+          "translation": "一部のアルコール類は化学合成で有用な中間体です。"
+        },
+        {
+          "text": "Beverage ethanol and industrial feedstocks should not be treated as the same thing.",
+          "translation": "飲料のエタノールと工業原料を同じものとして扱うべきではありません。"
+        },
+        {
+          "text": "Medicine production involves reactions, purification, formulation, and testing.",
+          "translation": "医薬品製造には反応、精製、製剤化、試験が含まれます。"
+        }
+      ],
+      "parseTree": "S(Alcohols) VP(can serve as C(chemical building blocks) PP(in pharmaceutical manufacturing)), but S(a medicine) VP(is not Adv(simply) made PP(by concentrating O(the alcohol [found in drinks])))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "serve as chemical building blocks",
+          "expanded": "because alcohol functional groups can participate in controlled chemical reactions",
+          "nuance": "アルコール官能基が管理された反応に使えることを理由として示す。"
+        },
+        {
+          "original": "is not simply made by concentrating",
+          "expanded": "since concentration does not create the required active molecule",
+          "nuance": "濃縮だけでは必要な有効分子を作れない点を説明する。"
+        },
+        {
+          "original": "pharmaceutical manufacturing",
+          "expanded": "therefore, synthesis must be followed by purification, formulation, and testing",
+          "nuance": "合成後にも精製・製剤化・試験が必要だという帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Alcohol-based intermediates can be used in the controlled synthesis of some medicines.",
+          "translation": "アルコール由来の中間体は、一部の医薬品の管理された合成に使用できます。",
+          "note": "使用される中間体を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Participating in controlled reactions, alcohols can contribute to pharmaceutical synthesis.",
+          "translation": "管理された反応に関与することで、アルコール類は医薬品合成に寄与できます。",
+          "note": "反応への関与を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The concentration of beverage alcohol is not pharmaceutical synthesis.",
+          "translation": "飲料アルコールの濃縮は医薬品合成ではありません。",
+          "note": "concentrateをconcentrationとして名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "building blocks",
+            "alternatives": [
+              "feedstocks",
+              "intermediates",
+              "starting materials"
+            ],
+            "nuance": "building blocksは完成品そのものではなく、反応で組み替える出発材料や中間体を指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "原料と完成品の区別",
+            "sentence": "A can serve as B in C, but D is not simply made by doing E.",
+            "translation": "AはCでBとして使えますが、DはEをするだけで作られるものではありません。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Pharmaceutical synthesis is more controlled than simply concentrating a drink.",
+            "translation": "医薬品合成は、飲料を単に濃縮するより厳密に管理されています。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a reaction produces an active ingredient, it still requires purification and testing.",
+            "translation": "反応で有効成分ができても、なお精製と試験が必要です。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters is the chemical reaction, not the intoxicating use of the starting material.",
+            "translation": "重要なのは化学反応であり、出発物質の酩酊用途ではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "A feedstock is not a finished medicine.",
+            "translation": "原料は完成した薬ではありません。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "アルコール類という化学物質群と飲料中のエタノールを混同せず、原料と完成薬を24語で区別しています。"
+    }
+  }
+]

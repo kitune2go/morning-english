@@ -1,0 +1,32 @@
+{
+  "id": "card-240",
+  "title": "No.240 量子テレパシー・通信失敗",
+  "scenes": [
+    {
+      "id": "240-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "量子テレパシーで送信します！ 受信して！", "act": "wobble" },
+        { "enter": "cat", "at": "textLeft" },
+        { "who": "cat", "say": "結果を選べないので送信できません。", "act": "poke" }
+      ]
+    },
+    {
+      "id": "240-idle",
+      "when": { "trigger": "idle", "after": 13 },
+      "steps": [
+        { "swarm": "pink", "count": 6, "every": 0.16, "at": "screen", "say": ["相関は強い！", "ほぼ既読！"] },
+        { "who": "cat", "say": "相関は通信路ではありません。", "act": "poke" }
+      ]
+    },
+    {
+      "id": "240-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "pink", "say": "未送信メッセージ、送信完了！" },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}
