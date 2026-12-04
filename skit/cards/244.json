@@ -1,0 +1,32 @@
+{
+  "id": "card-244",
+  "title": "No.244 説教と請求書のリレー",
+  "scenes": [
+    {
+      "id": "244-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textLeft" },
+        { "who": "pink", "say": "最近の若者は刺激ばかり！ え、昔の私？ 記録はありません！", "act": "shake" },
+        { "enter": "cat", "at": "textRight" },
+        { "who": "cat", "say": "請求書だけ保存されています。", "act": "poke" }
+      ]
+    },
+    {
+      "id": "244-idle",
+      "when": { "trigger": "idle", "after": 13 },
+      "steps": [
+        { "swarm": "pink", "count": 5, "every": 0.2, "at": "screen", "say": ["家賃！", "シャッター街！", "説教！", "次世代払い！"] },
+        { "who": "pink", "say": "説教は据え置き、負担は繰り越しです！", "act": "hop" }
+      ]
+    },
+    {
+      "id": "244-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "pink", "say": "帳簿を読まれたので逃げます！" },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}

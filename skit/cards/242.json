@@ -1,0 +1,32 @@
+{
+  "id": "card-242",
+  "title": "No.242 天井桟敷から全力拍手",
+  "scenes": [
+    {
+      "id": "242-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textTop" },
+        { "who": "pink", "say": "天井桟敷のみなさーん！ とりあえず拍手を！", "act": "bounce" },
+        { "enter": "cat", "at": "textBottom" },
+        { "who": "cat", "say": "内容より先に拍手を取りにいきました。", "act": "poke" }
+      ]
+    },
+    {
+      "id": "242-idle",
+      "when": { "trigger": "idle", "after": 12 },
+      "steps": [
+        { "swarm": "pink", "count": 5, "every": 0.18, "at": "screen", "say": ["賛成！", "まだ聞いてない！", "でも拍手！"] },
+        { "who": "pink", "say": "これがplay to the galleryです！ 実演付き！", "act": "spin" }
+      ]
+    },
+    {
+      "id": "242-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "pink", "say": "音読には本物の拍手を送ります！" },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}

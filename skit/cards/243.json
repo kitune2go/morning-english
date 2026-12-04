@@ -1,0 +1,32 @@
+{
+  "id": "card-243",
+  "title": "No.243 看板だけ高速着替え",
+  "scenes": [
+    {
+      "id": "243-open",
+      "when": { "trigger": "cardOpen" },
+      "steps": [
+        { "enter": "pink", "at": "textRight" },
+        { "who": "pink", "say": "本日からセレブ改めインフルエンサーです！ 中身は同じです！", "act": "flip" },
+        { "enter": "pink2", "at": "textLeft", "flip": true },
+        { "who": "pink2", "say": "看板の交換、0.3秒！", "act": "bounce" }
+      ]
+    },
+    {
+      "id": "243-idle",
+      "when": { "trigger": "idle", "after": 14 },
+      "steps": [
+        { "swarm": "pink", "count": 4, "every": 0.2, "at": "overText", "say": ["注目！", "宣伝！", "販売！", "また注目！"] },
+        { "who": "pink", "say": "循環型ビジネスなので分身も循環します。", "act": "wobble" }
+      ]
+    },
+    {
+      "id": "243-bye",
+      "when": { "trigger": "dismiss", "reason": "read" },
+      "steps": [
+        { "who": "pink", "say": "中身まで読まれたので看板を畳みます！" },
+        { "exit": "all" }
+      ]
+    }
+  ]
+}

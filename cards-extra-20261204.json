@@ -1,0 +1,702 @@
+[
+  {
+    "_no": 242,
+    "_generatedAt": "2026-12-05T02:00:00+09:00",
+    "sentence": "In a theater, the gallery was the highest and cheapest seating area; to play to the gallery now means seeking easy approval from a crowd.",
+    "phonetic": "イン ア シアター、ザ ギャラリー ワズ ザ ハイエスト アンド チーペスト シーティング エリア；トゥ プレイ トゥ ザ ギャラリー ナウ ミーンズ シーキング イージー アプルーヴァル フロム ア クラウド。",
+    "japaneseTranslation": "劇場でgalleryは最上階にある最も安い客席でした。現在のplay to the galleryは、大衆から安易な賛同を得ようとすることを意味します。",
+    "theme": "劇場のgalleryという場所からplay to the galleryという比喩の意味をたどる",
+    "coreVerb": "mean",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "The gallery was a seating area.",
+        "translation": "galleryは客席でした。"
+      },
+      "phase2": {
+        "sentence": "The gallery was the highest and cheapest seating area.",
+        "translation": "galleryは最上階にある最も安い客席でした。",
+        "addedChunks": "最上級(the highest and cheapest)と客席(seating area)を追加"
+      },
+      "phase3": {
+        "sentence": "The gallery was cheap, so speakers could appeal directly to its crowd.",
+        "translation": "galleryは安い席だったため、話し手はその観客へ直接訴えかけることができました。",
+        "connector": "so"
+      },
+      "phase4": {
+        "sentence": "The gallery was cheaper than the lower seating areas.",
+        "translation": "galleryは下階の客席より安価でした。",
+        "comparison": "cheaper than"
+      },
+      "phase5": {
+        "sentence": "In a theater, the gallery was the highest and cheapest seating area; to play to the gallery now means seeking easy approval from a crowd.",
+        "translation": "劇場でgalleryは最上階にある最も安い客席でした。現在のplay to the galleryは、大衆から安易な賛同を得ようとすることを意味します。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "In a theater,",
+          "function": "場所",
+          "translation": "劇場では"
+        },
+        {
+          "text": "the gallery was",
+          "function": "状態",
+          "translation": "galleryは〜でした"
+        },
+        {
+          "text": "the highest and cheapest seating area;",
+          "function": "内容",
+          "translation": "最上階にある最も安い客席"
+        },
+        {
+          "text": "to play to the gallery now means",
+          "function": "行動",
+          "translation": "現在のplay to the galleryは〜を意味します"
+        },
+        {
+          "text": "seeking easy approval from a crowd.",
+          "function": "内容",
+          "translation": "大衆から安易な賛同を得ようとすること"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "前置詞",
+          "name": "場所を示すin",
+          "where": "In a theater",
+          "explanation": "意味が成立する場所を示す。",
+          "rule": "in + 場所"
+        },
+        {
+          "category": "時制",
+          "name": "過去形was",
+          "where": "the gallery was",
+          "explanation": "歴史的な客席の意味を過去形で説明する。",
+          "rule": "主語 + was"
+        },
+        {
+          "category": "最上級",
+          "name": "the highest and cheapest",
+          "where": "the highest and cheapest seating area",
+          "explanation": "同じ名詞を二つの最上級で修飾する。",
+          "rule": "the + 最上級 + and + 最上級 + 名詞"
+        },
+        {
+          "category": "不定詞",
+          "name": "to不定詞の名詞用法",
+          "where": "to play to the gallery",
+          "explanation": "慣用句全体を文の主語にする。",
+          "rule": "to + 動詞原形"
+        },
+        {
+          "category": "動詞型",
+          "name": "mean + 動名詞",
+          "where": "means seeking",
+          "explanation": "表現が何を意味するかを動名詞で示す。",
+          "rule": "mean + -ing"
+        },
+        {
+          "category": "語法",
+          "name": "seek approval from",
+          "where": "seeking easy approval from a crowd",
+          "explanation": "誰から賛同を得ようとするかをfromで示す。",
+          "rule": "seek + approval + from + 人"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "The gallery were the cheapest area.",
+          "correct": "The gallery was the cheapest area.",
+          "why": "単数主語galleryにはwasを使います。"
+        },
+        {
+          "wrong": "Play to the gallery mean seek approval.",
+          "correct": "Playing to the gallery means seeking approval.",
+          "why": "動名詞主語は単数扱いで、meansの後にも動名詞を置きます。"
+        },
+        {
+          "wrong": "People seek approval to a crowd.",
+          "correct": "People seek approval from a crowd.",
+          "why": "賛同を得る相手はfromで示します。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "The gallery originally referred to inexpensive seats high in a theater.",
+          "translation": "galleryは元来、劇場の高い位置にある安価な席を指しました。"
+        },
+        {
+          "text": "The phrase describes an attempt to win immediate popular approval.",
+          "translation": "この表現は、すぐに大衆の賛同を得ようとする試みを表します。"
+        },
+        {
+          "text": "A speaker may simplify an argument to play to the gallery.",
+          "translation": "話し手は大衆受けを狙って議論を単純化することがあります。"
+        }
+      ],
+      "parseTree": "PP(In a theater), S(the gallery) V(was) C(the highest and cheapest seating area); S(To play to the gallery) Adv(now) V(means) O(seeking easy approval PP(from a crowd))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "the highest and cheapest seating area",
+          "expanded": "because upper seats were less desirable and less expensive",
+          "nuance": "上階席が比較的安価だった背景を示す。"
+        },
+        {
+          "original": "play to the gallery",
+          "expanded": "since performers could appeal to a conspicuous section of the audience",
+          "nuance": "観客の一部へ直接訴える比喩の由来を説明する。"
+        },
+        {
+          "original": "means seeking easy approval",
+          "expanded": "therefore, the phrase often carries a critical nuance",
+          "nuance": "安易な人気取りを批判する含みへつなげる。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The highest and cheapest seats in a theater were called the gallery.",
+          "translation": "劇場の最上階にある最も安い席はgalleryと呼ばれました。",
+          "note": "呼ばれる席を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Seeking immediate applause, a speaker may play to the gallery.",
+          "translation": "すぐに拍手を得ようとして、話し手は大衆受けを狙うことがあります。",
+          "note": "目的に近い付帯状況を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "An appeal to the gallery can replace careful argument with easy applause.",
+          "translation": "大衆受けへの訴えは、慎重な議論を安易な拍手に置き換えることがあります。",
+          "note": "appealを名詞として中心に置きます。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "play to the gallery",
+            "alternatives": [
+              "court popular approval",
+              "pander to the crowd",
+              "seek easy applause"
+            ],
+            "nuance": "play to the galleryは、内容より大衆受けを優先するという批判的な含みを持ちます。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "語源から現代義へ",
+            "sentence": "In X, A was B; to do A now means C.",
+            "translation": "XではAはBでしたが、現在AをすることはCを意味します。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Gallery seats were cheaper than seats closer to the stage.",
+            "translation": "galleryの席は舞台に近い席より安価でした。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a speaker values applause over accuracy, the speech may play to the gallery.",
+            "translation": "話し手が正確さより拍手を重視すれば、その演説は大衆受けを狙うものになり得ます。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters in the idiom is not the architecture but the pursuit of easy approval.",
+            "translation": "この慣用句で重要なのは建築ではなく、安易な賛同を求めることです。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "The gallery became a metaphor for easy applause.",
+            "translation": "galleryは安易な拍手の比喩になりました。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "場所の歴史的意味と慣用句の現代的意味を25語で接続し、比喩の変化を明確にしています。"
+    }
+  },
+  {
+    "_no": 243,
+    "_generatedAt": "2026-12-05T02:00:00+09:00",
+    "sentence": "Changing the public-facing label from celebrity to influencer does not necessarily change the underlying business model when attention, promotion, and sales still reinforce one another.",
+    "phonetic": "チェインジング ザ パブリック・フェイシング レイベル フロム セレブリティ トゥ インフルエンサー ダズ ノット ネセサリリー チェインジ ジ アンダーライイング ビジネス モデル、ウェン アテンション、プロモーション、アンド セイルズ スティル リーインフォース ワン アナザー。",
+    "japaneseTranslation": "表向きの呼び名をcelebrityからinfluencerへ変えても、注目・宣伝・販売がなお相互に強め合うなら、根底にある事業モデルまで必ず変わるわけではありません。",
+    "theme": "有名人からインフルエンサーへ看板が変わっても事業の循環が同じ場合を見分ける",
+    "coreVerb": "change",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A public-facing label changes.",
+        "translation": "表向きの呼び名が変わります。"
+      },
+      "phase2": {
+        "sentence": "The public-facing label changes from celebrity to influencer.",
+        "translation": "表向きの呼び名がcelebrityからinfluencerへ変わります。",
+        "addedChunks": "変化の起点(from celebrity)と到達点(to influencer)を追加"
+      },
+      "phase3": {
+        "sentence": "The label changes, but the business model may remain.",
+        "translation": "呼び名は変わりますが、事業モデルは残る場合があります。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "The new label may look more participatory than the old one.",
+        "translation": "新しい呼び名は古い呼び名より参加型に見える場合があります。",
+        "comparison": "more participatory than"
+      },
+      "phase5": {
+        "sentence": "Changing the public-facing label from celebrity to influencer does not necessarily change the underlying business model when attention, promotion, and sales still reinforce one another.",
+        "translation": "表向きの呼び名をcelebrityからinfluencerへ変えても、注目・宣伝・販売がなお相互に強め合うなら、根底にある事業モデルまで必ず変わるわけではありません。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Changing the public-facing label",
+          "function": "行動",
+          "translation": "表向きの呼び名を変えることは"
+        },
+        {
+          "text": "from celebrity to influencer",
+          "function": "修飾",
+          "translation": "celebrityからinfluencerへ"
+        },
+        {
+          "text": "does not necessarily change",
+          "function": "行動",
+          "translation": "必ず変えるわけではありません"
+        },
+        {
+          "text": "the underlying business model",
+          "function": "対象",
+          "translation": "根底にある事業モデルを"
+        },
+        {
+          "text": "when attention, promotion, and sales still reinforce one another.",
+          "function": "時間",
+          "translation": "注目・宣伝・販売がなお相互に強め合う場合には"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "動名詞",
+          "name": "動名詞句の主語",
+          "where": "Changing the public-facing label",
+          "explanation": "行為全体を単数主語として扱う。",
+          "rule": "動名詞句 + 単数動詞"
+        },
+        {
+          "category": "前置詞",
+          "name": "from A to B",
+          "where": "from celebrity to influencer",
+          "explanation": "呼び名の変化の起点と到達点を示す。",
+          "rule": "from A to B"
+        },
+        {
+          "category": "否定",
+          "name": "not necessarily",
+          "where": "does not necessarily change",
+          "explanation": "常にそうとは限らない部分否定を表す。",
+          "rule": "do not necessarily + 動詞原形"
+        },
+        {
+          "category": "分詞",
+          "name": "現在分詞由来の形容詞",
+          "where": "underlying business model",
+          "explanation": "表面の下にある基礎的な仕組みを表す。",
+          "rule": "underlying + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "条件に近いwhen節",
+          "where": "when attention, promotion, and sales still reinforce",
+          "explanation": "その構造が続く場合を示す。",
+          "rule": "主節 + when節"
+        },
+        {
+          "category": "相互表現",
+          "name": "one another",
+          "where": "reinforce one another",
+          "explanation": "三つの要素が相互作用することを示す。",
+          "rule": "動詞 + one another"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Changing the label do not change the model.",
+          "correct": "Changing the label does not change the model.",
+          "why": "動名詞句の主語は単数扱いです。"
+        },
+        {
+          "wrong": "The label changes celebrity to influencer.",
+          "correct": "The label changes from celebrity to influencer.",
+          "why": "変化の起点と到達点にはfrom A to Bを使います。"
+        },
+        {
+          "wrong": "Attention and sales reinforces each other.",
+          "correct": "Attention and sales reinforce each other.",
+          "why": "複数主語にはreinforceを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A new title does not guarantee a new commercial structure.",
+          "translation": "新しい名称が新しい商業構造を保証するわけではありません。"
+        },
+        {
+          "text": "Influence can still be converted into promotion and sales.",
+          "translation": "影響力は依然として宣伝と販売へ転換され得ます。"
+        },
+        {
+          "text": "The signboard changes more easily than the revenue model.",
+          "translation": "看板は収益モデルより簡単に変わります。"
+        }
+      ],
+      "parseTree": "S(Changing the public-facing label PP(from celebrity to influencer)) Aux(does not) Adv(necessarily) V(change) O(the underlying business model) AdvCl(when S(attention, promotion, and sales) Adv(still) V(reinforce) O(one another))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not necessarily change the underlying business model",
+          "expanded": "because renaming can alter presentation without altering revenue flows",
+          "nuance": "名称変更と収益構造の変更が別である理由を示す。"
+        },
+        {
+          "original": "attention, promotion, and sales reinforce one another",
+          "expanded": "since visibility can generate promotion and promotion can support sales",
+          "nuance": "注目から販売へ続く循環を説明する。"
+        },
+        {
+          "original": "from celebrity to influencer",
+          "expanded": "therefore, a newer label may conceal continuity in the commercial mechanism",
+          "nuance": "新しい看板が仕組みの連続性を隠す場合を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The public-facing label may be changed without changing the underlying business model.",
+          "translation": "表向きの呼び名は、根底の事業モデルを変えずに変更される場合があります。",
+          "note": "変更される呼び名を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Retaining the same attention-to-sales cycle, the business can operate under a new label.",
+          "translation": "同じ注目から販売への循環を保ちながら、事業は新しい呼び名で運営できます。",
+          "note": "構造の継続を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "A change in terminology does not guarantee a transformation of the revenue model.",
+          "translation": "用語の変更は収益モデルの転換を保証しません。",
+          "note": "changeとtransformationを名詞として対比します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "underlying business model",
+            "alternatives": [
+              "basic commercial structure",
+              "revenue mechanism",
+              "core business logic"
+            ],
+            "nuance": "表向きの名称ではなく、注目を収益へ変える基礎的な仕組みを指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "名称変更と構造継続",
+            "sentence": "Changing A from B to C does not necessarily change D when E still happens.",
+            "translation": "AをBからCへ変えても、Eが続くならDまで必ず変わるわけではありません。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A label can change faster than the business model behind it.",
+            "translation": "呼び名は、その背後の事業モデルより速く変わり得ます。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If attention still drives promotion and sales, the commercial logic remains recognizable.",
+            "translation": "注目が依然として宣伝と販売を動かすなら、商業上の論理は見分けられる形で残ります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What changed was the label, not necessarily the mechanism.",
+            "translation": "変わったのは呼び名であり、必ずしも仕組みではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "New label, familiar business model.",
+            "translation": "新しい呼び名でも、事業モデルは見慣れたものです。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "看板と事業構造を区別し、部分否定とwhen節で断定しすぎない形にしています。"
+    }
+  },
+  {
+    "_no": 244,
+    "_generatedAt": "2026-12-05T02:00:00+09:00",
+    "sentence": "A generation that once chased stimulation may condemn younger people for doing the same, even as the costs of regional decline and expensive housing fall on its successors.",
+    "phonetic": "ア ジェネレイション ザット ワンス チェイスト スティミュレイション メイ コンデム ヤンガー ピープル フォー ドゥーイング ザ セイム、イーヴン アズ ザ コスツ オヴ リージョナル ディクライン アンド イクスペンシヴ ハウジング フォール オン イッツ サクセサーズ。",
+    "japaneseTranslation": "かつて刺激を追い求めた世代が、若い人々の同じ行動を非難することがあります。その一方で、地方の衰退や高額な住居費という負担は後続世代にのしかかります。",
+    "theme": "若者批判と、前世代から後続世代へ移る地域衰退・住居費の負担を同時に見る",
+    "coreVerb": "condemn",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "One generation criticizes another.",
+        "translation": "ある世代が別の世代を批判します。"
+      },
+      "phase2": {
+        "sentence": "A generation may condemn younger people for chasing stimulation.",
+        "translation": "ある世代が刺激を追う若者を非難することがあります。",
+        "addedChunks": "可能性(may)・非難の理由(for chasing stimulation)を追加"
+      },
+      "phase3": {
+        "sentence": "A generation may condemn younger people, even as social costs shift forward.",
+        "translation": "ある世代が若者を非難する一方、社会的費用が次世代へ移ることがあります。",
+        "connector": "even as"
+      },
+      "phase4": {
+        "sentence": "Housing costs may burden younger people more heavily than older homeowners.",
+        "translation": "住居費は高齢の持ち家層より若い人々へ重くのしかかる場合があります。",
+        "comparison": "more heavily than"
+      },
+      "phase5": {
+        "sentence": "A generation that once chased stimulation may condemn younger people for doing the same, even as the costs of regional decline and expensive housing fall on its successors.",
+        "translation": "かつて刺激を追い求めた世代が、若い人々の同じ行動を非難することがあります。その一方で、地方の衰退や高額な住居費という負担は後続世代にのしかかります。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A generation that once chased stimulation",
+          "function": "修飾",
+          "translation": "かつて刺激を追い求めた世代が"
+        },
+        {
+          "text": "may condemn younger people",
+          "function": "行動",
+          "translation": "若い人々を非難することがあります"
+        },
+        {
+          "text": "for doing the same,",
+          "function": "理由",
+          "translation": "同じことをするという理由で"
+        },
+        {
+          "text": "even as the costs of regional decline and expensive housing",
+          "function": "接続",
+          "translation": "その一方で、地方の衰退や高額な住居費という負担が"
+        },
+        {
+          "text": "fall on its successors.",
+          "function": "対象",
+          "translation": "その後続世代にのしかかります"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "関係詞",
+          "name": "主格関係代名詞that",
+          "where": "generation that once chased stimulation",
+          "explanation": "generationを過去の行動で説明する。",
+          "rule": "先行詞 + that + 動詞"
+        },
+        {
+          "category": "時制",
+          "name": "過去形chased",
+          "where": "once chased",
+          "explanation": "過去の行動をonceとともに示す。",
+          "rule": "once + 過去形"
+        },
+        {
+          "category": "助動詞",
+          "name": "may + 動詞原形",
+          "where": "may condemn",
+          "explanation": "起こり得る傾向として述べ、全世代への断定を避ける。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "語法",
+          "name": "condemn A for doing",
+          "where": "condemn younger people for doing the same",
+          "explanation": "人を行為の理由で非難する型。",
+          "rule": "condemn + 人 + for + -ing"
+        },
+        {
+          "category": "接続",
+          "name": "even asによる対照",
+          "where": "even as the costs ... fall",
+          "explanation": "批判と費用移転が同時に起きる皮肉を示す。",
+          "rule": "主節, even as + 節"
+        },
+        {
+          "category": "句動詞",
+          "name": "fall on",
+          "where": "fall on its successors",
+          "explanation": "負担が誰にかかるかを表す。",
+          "rule": "cost + fall on + 人"
+        },
+        {
+          "category": "所有格",
+          "name": "itsの照応",
+          "where": "its successors",
+          "explanation": "itsは文頭のgenerationを指す。",
+          "rule": "所有格 + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A generation that once chase stimulation may criticize others.",
+          "correct": "A generation that once chased stimulation may criticize others.",
+          "why": "onceで過去の行動を述べるためchasedを使います。"
+        },
+        {
+          "wrong": "They condemn young people to doing the same.",
+          "correct": "They condemn young people for doing the same.",
+          "why": "非難の理由にはfor + 動名詞を使います。"
+        },
+        {
+          "wrong": "The costs falls on its successors.",
+          "correct": "The costs fall on its successors.",
+          "why": "複数主語costsにはfallを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Older critics may forget that their own youth also pursued new forms of stimulation.",
+          "translation": "年長の批判者は、自分たちの若い時代も新しい刺激を追ったことを忘れる場合があります。"
+        },
+        {
+          "text": "Regional decline and high housing costs can be inherited without being chosen.",
+          "translation": "地方の衰退と高い住居費は、選んだわけではなくても引き継がれ得ます。"
+        },
+        {
+          "text": "Intergenerational criticism becomes hollow when the ledger of inherited costs is ignored.",
+          "translation": "引き継がれた費用の帳簿を無視すると、世代間批判は空疎になります。"
+        }
+      ],
+      "parseTree": "S(A generation RelCl(that once chased stimulation)) VP(may condemn O(younger people) PP(for doing the same)), even as S(the costs PP(of regional decline and expensive housing)) VP(fall PP(on its successors))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "may condemn younger people for doing the same",
+          "expanded": "because collective memory often softens a generation’s view of its own youth",
+          "nuance": "自世代の若い時代を甘く記憶する可能性を理由として示す。"
+        },
+        {
+          "original": "costs of regional decline and expensive housing",
+          "expanded": "since economic and spatial structures persist beyond one generation",
+          "nuance": "地域構造や住宅市場が世代を越えて残る点を説明する。"
+        },
+        {
+          "original": "fall on its successors",
+          "expanded": "therefore, moral criticism can conceal an unequal transfer of burdens",
+          "nuance": "道徳的批判が負担移転を隠す場合があるという帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Younger people may be condemned for behavior that an older generation once shared.",
+          "translation": "若い人々は、年長世代もかつて共有した行動のために非難される場合があります。",
+          "note": "非難される若者を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Forgetting its own pursuit of stimulation, a generation may judge its successors harshly.",
+          "translation": "自らも刺激を追ったことを忘れ、ある世代は後続世代を厳しく裁くことがあります。",
+          "note": "記憶の欠落を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The condemnation of youth can obscure the intergenerational transfer of regional and housing costs.",
+          "translation": "若者への非難は、地域と住居にかかる費用の世代間移転を見えにくくします。",
+          "note": "condemnとtransferを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "fall on its successors",
+            "alternatives": [
+              "be borne by the next generation",
+              "pass to those who follow",
+              "burden later generations"
+            ],
+            "nuance": "費用や責任が後続世代の負担になることを表します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "自己矛盾と費用移転",
+            "sentence": "A that once did B may condemn C for doing the same, even as D falls on E.",
+            "translation": "かつてBをしたAが同じことをするCを非難する一方、DはEの負担になります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Inherited housing costs may constrain younger households more than moral criticism acknowledges.",
+            "translation": "引き継がれた住居費は、道徳的批判が認める以上に若い世帯を制約する場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a generation ignores its own past, criticism of its successors loses credibility.",
+            "translation": "ある世代が自らの過去を無視すれば、後続世代への批判は説得力を失います。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What successors inherit is not only advice but also unpaid social costs.",
+            "translation": "後続世代が引き継ぐのは助言だけでなく、未払いの社会的費用でもあります。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "The lecture stays; the bill moves forward.",
+            "translation": "説教は残り、請求書は次へ回ります。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "that節とeven asを用い、自己矛盾した若者批判と世代間の負担移転を29語で対照化しています。"
+    }
+  }
+]
