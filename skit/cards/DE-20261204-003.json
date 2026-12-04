@@ -1,0 +1,79 @@
+{
+  "id": "card-DE-20261204-003",
+  "title": "新しい看板の古い客席：鏡より軽い批判",
+  "scenes": [
+    {
+      "id": "de-1204-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "昔のパチンコは健全な集中！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "今のスマホは依存！異議は認めます！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1204-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.12,
+          "at": "screen",
+          "say": [
+            "テレビ！",
+            "週刊誌！",
+            "スマホ！",
+            "刺激は世代交代！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "鏡、こちらでーす！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1204-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "批判を鏡に返送します！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

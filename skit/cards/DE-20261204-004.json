@@ -1,0 +1,79 @@
+{
+  "id": "card-DE-20261204-004",
+  "title": "新しい看板の古い客席：舞台の外の帳簿",
+  "scenes": [
+    {
+      "id": "de-1204-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "若者の新しい呼び名、募集中！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "その前に維持費？聞こえませーん！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1204-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "家賃！",
+            "モール！",
+            "商店街！",
+            "帳簿は次世代へ！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "請求書だけ世襲制！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1204-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "拍手の前に明細をご確認くださーい！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
