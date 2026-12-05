@@ -274,7 +274,7 @@ imagePrompt は残す
 
 - `books-manifest.json` に作品を登録し、各作品の `data` に分割された読書データJSONを指定します。
 - 初期教材は Oscar Wilde『The Happy Prince（幸福な王子）』全文。21回・85段落・3,471語を段落単位で収録しています。原文はProject Gutenberg eBook #902（GITenbergテキスト）に基づきます。
-- **全21回・全85段落に全文チャンク分解・段落単位の語彙と語法メモ・重要表現解説・読解メモを付与**しました（全406チャンク、段落別語彙解説487件、重要表現202件）。各段落の直下で展開・折りたたみできます。チャンクは原文の全テキストを順番に復元できるよう厳密に対応させています。**全406チャンクに自然な日本語訳を追加し、全3,472語相当の語形に意味・用法解説を付けました（異なり語889語）。** 冠詞・前置詞・助動詞も省略せず、各チャンクの「このチャンクの全単語」から確認できます。従来の構文読解ヒントは別項目として保持しています。
+- **全21回・全85段落に全文チャンク分解・段落単位の語彙と語法メモ・重要表現解説・読解メモを付与**しました（全360チャンク、段落別語彙解説487件、重要表現202件）。各段落の直下で展開・折りたたみできます。チャンクは原文の全テキストを順番に復元できるよう厳密に対応させています。**全360チャンクに自然な日本語訳を追加し、全3,472語相当の語形に意味・用法解説を付けました（異なり語889語）。** 冠詞・前置詞・助動詞も省略せず、各チャンクの「このチャンクの全単語」から確認できます。従来の構文読解ヒントは別項目として保持しています。
 - 冒頭Day 1〜3にはさらに段落全体の日本語対訳と追加文法解説があります。**Day 4以降の段落単位の自然な全文対訳は未登録**ですが、全段落の全チャンクには日本語訳と全単語の意味・語法解説が付いています。
 ### 日次対話エッセイの読書管理（文学読解カード）
 
@@ -297,7 +297,9 @@ imagePrompt は残す
 
 閲覧URL：`https://kitune2go.github.io/morning-english/books.html`
 
-**収録作品：ルキアノス『神々の対話』** — ファウラー兄弟の1905年英訳に収録された19篇・238発言・585チャンクに**チャンク単位の日本語対訳を全件登録**。対訳は章ごとに `books/lucian-dialogues-of-the-gods/chunk-translations/day-NN.json` に保管し、`books.html` の「解説を表示」で各英文の直下に対応訳・全単語と用法メモを表示します。段落全体の日本語訳も従来どおり利用できます。全1,752種類の語形を網羅する辞書は一般的な語義も含むため、読み取りの際は文脈に照らしてください。英語原文の復元と原集26篇中7篇の未収録という制約は従来どおりです。
+**収録作品：ルキアノス『神々の対話』** — ファウラー兄弟の1905年英訳に収録された19篇・238発言・783チャンクに**チャンク単位の日本語対訳を全件登録**。対訳は章ごとに `books/lucian-dialogues-of-the-gods/chunk-translations/day-NN.json` に保管し、`books.html` の「解説を表示」で各英文の直下に対応訳・全単語と用法メモを表示します。段落全体の日本語訳も従来どおり利用できます。全1,752種類の語形を網羅する辞書は一般的な語義も含むため、読み取りの際は文脈に照らしてください。英語原文の復元と原集26篇中7篇の未収録という制約は従来どおりです。
+
+**チャンク分割ルール：** 洋書のチャンク境界は [docs/BOOK_CHUNKING_RULES.md](docs/BOOK_CHUNKING_RULES.md) に従い、文単位を基本に長文だけ節で分けます。境界はデータとして保存し（『神々の対話』は `chunk-translations/day-NN.json` の `{en, ja}`）、`node scripts/validate-books.mjs` が全作品の境界規則（文をまたがない・前置詞や冠詞で切らない等）を検査します。下書きは `node scripts/draft-book-chunks.mjs --text 原文.txt` で作れます。
 
 **新作登録方法：** `books/slug/days.json` を作り、`books-manifest.json` に `id/title/titleJa/author/description/data/sourceUrl` を登録。日次データは `{day,title,wordCount,paragraphs,jp,chunks,grammar,vocabulary,readingPoint,paragraphDetails}`。翻訳がない日は`jp: []`とします。著作権・原文の利用条件は作品ごとに確認してください。
 
@@ -306,7 +308,7 @@ imagePrompt は残す
 - `books/happy-prince/paragraph-guides.json` — 85段落の文脈メモと202件の重要表現・語法
 - `books/happy-prince/lexicon.json` — 作品の重要語に対する意味と用法の辞典
 - `books/happy-prince/extended-glossary.json` — 全語網羅のための機能語・活用語形・固有名詞の補充辞書（571件）
-- `books/happy-prince/chunk-translations.json` — 85段落・406チャンクの日本語訳
+- `books/happy-prince/chunk-translations.json` — 85段落・360チャンクの日本語訳
 - `books/happy-prince/days.json` の `paragraphDetails[]` — 段落番号に揃えた `summary/chunks/expressions/vocabulary`
 - `paragraphDetails[i].chunks[].en` を順番に連結すると必ず `paragraphs[i]` とバイト単位で一致。`chunks[].ja` はチャンク全体の日本語訳です。従来の解説は `chunks[].hint` に保持します。`chunks[].words[]` はチャンクの英文から抽出した全語形を原文順に収録し、各語の `word/ja/note`（形・意味・用法）を備えます。
 

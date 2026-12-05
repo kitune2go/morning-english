@@ -169,9 +169,9 @@
           ]
         },
         {
-          "en": "One of the windows is open, ",
+          "en": "One of the windows is open, and through it I can see a woman seated at a table. ",
           "role": "意味のまとまり",
-          "ja": "窓が一つ開いていて、",
+          "ja": "窓の一つが開いていて、そこからテーブルに向かって座っている女の人が見える。",
           "hint": "前後のチャンクにつなげて読む",
           "words": [
             {
@@ -203,15 +203,7 @@
               "word": "open",
               "ja": "開いた・開く",
               "note": "窓の状態"
-            }
-          ]
-        },
-        {
-          "en": "and through it I can see a woman seated at a table. ",
-          "role": "並列・追加",
-          "ja": "そこからテーブルに座る女性が見える。",
-          "hint": "前後のチャンクにつなげて読む",
-          "words": [
+            },
             {
               "word": "and",
               "ja": "そして・〜と",
@@ -275,9 +267,9 @@
           ]
         },
         {
-          "en": "Her face is thin and worn, and she has coarse, red hands, ",
+          "en": "Her face is thin and worn, ",
           "role": "意味のまとまり",
-          "ja": "顔は痩せて疲れ、手は赤く荒れていて、",
+          "ja": "顔はやせてやつれ、",
           "hint": "前後のチャンクにつなげて読む",
           "words": [
             {
@@ -309,7 +301,15 @@
               "word": "worn",
               "ja": "疲れ切った・やつれた",
               "note": "wear の過去分詞"
-            },
+            }
+          ]
+        },
+        {
+          "en": "and she has coarse, red hands, all pricked by the needle, for she is a seamstress. ",
+          "role": "意味のまとまり",
+          "ja": "手は荒れて赤く、針の刺し傷だらけだ。お針子だからだ。",
+          "hint": "前後のチャンクにつなげて読む ／ all pricked by the needle＝針で刺し傷だらけ ／ 語句：pricked＝針で刺された、seamstress＝お針子",
+          "words": [
             {
               "word": "and",
               "ja": "そして・〜と",
@@ -339,15 +339,7 @@
               "word": "hands",
               "ja": "両手・手",
               "note": "hands 複数形"
-            }
-          ]
-        },
-        {
-          "en": "all pricked by the needle, for she is a seamstress. ",
-          "role": "意味のまとまり",
-          "ja": "どこも針で刺されている。彼女はお針子だからだ。",
-          "hint": "all pricked by the needle＝針で刺し傷だらけ ／ 語句：pricked＝針で刺された、seamstress＝お針子",
-          "words": [
+            },
             {
               "word": "all",
               "ja": "すべて・全部の",
@@ -401,10 +393,10 @@
           ]
         },
         {
-          "en": "She is embroidering passion-flowers on a satin gown ",
+          "en": "She is embroidering passion-flowers on a satin gown for the loveliest of the Queen’s maids-of-honour to wear at the next Court-ball. ",
           "role": "主語・叙述",
-          "ja": "彼女はサテンのドレスにトケイソウの刺繍をしている。",
-          "hint": "語句：embroidering＝刺繍している、passion-flowers＝トケイソウ",
+          "ja": "女王の侍女のうち一番美しい娘が次の宮廷舞踏会で着るサテンのドレスに、トケイソウの花を刺繍しているのだ。",
+          "hint": "語句：embroidering＝刺繍している、passion-flowers＝トケイソウ ／ 語句：maids-of-honour＝女官たち ／ 語句：Court-ball＝宮廷舞踏会",
           "words": [
             {
               "word": "She",
@@ -445,15 +437,7 @@
               "word": "gown",
               "ja": "ドレス",
               "note": "正装の衣服"
-            }
-          ]
-        },
-        {
-          "en": "for the loveliest of the Queen’s maids-of-honour to wear at the next ",
-          "role": "理由を導く接続詞",
-          "ja": "それは女王に仕える最も美しい女官が次の",
-          "hint": "語句：maids-of-honour＝女官たち",
-          "words": [
+            },
             {
               "word": "for",
               "ja": "〜のために・〜なので・〜の間",
@@ -513,20 +497,20 @@
               "word": "next",
               "ja": "次の・来〜",
               "note": "順序・時間"
-            }
-          ]
-        },
-        {
-          "en": "Court-ball. In a bed in the corner of the room her little ",
-          "role": "意味のまとまり",
-          "ja": "宮廷舞踏会で着るものだ。部屋の隅の寝台には彼女の小さな",
-          "hint": "語句：Court-ball＝宮廷舞踏会",
-          "words": [
+            },
             {
               "word": "Court-ball",
               "ja": "宮廷舞踏会",
               "note": "宮廷で開かれる舞踏会"
-            },
+            }
+          ]
+        },
+        {
+          "en": "In a bed in the corner of the room her little boy is lying ill. ",
+          "role": "意味のまとまり",
+          "ja": "部屋の隅の寝台では、彼女の幼い息子が病気で寝ている。",
+          "hint": "語句：Court-ball＝宮廷舞踏会 ／ 前後のチャンクにつなげて読む",
+          "words": [
             {
               "word": "In",
               "ja": "〜の中に・〜で",
@@ -581,15 +565,7 @@
               "word": "little",
               "ja": "小さな・少し",
               "note": "量・大きさ"
-            }
-          ]
-        },
-        {
-          "en": "boy is lying ill. ",
-          "role": "意味のまとまり",
-          "ja": "息子が病気で寝ている。",
-          "hint": "前後のチャンクにつなげて読む",
-          "words": [
+            },
             {
               "word": "boy",
               "ja": "男の子",
@@ -666,10 +642,10 @@
           ]
         },
         {
-          "en": "His mother has nothing to give him but river water, ",
+          "en": "His mother has nothing to give him but river water, so he is crying. ",
           "role": "主語・叙述",
-          "ja": "母親には川の水しか与えるものがなく、",
-          "hint": "has nothing to give him but＝〜しか与えるものがない",
+          "ja": "母親には川の水のほかに与えるものが何もないので、男の子は泣いている。",
+          "hint": "has nothing to give him but＝〜しか与えるものがない ／ 語句：crying＝泣いている",
           "words": [
             {
               "word": "His",
@@ -720,15 +696,7 @@
               "word": "water",
               "ja": "水",
               "note": "液体"
-            }
-          ]
-        },
-        {
-          "en": "so he is crying. ",
-          "role": "結果・場面展開",
-          "ja": "だから息子は泣いている。",
-          "hint": "語句：crying＝泣いている",
-          "words": [
+            },
             {
               "word": "so",
               "ja": "だから・それほど・とても",
@@ -752,10 +720,10 @@
           ]
         },
         {
-          "en": "Swallow, Swallow, little Swallow, ",
+          "en": "Swallow, Swallow, little Swallow, will you not bring her the ruby out of my sword-hilt? ",
           "role": "意味のまとまり",
-          "ja": "ツバメよ、ツバメよ、小さなツバメよ。",
-          "hint": "前後のチャンクにつなげて読む",
+          "ja": "ツバメよ、ツバメよ、小さなツバメよ、私の剣の柄からルビーを取って、彼女に届けてくれないか？",
+          "hint": "前後のチャンクにつなげて読む ／ 語句：sword-hilt＝剣の柄",
           "words": [
             {
               "word": "Swallow",
@@ -776,15 +744,7 @@
               "word": "Swallow",
               "ja": "ツバメ",
               "note": "鳥の名前。動詞では「飲み込む」"
-            }
-          ]
-        },
-        {
-          "en": "will you not bring her the ruby out of my sword-hilt? ",
-          "role": "疑問文・会話",
-          "ja": "私の剣の柄にあるルビーを彼女に届けてくれないか？",
-          "hint": "語句：sword-hilt＝剣の柄",
-          "words": [
+            },
             {
               "word": "will",
               "ja": "〜するだろう・〜するつもり",

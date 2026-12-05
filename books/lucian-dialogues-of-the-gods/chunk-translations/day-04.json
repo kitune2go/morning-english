@@ -2,89 +2,316 @@
   "day": 4,
   "paragraphs": [
     [
-      "ヘラ「ゼウス！　イクシオンという男をどう思っているの？」"
+      {
+        "en": "Hera. Zeus! What is your opinion of this man Ixion?",
+        "ja": "ヘラ「ゼウス！　イクシオンという男をどう思っているの？」"
+      }
     ],
     [
-      "ゼウス「そうだな、あれはなかなか良い男だと思う。",
-      "一緒に過ごすにも最高の相手だ。神々と付き合う資格がなければ、そもそもここにはいないさ。」"
+      {
+        "en": "Zeus. Why, my dear, I think he is a very good sort of man; ",
+        "ja": "ゼウス「そうだな、あれはなかなか良い男だと思う。"
+      },
+      {
+        "en": "and the best of company. ",
+        "ja": "一緒にいて最高の相手でもある。"
+      },
+      {
+        "en": "Indeed, if he were unworthy of our company, he would not be here.",
+        "ja": "実際、我々の仲間にふさわしくない者なら、ここにはいないさ。」"
+      }
     ],
     [
-      "ヘラ「資格などないわ！　悪党よ！　追い出して！」"
+      {
+        "en": "Hera. He is unworthy! He is a villain! Discard him!",
+        "ja": "ヘラ「資格などないわ！　悪党よ！　追い出して！」"
+      }
     ],
     [
-      "ゼウス「おや、何をしでかした？　詳しく聞かねばならんな。」"
+      {
+        "en": "Zeus. Eh? What has he been after? I must know about this.",
+        "ja": "ゼウス「おや、何をしでかした？　詳しく聞かねばならんな。」"
+      }
     ],
     [
-      "ヘラ「もちろん聞くべきよ。だけど口にするのも恥ずかしい。本当にひどい男！」"
+      {
+        "en": "Hera. Certainly you must; though I scarce know how to tell you. ",
+        "ja": "ヘラ「もちろん聞いていただかなくては。でも、どう話したらいいのか。"
+      },
+      {
+        "en": "The wretch!",
+        "ja": "あのろくでなし！」"
+      }
     ],
     [
-      "ゼウス「ほほう。『ひどい男』というなら、ぜひ事情を聞かせてくれ。",
-      "おまえが婉曲に『ひどい男』と言うときの意味は分かる。さては口説かれたのか？」"
+      {
+        "en": "Zeus. Oh, oh; if he is a 'wretch,' you must certainly tell me all about it. ",
+        "ja": "ゼウス「ほほう。『ひどい男』というなら、ぜひ事情を聞かせてくれ。"
+      },
+      {
+        "en": "I know what 'wretch' means, on your discreet tongue. ",
+        "ja": "おまえのつつしみ深い口から出る『ろくでなし』の意味は分かっている。"
+      },
+      {
+        "en": "What, he has been making love?",
+        "ja": "なんだ、あいつが言い寄ったのか？」"
+      }
     ],
     [
-      "ヘラ「よりによって、この私に言い寄ったのよ！　ずっと前からの話なの。",
-      "最初は、いつも私を見つめていても何だか分からなかった。",
-      "そのうち溜め息をついて呻き始めた。私が飲み終えた杯をガニュメデスへ渡すと、",
-      "どうしてもその杯が欲しいと言い、飲みかけては杯に口づけし、",
-      "目のところまで持ち上げて、それからまた私を見つめるの。",
-      "そこでようやく分かったのよ。長い間あなたには言い出せなかった。",
-      "一時の気の迷いが去ると思っていたから。でもついに直接言い寄ってきたので、",
-      "泣いて足元にすがりつく男を残し、無礼な言葉を聞かずにすむよう耳を塞いで、",
-      "あなたに知らせに来たの。どう対処するかはあなたが決めてちょうだい。」"
+      {
+        "en": "Hera. And to me! to me of all people! ",
+        "ja": "ヘラ「それも私にですよ！　よりによってこの私に！"
+      },
+      {
+        "en": "It has been going on for a long time. ",
+        "ja": "もうずいぶん前から続いているの。"
+      },
+      {
+        "en": "At first, when he would keep looking at me, I had no idea--. ",
+        "ja": "最初は、いつも私を見つめていても何だか分からなかった。"
+      },
+      {
+        "en": "And then he would sigh and groan; ",
+        "ja": "それから溜め息をついたり、うめいたりするようになって。"
+      },
+      {
+        "en": "and when I handed my cup to Ganymede after drinking, ",
+        "ja": "私が飲み終えた杯をガニュメデスに渡すと、"
+      },
+      {
+        "en": "he would insist on having it, and would stop drinking to kiss it, ",
+        "ja": "どうしてもその杯が欲しいと言い、飲みかけては杯に口づけし、"
+      },
+      {
+        "en": "and lift it up to his eyes; and then he would look at me again. ",
+        "ja": "目のところまで持ち上げて、それからまた私を見つめるの。"
+      },
+      {
+        "en": "And then of course I knew. ",
+        "ja": "それで、もちろん気づいたわけ。"
+      },
+      {
+        "en": "For a long time I didn't like to say anything to you; ",
+        "ja": "長いあいだ、あなたには言い出せなかったの。"
+      },
+      {
+        "en": "I thought his mad fit would pass. ",
+        "ja": "あの気の迷いもそのうち収まるだろうと思って。"
+      },
+      {
+        "en": "But when he actually dared to speak to me, ",
+        "ja": "でも、とうとう面と向かって口説いてきたものだから、"
+      },
+      {
+        "en": "I left him weeping and groveling about, and stopped my ears, ",
+        "ja": "泣いて這いつくばるあの男を置き去りにして、耳をふさぎ、"
+      },
+      {
+        "en": "so that I might not hear his impertinences, and came to tell you. ",
+        "ja": "無礼な言葉を聞かずにすむようにして、あなたに知らせに来たのです。"
+      },
+      {
+        "en": "It is for you to consider what steps you will take.",
+        "ja": "どんな手を打つかは、あなたが考えることよ。」"
+      }
     ],
     [
-      "ゼウス「いやはや。私の正妻をめぐって恋敵が現れたというのか！",
-      "あのならず者は神酒を飲んで随分と大胆になったな。まあ、",
-      "我々自身にも責任はある。人間どもを甘やかしすぎて、",
-      "こうして食卓に招いたのだから。神酒を飲み、",
-      "地上の美とは比較にならない天上の美女たちを見ると、",
-      "恋をして大それた望みを抱くのも無理はない。愛の力は万能だ。",
-      "人間ばかりではない。我々神々も時には愛の力に屈する。」"
+      {
+        "en": "Zeus. Whew! ",
+        "ja": "ゼウス「ひゅう！"
+      },
+      {
+        "en": "I have a rival, I find; and with my own lawful wife. ",
+        "ja": "どうやら恋敵が現れたらしい。それも正妻をめぐってな。"
+      },
+      {
+        "en": "Here is a rascal who has tippled nectar to some purpose. ",
+        "ja": "神酒を飲んで、ずいぶん大それたことを考えるようになったならず者だ。"
+      },
+      {
+        "en": "Well, we have no one but ourselves to blame for it: ",
+        "ja": "まあ、こうなったのは我々自身のせいだ。"
+      },
+      {
+        "en": "we make too much of these mortals, admitting them to our table like this. ",
+        "ja": "人間どもを甘やかしすぎて、こんなふうに食卓に招いているのだから。"
+      },
+      {
+        "en": "When they drink of our nectar, ",
+        "ja": "我々の神酒を飲み、"
+      },
+      {
+        "en": "and behold the beauties of Heaven (so different from those of Earth!), ",
+        "ja": "地上の美とは比較にならない天上の美女たちを見ると、"
+      },
+      {
+        "en": "'tis no wonder if they fall in love, and form ambitious schemes! ",
+        "ja": "恋に落ちて大それた企てを抱くのも不思議はない！"
+      },
+      {
+        "en": "Yes, Love is all-powerful; and not with mortals only: we Gods have sometimes fallen beneath his sway.",
+        "ja": "そうだ、愛の力は万能だ。人間にかぎらず、我々神々も時にはその支配に屈してきた。」"
+      }
     ],
     [
-      "ヘラ「あなたは完全に愛の奴隷よ。疑いようがないわ。",
-      "愛はあなたを好きなように操り、鼻面を引き回す。あなたは命じられるままについて行き、",
-      "言いつけどおり何にでも姿を変える。まるで愛の持ち物、おもちゃね。",
-      "先が読めるわ。どうせイクシオンを許すつもりでしょう。",
-      "あなた自身があいつの妻と関係を持ったから。彼女はペイリトオスの母親ですものね。」"
+      {
+        "en": "Hera. He has made himself master of you; no doubt of that. ",
+        "ja": "ヘラ「あなたは完全に愛の奴隷よ。疑いようがないわ。"
+      },
+      {
+        "en": "He does what he likes with you;--leads you by the nose. ",
+        "ja": "あなたを思うままに操り、鼻面を取って引き回している。"
+      },
+      {
+        "en": "You follow him whither he chooses, ",
+        "ja": "あなたは愛の行きたいところへついて行き、"
+      },
+      {
+        "en": "and assume every shape at his command; you are his chattel, his toy. ",
+        "ja": "言いつけどおり何にでも姿を変える。まるで愛の持ち物、おもちゃね。"
+      },
+      {
+        "en": "I know how it will be: you are going to let Ixion off, ",
+        "ja": "先が読めるわ。どうせイクシオンを許すつもりでしょう。"
+      },
+      {
+        "en": "because you have had relations with his wife; she is the mother of Pirithous.",
+        "ja": "あなた自身があいつの妻と関係を持ったから。彼女はペイリトオスの母親ですものね。」"
+      }
     ],
     [
-      "ゼウス「私のちょっとした寄り道を、よく覚えているな！　さて、",
-      "イクシオンについての私の考えはこうだ。彼を罰するのはまずい。",
-      "食卓から追い出すのも体裁が悪い。だからだな、",
-      "そこまでおまえに恋し、聞けば涙まで流しているというのなら――」"
+      {
+        "en": "Zeus. Why, what a memory you have for these little outings of mine! --",
+        "ja": "ゼウス「私のちょっとした遊びを、よくもまあ覚えているものだ！――"
+      },
+      {
+        "en": "Now, my idea about Ixion is this. ",
+        "ja": "さて、イクシオンについての私の考えはこうだ。"
+      },
+      {
+        "en": "It would never do to punish him, ",
+        "ja": "あの男を罰するのはまずい。"
+      },
+      {
+        "en": "or to exclude him from our table; that would not look well. ",
+        "ja": "食卓から締め出すのも同じだ。体裁が悪い。"
+      },
+      {
+        "en": "No; as he is so fond of you, so hard hit--even to weeping point, you tell me,--",
+        "ja": "いや、そこまでおまえに惚れこみ、すっかり参って――聞けば泣くほどだというなら――」"
+      }
     ],
     [
-      "ヘラ「ゼウス！　何を言い出すつもり？」"
+      {
+        "en": "Hera. Zeus! What are you going to say?",
+        "ja": "ヘラ「ゼウス！　何を言い出すつもり？」"
+      }
     ],
     [
-      "ゼウス「心配するな。おまえそっくりの雲の幻影を作って、夕食のあと、",
-      "恋する男のことだから、当然眠れずに横になっているだろう、そのときに、",
-      "その幻を隣に寝かせてやればいい。そうすれば苦しみが消える。",
-      "願いがかなったと思い込むからな。」"
+      {
+        "en": "Zeus. Don't be alarmed. ",
+        "ja": "ゼウス「心配するな。"
+      },
+      {
+        "en": "Let us make a cloud-phantom in your likeness, and after dinner, ",
+        "ja": "おまえそっくりの雲の幻を作ろう。そして夕食のあと、"
+      },
+      {
+        "en": "as he lies awake (which of course he will do, ",
+        "ja": "あいつが眠れずに横になっているとき（恋をしているのだから、"
+      },
+      {
+        "en": "being in love), let us take it and lay it by his side. ",
+        "ja": "当然眠れまい）、それを持っていって隣に寝かせてやるのだ。"
+      },
+      {
+        "en": "'Twill put him out of his pain: he will fancy he has attained his desire.",
+        "ja": "そうすれば苦しみも消える。思いを遂げたと思い込むだろうからな。」"
+      }
     ],
     [
-      "ヘラ「絶対に嫌！　なんて厚かましい男なの！」"
+      {
+        "en": "Hera. Never! The presumptuous villain!",
+        "ja": "ヘラ「絶対に嫌！　なんて厚かましい男なの！」"
+      }
     ],
     [
-      "ゼウス「分かるとも。だがイクシオンが雲を口説き落としたところで、おまえに何の害がある？」"
+      {
+        "en": "Zeus. Yes, I know. ",
+        "ja": "ゼウス「ああ、分かっている。"
+      },
+      {
+        "en": "But what harm can it do to you, if Ixion makes a conquest of a cloud?",
+        "ja": "だがイクシオンが雲をものにしたところで、おまえに何の害がある？」"
+      }
     ],
     [
-      "ヘラ「でも、あいつは私だと思っているのよ。本人にしてみれば、私に好き放題しているつもりになるわ！」"
+      {
+        "en": "Hera. But he will think that I am the cloud; he will be working his wicked will upon me for all he can tell.",
+        "ja": "ヘラ「でも、あいつは私だと思っているのよ。本人にしてみれば、私に好き放題しているつもりになるわ！」"
+      }
     ],
     [
-      "ゼウス「それは理屈に合わん。雲はヘラではなく、ヘラも雲ではない。イクシオンが騙されるだけのことだ。」"
+      {
+        "en": "Zeus. Now you are talking nonsense. ",
+        "ja": "ゼウス「それは筋の通らん話だ。"
+      },
+      {
+        "en": "The cloud is not Hera, and Hera is not the cloud. ",
+        "ja": "雲はヘラではないし、ヘラは雲ではない。"
+      },
+      {
+        "en": "Ixion will be deceived; that is all.",
+        "ja": "イクシオンがだまされる、それだけのことだ。」"
+      }
     ],
     [
-      "ヘラ「それでも男というものは皆同じ。慎みを知らないわ。きっと、",
-      "国へ帰ったら、ゼウスの妻ヘラを抱いたと誰にでも自慢するでしょう。",
-      "ひょっとしたら私のほうが惚れているとまで言いかねない！",
-      "皆は信じるわ。相手が雲だったことなど誰も知らないもの。」"
+      {
+        "en": "Hera. Yes, but these men are all alike--they have no delicacy. ",
+        "ja": "ヘラ「ええ、でも男というのはみな同じ――慎みというものがないの。"
+      },
+      {
+        "en": "I suppose, when he goes home, ",
+        "ja": "きっと国へ帰ったら、"
+      },
+      {
+        "en": "he will boast to every one of how he has enjoyed the embraces of Hera, ",
+        "ja": "ヘラを抱いたと誰彼かまわず自慢するわ。"
+      },
+      {
+        "en": "the wife of Zeus! ",
+        "ja": "ゼウスの妻をね！"
+      },
+      {
+        "en": "Why, he may tell them that I am in love with him! ",
+        "ja": "それどころか、私のほうがあの男に惚れているとまで言いかねないわ！"
+      },
+      {
+        "en": "And they will believe it; they will know nothing about the cloud.",
+        "ja": "皆は信じるわ。相手が雲だったことなど誰も知らないもの。」"
+      }
     ],
     [
-      "ゼウス「そんなことを言いふらしたら、すぐ冥府へ送ってやる。",
-      "車輪に縛り付けて永遠に回転させるのさ。それなら退屈せんだろう。自業自得だ。",
-      "恋をした罰ではない。恋など大した害はない。余計なことを喋った罰だ。」"
+      {
+        "en": "Zeus. If he says anything of the kind he shall soon find himself in Hades, ",
+        "ja": "ゼウス「そんなことを言いふらしたら、すぐ冥府へ送ってやる。"
+      },
+      {
+        "en": "spinning round on a wheel for all eternity. ",
+        "ja": "車輪に縛られて永遠に回り続けるのだ。"
+      },
+      {
+        "en": "That will keep him busy! ",
+        "ja": "それで退屈もしないだろう！"
+      },
+      {
+        "en": "And serve him right; not for falling in love--",
+        "ja": "当然の報いだ。恋をした罰ではない――"
+      },
+      {
+        "en": "I see no great harm in that--but for letting his tongue wag.",
+        "ja": "恋にそれほどの害があるとは思わん――余計な口をきいた罰だ。」"
+      }
     ]
   ]
 }

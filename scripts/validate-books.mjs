@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import {lintChunks} from "./lib/book-chunk-rules.mjs";
 const root=path.resolve(import.meta.dirname,"..");
 const file=(p)=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 let failures=0;
@@ -495,6 +496,7 @@ if(lucianBook?.glossaryData){
     try{
       const funcs=new Function(source.slice(start,end)+"\nreturn {buildDialogueParagraphDetails,dialogueContextKey};")();
       const build=funcs.buildDialogueParagraphDetails;
+      let expectedChunks=0;
       let paragraphs=0,chunks=0,tokens=0,complete=0,pending=0;
       const forms=new Set();
       check(!!lucianBook.chunkTranslationBase,"Lucian chapter-level chunk translation directory is configured");
@@ -537,9 +539,12 @@ if(lucianBook?.glossaryData){
             "Lucian Day "+day.day+" paragraph "+(i+1)+" reading notes");
           check(day.chunkTranslations[i].length===detail.chunks.length,
             "Lucian Day "+day.day+" paragraph "+(i+1)+" exact chunk alignment");
+          check(day.chunkTranslations[i].every(x=>x&&typeof x==="object"&&typeof x.en==="string"&&typeof x.ja==="string"),
+            "Lucian Day "+day.day+" paragraph "+(i+1)+" stores explicit {en, ja} chunk boundaries");
+          expectedChunks+=day.chunkTranslations[i].length;
           for(const [ci,c] of detail.chunks.entries()){
             chunks++;
-            check(c.translationStatus==="complete"&&c.ja===day.chunkTranslations[i][ci]&&c.ja.trim().length>0,
+            check(c.translationStatus==="complete"&&c.ja===day.chunkTranslations[i][ci]?.ja&&c.ja.trim().length>0,
               "Lucian Day "+day.day+" paragraph "+(i+1)+" chunk "+(ci+1)+" has its exact Japanese translation");
             const words=c.en.match(/[\p{L}]+(?:['’\-][\p{L}]+)*/gu)||[];
             check(c.words.length===words.length&&c.words.every((w,j)=>w.word===words[j]&&w.ja&&w.note),
@@ -551,10 +556,10 @@ if(lucianBook?.glossaryData){
         });
       }
       check(paragraphs===238,"Lucian 238 dialogue paragraphs after restoring lost lines and speaker turns");
-      check(chunks===585,"Lucian has exactly 585 translated English chunks");
+      check(chunks===expectedChunks&&chunks>0,"Lucian renders every stored English chunk ("+chunks+")");
       check(tokens===8612,"Lucian 8,612 full-source tokens");
       check(forms.size===1752&&lookup.size===1752,"All 1,752 unique forms are glossed");
-      check(complete===585&&pending===0,"All 585 chunks have explicit aligned Japanese translations");
+      check(complete===chunks&&pending===0,"All "+chunks+" chunks have explicit aligned Japanese translations");
       check(textDays.every(day=>day.jp.length===day.paragraphs.length),"All 19 Lucian dialogues have complete Japanese paragraph translations");
       for(const entry of context.entries){
         const details=build(textDays[entry.day-1],lookup,contextLookup);
@@ -589,6 +594,39 @@ if(lucianBook?.glossaryData){
         " glossed tokens, "+forms.size+" forms; "+complete+" complete and "+pending+" pending chunk translations");
     }catch(e){check(false,"Lucian paragraph reader regression: "+e.message);}
   }
+}
+
+// 洋書のチャンク境界：docs/BOOK_CHUNKING_RULES.md の規則（R1〜R6）を全作品に適用する。
+{
+  let lintChunksTotal=0,lintWarns=0;
+  const runLint=(label,paragraph,chunks)=>{
+    lintChunksTotal+=chunks.length;
+    for(const issue of lintChunks(paragraph,chunks)){
+      const where=label+(issue.chunk>=0?" chunk "+(issue.chunk+1):"");
+      if(issue.level==="error")check(false,"chunk rule "+issue.rule+" — "+where+": "+issue.message);
+      else lintWarns++;
+    }
+  };
+  for(const b of works){
+    let days;try{days=file(b.data);}catch(e){continue;}
+    for(const d of days){
+      const label=b.id+"/Day "+d.day+" paragraph ";
+      if(b.chunkTranslationBase){
+        const stored=file(b.chunkTranslationBase+"/day-"+String(d.day).padStart(2,"0")+".json").paragraphs||[];
+        d.paragraphs.forEach((p,i)=>{
+          const list=stored[i];
+          check(Array.isArray(list)&&list.every(x=>x&&typeof x.en==="string"),label+(i+1)+": chunk boundaries must be stored as {en, ja}");
+          if(Array.isArray(list))runLint(label+(i+1),p,list.map(x=>x.en));
+        });
+      }else if(Array.isArray(d.paragraphDetails)){
+        d.paragraphs.forEach((p,i)=>{
+          const list=d.paragraphDetails[i]?.chunks;
+          if(Array.isArray(list))runLint(label+(i+1),p,list.map(x=>x.en));
+        });
+      }
+    }
+  }
+  console.log("Book chunk rules: "+lintChunksTotal+" chunks checked, "+lintWarns+" length/size warnings (non-blocking)");
 }
 
 if(failures)process.exit(1);
