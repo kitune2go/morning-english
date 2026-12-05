@@ -580,8 +580,8 @@ if(lucianBook?.glossaryData){
         "Will auxiliary and noun receive distinct senses");
       check(sense(1,11,"bound")==="～へ行くところだ"&&sense(13,2,"bound")==="縛られた",
         "Bound changes meaning across dialogues");
-      check(sense(1,4,"tithe")===lookup.get("tithe").ja,
-        "Other words retain the original dictionary fallback");
+      check(sense(1,4,"tithe")==="十分の一",
+        "Stored chunk words give the passage-specific sense (tithe)");
       check(build(textDays[0],lookup,contextLookup)[10].vocabulary.some(w=>w.word==="bound"&&w.ja==="～へ行くところだ"),
         "Important word list must reuse passage-specific translation");
       const ninth=build(textDays[8],lookup);

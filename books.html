@@ -518,7 +518,9 @@ function buildDialogueParagraphDetails(day,glossary,contextGlossary=new Map()){
         :"段落訳準備中。"),
       translationStatus:aligned?"complete":hasTranslation?(parts.length===1?"complete":"paragraph-reference"):"pending",
       hint:"原文を意味のまとまりで分割。話者と修飾語の係り先を確認してください。",
-      words:storedWords(index,en)||(en.match(tokenRe)||[]).map((word,i)=>wordFor(word,i,en))
+      words:storedWords(index,en)||(en.match(tokenRe)||[]).map((word,i)=>wordFor(word,i,en)),
+      idioms:explicit&&Array.isArray(stored[index].idioms)?stored[index].idioms:undefined,
+      phrases:explicit&&Array.isArray(stored[index].phrases)?stored[index].phrases:undefined
     }));
     const allWords=chunks.flatMap(chunk=>chunk.words);
     const distinct=[...new Map(allWords.filter(w=>w.word.length>=4).map(w=>[w.word.toLowerCase(),w])).values()];
@@ -567,7 +569,7 @@ function dictionaryEntry(token,lemma){
 }
 // 辞書の訳は見出しの最初の意味だけを短く表示する
 function shortDict(text){
-  let t=String(text||"").split(/[／\/;；]/)[0].replace(/[『』]/g,"").replace(/《[^》]*》/g,"").replace(/\s+/g," ").trim();
+  let t=String(text||"").split(/[／\/;；]/)[0].replace(/[『』]/g,"").replace(/《[^》]*》/g,"").replace(/〈[A-Z]+〉/g,"").replace(/\s+/g," ").trim();
   if(t.length>32)t=t.slice(0,32)+"…";
   return t;
 }

@@ -15,7 +15,7 @@ const fail=msg=>errors.push(msg);
 // ここに載っていない作品（今後の新作）はすべて 0 件が合格条件。
 const LEGACY_BASELINE={
   "happy-prince":{listingGloss:0,missingPosForm:0,dictionaryFallback:0},
-  "lucian-dialogues-of-the-gods":{listingGloss:0,missingPosForm:8612,dictionaryFallback:8311}
+  "lucian-dialogues-of-the-gods":{listingGloss:0,missingPosForm:0,dictionaryFallback:0}
 };
 
 // 一般辞書の語義を並べただけの訳（「・」が2個以上）

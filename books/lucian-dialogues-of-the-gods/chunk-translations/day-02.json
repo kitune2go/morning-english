@@ -4,157 +4,3172 @@
     [
       {
         "en": "Eros. You might let me off, Zeus! ",
-        "ja": "エロス「ゼウス、許してくれたっていいじゃないか！"
+        "ja": "エロス「ゼウス、許してくれたっていいじゃないか！",
+        "words": [
+          {
+            "word": "Eros",
+            "ja": "エロス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "You",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "might",
+            "ja": "〜かもしれない",
+            "pos": "助動詞",
+            "form": "might（may の過去形）",
+            "note": "推量の might",
+            "contextual": true
+          },
+          {
+            "word": "let",
+            "ja": "（let … off で）許す",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "let … off で「許す」",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "off",
+            "ja": "離れて",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "分離を表す",
+            "contextual": true
+          },
+          {
+            "word": "Zeus",
+            "ja": "ゼウス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "I suppose it was rather too bad of me; ",
-        "ja": "僕がちょっとやり過ぎたのは認めるけれど、"
+        "ja": "僕がちょっとやり過ぎたのは認めるけれど、",
+        "words": [
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "suppose",
+            "ja": "思う",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "it",
+            "ja": "それは",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "was",
+            "ja": "〜だった",
+            "pos": "動詞",
+            "form": "be の過去形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "rather",
+            "ja": "いくぶん",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "too",
+            "ja": "あまりに",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "程度の too",
+            "contextual": true
+          },
+          {
+            "word": "bad",
+            "ja": "ひどい",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "but there!--I am but a child; a wayward child.",
-        "ja": "まあいいじゃないか――僕はまだ子供にすぎないんだ。わがままな子供さ。」"
+        "ja": "まあいいじゃないか――僕はまだ子供にすぎないんだ。わがままな子供さ。」",
+        "words": [
+          {
+            "word": "but",
+            "ja": "しかし",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "逆接の but",
+            "contextual": true
+          },
+          {
+            "word": "there",
+            "ja": "そこに",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "場所の副詞",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "am",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "but",
+            "ja": "ただの",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一人の",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "child",
+            "ja": "子供",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一人の",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "wayward",
+            "ja": "わがままな",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "child",
+            "ja": "子供",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. A child, and born before Iapetus was ever thought of? ",
-        "ja": "ゼウス「子供だと？　イアペトスなどまだ誰の頭にも浮かばなかったころに生まれたくせに？"
+        "ja": "ゼウス「子供だと？　イアペトスなどまだ誰の頭にも浮かばなかったころに生まれたくせに？",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "A",
+            "ja": "一人の",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "child",
+            "ja": "子供",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "〜と",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞・代名詞を並べる and",
+            "contextual": true
+          },
+          {
+            "word": "born",
+            "ja": "生まれた",
+            "pos": "動詞",
+            "form": "bear の過去分詞",
+            "note": "動詞。bear の過去分詞",
+            "contextual": true,
+            "lemma": "bear"
+          },
+          {
+            "word": "before",
+            "ja": "〜する前に",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "節を導く接続詞の before",
+            "contextual": true
+          },
+          {
+            "word": "Iapetus",
+            "ja": "イアペトス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "was",
+            "ja": "（受動態）",
+            "pos": "助動詞",
+            "form": "be の過去形",
+            "note": "受動態を作る be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "ever",
+            "ja": "かつて",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "ever",
+            "contextual": true
+          },
+          {
+            "word": "thought",
+            "ja": "考えられた（＝まだ存在しなかった）",
+            "pos": "動詞",
+            "form": "think の過去分詞",
+            "note": "動詞。think の過去分詞",
+            "contextual": true,
+            "lemma": "think"
+          },
+          {
+            "word": "of",
+            "ja": "〜について",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "thought of で「〜について」",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "You bad old man! ",
-        "ja": "この性悪じじいめ！"
+        "ja": "この性悪じじいめ！",
+        "words": [
+          {
+            "word": "You",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "bad",
+            "ja": "性悪の",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "old",
+            "ja": "年老いた",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "man",
+            "ja": "男",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "Just because you have no beard, and no white hairs, ",
-        "ja": "ひげも白髪もないというだけで、"
+        "ja": "ひげも白髪もないというだけで、",
+        "words": [
+          {
+            "word": "Just",
+            "ja": "ちょうど",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "just",
+            "contextual": true
+          },
+          {
+            "word": "because",
+            "ja": "〜なので",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "節を導く接続詞の because",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "have",
+            "ja": "持っている",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "所有を表す have",
+            "contextual": true
+          },
+          {
+            "word": "no",
+            "ja": "一つも〜ない",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "否定の no",
+            "contextual": true
+          },
+          {
+            "word": "beard",
+            "ja": "ひげ",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "no",
+            "ja": "一つも〜ない",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "否定の no",
+            "contextual": true
+          },
+          {
+            "word": "white",
+            "ja": "白い",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "hairs",
+            "ja": "髪",
+            "pos": "名詞",
+            "form": "複数（原形 hair）",
+            "note": "名詞。複数（原形 hair）",
+            "contextual": true,
+            "lemma": "hair"
+          }
+        ]
       },
       {
         "en": "are you going to pass yourself off for a child?",
-        "ja": "子供を装って通用すると思っているのか？」"
+        "ja": "子供を装って通用すると思っているのか？」",
+        "words": [
+          {
+            "word": "are",
+            "ja": "（進行形）",
+            "pos": "助動詞",
+            "form": "be の現在形",
+            "note": "進行形を作る be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "going",
+            "ja": "（be going to で）〜するつもり",
+            "pos": "動詞",
+            "form": "go の現在分詞",
+            "note": "be going to で「〜するつもり」",
+            "contextual": true,
+            "lemma": "go"
+          },
+          {
+            "word": "to",
+            "ja": "（going to）",
+            "pos": "不定詞の印",
+            "form": "活用なし",
+            "note": "going to + 動詞の原形",
+            "contextual": true
+          },
+          {
+            "word": "pass",
+            "ja": "（pass … off for で）〜だと偽って通す",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "pass … off for で「〜だと偽って通す」",
+            "contextual": true
+          },
+          {
+            "word": "yourself",
+            "ja": "あなた自身",
+            "pos": "代名詞",
+            "form": "二人称・再帰",
+            "note": "再帰代名詞（自分自身）",
+            "contextual": true
+          },
+          {
+            "word": "off",
+            "ja": "離れて",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "分離を表す",
+            "contextual": true
+          },
+          {
+            "word": "for",
+            "ja": "〜として（pass … off for で「〜だと偽る」）",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一人の",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "child",
+            "ja": "子供",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Eros. Well, and what such mighty harm has the old man ever done you, that you should talk of chains?",
-        "ja": "エロス「それで、その年寄りがあなたにどんなひどい害を与えたっていうのさ、鎖につなぐなんて話をするほどに？」"
+        "ja": "エロス「それで、その年寄りがあなたにどんなひどい害を与えたっていうのさ、鎖につなぐなんて話をするほどに？」",
+        "words": [
+          {
+            "word": "Eros",
+            "ja": "エロス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Well",
+            "ja": "さて",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "話を切り出す・つなぐ well",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "what",
+            "ja": "何",
+            "pos": "疑問詞",
+            "form": "活用なし",
+            "note": "疑問詞の what",
+            "contextual": true
+          },
+          {
+            "word": "such",
+            "ja": "そのような",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "such",
+            "contextual": true
+          },
+          {
+            "word": "mighty",
+            "ja": "ひどい",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "harm",
+            "ja": "害",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "has",
+            "ja": "持っている",
+            "pos": "動詞",
+            "form": "have の三人称単数現在形",
+            "note": "所有を表す have",
+            "contextual": true,
+            "lemma": "have"
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "old",
+            "ja": "年老いた",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "man",
+            "ja": "男",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "ever",
+            "ja": "かつて",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "ever",
+            "contextual": true
+          },
+          {
+            "word": "done",
+            "ja": "する",
+            "pos": "動詞",
+            "form": "do の過去分詞",
+            "note": "動詞。do の過去分詞",
+            "contextual": true,
+            "lemma": "do"
+          },
+          {
+            "word": "you",
+            "ja": "あなたを",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "that",
+            "ja": "〜するほどに",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "should",
+            "ja": "〜すべきだ",
+            "pos": "助動詞",
+            "form": "should（shall の過去形）",
+            "note": "義務・当然の should",
+            "contextual": true
+          },
+          {
+            "word": "talk",
+            "ja": "話す",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜について",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "talk of で「〜について」",
+            "contextual": true
+          },
+          {
+            "word": "chains",
+            "ja": "鎖",
+            "pos": "名詞",
+            "form": "複数（原形 chain）",
+            "note": "名詞。複数（原形 chain）",
+            "contextual": true,
+            "lemma": "chain"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Ask your own guilty conscience, what harm. ",
-        "ja": "ゼウス「どんな害か、自分の良心に聞いてみろ。やましい覚えがあるだろう。"
+        "ja": "ゼウス「どんな害か、自分の良心に聞いてみろ。やましい覚えがあるだろう。",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Ask",
+            "ja": "聞け",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "own",
+            "ja": "自身の",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "own",
+            "contextual": true
+          },
+          {
+            "word": "guilty",
+            "ja": "やましい",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "conscience",
+            "ja": "良心",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "what",
+            "ja": "（〜する）こと",
+            "pos": "関係代名詞",
+            "form": "活用なし",
+            "note": "関係代名詞の what（〜するもの・こと）",
+            "contextual": true
+          },
+          {
+            "word": "harm",
+            "ja": "害",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "The pranks you have played me! ",
-        "ja": "よくもまあ、私にさんざんいたずらを仕掛けたものだ！"
+        "ja": "よくもまあ、私にさんざんいたずらを仕掛けたものだ！",
+        "words": [
+          {
+            "word": "The",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "pranks",
+            "ja": "いたずら",
+            "pos": "名詞",
+            "form": "複数（原形 prank）",
+            "note": "名詞。複数（原形 prank）",
+            "contextual": true,
+            "lemma": "prank"
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "have",
+            "ja": "（完了）",
+            "pos": "助動詞",
+            "form": "現在形",
+            "note": "完了形を作る have",
+            "contextual": true
+          },
+          {
+            "word": "played",
+            "ja": "仕掛けた",
+            "pos": "動詞",
+            "form": "play の過去分詞",
+            "note": "動詞。play の過去分詞",
+            "contextual": true,
+            "lemma": "play"
+          },
+          {
+            "word": "me",
+            "ja": "私を",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "Satyr, bull, swan, eagle, shower of gold,--I have been everything in my time; ",
-        "ja": "サテュロス、雄牛、白鳥、鷲、黄金の雨――これまで私はありとあらゆるものになってきた。"
+        "ja": "サテュロス、雄牛、白鳥、鷲、黄金の雨――これまで私はありとあらゆるものになってきた。",
+        "words": [
+          {
+            "word": "Satyr",
+            "ja": "サテュロス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "bull",
+            "ja": "雄牛",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "swan",
+            "ja": "白鳥",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "eagle",
+            "ja": "鷲",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "shower",
+            "ja": "雨（降り注ぐもの）",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "gold",
+            "ja": "黄金",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true,
+            "lemma": "gold,--i"
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true,
+            "lemma": "gold,--i"
+          },
+          {
+            "word": "have",
+            "ja": "（完了）",
+            "pos": "助動詞",
+            "form": "現在形",
+            "note": "完了形を作る have",
+            "contextual": true
+          },
+          {
+            "word": "been",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の過去分詞",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "everything",
+            "ja": "あらゆるもの",
+            "pos": "代名詞",
+            "form": "単数",
+            "note": "代名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "in",
+            "ja": "〜に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "時を表す in",
+            "contextual": true
+          },
+          {
+            "word": "my",
+            "ja": "私の",
+            "pos": "所有格",
+            "form": "一人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "time",
+            "ja": "（in my time で）これまでに",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "in my time で「これまでに」",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "in my time",
+            "ja": "これまでに",
+            "note": "in my time で「これまでに」"
+          }
+        ]
       },
       {
         "en": "and I have you to thank for it. ",
-        "ja": "それもみなおまえのおかげだ。"
+        "ja": "それもみなおまえのおかげだ。",
+        "words": [
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "have",
+            "ja": "持っている",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "所有を表す have",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜すべき",
+            "pos": "不定詞の印",
+            "form": "活用なし",
+            "note": "不定詞の印（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "thank",
+            "ja": "感謝する",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "for",
+            "ja": "〜について",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "it",
+            "ja": "それ",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "You never by any chance make the women in love with me; ",
-        "ja": "おまえが女たちを私に恋させてくれることなど、どうしたわけか一度もない。"
+        "ja": "おまえが女たちを私に恋させてくれることなど、どうしたわけか一度もない。",
+        "words": [
+          {
+            "word": "You",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "never",
+            "ja": "決して〜ない",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "強い否定",
+            "contextual": true
+          },
+          {
+            "word": "by",
+            "ja": "（by any chance で）たまたまでも",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "by any chance で「たまたまでも」",
+            "contextual": true
+          },
+          {
+            "word": "any",
+            "ja": "どんな〜も",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "any",
+            "contextual": true
+          },
+          {
+            "word": "chance",
+            "ja": "（by any chance で）たまたまでも",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "by any chance で「たまたまでも」",
+            "contextual": true
+          },
+          {
+            "word": "make",
+            "ja": "（〜に）させる",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "women",
+            "ja": "女たち",
+            "pos": "名詞",
+            "form": "複数（原形 woman）",
+            "note": "名詞。複数（原形 woman）",
+            "contextual": true,
+            "lemma": "woman"
+          },
+          {
+            "word": "in",
+            "ja": "（in love で）恋をして",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "in love で「恋をしている」",
+            "contextual": true
+          },
+          {
+            "word": "love",
+            "ja": "恋",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "with",
+            "ja": "〜と",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "相手・同伴を表す with",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "by any chance",
+            "ja": "たまたまでも",
+            "note": "by any chance で「たまたまでも」"
+          },
+          {
+            "en": "in love",
+            "ja": "恋をして",
+            "note": "in love で「恋をして」"
+          }
+        ]
       },
       {
         "en": "no one is ever smitten with my charms, that I have noticed. ",
-        "ja": "私自身の魅力に惚れ込んだ者など、気づいた限りでは一人もいない。"
+        "ja": "私自身の魅力に惚れ込んだ者など、気づいた限りでは一人もいない。",
+        "words": [
+          {
+            "word": "no",
+            "ja": "一つも〜ない",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "否定の no",
+            "contextual": true
+          },
+          {
+            "word": "one",
+            "ja": "一人",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "（受動態）",
+            "pos": "助動詞",
+            "form": "be の三人称単数現在形",
+            "note": "受動態を作る be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "ever",
+            "ja": "かつて",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "ever",
+            "contextual": true
+          },
+          {
+            "word": "smitten",
+            "ja": "心を奪われた",
+            "pos": "動詞",
+            "form": "smite の過去分詞",
+            "note": "動詞。smite の過去分詞",
+            "contextual": true,
+            "lemma": "smite"
+          },
+          {
+            "word": "with",
+            "ja": "〜に（心を奪われて）",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "my",
+            "ja": "私の",
+            "pos": "所有格",
+            "form": "一人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "charms",
+            "ja": "魅力",
+            "pos": "名詞",
+            "form": "複数（原形 charm）",
+            "note": "名詞。複数（原形 charm）",
+            "contextual": true,
+            "lemma": "charm"
+          },
+          {
+            "word": "that",
+            "ja": "（that I have noticed で）私の気づいた限り",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "that I have noticed で「私の気づいた限り」",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "have",
+            "ja": "（完了）",
+            "pos": "助動詞",
+            "form": "現在形",
+            "note": "完了形を作る have",
+            "contextual": true
+          },
+          {
+            "word": "noticed",
+            "ja": "気づいた",
+            "pos": "動詞",
+            "form": "notice の過去分詞",
+            "note": "動詞。notice の過去分詞",
+            "contextual": true,
+            "lemma": "notice"
+          }
+        ],
+        "idioms": [
+          {
+            "en": "that I have noticed",
+            "ja": "私の気づいた限り",
+            "note": "that I have noticed で「私の気づいた限り」"
+          }
+        ]
       },
       {
         "en": "No, there must be magic in it always; I must be kept well out of sight. ",
-        "ja": "いや、いつも魔法が必要で、私の姿は人目から隠しておかねばならん。"
+        "ja": "いや、いつも魔法が必要で、私の姿は人目から隠しておかねばならん。",
+        "words": [
+          {
+            "word": "No",
+            "ja": "いや",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "否定の返事",
+            "contextual": true
+          },
+          {
+            "word": "there",
+            "ja": "（存在を表す there）",
+            "pos": "代名詞",
+            "form": "活用なし",
+            "note": "there + be で「〜がある・いる」",
+            "contextual": true
+          },
+          {
+            "word": "must",
+            "ja": "〜しなければならない",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "義務・確信の must",
+            "contextual": true
+          },
+          {
+            "word": "be",
+            "ja": "ある",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "there + be で存在を表す",
+            "contextual": true
+          },
+          {
+            "word": "magic",
+            "ja": "魔法",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "in",
+            "ja": "〜で",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "場所・状態を表す in",
+            "contextual": true
+          },
+          {
+            "word": "it",
+            "ja": "それ",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          },
+          {
+            "word": "always",
+            "ja": "いつも",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "頻度の always",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "must",
+            "ja": "〜しなければならない",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "義務・確信の must",
+            "contextual": true
+          },
+          {
+            "word": "be",
+            "ja": "（受動態）",
+            "pos": "助動詞",
+            "form": "原形",
+            "note": "受動態を作る be",
+            "contextual": true
+          },
+          {
+            "word": "kept",
+            "ja": "保たれる",
+            "pos": "動詞",
+            "form": "keep の過去分詞",
+            "note": "動詞。keep の過去分詞",
+            "contextual": true,
+            "lemma": "keep"
+          },
+          {
+            "word": "well",
+            "ja": "しっかり",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "out",
+            "ja": "外へ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "外への方向",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜から",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "out of で「〜から外へ」",
+            "contextual": true
+          },
+          {
+            "word": "sight",
+            "ja": "視界",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "out of sight は視界の外",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "They like the bull or the swan well enough: ",
-        "ja": "女たちは雄牛や白鳥なら十分気に入るが、"
+        "ja": "女たちは雄牛や白鳥なら十分気に入るが、",
+        "words": [
+          {
+            "word": "They",
+            "ja": "彼らは",
+            "pos": "代名詞",
+            "form": "三人称複数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "like",
+            "ja": "好む",
+            "pos": "動詞",
+            "form": "活用なし",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "bull",
+            "ja": "雄牛",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "or",
+            "ja": "または",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "選択を表す or",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "swan",
+            "ja": "白鳥",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "well",
+            "ja": "（well enough で）十分に",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "well enough で「十分に」",
+            "contextual": true
+          },
+          {
+            "word": "enough",
+            "ja": "十分な",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "well enough",
+            "ja": "十分に",
+            "note": "well enough で「十分に」"
+          }
+        ]
       },
       {
         "en": "but once let them set eyes on me, ",
-        "ja": "ひとたび私の姿を目にしようものなら、"
+        "ja": "ひとたび私の姿を目にしようものなら、",
+        "words": [
+          {
+            "word": "but",
+            "ja": "しかし",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "逆接の but",
+            "contextual": true
+          },
+          {
+            "word": "once",
+            "ja": "いったん〜すると",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "節を導く接続詞の once",
+            "contextual": true
+          },
+          {
+            "word": "let",
+            "ja": "しよう",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "them",
+            "ja": "彼らは",
+            "pos": "代名詞",
+            "form": "三人称複数・目的格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "set",
+            "ja": "向ける",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "set eyes on me は私を見る",
+            "contextual": true
+          },
+          {
+            "word": "eyes",
+            "ja": "目",
+            "pos": "名詞",
+            "form": "複数（原形 eye）",
+            "note": "名詞。複数（原形 eye）",
+            "contextual": true,
+            "lemma": "eye"
+          },
+          {
+            "word": "on",
+            "ja": "（set eyes on で）〜に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "set eyes on で「〜に」",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "set eyes on",
+            "ja": "〜に",
+            "note": "set eyes on で「〜に」"
+          }
+        ]
       },
       {
         "en": "and they are frightened out of their lives.",
-        "ja": "死ぬほどおびえてしまうのだ。」"
+        "ja": "死ぬほどおびえてしまうのだ。」",
+        "words": [
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "they",
+            "ja": "彼らは",
+            "pos": "代名詞",
+            "form": "三人称複数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "are",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "frightened",
+            "ja": "おびえさせる",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "out",
+            "ja": "外へ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "外への方向",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜から",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "out of で「〜から外へ」",
+            "contextual": true
+          },
+          {
+            "word": "their",
+            "ja": "彼らの",
+            "pos": "所有格",
+            "form": "三人称複数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "lives",
+            "ja": "（out of their lives で）死ぬほど",
+            "pos": "名詞",
+            "form": "複数（原形 life）",
+            "note": "out of their lives で「死ぬほど」",
+            "contextual": true,
+            "lemma": "life"
+          }
+        ],
+        "idioms": [
+          {
+            "en": "out of their lives",
+            "ja": "死ぬほど",
+            "note": "out of their lives で「死ぬほど」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Eros. Well, of course. ",
-        "ja": "エロス「まあ、当然だよ。"
+        "ja": "エロス「まあ、当然だよ。",
+        "words": [
+          {
+            "word": "Eros",
+            "ja": "エロス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Well",
+            "ja": "さて",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "話を切り出す・つなぐ well",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "course",
+            "ja": "当然",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "They are but mortals; the sight of Zeus is too much for them.",
-        "ja": "彼女たちは死すべき人間にすぎない。ゼウスの姿を見るなんて、とても耐えられないんだ。」"
+        "ja": "彼女たちは死すべき人間にすぎない。ゼウスの姿を見るなんて、とても耐えられないんだ。」",
+        "words": [
+          {
+            "word": "They",
+            "ja": "彼らは",
+            "pos": "代名詞",
+            "form": "三人称複数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "are",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "but",
+            "ja": "ただの",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "mortals",
+            "ja": "死すべき人間",
+            "pos": "名詞",
+            "form": "複数（原形 mortal）",
+            "note": "名詞。複数（原形 mortal）",
+            "contextual": true,
+            "lemma": "mortal"
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "sight",
+            "ja": "姿を見ること",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "the sight of Zeus はゼウスを見ること",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "Zeus",
+            "ja": "ゼウス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の三人称単数現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "too",
+            "ja": "あまりに",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "程度の too",
+            "contextual": true
+          },
+          {
+            "word": "much",
+            "ja": "とても",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "for",
+            "ja": "〜にとって",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "them",
+            "ja": "彼ら",
+            "pos": "代名詞",
+            "form": "三人称複数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Then why are Branchus and Hyacinth so fond of Apollo?",
-        "ja": "ゼウス「それなら、ブランコスやヒュアキントスはなぜあんなにアポロンを慕っているのだ？」"
+        "ja": "ゼウス「それなら、ブランコスやヒュアキントスはなぜあんなにアポロンを慕っているのだ？」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Then",
+            "ja": "それなら",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "why",
+            "ja": "なぜ",
+            "pos": "疑問詞",
+            "form": "活用なし",
+            "note": "疑問詞の why",
+            "contextual": true
+          },
+          {
+            "word": "are",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "Branchus",
+            "ja": "ブランコス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "〜と",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞・代名詞を並べる and",
+            "contextual": true
+          },
+          {
+            "word": "Hyacinth",
+            "ja": "ヒュアキントス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "so",
+            "ja": "とても",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "程度の so",
+            "contextual": true
+          },
+          {
+            "word": "fond",
+            "ja": "（be fond of で）〜を慕う",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "be fond of で「〜を慕う」",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜を",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "fond of で用いる of",
+            "contextual": true
+          },
+          {
+            "word": "Apollo",
+            "ja": "アポロン",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Eros. Daphne ran away from him, anyhow; in spite of his beautiful hair and his smooth chin. ",
-        "ja": "エロス「ともかくダプネは彼から逃げたじゃないか。美しい髪も、ひげのない顎もあったのに。"
+        "ja": "エロス「ともかくダプネは彼から逃げたじゃないか。美しい髪も、ひげのない顎もあったのに。",
+        "words": [
+          {
+            "word": "Eros",
+            "ja": "エロス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Daphne",
+            "ja": "ダプネ",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "ran",
+            "ja": "逃げた（ran away）",
+            "pos": "動詞",
+            "form": "run の過去形",
+            "note": "動詞。run の過去形",
+            "contextual": true,
+            "lemma": "run"
+          },
+          {
+            "word": "away",
+            "ja": "去って",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "離れていく方向",
+            "contextual": true
+          },
+          {
+            "word": "from",
+            "ja": "〜から",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "起点を表す from",
+            "contextual": true
+          },
+          {
+            "word": "him",
+            "ja": "彼",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          },
+          {
+            "word": "anyhow",
+            "ja": "ともかく",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "in",
+            "ja": "（in spite of で）〜にもかかわらず",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "in spite of で「〜にもかかわらず」",
+            "contextual": true
+          },
+          {
+            "word": "spite",
+            "ja": "（in spite of で）〜にもかかわらず",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "in spite of で「〜にもかかわらず」",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "his",
+            "ja": "彼の",
+            "pos": "所有格",
+            "form": "三人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "beautiful",
+            "ja": "美しい",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "hair",
+            "ja": "髪",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "〜と",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞・代名詞を並べる and",
+            "contextual": true
+          },
+          {
+            "word": "his",
+            "ja": "彼の",
+            "pos": "所有格",
+            "form": "三人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "smooth",
+            "ja": "すべすべした",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "chin",
+            "ja": "あご",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "in spite of",
+            "ja": "〜にもかかわらず",
+            "note": "in spite of で「〜にもかかわらず」"
+          }
+        ]
       },
       {
         "en": "Now, shall I tell you the way to win hearts? ",
-        "ja": "さて、人の心をつかむ方法を教えてあげようか？"
+        "ja": "さて、人の心をつかむ方法を教えてあげようか？",
+        "words": [
+          {
+            "word": "Now",
+            "ja": "今",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "時の now",
+            "contextual": true
+          },
+          {
+            "word": "shall",
+            "ja": "〜しようか",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "Shall I/we …? の申し出",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "tell",
+            "ja": "教える",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたに",
+            "pos": "代名詞",
+            "form": "二人称",
+            "note": "間接目的語",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "way",
+            "ja": "方法",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜するための",
+            "pos": "不定詞の印",
+            "form": "活用なし",
+            "note": "名詞を修飾する不定詞の to",
+            "contextual": true
+          },
+          {
+            "word": "win",
+            "ja": "つかむ（心を）",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "hearts",
+            "ja": "心",
+            "pos": "名詞",
+            "form": "複数（原形 heart）",
+            "note": "名詞。複数（原形 heart）",
+            "contextual": true,
+            "lemma": "heart"
+          }
+        ]
       },
       {
         "en": "Keep that aegis of yours quiet, and leave the thunderbolt at home; ",
-        "ja": "そのアイギスは鳴らさずにおいて、雷霆は家に置いていくこと。"
+        "ja": "そのアイギスは鳴らさずにおいて、雷霆は家に置いていくこと。",
+        "words": [
+          {
+            "word": "Keep",
+            "ja": "保て",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "that",
+            "ja": "その",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞の that",
+            "contextual": true
+          },
+          {
+            "word": "aegis",
+            "ja": "アイギス（ゼウスの盾）",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "yours",
+            "ja": "あなたのもの",
+            "pos": "所有格",
+            "form": "二人称複数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "quiet",
+            "ja": "静かな",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "leave",
+            "ja": "置いていけ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "thunderbolt",
+            "ja": "雷霆",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "at",
+            "ja": "（at home で）家に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "at home で「家に」",
+            "contextual": true
+          },
+          {
+            "word": "home",
+            "ja": "家",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "at home",
+            "ja": "家に",
+            "note": "at home で「家に」"
+          }
+        ]
       },
       {
         "en": "make yourself as smart as you can; ",
-        "ja": "できる限りしゃれた身なりをして、"
+        "ja": "できる限りしゃれた身なりをして、",
+        "words": [
+          {
+            "word": "make",
+            "ja": "（〜に）する",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "yourself",
+            "ja": "あなた自身",
+            "pos": "代名詞",
+            "form": "二人称・再帰",
+            "note": "再帰代名詞（自分自身）",
+            "contextual": true
+          },
+          {
+            "word": "as",
+            "ja": "同じくらい",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "as … as の最初の as",
+            "contextual": true
+          },
+          {
+            "word": "smart",
+            "ja": "しゃれた",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "as",
+            "ja": "〜と同じくらい（as … as you can で「できる限り」）",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "can",
+            "ja": "〜できる",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "能力・可能の can",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "curl your hair and tie it up with a bit of ribbon, ",
-        "ja": "髪を巻いて小さなリボンで結び、"
+        "ja": "髪を巻いて小さなリボンで結び、",
+        "words": [
+          {
+            "word": "curl",
+            "ja": "巻け",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "hair",
+            "ja": "髪",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "tie",
+            "ja": "結べ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "it",
+            "ja": "それを",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "up",
+            "ja": "上へ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "上の方向",
+            "contextual": true
+          },
+          {
+            "word": "with",
+            "ja": "〜で",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "（数量表現の a）",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "a bit … の一部",
+            "contextual": true
+          },
+          {
+            "word": "bit",
+            "ja": "（a bit of で）少しの",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "a bit of で「少しの」",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "ribbon",
+            "ja": "リボン",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "a bit of",
+            "ja": "少しの",
+            "note": "a bit of で「少しの」"
+          }
+        ]
       },
       {
         "en": "get a purple cloak, and gold-bespangled shoes, ",
-        "ja": "紫の外套と、金の飾りをちりばめた靴を用意して、"
+        "ja": "紫の外套と、金の飾りをちりばめた靴を用意して、",
+        "words": [
+          {
+            "word": "get",
+            "ja": "手に入れよ",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "purple",
+            "ja": "紫の",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "cloak",
+            "ja": "外套",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "gold-bespangled",
+            "ja": "金の飾りをちりばめた",
+            "pos": "形容詞",
+            "form": "複合語・活用なし",
+            "note": "形容詞。複合語・活用なし",
+            "contextual": true
+          },
+          {
+            "word": "shoes",
+            "ja": "靴",
+            "pos": "名詞",
+            "form": "複数（原形 shoe）",
+            "note": "名詞。複数（原形 shoe）",
+            "contextual": true,
+            "lemma": "shoe"
+          }
+        ]
       },
       {
         "en": "and march forth to the music of flute and drum;--",
-        "ja": "笛と太鼓の音楽に合わせて堂々と繰り出すんだ――"
+        "ja": "笛と太鼓の音楽に合わせて堂々と繰り出すんだ――",
+        "words": [
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "march",
+            "ja": "行進せよ",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "forth",
+            "ja": "前へ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜に合わせて",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "music",
+            "ja": "音楽",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "flute",
+            "ja": "笛",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "〜と",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞・代名詞を並べる and",
+            "contextual": true
+          },
+          {
+            "word": "drum",
+            "ja": "太鼓",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "and see if you don't get a finer following than Dionysus, for all his Maenads.",
-        "ja": "そうしたら、マイナスたちを大勢引き連れたディオニュソスよりも、立派な取り巻きができるかどうか試してごらん。」"
+        "ja": "そうしたら、マイナスたちを大勢引き連れたディオニュソスよりも、立派な取り巻きができるかどうか試してごらん。」",
+        "words": [
+          {
+            "word": "and",
+            "ja": "〜と",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞・代名詞を並べる and",
+            "contextual": true
+          },
+          {
+            "word": "see",
+            "ja": "確かめよ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "if",
+            "ja": "もし〜なら",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "条件を表す if",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "don't",
+            "ja": "〜ない",
+            "pos": "助動詞",
+            "form": "don't（do + n't の短縮形）",
+            "note": "否定の短縮形",
+            "contextual": true
+          },
+          {
+            "word": "get",
+            "ja": "得る",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "finer",
+            "ja": "より立派な",
+            "pos": "形容詞",
+            "form": "fine の比較級",
+            "note": "形容詞。fine の比較級",
+            "contextual": true,
+            "lemma": "fine"
+          },
+          {
+            "word": "following",
+            "ja": "取り巻き",
+            "pos": "動詞",
+            "form": "follow の現在分詞",
+            "note": "動詞。follow の現在分詞",
+            "contextual": true,
+            "lemma": "follow"
+          },
+          {
+            "word": "than",
+            "ja": "〜より",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "比較の対象を示す than",
+            "contextual": true
+          },
+          {
+            "word": "Dionysus",
+            "ja": "ディオニュソス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "for",
+            "ja": "（for all で）〜がいても",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "for all で「〜がいても」",
+            "contextual": true
+          },
+          {
+            "word": "all",
+            "ja": "すべての",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "全部",
+            "contextual": true
+          },
+          {
+            "word": "his",
+            "ja": "彼の",
+            "pos": "所有格",
+            "form": "三人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "Maenads",
+            "ja": "マイナスたち（狂乱の女信者）",
+            "pos": "名詞",
+            "form": "複数（原形 maenad）",
+            "note": "名詞。複数（原形 maenad）",
+            "contextual": true,
+            "lemma": "maenad"
+          }
+        ],
+        "idioms": [
+          {
+            "en": "for all",
+            "ja": "〜がいても",
+            "note": "for all で「〜がいても」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Pooh! I'll win no hearts on such terms.",
-        "ja": "ゼウス「ふん！　そんな条件で人の心をつかむ気はない。」"
+        "ja": "ゼウス「ふん！　そんな条件で人の心をつかむ気はない。」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Pooh",
+            "ja": "ふん",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "I'll",
+            "ja": "私は〜しよう（I will の短縮形）",
+            "pos": "代名詞",
+            "form": "I'll（I + 'll の短縮形）",
+            "note": "代名詞。I'll（I + 'll の短縮形）",
+            "contextual": true
+          },
+          {
+            "word": "win",
+            "ja": "つかむ（心を）",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "no",
+            "ja": "一つも〜ない",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "否定の no",
+            "contextual": true
+          },
+          {
+            "word": "hearts",
+            "ja": "心",
+            "pos": "名詞",
+            "form": "複数（原形 heart）",
+            "note": "名詞。複数（原形 heart）",
+            "contextual": true,
+            "lemma": "heart"
+          },
+          {
+            "word": "on",
+            "ja": "〜で（条件）",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "such",
+            "ja": "そのような",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "such",
+            "contextual": true
+          },
+          {
+            "word": "terms",
+            "ja": "条件",
+            "pos": "名詞",
+            "form": "複数（原形 term）",
+            "note": "名詞。複数（原形 term）",
+            "contextual": true,
+            "lemma": "term"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Eros. Oh, in that case, don't fall in love. ",
-        "ja": "エロス「ああ、それなら恋をしなければいい。"
+        "ja": "エロス「ああ、それなら恋をしなければいい。",
+        "words": [
+          {
+            "word": "Eros",
+            "ja": "エロス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Oh",
+            "ja": "ああ",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "感情を表す間投詞",
+            "contextual": true
+          },
+          {
+            "word": "in",
+            "ja": "（in that case で）それなら",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "in that case で「それなら」",
+            "contextual": true
+          },
+          {
+            "word": "that",
+            "ja": "その",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞の that",
+            "contextual": true
+          },
+          {
+            "word": "case",
+            "ja": "（in that case で）それなら",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "in that case で「それなら」",
+            "contextual": true
+          },
+          {
+            "word": "don't",
+            "ja": "〜ない",
+            "pos": "助動詞",
+            "form": "don't（do + n't の短縮形）",
+            "note": "否定の短縮形",
+            "contextual": true
+          },
+          {
+            "word": "fall",
+            "ja": "（fall in love で）恋に落ちる",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "fall in love で「恋に落ちる」",
+            "contextual": true
+          },
+          {
+            "word": "in",
+            "ja": "（in love で）恋をして",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "in love で「恋をしている」",
+            "contextual": true
+          },
+          {
+            "word": "love",
+            "ja": "恋",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "in that case",
+            "ja": "それなら",
+            "note": "in that case で「それなら」"
+          },
+          {
+            "en": "fall in love",
+            "ja": "恋に落ちる",
+            "note": "fall in love で「恋に落ちる」"
+          }
+        ]
       },
       {
         "en": "Nothing could be simpler.",
-        "ja": "これほど簡単なことはないよ。」"
+        "ja": "これほど簡単なことはないよ。」",
+        "words": [
+          {
+            "word": "Nothing",
+            "ja": "何も〜ない",
+            "pos": "代名詞",
+            "form": "単数",
+            "note": "代名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "could",
+            "ja": "〜できた",
+            "pos": "助動詞",
+            "form": "could（can の過去形）",
+            "note": "能力・可能の could",
+            "contextual": true
+          },
+          {
+            "word": "be",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "主語と補語を結ぶ be（原形）",
+            "contextual": true
+          },
+          {
+            "word": "simpler",
+            "ja": "より簡単な",
+            "pos": "形容詞",
+            "form": "simple の比較級",
+            "note": "形容詞。simple の比較級",
+            "contextual": true,
+            "lemma": "simple"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. I dare say; but I like being in love, only I don't like all this fuss. ",
-        "ja": "ゼウス「そうかもしれんな。だが私は恋をしているのが好きなのだ。ただ、こういう面倒は嫌いでな。"
+        "ja": "ゼウス「そうかもしれんな。だが私は恋をしているのが好きなのだ。ただ、こういう面倒は嫌いでな。",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "dare",
+            "ja": "（I dare say で）たぶん",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "I dare say で「たぶん」",
+            "contextual": true
+          },
+          {
+            "word": "say",
+            "ja": "言う",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "but",
+            "ja": "しかし",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "逆接の but",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "like",
+            "ja": "～を好む",
+            "pos": "動詞",
+            "form": "活用なし",
+            "note": "I like being in love は恋が好き",
+            "contextual": true
+          },
+          {
+            "word": "being",
+            "ja": "いる",
+            "pos": "動詞",
+            "form": "be の動名詞",
+            "note": "場所・状態にある be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "in",
+            "ja": "（in love で）恋をして",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "in love で「恋をしている」",
+            "contextual": true
+          },
+          {
+            "word": "love",
+            "ja": "恋",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "only",
+            "ja": "ただ〜だけ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "限定の only",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "don't",
+            "ja": "〜ない",
+            "pos": "助動詞",
+            "form": "don't（do + n't の短縮形）",
+            "note": "否定の短縮形",
+            "contextual": true
+          },
+          {
+            "word": "like",
+            "ja": "～を好む",
+            "pos": "動詞",
+            "form": "活用なし",
+            "note": "I don't like all this fuss は騒ぎが嫌い",
+            "contextual": true
+          },
+          {
+            "word": "all",
+            "ja": "すべての",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "全部",
+            "contextual": true
+          },
+          {
+            "word": "this",
+            "ja": "この",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞",
+            "contextual": true
+          },
+          {
+            "word": "fuss",
+            "ja": "面倒",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "I dare say",
+            "ja": "たぶん",
+            "note": "I dare say で「たぶん」"
+          },
+          {
+            "en": "in love",
+            "ja": "恋をして",
+            "note": "in love で「恋をして」"
+          }
+        ]
       },
       {
         "en": "Now mind; if I let you off, it is on this understanding.",
-        "ja": "いいか、許してやるとしたら、こういう約束が条件だ。」"
+        "ja": "いいか、許してやるとしたら、こういう約束が条件だ。」",
+        "words": [
+          {
+            "word": "Now",
+            "ja": "今",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "時の now",
+            "contextual": true
+          },
+          {
+            "word": "mind",
+            "ja": "よく聞け（mind）",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "if",
+            "ja": "もし〜なら",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "条件を表す if",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "let",
+            "ja": "（let … off で）許す",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "let … off で「許す」",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "off",
+            "ja": "離れて",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "分離を表す",
+            "contextual": true
+          },
+          {
+            "word": "it",
+            "ja": "それは",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の三人称単数現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "on",
+            "ja": "〜に基づいて",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "this",
+            "ja": "この",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞",
+            "contextual": true
+          },
+          {
+            "word": "understanding",
+            "ja": "取り決め",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ]
   ]
