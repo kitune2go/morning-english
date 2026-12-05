@@ -23,5 +23,6 @@
 3. 境界を変えたチャンクの `ja` は必ず書き直す。訳を隣のチャンクへずらして流用しない。
 4. 対訳と単語帳は [docs/BOOK_TRANSLATION_QA.md](docs/BOOK_TRANSLATION_QA.md) に従う。新作は各チャンクに `words`（全トークンの文脈訳・品詞 pos・原形と活用 form）を付け、訳語の列挙や一般辞書だけの登録を完成とみなさない。
 5. `node scripts/draft-book-chunks.mjs --book <slug> --lint`、`node scripts/validate-books.mjs`、`node scripts/validate-book-translations.mjs` のエラー0件を公開条件とする。既存作品の未対応件数は validator の上限値を超えて増やさない。
+6. 反映方法（2026-12-06 オーナー承認）：洋書の追加・修正は、5. の検査がすべて通ったら日次エッセイと同じく `main` に直接コミットして公開する（PR不要）。検査に1件でも落ちた場合は `main` に入れず、作業ブランチに置いてオーナーに報告する。
 
 詳細なデータ形式、対訳監査、既存検証コマンドは品質監査文書を参照する。
