@@ -182,6 +182,38 @@ footer{margin-top:24px;color:var(--muted);font-size:12px;border-top:1px solid va
 .chunk-lex .word-usage{font-size:11px;color:#65746e;line-height:1.6}
 .chunk-lex .gloss-row{display:block;padding:8px 2px}
 .chunk-lex .gloss-word{display:block;margin-bottom:3px}
+.chunk-gloss{grid-column:1/-1;margin:6px 0 2px;border:1px solid #d6d3d1;background:#fffdf7;padding:9px;border-radius:6px;min-width:0;max-width:100%}
+.chunk-gloss>summary{cursor:pointer;font-size:12px;color:#254f3c;font-weight:700;line-height:1.6}
+.chunk-gloss[open]{background:#fffef9;border-color:#a8a29e}
+.chunk-words{margin-top:8px;min-width:0}
+.word-line{padding:10px 0;border-bottom:1px solid #e7e5e4;line-height:1.55;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.word-line:last-child{border-bottom:0}
+.word-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;min-width:0}
+.word-en{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:17px;line-height:1.4;overflow-wrap:anywhere}
+.chunk-gloss .word-meaning{font-size:13px;color:#292524;line-height:1.6;min-width:0;overflow-wrap:anywhere;flex:1 1 112px}
+.chunk-gloss .word-meaning.dict{color:#78716c;font-size:12px}
+.chunk-gloss .word-meaning.unlisted{color:#78716c;font-size:11px;flex:0 1 auto;background:#f1f0ec;border-radius:3px;padding:1px 5px}
+.chunk-gloss .word-usage{font-size:11px;color:#57534e;margin:3px 0 0;line-height:1.6;overflow-wrap:anywhere}
+.chunk-gloss .word-kind{font-size:10px;white-space:nowrap;border-radius:3px;padding:1px 5px;background:#e7e5e4;color:#57534e;flex:0 0 auto}
+.chunk-gloss .word-kind.context{background:#d6efe2;color:#14532d}
+.chunk-gloss .word-kind.idiom{background:#fde68a;color:#78350f}
+.chunk-gloss .sense-row{display:flex;align-items:baseline;gap:8px;margin-top:3px}
+.word-pos{font-size:10px;color:#a8a29e}
+.word-ask{font-size:11px;color:#1d4ed8}
+.word-line.idiom{background:#fffbeb;padding:10px 8px;border-left:3px solid #d97706}
+.idiom-parts{margin:6px 0 0 6px;border-left:1px dashed #d6d3d1;padding-left:10px}
+.word-line.sub{padding:6px 0;border-bottom:1px dotted #e7e5e4}
+.word-line.sub:last-child{border-bottom:none}
+.word-line.sub .word-en{font-size:15px}
+.phrase-section{margin:10px 0 12px;padding:11px;background:#f0f7f1;border-left:3px solid #39765d}
+.phrase-heading{font-size:12px;font-weight:700;color:#14532d;margin-bottom:7px}
+.phrase-line{border-top:1px solid #cce1d1;padding:7px 0;line-height:1.6}
+.phrase-pattern{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:#b45309;margin-bottom:2px}
+.phrase-en{font-size:13px;font-family:Georgia,serif;font-weight:700;overflow-wrap:anywhere}
+.phrase-ja{font-size:12px;color:#14532d}
+.phrase-note{font-size:11px;color:#57534e}
+.chunk-question{grid-column:1/-1;font-size:12px;color:#1d4ed8;display:inline-block;margin-top:4px}
+.chunk-gloss .gloss-disclaimer{font-size:11px;color:var(--muted);line-height:1.7;margin:4px 0}
 .chunk-lex .gloss-disclaimer{font-size:11px;color:var(--muted);line-height:1.6;margin:7px 0}
 </style>
 </head>
@@ -462,7 +494,7 @@ function buildDialogueParagraphDetails(day,glossary,contextGlossary=new Map()){
     const wordFor=(word,index,context)=>{
       const spoken=context.match(/^([A-Za-z]+)\.(?:\s|$)/);
       if(index===0&&((spoken&&spoken[1]===word)||(!spoken&&word==="Aph"&&/^Aph Assuredly/.test(context)))&&speakers[word])
-        return {word,ja:speakers[word]+"（話者名）",note:"対話の発言者を示す略記。通常の英単語の意味ではありません。"};
+        return {word,ja:speakers[word]+"（話者名）",note:"対話の発言者を示す略記。通常の英単語の意味ではありません。",pos:"話者名",form:"略記",contextual:true};
       const key=word.toLowerCase().replace(/’/g,"'");
       const occurrence=(occurrenceCounts.get(key)||0)+1;
       occurrenceCounts.set(key,occurrence);
@@ -500,6 +532,108 @@ function buildDialogueParagraphDetails(day,glossary,contextGlossary=new Map()){
       vocabulary:important.map(x=>({word:x.word,ja:x.ja,note:x.note}))
     };
   });
+}
+
+// ===== 文脈単語帳（日次エッセイ版 literature.html と同じ表示規則）=====
+// 「文脈」＝この文で確認した意味、「辞書」＝英和辞典の基本的な意味。数語で意味をなす部分は「熟語」としてまとめ、その下に構成語を並べる。
+const SHARED_DICTIONARY_FILES=["books/happy-prince/lexicon.json","books/happy-prince/extended-glossary.json","literature/essay-glossary-abcdef.json","literature/essay-glossary-ghijkl.json","literature/essay-glossary-mnopqr.json","literature/essay-glossary-stuv.json","literature/essay-glossary-wxyz.json","literature/essay-glossary-custom.json","literature/essay-glossary-recent.json","literature/essay-glossary-legacy-gapfill.json"];
+let sharedDictionary=null,sharedDictionaryPromise=null;
+function ensureSharedDictionary(){
+  if(!sharedDictionaryPromise)sharedDictionaryPromise=Promise.all(SHARED_DICTIONARY_FILES.map(f=>loadJson(f).catch(()=>[])))
+    .then(files=>{sharedDictionary=new Map(files.flat().filter(x=>x&&typeof x.word==="string").map(x=>[normWord(x.word),x]));return sharedDictionary;})
+    .catch(err=>{sharedDictionaryPromise=null;sharedDictionary=new Map();console.warn("英和辞典を読み込めませんでした",err);return sharedDictionary;});
+  return sharedDictionaryPromise;
+}
+function normWord(w){return String(w).toLowerCase().replace(/’/g,"'");}
+function lemmaCandidates(word){
+  const out=[];const add=(b,d)=>{if(b&&b!==word&&!out.some(x=>x.base===b))out.push({base:b,description:d});};
+  if(word.endsWith("'s"))add(word.slice(0,-2),"所有格");
+  if(word.endsWith("ies")&&word.length>4)add(word.slice(0,-3)+"y","複数形または三人称単数形");
+  if(word.endsWith("ing")&&word.length>5){add(word.slice(0,-3),"現在分詞または動名詞");add(word.slice(0,-3)+"e","現在分詞または動名詞");}
+  if(word.endsWith("ed")&&word.length>4){add(word.slice(0,-2),"過去形または過去分詞");add(word.slice(0,-1),"過去形または過去分詞");}
+  if(word.endsWith("es")&&word.length>3){add(word.slice(0,-2),"複数形または三人称単数形");add(word.slice(0,-1),"複数形または三人称単数形");}
+  else if(word.endsWith("s")&&word.length>2)add(word.slice(0,-1),"複数形または三人称単数形");
+  if(word.endsWith("er")&&word.length>4)add(word.slice(0,-2),"比較級の可能性");
+  if(word.endsWith("est")&&word.length>5)add(word.slice(0,-3),"最上級の可能性");
+  return out;
+}
+function dictionaryEntry(token,lemma){
+  const key=normWord(token);
+  const pools=[sharedDictionary,bookGlossary].filter(Boolean);
+  for(const pool of pools){const e=pool.get(key);if(e&&typeof e.ja==="string")return e;}
+  const bases=[...(lemma?[{base:normWord(lemma)}]:[]),...lemmaCandidates(key)];
+  for(const c of bases)for(const pool of pools){const e=pool.get(c.base);if(e&&typeof e.ja==="string")return {...e,lemma:c.base};}
+  return null;
+}
+// 辞書の訳は見出しの最初の意味だけを短く表示する
+function shortDict(text){
+  let t=String(text||"").split(/[／\/;；]/)[0].replace(/[『』]/g,"").replace(/《[^》]*》/g,"").replace(/\s+/g," ").trim();
+  if(t.length>32)t=t.slice(0,32)+"…";
+  return t;
+}
+function chunkAskPrompt(paragraphIndex,en,question){
+  const place=book.title+"（"+book.author+"） / Day "+current+" / 段落 "+(paragraphIndex+1);
+  return "英語の原書を読んでいます。以下の作品・箇所について、日本語で説明してください。\n\n作品・位置："+place+
+    "\n\n段落の英文：\n"+getDay().paragraphs[paragraphIndex]+"\n\n注目する表現："+en+"\n\n質問："+question+"\n\n質問への回答から始めてください。";
+}
+function chunkAskUrl(paragraphIndex,en,question="このチャンク内の全単語について、原文の語順で一語ずつ品詞・この文脈での意味・活用を教えてください。"){
+  return "https://chatgpt.com/?prompt="+encodeURIComponent(chunkAskPrompt(paragraphIndex,en,question));
+}
+// チャンクの idioms（{en, ja, note}）に一致する連続した語を1つの「熟語」単位にまとめる
+function groupBookUnits(chunk){
+  const words=Array.isArray(chunk.words)?chunk.words:[];
+  const idioms=(Array.isArray(chunk.idioms)?chunk.idioms:[]).map(x=>({...x,parts:String(x.en||"").trim().split(/\s+/).map(normWord)})).filter(x=>x.parts.length>1);
+  const out=[];
+  for(let k=0;k<words.length;){
+    const hit=idioms.find(id=>id.parts.every((p,n)=>words[k+n]&&normWord(words[k+n].word)===p));
+    if(hit){out.push({idiom:hit,words:words.slice(k,k+hit.parts.length)});k+=hit.parts.length;}
+    else{out.push({word:words[k]});k++;}
+  }
+  return out;
+}
+function renderBookWordLine(w,paragraphIndex,en,inIdiom=false){
+  const dict=dictionaryEntry(w.word,w.lemma);
+  const dictText=dict?shortDict(dict.ja):"";
+  const rows=[];
+  if(w.contextual&&w.ja)rows.push('<div class="sense-row"><span class="word-kind context">文脈</span><span class="word-meaning" lang="ja">'+safe(w.ja)+'</span></div>');
+  const fallback=!w.contextual&&w.ja?shortDict(w.ja):"";
+  const shownDict=dictText||fallback;
+  if(shownDict&&!(w.contextual&&shownDict===w.ja))rows.push('<div class="sense-row"><span class="word-kind">辞書</span><span class="word-meaning dict" lang="ja">'+safe(shownDict)+'</span></div>');
+  if(!rows.length){
+    return '<div class="word-line'+(inIdiom?' sub':'')+'"><div class="word-head"><strong class="word-en" lang="en">'+safe(w.word)+'</strong>'+
+      '<span class="word-meaning unlisted" lang="ja">未登録</span><a class="word-ask" href="'+safe(chunkAskUrl(paragraphIndex,en,"次の英単語について、品詞・この文章での意味・語形変化を具体的に説明してください："+w.word))+'" target="_blank" rel="noopener noreferrer">意味を質問 ↗</a></div></div>';
+  }
+  const detail=[];
+  if(w.pos)detail.push("品詞："+w.pos);
+  const lemma=w.lemma||(dict&&dict.lemma);
+  if(lemma&&normWord(lemma)!==normWord(w.word))detail.push("原形："+lemma);
+  if(w.form)detail.push("語形："+w.form);
+  const dictNote=!w.contextual&&w.note&&!/英和辞典の一般的な語義|一般語義|文脈/.test(w.note)?w.note:"";
+  const usage=[detail.join(" ／ "),w.contextual?w.note:dictNote].filter(Boolean);
+  return '<div class="word-line'+(inIdiom?' sub':'')+'"><div class="word-head"><strong class="word-en" lang="en">'+safe(w.word)+'</strong>'+
+    (w.pos?'<span class="word-pos">'+safe(w.pos)+'</span>':'')+'</div>'+rows.join("")+
+    usage.map(u=>'<p class="word-usage" lang="ja">'+safe(u)+'</p>').join("")+'</div>';
+}
+function renderBookGloss(paragraphIndex,chunkIndex){
+  const detail=getDay().paragraphDetails?.[paragraphIndex];
+  const chunk=detail?.chunks?.[chunkIndex];
+  if(!chunk)return "";
+  const en=chunk.en||"";
+  const lowerEn=en.toLowerCase();
+  const phrases=[...(Array.isArray(chunk.phrases)?chunk.phrases:[]),
+    ...((detail.expressions||[]).filter(x=>x&&x.en&&x.ja&&lowerEn.includes(String(x.en).toLowerCase())&&String(x.en).trim()!==en.trim()))];
+  const phrasePanel=phrases.length?'<div class="phrase-section"><div class="phrase-heading">このチャンクの重要表現（'+phrases.length+'件）</div>'+
+    phrases.map(p=>'<div class="phrase-line">'+(p.pattern?'<div class="phrase-pattern" lang="en">型：'+safe(p.pattern)+'</div>':'')+
+      '<div class="phrase-en" lang="en">'+safe(p.en)+'</div><div class="phrase-ja" lang="ja">'+safe(p.ja)+'</div>'+
+      (p.note?'<div class="phrase-note" lang="ja">'+safe(p.note)+'</div>':'')+'</div>').join("")+'</div>':"";
+  const words=groupBookUnits(chunk).map(u=>u.idiom
+    ?'<div class="word-line idiom"><div class="word-head"><strong class="word-en" lang="en">'+safe(u.words.map(w=>w.word).join(" "))+'</strong>'+
+      '<span class="word-kind idiom">熟語</span><span class="word-meaning" lang="ja">'+safe(u.idiom.ja||"")+'</span></div>'+
+      (u.idiom.note?'<p class="word-usage" lang="ja">'+safe(u.idiom.note)+'</p>':'')+
+      '<div class="idiom-parts">'+u.words.map(w=>renderBookWordLine(w,paragraphIndex,en,true)).join("")+'</div></div>'
+    :renderBookWordLine(u.word,paragraphIndex,en)).join("");
+  return '<p class="gloss-disclaimer">「文脈」はこの文での意味、「辞書」は辞典の基本的な意味です。数語が合わさって意味になる部分は「熟語」としてまとめ、その下に構成する各語の意味を並べています。</p>'+
+    phrasePanel+'<div class="chunk-words">'+words+'</div>';
 }
 
 function render(){
@@ -542,8 +676,10 @@ function render(){
     if(showNotes&&detail){
       const chunkHtml=detail.chunks.map((c,j)=>{
         const fullGloss=Array.isArray(c.words)?c.words:[];
-        const glossary=fullGloss.map(w=>'<div class="gloss-row"><strong class="gloss-word" lang="en">'+safe(w.word)+'</strong><div class="sense-row"><span class="word-kind'+(w.contextual?' context':'')+'">'+(w.contextual?'文脈':'辞書')+'</span><span class="word-meaning" lang="ja">'+safe(w.ja)+'</span></div>'+((w.pos||w.form||w.note)?'<div class="word-usage" lang="ja">'+safe([w.pos,w.form].filter(Boolean).join('／')+(w.note?((w.pos||w.form)?' — ':'')+w.note:''))+'</div>':'')+'</div>').join("");
-        const wordPanel='<details class="chunk-lex"><summary>文脈単語帳（'+fullGloss.length+'語・文脈訳'+fullGloss.filter(w=>w.contextual).length+'語）</summary><p class="gloss-disclaimer">「文脈」はこの文で確認した訳、「辞書」は一般語義です。辞書訳は本文での意味と異なる場合があります。</p><div>'+glossary+'</div></details>';
+        const units=groupBookUnits(c);
+        const ctxCount=fullGloss.filter(w=>w.contextual).length,idiomCount=units.filter(u=>u.idiom).length;
+        const wordPanel='<details class="chunk-gloss" data-gloss="'+i+':'+j+'"><summary>文脈単語帳（'+fullGloss.length+'語・文脈訳'+ctxCount+'語'+(idiomCount?'・熟語'+idiomCount+'件':'')+'）</summary><p class="gloss-disclaimer">開くと単語の意味を読み込みます…</p></details>'+
+          '<a class="chunk-question" href="'+safe(chunkAskUrl(i,c.en))+'" target="_blank" rel="noopener noreferrer">↗ このチャンクの全単語をチャッピーに質問</a>';
         return '<li class="chunk-row"><div><div class="session-label">CHUNK '+String(j+1).padStart(2,"0")+' / '+detail.chunks.length+'</div><div class="chunk-en" lang="en">'+safe(c.en)+'</div><div class="chunk-role" lang="ja">'+safe(c.role)+'</div></div><button class="btn tiny" data-read-chunk="'+i+':'+j+'" type="button" aria-label="チャンク'+(j+1)+'を英語で読む">▶</button><div class="chunk-translation" lang="ja"><span class="translation-label">'+(c.translationStatus==='complete'||(!c.translationStatus&&c.ja)?'日本語訳':c.translationStatus==='paragraph-reference'?'段落訳を参照':'翻訳状況')+'</span>'+safe(c.ja)+'</div>'+wordPanel+(c.hint?'<div class="chunk-extra" lang="ja">構文・読解の補足：'+safe(c.hint)+'</div>':"")+'</li>';
       }).join("");
       const expressions=(detail.expressions||[]).map(x=>'<li><span class="focus-en" lang="en">'+safe(x.en)+'</span><span class="focus-ja" lang="ja">'+safe(x.ja)+'</span></li>').join("");
@@ -758,6 +894,16 @@ $("textContent").addEventListener("click",async(e)=>{
   const p=getDay().paragraphs[Number(btn.dataset.readIndex)];
   if(p)speakParagraphs([p]);
 });
+$("textContent").addEventListener("toggle",async(e)=>{
+  const panel=e.target;
+  if(!(panel instanceof HTMLDetailsElement)||!panel.open||!panel.dataset.gloss||panel.dataset.filled)return;
+  const [pi,ci]=panel.dataset.gloss.split(":").map(Number);
+  await ensureSharedDictionary();
+  const summary=panel.querySelector("summary");
+  panel.innerHTML="";panel.appendChild(summary);
+  panel.insertAdjacentHTML("beforeend",renderBookGloss(pi,ci));
+  panel.dataset.filled="1";
+},true);
 $("prevDay").addEventListener("click",()=>changeDay(current-1));
 $("nextDay").addEventListener("click",()=>changeDay(current+1));
 $("completeDay").addEventListener("click",()=>toggleChapterRead(current));
