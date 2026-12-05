@@ -476,6 +476,8 @@ function dialogueContextKey(day,paragraph,word,occurrence){
 function buildDialogueParagraphDetails(day,glossary,contextGlossary=new Map()){
   const hasTranslation=Array.isArray(day.jp)&&day.jp.length===day.paragraphs.length;
   const tokenRe=/[\p{L}]+(?:['’\-][\p{L}]+)*/gu;
+  // 対話作品（話者ラベル付きの辞書を持つ）は「発言」、地の文の作品は「段落」と呼ぶ
+  const unit=glossary.size?"発言":"段落";
   return day.paragraphs.map((paragraph,pi)=>{
     // チャンク境界はデータ（chunk-translations の {en,ja}）を正とする。旧形式（訳文の配列）のみ自動分割にフォールバック。
     const stored=day.chunkTranslations?.[pi];
@@ -512,12 +514,12 @@ function buildDialogueParagraphDetails(day,glossary,contextGlossary=new Map()){
       return list.map(w=>({...w,contextual:w.contextual!==false}));
     };
     const chunks=parts.map((en,index)=>({
-      en,role:index===0?"発言の導入・主題":"発言の続き・意味のまとまり",
+      en,role:index===0?unit+"の導入・主題":unit+"の続き・意味のまとまり",
       ja:aligned?.[index]||(hasTranslation&&parts.length===1?day.jp[pi]
         :hasTranslation?"段落全体の日本語訳をご参照ください（この部分だけの訳は未校正）。"
         :"段落訳準備中。"),
       translationStatus:aligned?"complete":hasTranslation?(parts.length===1?"complete":"paragraph-reference"):"pending",
-      hint:"原文を意味のまとまりで分割。話者と修飾語の係り先を確認してください。",
+      hint:"原文を意味のまとまりで分割。"+(unit==="発言"?"話者と":"主語・述語と")+"修飾語の係り先を確認してください。",
       words:storedWords(index,en)||(en.match(tokenRe)||[]).map((word,i)=>wordFor(word,i,en)),
       idioms:explicit&&Array.isArray(stored[index].idioms)?stored[index].idioms:undefined,
       phrases:explicit&&Array.isArray(stored[index].phrases)?stored[index].phrases:undefined
@@ -527,10 +529,10 @@ function buildDialogueParagraphDetails(day,glossary,contextGlossary=new Map()){
     const important=(distinct.length?distinct:allWords).slice(0,4);
     const firstChunk=parts[0].trim();
     return {
-      summary:(aligned?"この発言は全チャンクに日本語対訳があります。":hasTranslation?"この発言には日本語全訳があります。":"英文先行公開。")+"各単語の語義も原文順に確認できます。",
+      summary:(aligned?"この"+unit+"は全チャンクに日本語対訳があります。":hasTranslation?"この"+unit+"には日本語全訳があります。":"英文先行公開。")+"各単語の語義も原文順に確認できます。",
       paragraphTranslation:hasTranslation?day.jp[pi]:"",
       chunks,
-      expressions:[{en:firstChunk,ja:"この段落の導入部分。次の発言との関係を確かめる。"}],
+      expressions:[{en:firstChunk,ja:"この段落の導入部分。次の"+unit+"との関係を確かめる。"}],
       vocabulary:important.map(x=>({word:x.word,ja:x.ja,note:x.note}))
     };
   });
@@ -689,7 +691,7 @@ function render(){
       detailsHtml='<details class="paragraph-help" open><summary>段落'+(i+1)+'のチャンク・単語解説<span class="counts">'+detail.chunks.length+'チャンク / '+detail.vocabulary.length+'語</span></summary>'+
         '<p class="help-intro" lang="ja">'+(book.chunkTranslationBase&&!book.glossaryData?'各チャンクに日本語対訳と、全単語のこの文での意味（品詞・原形と活用つき）を収録しています。':book.chunkTranslationBase?'この作品にはチャンク対訳があります。確認済みの語義は「文脈訳」として共通辞書より優先します。それ以外の語は一般辞書の意味を表示するため、文脈と照合してください。':book.glossaryData?'本文を意味のまとまりに分割し、冠詞・前置詞・固有名詞を含む全単語の訳語を原文順に表示します。辞書の一般語義は文脈に合わない場合があります。各発言の日本語全訳は折りたたみ表示、チャンク単位の精密な対応訳は未校正です。':'各チャンクには対応する日本語訳を収録しました。「このチャンクの全単語」を開くと、冠詞・前置詞なども含め、全単語の意味と用法を原文の順番で確認できます。')+'</p>'+
         '<p class="paragraph-summary" lang="ja">'+safe(detail.summary)+'</p>'+
-        ((book.glossaryData||book.chunkTranslationBase)&&detail.paragraphTranslation?'<details class="paragraph-translation"><summary>この発言の日本語全訳を表示</summary><p class="jp" lang="ja">'+safe(detail.paragraphTranslation)+'</p></details>':'')+
+        ((book.glossaryData||book.chunkTranslationBase)&&detail.paragraphTranslation?'<details class="paragraph-translation"><summary>この'+(book.glossaryData?'発言':'段落')+'の日本語全訳を表示</summary><p class="jp" lang="ja">'+safe(detail.paragraphTranslation)+'</p></details>':'')+
         '<h4>全文チャンク分解・日本語訳・全単語の解説</h4><ol class="chunks">'+chunkHtml+'</ol>'+
         '<h4>重要表現・構文</h4><ul class="focus-list">'+expressions+'</ul>'+
         '<h4>段落内の単語・熟語</h4><div class="word-list">'+vocabulary+'</div></details>';

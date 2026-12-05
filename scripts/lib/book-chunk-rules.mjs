@@ -26,6 +26,13 @@ export const CLAUSE_STARTERS=new Set((
   "how what why"
 ).split(/\s+/));
 
+// 「前置詞＋関係詞・疑問詞」（from which / to whom / in what …）の直前も節の切れ目として認める
+const RELATIVE_PREPOSITIONS=new Set("of in on at to from by with for into upon under through about over against without among between beyond".split(" "));
+export function prepositionalRelative(chunk){
+  const [a,b]=(chunk.trim().toLowerCase().match(/[a-z]+/g)||[]);
+  return RELATIVE_PREPOSITIONS.has(a)&&["which","whom","whose","what"].includes(b);
+}
+
 // 文末と見なさない略語：敬称（どこでも）と、段落先頭の話者ラベル（Prom. / Zeus. など）
 const ABBREV=/(?:^|\s)(?:Mr|Mrs|Dr|St|Mt)\.$/;
 const SPEAKER_LABEL=/^[A-Z][a-z]{0,5}\.$/;
@@ -146,7 +153,7 @@ export function lintChunks(paragraph,chunks){
       const next=firstToken(chunks[i+1]);
       if(DANGLING_END.has(last)&&!endsWithPunct(c))
         add("error",i,"R3",`機能語「${last}」で切れている（次の語と一体で読む語）`);
-      else if(!endsWithPunct(c)&&!CLAUSE_STARTERS.has(next))
+      else if(!endsWithPunct(c)&&!CLAUSE_STARTERS.has(next)&&!prepositionalRelative(chunks[i+1]))
         add("error",i,"R2",`句読点でも節の切れ目でもない位置で切れている（…${c.trim().split(/\s+/).slice(-2).join(" ")} / ${chunks[i+1].trim().split(/\s+/).slice(0,2).join(" ")}…）`);
     }
     // 文をまたぐチャンク：文の途中から始まり次の文へ入る、または長い複数文
