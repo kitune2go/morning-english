@@ -49,23 +49,35 @@
           "words": [
             {
               "word": "What",
-              "ja": "何・〜すること",
-              "note": "疑問詞・関係詞"
+              "ja": "なんと",
+              "note": "感嘆文の What a ～!",
+              "pos": "限定詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "a",
-              "ja": "一つの・ある",
-              "note": "不定冠詞。数や初出のものに付く"
+              "ja": "（強調の a）",
+              "note": "感嘆・強調の表現の中の不定冠詞。訳さない",
+              "pos": "冠詞",
+              "form": "不定冠詞",
+              "contextual": true
             },
             {
               "word": "strange",
-              "ja": "奇妙な・見知らぬ",
-              "note": "strange lands では未知の"
+              "ja": "奇妙な",
+              "note": "strange lands では未知の",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "thing",
-              "ja": "もの・こと",
-              "note": "事物"
+              "ja": "こと",
+              "note": "事物",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -78,47 +90,74 @@
             {
               "word": "said",
               "ja": "言った",
-              "note": "say の過去形"
+              "note": "say の過去形",
+              "pos": "動詞",
+              "form": "say の過去形",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "overseer",
               "ja": "監督者",
-              "note": "工場・作業者を見守る人"
+              "note": "工場・作業者を見守る人",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "of",
-              "ja": "〜の・〜からなる",
-              "note": "所属・材料を表す"
+              "ja": "〜の",
+              "note": "名詞と名詞を結ぶ",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "workmen",
               "ja": "労働者たち",
-              "note": "workman の複数形"
+              "note": "workman の複数形",
+              "pos": "名詞",
+              "form": "複数（原形 workman）",
+              "contextual": true
             },
             {
               "word": "at",
-              "ja": "〜に・〜で",
-              "note": "時刻・場所・対象を示す"
+              "ja": "〜で",
+              "note": "場所を表す",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "foundry",
               "ja": "鋳造工場",
-              "note": "溶けた金属を鋳型へ入れる工場"
+              "note": "溶けた金属を鋳型へ入れる工場",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -130,53 +169,83 @@
           "words": [
             {
               "word": "This",
-              "ja": "これ・この",
-              "note": "近いものを指す"
+              "ja": "この",
+              "note": "近いものを指す",
+              "pos": "限定詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "broken",
               "ja": "壊れた",
-              "note": "break の過去分詞"
+              "note": "break の過去分詞",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "lead",
-              "ja": "鉛",
-              "note": "金属の鉛。動詞 lead と読みが異なる"
+              "ja": "鉛（の）",
+              "note": "lead heart で「鉛の心臓」。名詞が形容詞的に働く",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "heart",
-              "ja": "心臓・心",
-              "note": "身体器官と心情"
+              "ja": "心臓",
+              "note": "身体器官と心情",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "will",
-              "ja": "〜するだろう・〜するつもり",
-              "note": "未来・意思"
+              "ja": "〜だろう",
+              "note": "未来・推量を表す will",
+              "pos": "助動詞",
+              "form": "助動詞（活用なし）",
+              "contextual": true
             },
             {
               "word": "not",
               "ja": "〜ではない",
-              "note": "否定の副詞"
+              "note": "否定の副詞",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "melt",
-              "ja": "溶ける・溶かす",
-              "note": "金属に対して使う"
+              "ja": "溶ける",
+              "note": "金属に対して使う",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "in",
-              "ja": "〜の中に・〜で",
-              "note": "場所・時間の前置詞"
+              "ja": "〜で",
+              "note": "場所・状態を表す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "furnace",
               "ja": "炉",
-              "note": "金属を高温で溶かす設備"
+              "note": "金属を高温で溶かす設備",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -189,27 +258,42 @@
             {
               "word": "We",
               "ja": "私たちは",
-              "note": "一人称複数主格"
+              "note": "一人称複数主格",
+              "pos": "代名詞",
+              "form": "一人称複数主格",
+              "contextual": true
             },
             {
               "word": "must",
               "ja": "〜しなければならない",
-              "note": "義務・強い推量"
+              "note": "義務・強い推量",
+              "pos": "助動詞",
+              "form": "助動詞（活用なし）",
+              "contextual": true
             },
             {
               "word": "throw",
               "ja": "投げる",
-              "note": "物を放つ"
+              "note": "物を放つ",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "it",
-              "ja": "それは・それを",
-              "note": "三人称単数の代名詞"
+              "ja": "それを",
+              "note": "目的語",
+              "pos": "代名詞",
+              "form": "三人称単数目的格",
+              "contextual": true
             },
             {
               "word": "away",
-              "ja": "離れて・去って",
-              "note": "移動・距離を表す"
+              "ja": "（throw away で）捨てて",
+              "note": "throw away は「捨てる」",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             }
           ]
         },
@@ -221,38 +305,59 @@
           "words": [
             {
               "word": "So",
-              "ja": "だから・それほど・とても",
-              "note": "結果・程度"
+              "ja": "そこで",
+              "note": "文頭の So。前の出来事を受けて",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "they",
-              "ja": "彼らは・彼女らは",
-              "note": "三人称複数主格"
+              "ja": "彼らは",
+              "note": "主語",
+              "pos": "代名詞",
+              "form": "三人称複数主格",
+              "contextual": true
             },
             {
               "word": "threw",
               "ja": "投げた",
-              "note": "throw の過去形"
+              "note": "throw の過去形",
+              "pos": "動詞",
+              "form": "throw の過去形",
+              "contextual": true
             },
             {
               "word": "it",
-              "ja": "それは・それを",
-              "note": "三人称単数の代名詞"
+              "ja": "それを",
+              "note": "目的語",
+              "pos": "代名詞",
+              "form": "三人称単数目的格",
+              "contextual": true
             },
             {
               "word": "on",
-              "ja": "〜の上に・〜で",
-              "note": "接触・時間の前置詞"
+              "ja": "〜の上に",
+              "note": "接触・位置を表す",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "a",
-              "ja": "一つの・ある",
-              "note": "不定冠詞。数や初出のものに付く"
+              "ja": "一つの",
+              "note": "不定冠詞。初めて話題に出るものを導く",
+              "pos": "冠詞",
+              "form": "不定冠詞",
+              "contextual": true
             },
             {
               "word": "dust-heap",
               "ja": "ごみの山",
-              "note": "ほこりやごみの堆積"
+              "note": "ほこりやごみの堆積",
+              "pos": "名詞",
+              "form": "複合語・単数",
+              "contextual": true
             }
           ]
         },
@@ -264,38 +369,59 @@
           "words": [
             {
               "word": "where",
-              "ja": "どこ・〜する場所",
-              "note": "場所の疑問・関係副詞"
+              "ja": "（そこでは）〜する",
+              "note": "場所の疑問・関係副詞",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "dead",
               "ja": "死んだ",
-              "note": "die の結果状態"
+              "note": "die の結果状態",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "Swallow",
               "ja": "ツバメ",
-              "note": "鳥の名前。動詞では「飲み込む」"
+              "note": "鳥の名前。動詞では「飲み込む」",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "was",
-              "ja": "〜だった・いた",
-              "note": "be 動詞の過去単数"
+              "ja": "（進行形）〜していた",
+              "note": "進行形を作る be",
+              "pos": "助動詞",
+              "form": "be の過去形",
+              "contextual": true
             },
             {
               "word": "also",
               "ja": "〜もまた",
-              "note": "追加を表す"
+              "note": "追加を表す",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "lying",
               "ja": "横たわっている",
-              "note": "lie の現在分詞"
+              "note": "lie の現在分詞",
+              "pos": "動詞",
+              "form": "lie の現在分詞",
+              "contextual": true
             }
           ]
         }
@@ -364,52 +490,82 @@
             {
               "word": "Bring",
               "ja": "持ってくる",
-              "note": "話し手の側へ運ぶ"
+              "note": "話し手の側へ運ぶ",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "me",
-              "ja": "私を・私に",
-              "note": "一人称目的格"
+              "ja": "私に",
+              "note": "間接目的語",
+              "pos": "代名詞",
+              "form": "一人称単数目的格",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "two",
-              "ja": "二つ・二人",
-              "note": "数字"
+              "ja": "二つの",
+              "note": "数字",
+              "pos": "形容詞（数詞）",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "most",
-              "ja": "最も・大部分の",
-              "note": "最上級"
+              "ja": "最も",
+              "note": "最上級",
+              "pos": "副詞",
+              "form": "most の最上級",
+              "contextual": true
             },
             {
               "word": "precious",
-              "ja": "貴重な・尊い",
-              "note": "金銭的価値だけでない"
+              "ja": "尊い",
+              "note": "金銭的価値だけでない",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "things",
-              "ja": "ものごと・物",
-              "note": "things 複数形"
+              "ja": "もの",
+              "note": "things 複数形",
+              "pos": "名詞",
+              "form": "複数（原形 thing）",
+              "contextual": true
             },
             {
               "word": "in",
-              "ja": "〜の中に・〜で",
-              "note": "場所・時間の前置詞"
+              "ja": "〜で",
+              "note": "場所・状態を表す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "city",
-              "ja": "都市・街",
-              "note": "大きな街"
+              "ja": "街",
+              "note": "大きな街",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -422,37 +578,58 @@
             {
               "word": "said",
               "ja": "言った",
-              "note": "say の過去形"
+              "note": "say の過去形",
+              "pos": "動詞",
+              "form": "say の過去形",
+              "contextual": true
             },
             {
               "word": "God",
               "ja": "神",
-              "note": "God は一神教の神を指す"
+              "note": "God は一神教の神を指す",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "to",
-              "ja": "〜へ・〜するために",
-              "note": "前置詞または不定詞の印"
+              "ja": "〜に",
+              "note": "相手を示す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "one",
-              "ja": "一つ・一人・ある",
-              "note": "数字と代名詞"
+              "ja": "一人",
+              "note": "one of His Angels で「天使たちの一人」",
+              "pos": "代名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "of",
-              "ja": "〜の・〜からなる",
-              "note": "所属・材料を表す"
+              "ja": "〜のうちの",
+              "note": "全体の中の一部を示す",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "His",
               "ja": "彼の",
-              "note": "所有格"
+              "note": "所有格",
+              "pos": "所有格",
+              "form": "三人称単数所有格",
+              "contextual": true
             },
             {
               "word": "Angels",
               "ja": "天使たち",
-              "note": "Angel の複数形"
+              "note": "Angel の複数形",
+              "pos": "固有名詞",
+              "form": "複数（原形 angel）",
+              "contextual": true
             }
           ]
         },
@@ -464,63 +641,99 @@
           "words": [
             {
               "word": "and",
-              "ja": "そして・〜と",
-              "note": "並列・連結"
+              "ja": "そして",
+              "note": "動作・節をつなぐ",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "（訳さない）",
+              "note": "固有の呼び名・役職に付く定冠詞",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "Angel",
               "ja": "天使",
-              "note": "比喩的な容姿の描写"
+              "note": "比喩的な容姿の描写",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "brought",
               "ja": "持ってきた",
-              "note": "bring の過去・過去分詞"
+              "note": "bring の過去・過去分詞",
+              "pos": "動詞",
+              "form": "bring の過去形",
+              "contextual": true
             },
             {
               "word": "Him",
-              "ja": "彼を・彼に",
-              "note": "三人称男性の目的格"
+              "ja": "彼に",
+              "note": "間接目的語",
+              "pos": "代名詞",
+              "form": "三人称単数目的格",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "leaden",
               "ja": "鉛製の",
-              "note": "lead「鉛」から派生"
+              "note": "lead「鉛」から派生",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "heart",
-              "ja": "心臓・心",
-              "note": "身体器官と心情"
+              "ja": "心臓",
+              "note": "身体器官と心情",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "and",
-              "ja": "そして・〜と",
-              "note": "並列・連結"
+              "ja": "〜と",
+              "note": "名詞・代名詞を並べる",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "dead",
               "ja": "死んだ",
-              "note": "die の結果状態"
+              "note": "die の結果状態",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "bird",
               "ja": "鳥",
-              "note": "小鳥も含む"
+              "note": "小鳥も含む",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         }
@@ -574,33 +787,51 @@
           "words": [
             {
               "word": "You",
-              "ja": "あなたは・あなたを",
-              "note": "二人称主格・目的格"
+              "ja": "あなたは",
+              "note": "主語",
+              "pos": "代名詞",
+              "form": "二人称主格",
+              "contextual": true
             },
             {
               "word": "have",
-              "ja": "持つ・〜した",
-              "note": "所有・完了の助動詞"
+              "ja": "（完了）",
+              "note": "現在完了・過去完了を作る have",
+              "pos": "助動詞",
+              "form": "現在形",
+              "contextual": true
             },
             {
               "word": "rightly",
-              "ja": "正しく・適切に",
-              "note": "right の副詞"
+              "ja": "正しく",
+              "note": "right の副詞",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "chosen",
               "ja": "選んだ",
-              "note": "choose の過去分詞"
+              "note": "choose の過去分詞",
+              "pos": "動詞",
+              "form": "choose の過去分詞",
+              "contextual": true
             },
             {
               "word": "said",
               "ja": "言った",
-              "note": "say の過去形"
+              "note": "say の過去形",
+              "pos": "動詞",
+              "form": "say の過去形",
+              "contextual": true
             },
             {
               "word": "God",
               "ja": "神",
-              "note": "God は一神教の神を指す"
+              "note": "God は一神教の神を指す",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -612,68 +843,107 @@
           "words": [
             {
               "word": "for",
-              "ja": "〜のために・〜なので・〜の間",
-              "note": "前置詞、理由を示す接続詞"
+              "ja": "というのも",
+              "note": "理由を補足する for。神が正しく選んだと言う理由を述べる",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "in",
-              "ja": "〜の中に・〜で",
-              "note": "場所・時間の前置詞"
+              "ja": "〜で",
+              "note": "場所・状態を表す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "my",
               "ja": "私の",
-              "note": "一人称所有格"
+              "note": "一人称所有格",
+              "pos": "所有格",
+              "form": "一人称単数所有格",
+              "contextual": true
             },
             {
               "word": "garden",
               "ja": "庭",
-              "note": "植物を育てる土地"
+              "note": "植物を育てる土地",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "of",
-              "ja": "〜の・〜からなる",
-              "note": "所属・材料を表す"
+              "ja": "〜の",
+              "note": "名詞と名詞を結ぶ",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "Paradise",
-              "ja": "楽園・天国",
-              "note": "宗教的な至福の場所"
+              "ja": "楽園",
+              "note": "宗教的な至福の場所",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "this",
-              "ja": "これ・この",
-              "note": "近いものを指す"
+              "ja": "この",
+              "note": "近いものを指す",
+              "pos": "限定詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "little",
-              "ja": "小さな・少し",
-              "note": "量・大きさ"
+              "ja": "小さな",
+              "note": "形容詞",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "bird",
               "ja": "鳥",
-              "note": "小鳥も含む"
+              "note": "小鳥も含む",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "shall",
-              "ja": "〜するだろう・〜しましょう",
-              "note": "約束・提案に使う助動詞"
+              "ja": "〜であろう",
+              "note": "約束・提案に使う助動詞",
+              "pos": "助動詞",
+              "form": "助動詞（活用なし）",
+              "contextual": true
             },
             {
               "word": "sing",
               "ja": "歌う",
-              "note": "声を出して歌う"
+              "note": "声を出して歌う",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "for",
-              "ja": "〜のために・〜なので・〜の間",
-              "note": "前置詞、理由を示す接続詞"
+              "ja": "〜の間",
+              "note": "for evermore で「永遠に」",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "evermore",
               "ja": "永遠に",
-              "note": "for evermore は古風な表現"
+              "note": "for evermore は古風な表現",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             }
           ]
         },
@@ -685,63 +955,99 @@
           "words": [
             {
               "word": "and",
-              "ja": "そして・〜と",
-              "note": "並列・連結"
+              "ja": "そして",
+              "note": "動作・節をつなぐ",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "in",
-              "ja": "〜の中に・〜で",
-              "note": "場所・時間の前置詞"
+              "ja": "〜で",
+              "note": "場所・状態を表す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "my",
               "ja": "私の",
-              "note": "一人称所有格"
+              "note": "一人称所有格",
+              "pos": "所有格",
+              "form": "一人称単数所有格",
+              "contextual": true
             },
             {
               "word": "city",
-              "ja": "都市・街",
-              "note": "大きな街"
+              "ja": "街",
+              "note": "大きな街",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "of",
-              "ja": "〜の・〜からなる",
-              "note": "所属・材料を表す"
+              "ja": "〜の",
+              "note": "名詞と名詞を結ぶ",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "gold",
-              "ja": "金・黄金",
-              "note": "貴金属"
+              "ja": "黄金",
+              "note": "貴金属",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "（訳さない）",
+              "note": "固有の呼び名・役職に付く定冠詞",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "Happy",
-              "ja": "幸福な・うれしい",
-              "note": "幸福な王子の呼称"
+              "ja": "幸福な",
+              "note": "Happy Prince（幸福な王子）という呼び名の一部",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "Prince",
               "ja": "王子",
-              "note": "作品の像の名前"
+              "note": "作品の像の名前",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "shall",
-              "ja": "〜するだろう・〜しましょう",
-              "note": "約束・提案に使う助動詞"
+              "ja": "〜であろう",
+              "note": "約束・提案に使う助動詞",
+              "pos": "助動詞",
+              "form": "助動詞（活用なし）",
+              "contextual": true
             },
             {
               "word": "praise",
-              "ja": "称賛する・讃える",
-              "note": "賞賛や崇敬の言葉を述べる"
+              "ja": "たたえる",
+              "note": "賞賛や崇敬の言葉を述べる",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "me",
-              "ja": "私を・私に",
-              "note": "一人称目的格"
+              "ja": "私を",
+              "note": "目的語",
+              "pos": "代名詞",
+              "form": "一人称単数目的格",
+              "contextual": true
             }
           ]
         }

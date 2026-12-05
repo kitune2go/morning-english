@@ -31,42 +31,66 @@
             {
               "word": "I",
               "ja": "私は",
-              "note": "一人称主格"
+              "note": "一人称主格",
+              "pos": "代名詞",
+              "form": "一人称単数主格",
+              "contextual": true
             },
             {
               "word": "am",
               "ja": "〜である",
-              "note": "be 動詞の一人称現在"
+              "note": "be 動詞の一人称現在",
+              "pos": "動詞",
+              "form": "be の現在形",
+              "contextual": true
             },
             {
               "word": "beginning",
               "ja": "始めている",
-              "note": "begin の現在分詞"
+              "note": "begin の現在分詞",
+              "pos": "動詞",
+              "form": "begin の現在分詞",
+              "contextual": true
             },
             {
               "word": "to",
-              "ja": "〜へ・〜するために",
-              "note": "前置詞または不定詞の印"
+              "ja": "〜すること",
+              "note": "動詞の目的語・補語になる不定詞の to",
+              "pos": "不定詞の印",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "be",
-              "ja": "〜である・いる",
-              "note": "動詞の原形"
+              "ja": "（受動態）〜される",
+              "note": "受動態を作る be",
+              "pos": "助動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "appreciated",
               "ja": "評価された",
-              "note": "appreciate の受動態"
+              "note": "appreciate の受動態",
+              "pos": "動詞",
+              "form": "appreciate の過去分詞",
+              "contextual": true
             },
             {
               "word": "he",
               "ja": "彼は",
-              "note": "三人称男性の主格"
+              "note": "三人称男性の主格",
+              "pos": "代名詞",
+              "form": "三人称単数主格",
+              "contextual": true
             },
             {
               "word": "cried",
-              "ja": "叫んだ・泣いた",
-              "note": "cry の過去形。文脈で区別"
+              "ja": "叫んだ",
+              "note": "cry の過去形。文脈で区別",
+              "pos": "動詞",
+              "form": "cry の過去形",
+              "contextual": true
             }
           ]
         },
@@ -78,33 +102,51 @@
           "words": [
             {
               "word": "this",
-              "ja": "これ・この",
-              "note": "近いものを指す"
+              "ja": "これ（＝サファイア）",
+              "note": "近いものを指す",
+              "pos": "代名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "is",
-              "ja": "〜である・いる",
-              "note": "be 動詞三人称単数"
+              "ja": "〜である",
+              "note": "主語と補語を結ぶ be",
+              "pos": "動詞",
+              "form": "be の三人称単数現在形",
+              "contextual": true
             },
             {
               "word": "from",
               "ja": "〜から",
-              "note": "出発点・材料・起源"
+              "note": "出発点・材料・起源",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "some",
-              "ja": "いくらかの・ある",
-              "note": "不特定の量"
+              "ja": "ある",
+              "note": "不特定の量",
+              "pos": "限定詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "great",
-              "ja": "大きな・偉大な",
-              "note": "大きさ・重要性"
+              "ja": "熱烈な",
+              "note": "great admirer で「熱烈な崇拝者」",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "admirer",
-              "ja": "支持者・称賛者",
-              "note": "admire する人"
+              "ja": "崇拝者",
+              "note": "admire する人",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -116,58 +158,91 @@
           "words": [
             {
               "word": "Now",
-              "ja": "今・もう",
-              "note": "現在時点"
+              "ja": "今",
+              "note": "現在時点",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "I",
               "ja": "私は",
-              "note": "一人称主格"
+              "note": "一人称主格",
+              "pos": "代名詞",
+              "form": "一人称単数主格",
+              "contextual": true
             },
             {
               "word": "can",
               "ja": "〜できる",
-              "note": "能力・可能性を示す助動詞"
+              "note": "能力・可能性を示す助動詞",
+              "pos": "助動詞",
+              "form": "助動詞（活用なし）",
+              "contextual": true
             },
             {
               "word": "finish",
-              "ja": "終える・完成させる",
-              "note": "戯曲を書く文脈"
+              "ja": "書き上げる",
+              "note": "戯曲を書く文脈",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "my",
               "ja": "私の",
-              "note": "一人称所有格"
+              "note": "一人称所有格",
+              "pos": "所有格",
+              "form": "一人称単数所有格",
+              "contextual": true
             },
             {
               "word": "play",
-              "ja": "劇・演劇・遊ぶ",
-              "note": "戯曲では名詞"
+              "ja": "戯曲",
+              "note": "若者が書いている脚本",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "and",
-              "ja": "そして・〜と",
-              "note": "並列・連結"
+              "ja": "そして",
+              "note": "動作・節をつなぐ",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "he",
               "ja": "彼は",
-              "note": "三人称男性の主格"
+              "note": "三人称男性の主格",
+              "pos": "代名詞",
+              "form": "三人称単数主格",
+              "contextual": true
             },
             {
               "word": "looked",
-              "ja": "見た・見えた",
-              "note": "look の過去形"
+              "ja": "〜に見えた",
+              "note": "look + 形容詞 で「〜に見える」",
+              "pos": "動詞",
+              "form": "look の過去形",
+              "contextual": true
             },
             {
               "word": "quite",
-              "ja": "かなり・すっかり・まったく",
-              "note": "程度の副詞"
+              "ja": "すっかり",
+              "note": "程度の副詞。happy を強める",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "happy",
-              "ja": "幸福な・うれしい",
-              "note": "幸福な王子の呼称"
+              "ja": "幸せな",
+              "note": "形容詞",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             }
           ]
         }
@@ -206,53 +281,83 @@
           "words": [
             {
               "word": "The",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "最上級・序数・same/next などに付く定冠詞",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "next",
-              "ja": "次の・来〜",
-              "note": "順序・時間"
+              "ja": "次の",
+              "note": "順序・時間",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "day",
-              "ja": "日・昼間",
-              "note": "時間単位"
+              "ja": "日",
+              "note": "時間単位",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "（訳さない）",
+              "note": "固有の呼び名・役職に付く定冠詞",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "Swallow",
               "ja": "ツバメ",
-              "note": "鳥の名前。動詞では「飲み込む」"
+              "note": "鳥の名前。動詞では「飲み込む」",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "flew",
               "ja": "飛んだ",
-              "note": "fly の過去形"
+              "note": "fly の過去形",
+              "pos": "動詞",
+              "form": "fly の過去形",
+              "contextual": true
             },
             {
               "word": "down",
-              "ja": "下へ・下に",
-              "note": "方向を示す"
+              "ja": "下へ",
+              "note": "下の方向を表す副詞",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "to",
-              "ja": "〜へ・〜するために",
-              "note": "前置詞または不定詞の印"
+              "ja": "〜へ",
+              "note": "行き先・到達点を示す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "harbour",
               "ja": "港",
-              "note": "英国式綴り。米国式 harbor"
+              "note": "英国式綴り。米国式 harbor",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -265,47 +370,74 @@
             {
               "word": "He",
               "ja": "彼は",
-              "note": "三人称男性の主格"
+              "note": "三人称男性の主格",
+              "pos": "代名詞",
+              "form": "三人称単数主格",
+              "contextual": true
             },
             {
               "word": "sat",
-              "ja": "座った・止まっていた",
-              "note": "sit の過去形"
+              "ja": "止まっていた",
+              "note": "sit の過去形",
+              "pos": "動詞",
+              "form": "sit の過去形",
+              "contextual": true
             },
             {
               "word": "on",
-              "ja": "〜の上に・〜で",
-              "note": "接触・時間の前置詞"
+              "ja": "〜の上に",
+              "note": "接触・位置を表す",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "mast",
-              "ja": "マスト・帆柱",
-              "note": "船の柱"
+              "ja": "マスト",
+              "note": "船の柱",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "of",
-              "ja": "〜の・〜からなる",
-              "note": "所属・材料を表す"
+              "ja": "〜の",
+              "note": "名詞と名詞を結ぶ",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "a",
-              "ja": "一つの・ある",
-              "note": "不定冠詞。数や初出のものに付く"
+              "ja": "一つの",
+              "note": "不定冠詞。初めて話題に出るものを導く",
+              "pos": "冠詞",
+              "form": "不定冠詞",
+              "contextual": true
             },
             {
               "word": "large",
               "ja": "大きい",
-              "note": "大きさの形容"
+              "note": "大きさの形容",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "vessel",
               "ja": "船",
-              "note": "ship のやや硬い言い方"
+              "note": "ship のやや硬い言い方",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -317,68 +449,107 @@
           "words": [
             {
               "word": "and",
-              "ja": "そして・〜と",
-              "note": "並列・連結"
+              "ja": "そして",
+              "note": "動作・節をつなぐ",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "watched",
               "ja": "見守った",
-              "note": "watch の過去形"
+              "note": "watch の過去形",
+              "pos": "動詞",
+              "form": "watch の過去形",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "sailors",
               "ja": "船乗りたち",
-              "note": "sailor の複数形"
+              "note": "sailor の複数形",
+              "pos": "名詞",
+              "form": "複数（原形 sailor）",
+              "contextual": true
             },
             {
               "word": "hauling",
               "ja": "引っ張り上げている",
-              "note": "haul は力を使って引く"
+              "note": "haul は力を使って引く",
+              "pos": "動詞",
+              "form": "haul の現在分詞",
+              "contextual": true
             },
             {
               "word": "big",
               "ja": "大きい",
-              "note": "large に近い"
+              "note": "large に近い",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "chests",
-              "ja": "大箱・収納箱",
-              "note": "ここでは胸ではなく箱"
+              "ja": "大箱",
+              "note": "ここでは胸ではなく箱",
+              "pos": "名詞",
+              "form": "複数（原形 chest）",
+              "contextual": true
             },
             {
               "word": "out",
-              "ja": "外へ・外に",
-              "note": "方向を示す"
+              "ja": "外へ",
+              "note": "副詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "of",
-              "ja": "〜の・〜からなる",
-              "note": "所属・材料を表す"
+              "ja": "〜から",
+              "note": "out of で「〜から外へ」",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "hold",
               "ja": "船倉",
-              "note": "船内の貨物室"
+              "note": "船内の貨物室",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "with",
-              "ja": "〜と一緒に・〜を用いて",
-              "note": "同行・手段・所持"
+              "ja": "〜で",
+              "note": "道具・材料・様子を表す",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "ropes",
               "ja": "ロープ",
-              "note": "rope の複数形"
+              "note": "rope の複数形",
+              "pos": "名詞",
+              "form": "複数（原形 rope）",
+              "contextual": true
             }
           ]
         },
@@ -391,47 +562,74 @@
             {
               "word": "Heave",
               "ja": "引き上げる",
-              "note": "船員の掛け声"
+              "note": "船員の掛け声",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "a-hoy",
               "ja": "よいしょ",
-              "note": "船乗りの掛け声 Heave a-hoy"
+              "note": "船乗りの掛け声 Heave a-hoy",
+              "pos": "間投詞",
+              "form": "掛け声",
+              "contextual": true
             },
             {
               "word": "they",
-              "ja": "彼らは・彼女らは",
-              "note": "三人称複数主格"
+              "ja": "彼らは",
+              "note": "主語",
+              "pos": "代名詞",
+              "form": "三人称複数主格",
+              "contextual": true
             },
             {
               "word": "shouted",
               "ja": "叫んだ",
-              "note": "shout の過去形"
+              "note": "shout の過去形",
+              "pos": "動詞",
+              "form": "shout の過去形",
+              "contextual": true
             },
             {
               "word": "as",
-              "ja": "〜として・〜のように・〜するとき",
-              "note": "比較・理由・時間"
+              "ja": "〜するたびに",
+              "note": "時を表す as。as each chest came up で「箱が上がるたびに」",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "each",
-              "ja": "それぞれ・一つ一つの",
-              "note": "個別を強調"
+              "ja": "一つ一つの",
+              "note": "個別を強調",
+              "pos": "限定詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "chest",
-              "ja": "胸・箱",
-              "note": "文脈で意味が異なる"
+              "ja": "箱",
+              "note": "文脈で意味が異なる",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "came",
               "ja": "来た",
-              "note": "come の過去形"
+              "note": "come の過去形",
+              "pos": "動詞",
+              "form": "come の過去形",
+              "contextual": true
             },
             {
               "word": "up",
-              "ja": "上へ・起きて",
-              "note": "方向・完了を示す副詞"
+              "ja": "上へ",
+              "note": "上の方向を表す副詞",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             }
           ]
         },
@@ -444,57 +642,90 @@
             {
               "word": "I",
               "ja": "私は",
-              "note": "一人称主格"
+              "note": "一人称主格",
+              "pos": "代名詞",
+              "form": "一人称単数主格",
+              "contextual": true
             },
             {
               "word": "am",
               "ja": "〜である",
-              "note": "be 動詞の一人称現在"
+              "note": "be 動詞の一人称現在",
+              "pos": "動詞",
+              "form": "be の現在形",
+              "contextual": true
             },
             {
               "word": "going",
               "ja": "行こうとしている",
-              "note": "go の現在分詞"
+              "note": "go の現在分詞",
+              "pos": "動詞",
+              "form": "go の現在分詞",
+              "contextual": true
             },
             {
               "word": "to",
-              "ja": "〜へ・〜するために",
-              "note": "前置詞または不定詞の印"
+              "ja": "〜へ",
+              "note": "行き先・到達点を示す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "Egypt",
               "ja": "エジプト",
-              "note": "ツバメの渡りの目的地"
+              "note": "ツバメの渡りの目的地",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "cried",
-              "ja": "叫んだ・泣いた",
-              "note": "cry の過去形。文脈で区別"
+              "ja": "叫んだ",
+              "note": "cry の過去形。文脈で区別",
+              "pos": "動詞",
+              "form": "cry の過去形",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "（訳さない）",
+              "note": "固有の呼び名・役職に付く定冠詞",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "Swallow",
               "ja": "ツバメ",
-              "note": "鳥の名前。動詞では「飲み込む」"
+              "note": "鳥の名前。動詞では「飲み込む」",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "but",
-              "ja": "しかし・〜を除いて",
-              "note": "逆接、nothing but で「〜だけ」"
+              "ja": "しかし",
+              "note": "逆接の接続詞",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "nobody",
               "ja": "誰も〜ない",
-              "note": "人を表す否定代名詞"
+              "note": "人を表す否定代名詞",
+              "pos": "代名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "minded",
               "ja": "気にした",
-              "note": "mind の過去形"
+              "note": "mind の過去形",
+              "pos": "動詞",
+              "form": "mind の過去形",
+              "contextual": true
             }
           ]
         },
@@ -506,63 +737,99 @@
           "words": [
             {
               "word": "and",
-              "ja": "そして・〜と",
-              "note": "並列・連結"
+              "ja": "そして",
+              "note": "動作・節をつなぐ",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "when",
-              "ja": "いつ・〜するとき",
-              "note": "疑問・時間"
+              "ja": "〜するとき",
+              "note": "時を表す接続詞",
+              "pos": "接続詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "その",
+              "note": "定冠詞。話題に出た・特定できるものを示す",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "moon",
               "ja": "月",
-              "note": "天体"
+              "note": "天体",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "rose",
               "ja": "昇った",
-              "note": "rise の過去形。花のバラも同形"
+              "note": "rise の過去形。花のバラも同形",
+              "pos": "動詞",
+              "form": "rise の過去形",
+              "contextual": true
             },
             {
               "word": "he",
               "ja": "彼は",
-              "note": "三人称男性の主格"
+              "note": "三人称男性の主格",
+              "pos": "代名詞",
+              "form": "三人称単数主格",
+              "contextual": true
             },
             {
               "word": "flew",
               "ja": "飛んだ",
-              "note": "fly の過去形"
+              "note": "fly の過去形",
+              "pos": "動詞",
+              "form": "fly の過去形",
+              "contextual": true
             },
             {
               "word": "back",
-              "ja": "戻って・後方へ",
-              "note": "復帰・方向を表す"
+              "ja": "戻って",
+              "note": "復帰・方向を表す",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "to",
-              "ja": "〜へ・〜するために",
-              "note": "前置詞または不定詞の印"
+              "ja": "〜へ",
+              "note": "行き先・到達点を示す前置詞",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "（訳さない）",
+              "note": "固有の呼び名・役職に付く定冠詞",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "Happy",
-              "ja": "幸福な・うれしい",
-              "note": "幸福な王子の呼称"
+              "ja": "幸福な",
+              "note": "Happy Prince（幸福な王子）という呼び名の一部",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "Prince",
               "ja": "王子",
-              "note": "作品の像の名前"
+              "note": "作品の像の名前",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         }
@@ -656,47 +923,74 @@
             {
               "word": "I",
               "ja": "私は",
-              "note": "一人称主格"
+              "note": "一人称主格",
+              "pos": "代名詞",
+              "form": "一人称単数主格",
+              "contextual": true
             },
             {
               "word": "am",
               "ja": "〜である",
-              "note": "be 動詞の一人称現在"
+              "note": "be 動詞の一人称現在",
+              "pos": "動詞",
+              "form": "be の現在形",
+              "contextual": true
             },
             {
               "word": "come",
               "ja": "来る",
-              "note": "come away で一緒に去る"
+              "note": "come away で一緒に去る",
+              "pos": "動詞",
+              "form": "come の過去分詞",
+              "contextual": true
             },
             {
               "word": "to",
-              "ja": "〜へ・〜するために",
-              "note": "前置詞または不定詞の印"
+              "ja": "〜するために",
+              "note": "目的を表す不定詞の to",
+              "pos": "不定詞の印",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "bid",
               "ja": "告げる",
-              "note": "bid farewell/good-bye で別れを告げる"
+              "note": "bid farewell/good-bye で別れを告げる",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "you",
-              "ja": "あなたは・あなたを",
-              "note": "二人称主格・目的格"
+              "ja": "あなたに",
+              "note": "間接目的語",
+              "pos": "代名詞",
+              "form": "二人称",
+              "contextual": true
             },
             {
               "word": "good-bye",
               "ja": "さようなら",
-              "note": "別れの挨拶"
+              "note": "別れの挨拶",
+              "pos": "名詞",
+              "form": "bid you good-bye で「別れのあいさつ」",
+              "contextual": true
             },
             {
               "word": "he",
               "ja": "彼は",
-              "note": "三人称男性の主格"
+              "note": "三人称男性の主格",
+              "pos": "代名詞",
+              "form": "三人称単数主格",
+              "contextual": true
             },
             {
               "word": "cried",
-              "ja": "叫んだ・泣いた",
-              "note": "cry の過去形。文脈で区別"
+              "ja": "叫んだ",
+              "note": "cry の過去形。文脈で区別",
+              "pos": "動詞",
+              "form": "cry の過去形",
+              "contextual": true
             }
           ]
         }
@@ -731,37 +1025,58 @@
             {
               "word": "Swallow",
               "ja": "ツバメ",
-              "note": "鳥の名前。動詞では「飲み込む」"
+              "note": "鳥の名前。動詞では「飲み込む」",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "Swallow",
               "ja": "ツバメ",
-              "note": "鳥の名前。動詞では「飲み込む」"
+              "note": "鳥の名前。動詞では「飲み込む」",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "little",
-              "ja": "小さな・少し",
-              "note": "量・大きさ"
+              "ja": "小さな",
+              "note": "形容詞",
+              "pos": "形容詞",
+              "form": "原級",
+              "contextual": true
             },
             {
               "word": "Swallow",
               "ja": "ツバメ",
-              "note": "鳥の名前。動詞では「飲み込む」"
+              "note": "鳥の名前。動詞では「飲み込む」",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "said",
               "ja": "言った",
-              "note": "say の過去形"
+              "note": "say の過去形",
+              "pos": "動詞",
+              "form": "say の過去形",
+              "contextual": true
             },
             {
               "word": "the",
-              "ja": "その・あの",
-              "note": "既出・特定の対象を示す定冠詞"
+              "ja": "（訳さない）",
+              "note": "固有の呼び名・役職に付く定冠詞",
+              "pos": "冠詞",
+              "form": "定冠詞",
+              "contextual": true
             },
             {
               "word": "Prince",
               "ja": "王子",
-              "note": "作品の像の名前"
+              "note": "作品の像の名前",
+              "pos": "固有名詞",
+              "form": "単数",
+              "contextual": true
             }
           ]
         },
@@ -773,48 +1088,75 @@
           "words": [
             {
               "word": "will",
-              "ja": "〜するだろう・〜するつもり",
-              "note": "未来・意思"
+              "ja": "〜してくれますか",
+              "note": "Will you ...? で依頼",
+              "pos": "助動詞",
+              "form": "助動詞（活用なし）",
+              "contextual": true
             },
             {
               "word": "you",
-              "ja": "あなたは・あなたを",
-              "note": "二人称主格・目的格"
+              "ja": "あなたは",
+              "note": "主語",
+              "pos": "代名詞",
+              "form": "二人称主格",
+              "contextual": true
             },
             {
               "word": "not",
               "ja": "〜ではない",
-              "note": "否定の副詞"
+              "note": "否定の副詞",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "stay",
-              "ja": "とどまる・泊まる",
-              "note": "移動せず残る"
+              "ja": "とどまる",
+              "note": "移動せず残る",
+              "pos": "動詞",
+              "form": "原形",
+              "contextual": true
             },
             {
               "word": "with",
-              "ja": "〜と一緒に・〜を用いて",
-              "note": "同行・手段・所持"
+              "ja": "〜と一緒に",
+              "note": "同伴を表す",
+              "pos": "前置詞",
+              "form": "活用なし",
+              "contextual": true
             },
             {
               "word": "me",
-              "ja": "私を・私に",
-              "note": "一人称目的格"
+              "ja": "私",
+              "note": "前置詞の目的語",
+              "pos": "代名詞",
+              "form": "一人称単数目的格",
+              "contextual": true
             },
             {
               "word": "one",
-              "ja": "一つ・一人・ある",
-              "note": "数字と代名詞"
+              "ja": "一つの",
+              "note": "one night longer で「もう一晩」",
+              "pos": "形容詞（数詞）",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "night",
               "ja": "夜",
-              "note": "時間帯"
+              "note": "時間帯",
+              "pos": "名詞",
+              "form": "単数",
+              "contextual": true
             },
             {
               "word": "longer",
-              "ja": "もっと長く・これ以上",
-              "note": "比較級"
+              "ja": "もっと長く",
+              "note": "比較級",
+              "pos": "副詞",
+              "form": "活用なし",
+              "contextual": true
             }
           ]
         }
