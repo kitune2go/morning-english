@@ -60,8 +60,15 @@ for(const book of read("books-manifest.json")){
         const next=chunks[ci+1];
         const nextJa=typeof next==="string"?next:next?.ja;
         if(ja&&nextJa&&ja.trim()===nextJa.trim())fail(`${where}: 次のチャンクと訳が同一`);
-        // 単語注釈
+        // 熟語（idioms）：本文の連続した語と一致し、訳を一つに絞る
         const tokens=en.match(TOKEN_RE)||[];
+        for(const idiom of Array.isArray(c?.idioms)?c.idioms:[]){
+          const parts=String(idiom.en||"").trim().split(/\s+/).map(keyOf);
+          const norm=tokens.map(keyOf);
+          const found=parts.length>1&&norm.some((_,s)=>parts.every((p,n)=>norm[s+n]===p));
+          if(!found)fail(`${where}: 熟語「${idiom.en}」が本文の連続した語と一致しない`);
+          if(!idiom.ja||isListing(idiom.ja))fail(`${where}: 熟語「${idiom.en}」の訳が空か列挙になっている`);
+        }
         const words=Array.isArray(c?.words)?c.words:null;
         if(words&&words.length!==tokens.length)fail(`${where}: words の数（${words.length}）が英単語数（${tokens.length}）と一致しない`);
         tokens.forEach((tok,ti)=>{
