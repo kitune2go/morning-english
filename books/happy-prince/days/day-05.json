@@ -156,9 +156,9 @@
       "summary": "王子は生前の享楽と死後に見える街の苦しみを対比する。",
       "chunks": [
         {
-          "en": "“When I was alive and had a human heart,” answered the statue, ",
+          "en": "“When I was alive and had a human heart,” ",
           "role": "時間・場面",
-          "ja": "「私が生きていて人間の心臓を持っていたころ」と像は答えた。",
+          "ja": "「私が生きていて、人間の心臓を持っていたころは」",
           "hint": "語句：alive＝生きて、human＝人間の",
           "words": [
             {
@@ -205,7 +205,15 @@
               "word": "heart",
               "ja": "心臓・心",
               "note": "身体器官と心情"
-            },
+            }
+          ]
+        },
+        {
+          "en": "answered the statue, “I did not know what tears were, ",
+          "role": "時間・場面",
+          "ja": "と像は答えた。「涙というものを知らなかった。",
+          "hint": "語句：alive＝生きて、human＝人間の ／ did not know what tears were＝涙というものを知らなかった ／ 語句：tears＝涙",
+          "words": [
             {
               "word": "answered",
               "ja": "答えた",
@@ -220,15 +228,7 @@
               "word": "statue",
               "ja": "像",
               "note": "彫像、人物をかたどった造形物"
-            }
-          ]
-        },
-        {
-          "en": "“I did not know what tears were, ",
-          "role": "主語・叙述",
-          "ja": "「私は涙というものを知らなかった。",
-          "hint": "did not know what tears were＝涙というものを知らなかった ／ 語句：tears＝涙",
-          "words": [
+            },
             {
               "word": "I",
               "ja": "私は",
@@ -267,10 +267,10 @@
           ]
         },
         {
-          "en": "for I lived in the Palace of Sans-Souci, ",
+          "en": "for I lived in the Palace of Sans-Souci, where sorrow is not allowed to enter. ",
           "role": "理由を導く接続詞",
-          "ja": "サン・スーシ宮殿に住んでいたからだ。",
-          "hint": "語句：palace＝宮殿",
+          "ja": "悲しみが入ることを許されないサン・スーシ宮殿に住んでいたからだ。",
+          "hint": "語句：palace＝宮殿 ／ 語句：sorrow＝悲しみ",
           "words": [
             {
               "word": "for",
@@ -311,15 +311,7 @@
               "word": "Sans-Souci",
               "ja": "サン・スーシ（憂いなき）",
               "note": "宮殿名。フランス語で「憂いなし」"
-            }
-          ]
-        },
-        {
-          "en": "where sorrow is not allowed to enter. ",
-          "role": "関係詞・修飾節",
-          "ja": "そこには悲しみが入ることを許されない。",
-          "hint": "語句：sorrow＝悲しみ",
-          "words": [
+            },
             {
               "word": "where",
               "ja": "どこ・〜する場所",
@@ -537,10 +529,10 @@
           ]
         },
         {
-          "en": "but I never cared to ask what lay beyond it, ",
+          "en": "but I never cared to ask what lay beyond it, everything about me was so beautiful. ",
           "role": "逆接・対比",
-          "ja": "その向こうに何があるか尋ねようとも思わなかった。",
-          "hint": "what lay beyond it＝壁の向こうに何があるのか ／ 語句：beyond＝〜の向こうに",
+          "ja": "その向こうに何があるのか尋ねようとも思わなかった。私のまわりのすべてがあまりに美しかったからだ。",
+          "hint": "what lay beyond it＝壁の向こうに何があるのか ／ 語句：beyond＝〜の向こうに ／ 前後のチャンクにつなげて読む",
           "words": [
             {
               "word": "but",
@@ -591,15 +583,7 @@
               "word": "it",
               "ja": "それは・それを",
               "note": "三人称単数の代名詞"
-            }
-          ]
-        },
-        {
-          "en": "everything about me was so beautiful. ",
-          "role": "意味のまとまり",
-          "ja": "周囲のすべてがあまりにも美しかったからだ。",
-          "hint": "前後のチャンクにつなげて読む",
-          "words": [
+            },
             {
               "word": "everything",
               "ja": "すべてのこと",
@@ -633,10 +617,10 @@
           ]
         },
         {
-          "en": "My courtiers called me the Happy Prince, and happy indeed I was, ",
+          "en": "My courtiers called me the Happy Prince, and happy indeed I was, if pleasure be happiness. ",
           "role": "意味のまとまり",
-          "ja": "宮廷の人々は私を幸福な王子と呼んだ。実際、私は幸せだった。",
-          "hint": "語句：courtiers＝廷臣たち、indeed＝実に・確かに",
+          "ja": "廷臣たちは私を幸福な王子と呼んだ。快楽が幸福だというのなら、私は確かに幸福だった。",
+          "hint": "語句：courtiers＝廷臣たち、indeed＝実に・確かに ／ 語句：pleasure＝快楽・楽しみ",
           "words": [
             {
               "word": "My",
@@ -697,15 +681,7 @@
               "word": "was",
               "ja": "〜だった・いた",
               "note": "be 動詞の過去単数"
-            }
-          ]
-        },
-        {
-          "en": "if pleasure be happiness. So I lived, and so I died. ",
-          "role": "条件・仮定",
-          "ja": "快楽が幸福ならば。そうして生き、そうして死んだ。",
-          "hint": "語句：pleasure＝快楽・楽しみ",
-          "words": [
+            },
             {
               "word": "if",
               "ja": "もし〜なら・〜かどうか",
@@ -725,7 +701,15 @@
               "word": "happiness",
               "ja": "幸せ・幸福",
               "note": "happy の名詞形"
-            },
+            }
+          ]
+        },
+        {
+          "en": "So I lived, and so I died. ",
+          "role": "条件・仮定",
+          "ja": "そうして私は生き、そうして死んだ。",
+          "hint": "語句：pleasure＝快楽・楽しみ",
+          "words": [
             {
               "word": "So",
               "ja": "だから・それほど・とても",
@@ -764,10 +748,10 @@
           ]
         },
         {
-          "en": "And now that I am dead they have set me up here ",
+          "en": "And now that I am dead they have set me up here so high ",
           "role": "並列・追加",
-          "ja": "だが死んだ今、人々は私をここに据えた。",
-          "hint": "前後のチャンクにつなげて読む",
+          "ja": "そして死んだ今、人々は私をこんなに高いところに据えたので、",
+          "hint": "前後のチャンクにつなげて読む ／ 語句：ugliness＝醜さ",
           "words": [
             {
               "word": "And",
@@ -828,15 +812,7 @@
               "word": "here",
               "ja": "ここに",
               "note": "話し手の場所"
-            }
-          ]
-        },
-        {
-          "en": "so high that I can see all the ugliness ",
-          "role": "結果・場面展開",
-          "ja": "あまりに高い場所なので、街のあらゆる醜さや",
-          "hint": "語句：ugliness＝醜さ",
-          "words": [
+            },
             {
               "word": "so",
               "ja": "だから・それほど・とても",
@@ -846,7 +822,15 @@
               "word": "high",
               "ja": "高い・高く",
               "note": "高さを示す"
-            },
+            }
+          ]
+        },
+        {
+          "en": "that I can see all the ugliness and all the misery of my city, ",
+          "role": "結果・場面展開",
+          "ja": "私の街のあらゆる醜さ、あらゆる惨めさが見えてしまう。",
+          "hint": "語句：ugliness＝醜さ ／ 語句：Misery＝悲惨・窮乏",
+          "words": [
             {
               "word": "that",
               "ja": "それ・〜ということ・〜するもの",
@@ -881,15 +865,7 @@
               "word": "ugliness",
               "ja": "醜さ",
               "note": "ugly の名詞形"
-            }
-          ]
-        },
-        {
-          "en": "and all the misery of my city, ",
-          "role": "並列・追加",
-          "ja": "街のあらゆる悲惨さが見える。",
-          "hint": "語句：Misery＝悲惨・窮乏",
-          "words": [
+            },
             {
               "word": "and",
               "ja": "そして・〜と",
@@ -928,9 +904,9 @@
           ]
         },
         {
-          "en": "and though my heart is made of lead yet I cannot chose ",
+          "en": "and though my heart is made of lead yet I cannot chose but weep.”",
           "role": "並列・追加",
-          "ja": "心臓は鉛でできているのに、私はどうしても",
+          "ja": "心臓は鉛でできているのに、それでも泣かずにはいられないのだ」",
           "hint": "対照や譲歩のつながりに注目",
           "words": [
             {
@@ -992,15 +968,7 @@
               "word": "chose",
               "ja": "選んだ",
               "note": "choose の過去形"
-            }
-          ]
-        },
-        {
-          "en": "but weep.”",
-          "role": "逆接・対比",
-          "ja": "泣かずにはいられないのだ」",
-          "hint": "対照や譲歩のつながりに注目",
-          "words": [
+            },
             {
               "word": "but",
               "ja": "しかし・〜を除いて",
