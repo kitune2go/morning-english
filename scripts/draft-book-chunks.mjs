@@ -39,11 +39,13 @@ function storedChunks(book,day){
 if(opt("--text")){
   const text=fs.readFileSync(opt("--text"),"utf8").replace(/\r\n/g,"\n");
   const paragraphs=text.split(/\n\s*\n/).map(p=>p.replace(/\s*\n\s*/g," ").trim()).filter(Boolean);
-  const out=paragraphs.map(p=>draftChunks(p).map(en=>({en,ja:""})));
+  // 新作は docs/BOOK_TRANSLATION_QA.md に従い、全単語に文脈訳・品詞・原形と活用を付ける（words の雛形を出力）
+  const TOKEN_RE=/[\p{L}]+(?:['’\-][\p{L}]+)*/gu;
+  const out=paragraphs.map(p=>draftChunks(p).map(en=>({en,ja:"",words:(en.match(TOKEN_RE)||[]).map(word=>({word,ja:"",pos:"",form:"",note:""}))})));
   let errors=0;
   out.forEach((list,i)=>{errors+=report(`段落${i+1}`,paragraphs[i],list.map(x=>x.en));});
   console.log(JSON.stringify({paragraphs:out},null,2));
-  console.error(`下書き：${paragraphs.length}段落・${out.flat().length}チャンク（平均${(out.flat().reduce((s,x)=>s+countWords(x.en),0)/Math.max(1,out.flat().length)).toFixed(1)}語）。規則エラー${errors}件。ja を埋めてから登録してください。`);
+  console.error(`下書き：${paragraphs.length}段落・${out.flat().length}チャンク（平均${(out.flat().reduce((s,x)=>s+countWords(x.en),0)/Math.max(1,out.flat().length)).toFixed(1)}語）。規則エラー${errors}件。ja と words（ja・pos・form）を埋めてから登録してください。`);
   process.exit(errors?1:0);
 }
 

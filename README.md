@@ -299,7 +299,7 @@ imagePrompt は残す
 
 **収録作品：ルキアノス『神々の対話』** — ファウラー兄弟の1905年英訳に収録された19篇・238発言・783チャンクに**チャンク単位の日本語対訳を全件登録**。対訳は章ごとに `books/lucian-dialogues-of-the-gods/chunk-translations/day-NN.json` に保管し、`books.html` の「解説を表示」で各英文の直下に対応訳・全単語と用法メモを表示します。段落全体の日本語訳も従来どおり利用できます。全1,752種類の語形を網羅する辞書は一般的な語義も含むため、読み取りの際は文脈に照らしてください。英語原文の復元と原集26篇中7篇の未収録という制約は従来どおりです。
 
-**チャンク分割ルール：** 洋書のチャンク境界は [docs/BOOK_CHUNKING_RULES.md](docs/BOOK_CHUNKING_RULES.md) に従い、文単位を基本に長文だけ節で分けます。境界はデータとして保存し（『神々の対話』は `chunk-translations/day-NN.json` の `{en, ja}`）、`node scripts/validate-books.mjs` が全作品の境界規則（文をまたがない・前置詞や冠詞で切らない等）を検査します。下書きは `node scripts/draft-book-chunks.mjs --text 原文.txt` で作れます。
+**チャンク分割ルール：** 洋書のチャンク境界は [docs/BOOK_CHUNKING_RULES.md](docs/BOOK_CHUNKING_RULES.md) に従い、文単位を基本に長文だけ節で分けます。境界はデータとして保存し（『神々の対話』は `chunk-translations/day-NN.json` の `{en, ja}`）、`node scripts/validate-books.mjs` が全作品の境界規則（文をまたがない・前置詞や冠詞で切らない等）を検査します。下書きは `node scripts/draft-book-chunks.mjs --text 原文.txt` で作れます。対訳と単語帳は日次エッセイと同じ公開ゲートを [docs/BOOK_TRANSLATION_QA.md](docs/BOOK_TRANSLATION_QA.md) で定め、`node scripts/validate-book-translations.mjs` で検査します（新作は全単語に文脈訳・品詞・原形と活用が必須）。
 
 **新作登録方法：** `books/slug/days.json` を作り、`books-manifest.json` に `id/title/titleJa/author/description/data/sourceUrl` を登録。日次データは `{day,title,wordCount,paragraphs,jp,chunks,grammar,vocabulary,readingPoint,paragraphDetails}`。翻訳がない日は`jp: []`とします。著作権・原文の利用条件は作品ごとに確認してください。
 

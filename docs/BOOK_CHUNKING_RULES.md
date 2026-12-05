@@ -41,6 +41,8 @@
 
 ## 5. 日本語訳（ja）の規則
 
+照合手順・文脈単語帳・公開ゲートの詳細は [BOOK_TRANSLATION_QA.md](BOOK_TRANSLATION_QA.md) を参照。ここでは境界に関わる点だけを定める。
+
 - `ja` は**そのチャンクの英文だけ**を訳す。前後のチャンクの内容を先取り・持ち越ししない（旧データで見られた、訳が隣のチャンクにずれる「にじみ」を禁止）。
 - 日本語の語順上つなぎが必要なら「〜と、」「〜ので、」「〜して、」のように**つなぎの形で終える**。同じ語句を前後のチャンクで重複して訳さない。
 - 対話作品は、段落の最初のチャンクを `話者名「`、最後のチャンクを `」` で閉じる。
@@ -57,12 +59,13 @@
    ```
    規則エラーが出たら、その段落を手で直す。
 3. 第4節（編集上の規則）を目視で確認し、必要なら境界を手直しする。
-4. 各チャンクの `ja` を第5節に従って埋める。
-5. `books/<slug>/days.json`（`{day,title,wordCount,paragraphs,jp,chunks,grammar,vocabulary,readingPoint}`）と、`chunk-translations/day-NN.json`（`{day, paragraphs:[[{en,ja}]]}`）を作成し、`books-manifest.json` に登録する。
+4. 各チャンクの `ja` と `words`（文脈訳・品詞・原形と活用）を第5節と [BOOK_TRANSLATION_QA.md](BOOK_TRANSLATION_QA.md) に従って埋め、意味監査を行う。
+5. `books/<slug>/days.json`（`{day,title,wordCount,paragraphs,jp,chunks,grammar,vocabulary,readingPoint}`）と、`chunk-translations/day-NN.json`（`{day, paragraphs:[[{en,ja,words}]]}`）を作成し、manifest には `chunkTranslationBase` を指定して`books-manifest.json` に登録する。
 6. 検査する：
    ```
    node scripts/draft-book-chunks.mjs --book <slug> --lint
    node scripts/validate-books.mjs
+   node scripts/validate-book-translations.mjs
    node scripts/build-lazy-indexes.mjs   # dayIndex/dayBase を使う作品のみ
    ```
 7. 可能なら `books.html` で該当Dayを開き、「解説を表示」でチャンクと訳の対応を目で確認する。
