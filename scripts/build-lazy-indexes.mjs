@@ -67,7 +67,7 @@ for(const book of books.filter(b=>b.dayIndex&&b.dayBase)){
 if(check){
   for(const filename of ['index.html','literature.html','books.html']){
     const content=fs.readFileSync(path.join(root,filename),'utf8');
-    const matches=[...content.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+    const matches=[...content.matchAll(/<script\b(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)];
     if(matches.length!==1)throw Error(filename+' should contain exactly one inline script');
     try{new vm.Script(matches[0][1],{filename});}
     catch(error){console.error('Script syntax failed:',filename,error);differences++;}
