@@ -4,63 +4,1169 @@
     [
       {
         "en": "Zeus. Hermes, you know Inachus's beautiful daughter?",
-        "ja": "ゼウス「ヘルメス、イナコスの美しい娘を知っているな？」"
+        "ja": "ゼウス「ヘルメス、イナコスの美しい娘を知っているな？」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Hermes",
+            "ja": "ヘルメス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "know",
+            "ja": "知っている",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "Inachus's",
+            "ja": "イナコスの",
+            "pos": "固有名詞",
+            "form": "Inachus's（Inachus + 's の短縮形）",
+            "note": "固有名詞。Inachus's（Inachus + 's の短縮形）",
+            "contextual": true
+          },
+          {
+            "word": "beautiful",
+            "ja": "美しい",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "daughter",
+            "ja": "娘",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Her. I do. Io, you mean?",
-        "ja": "ヘルメス「はい。イオのことですか？」"
+        "ja": "ヘルメス「はい。イオのことですか？」",
+        "words": [
+          {
+            "word": "Her",
+            "ja": "ヘルメス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "do",
+            "ja": "（はい、）知っています（do = know の代用）",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "Io",
+            "ja": "イオ",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "mean",
+            "ja": "～のことを言う",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "Io, you mean はイオのことですか",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Yes; she is not a girl now, but a heifer.",
-        "ja": "ゼウス「そうだ。今は娘ではなく、若い牝牛になっている。」"
+        "ja": "ゼウス「そうだ。今は娘ではなく、若い牝牛になっている。」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Yes",
+            "ja": "はい",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "肯定の返事",
+            "contextual": true
+          },
+          {
+            "word": "she",
+            "ja": "彼女は",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の三人称単数現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "not",
+            "ja": "〜ない",
+            "pos": "副詞",
+            "form": "活用なし（否定）",
+            "note": "否定の not",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一人の",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "girl",
+            "ja": "娘",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "now",
+            "ja": "今",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "時の now",
+            "contextual": true
+          },
+          {
+            "word": "but",
+            "ja": "〜ではなく",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "heifer",
+            "ja": "若い牝牛",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Her. Magic at work! how did that come about?",
-        "ja": "ヘルメス「魔法が働いたのですね！　どうしてそんなことに？」"
+        "ja": "ヘルメス「魔法が働いたのですね！　どうしてそんなことに？」",
+        "words": [
+          {
+            "word": "Her",
+            "ja": "ヘルメス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Magic",
+            "ja": "魔法",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "at",
+            "ja": "（at work で）働いて",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "at work で「働いて」",
+            "contextual": true
+          },
+          {
+            "word": "work",
+            "ja": "作用・働き",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "Magic at work は魔法が働いている",
+            "contextual": true
+          },
+          {
+            "word": "how",
+            "ja": "どのように",
+            "pos": "疑問詞",
+            "form": "活用なし",
+            "note": "疑問詞の how",
+            "contextual": true
+          },
+          {
+            "word": "did",
+            "ja": "（do の助動詞）",
+            "pos": "助動詞",
+            "form": "do の過去形",
+            "note": "疑問・否定・強調を作る do。訳さない",
+            "contextual": true,
+            "lemma": "do"
+          },
+          {
+            "word": "that",
+            "ja": "それ",
+            "pos": "代名詞",
+            "form": "単数",
+            "note": "指示代名詞の that",
+            "contextual": true
+          },
+          {
+            "word": "come",
+            "ja": "（come about で）起こる",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "come about で「起こる」",
+            "contextual": true
+          },
+          {
+            "word": "about",
+            "ja": "（come about で）起こる",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "come about で「起こる」",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "at work",
+            "ja": "働いて",
+            "note": "at work で「働いて」"
+          },
+          {
+            "en": "come about",
+            "ja": "起こる",
+            "note": "come about で「起こる」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Hera had a jealous fit, and transformed her. ",
-        "ja": "ゼウス「ヘラが嫉妬に駆られ、あの娘の姿を変えてしまった。"
+        "ja": "ゼウス「ヘラが嫉妬に駆られ、あの娘の姿を変えてしまった。",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Hera",
+            "ja": "ヘラ",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "had",
+            "ja": "持っていた",
+            "pos": "動詞",
+            "form": "have の過去形",
+            "note": "所有を表す have",
+            "contextual": true,
+            "lemma": "have"
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "jealous",
+            "ja": "嫉妬する",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "fit",
+            "ja": "発作（嫉妬の）",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "transformed",
+            "ja": "変えた",
+            "pos": "動詞",
+            "form": "transform の過去形",
+            "note": "動詞。transform の過去形",
+            "contextual": true,
+            "lemma": "transform"
+          },
+          {
+            "word": "her",
+            "ja": "彼女を",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "But that is not all; she has thought of a new punishment for the poor thing. ",
-        "ja": "だがそれだけではない。あの哀れな娘に新たな罰を思いついたのだ。"
+        "ja": "だがそれだけではない。あの哀れな娘に新たな罰を思いついたのだ。",
+        "words": [
+          {
+            "word": "But",
+            "ja": "しかし",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "逆接の but",
+            "contextual": true
+          },
+          {
+            "word": "that",
+            "ja": "それ",
+            "pos": "代名詞",
+            "form": "単数",
+            "note": "指示代名詞の that",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の三人称単数現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "not",
+            "ja": "〜ない",
+            "pos": "副詞",
+            "form": "活用なし（否定）",
+            "note": "否定の not",
+            "contextual": true
+          },
+          {
+            "word": "all",
+            "ja": "すべて",
+            "pos": "代名詞",
+            "form": "活用なし",
+            "note": "全部",
+            "contextual": true
+          },
+          {
+            "word": "she",
+            "ja": "彼女は",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "has",
+            "ja": "（完了）",
+            "pos": "助動詞",
+            "form": "have の三人称単数現在形",
+            "note": "完了形を作る have",
+            "contextual": true,
+            "lemma": "have"
+          },
+          {
+            "word": "thought",
+            "ja": "思いついた",
+            "pos": "動詞",
+            "form": "think の過去分詞",
+            "note": "動詞。think の過去分詞",
+            "contextual": true,
+            "lemma": "think"
+          },
+          {
+            "word": "of",
+            "ja": "〜について",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "thought of で「〜について」",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "new",
+            "ja": "新たな",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "punishment",
+            "ja": "罰",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "for",
+            "ja": "〜に対する",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "poor",
+            "ja": "かわいそうな",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "thing",
+            "ja": "者（娘）",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "She has put a cowherd in charge, who is all over eyes; ",
-        "ja": "全身が目だらけの牛飼いに、見張りを任せている。"
+        "ja": "全身が目だらけの牛飼いに、見張りを任せている。",
+        "words": [
+          {
+            "word": "She",
+            "ja": "彼女は",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "has",
+            "ja": "（完了）",
+            "pos": "助動詞",
+            "form": "have の三人称単数現在形",
+            "note": "完了形を作る have",
+            "contextual": true,
+            "lemma": "have"
+          },
+          {
+            "word": "put",
+            "ja": "置いた",
+            "pos": "動詞",
+            "form": "put の過去分詞",
+            "note": "動詞。put の過去分詞",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "cowherd",
+            "ja": "牛飼い",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "in",
+            "ja": "（in charge で）見張り役として",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "in charge で「見張り役として」",
+            "contextual": true
+          },
+          {
+            "word": "charge",
+            "ja": "（in charge で）見張り役として",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "in charge で「見張り役として」",
+            "contextual": true
+          },
+          {
+            "word": "who",
+            "ja": "（〜する）ところの人",
+            "pos": "関係代名詞",
+            "form": "活用なし",
+            "note": "関係代名詞の who",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "いる",
+            "pos": "動詞",
+            "form": "be の三人称単数現在形",
+            "note": "場所・状態にある be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "all",
+            "ja": "すべて",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "全部",
+            "contextual": true
+          },
+          {
+            "word": "over",
+            "ja": "（all over で）全身に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "all over で「全身に」",
+            "contextual": true
+          },
+          {
+            "word": "eyes",
+            "ja": "目",
+            "pos": "名詞",
+            "form": "複数（原形 eye）",
+            "note": "名詞。複数（原形 eye）",
+            "contextual": true,
+            "lemma": "eye"
+          }
+        ],
+        "idioms": [
+          {
+            "en": "in charge",
+            "ja": "見張り役として",
+            "note": "in charge で「見張り役として」"
+          },
+          {
+            "en": "all over",
+            "ja": "全身に",
+            "note": "all over で「全身に」"
+          }
+        ]
       },
       {
         "en": "this Argus, as he is called, pastures the heifer, and never goes to sleep.",
-        "ja": "そのアルゴスという男は牝牛を放牧し、決して眠りにつかないのだ。」"
+        "ja": "そのアルゴスという男は牝牛を放牧し、決して眠りにつかないのだ。」",
+        "words": [
+          {
+            "word": "this",
+            "ja": "この",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞",
+            "contextual": true
+          },
+          {
+            "word": "Argus",
+            "ja": "アルゴス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "as",
+            "ja": "〜のように",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "he",
+            "ja": "彼は",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "（受動態）",
+            "pos": "助動詞",
+            "form": "be の三人称単数現在形",
+            "note": "受動態を作る be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "called",
+            "ja": "呼ばれる",
+            "pos": "動詞",
+            "form": "call の過去分詞",
+            "note": "動詞。call の過去分詞",
+            "contextual": true,
+            "lemma": "call"
+          },
+          {
+            "word": "pastures",
+            "ja": "放牧する",
+            "pos": "動詞",
+            "form": "pasture の三人称単数現在形",
+            "note": "動詞。pasture の三人称単数現在形",
+            "contextual": true,
+            "lemma": "pasture"
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "heifer",
+            "ja": "若い牝牛",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "never",
+            "ja": "決して〜ない",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "強い否定",
+            "contextual": true
+          },
+          {
+            "word": "goes",
+            "ja": "（go to sleep で）眠る",
+            "pos": "動詞",
+            "form": "go の三人称単数現在形",
+            "note": "go to sleep で「眠る」",
+            "contextual": true,
+            "lemma": "go"
+          },
+          {
+            "word": "to",
+            "ja": "（go to sleep で）眠りに",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "go to sleep で「眠りに」",
+            "contextual": true
+          },
+          {
+            "word": "sleep",
+            "ja": "眠り",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Her. Well, what am I to do?",
-        "ja": "ヘルメス「それで、私は何をすればよいのですか？」"
+        "ja": "ヘルメス「それで、私は何をすればよいのですか？」",
+        "words": [
+          {
+            "word": "Her",
+            "ja": "ヘルメス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Well",
+            "ja": "さて",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "話を切り出す・つなぐ well",
+            "contextual": true
+          },
+          {
+            "word": "what",
+            "ja": "何",
+            "pos": "疑問詞",
+            "form": "活用なし",
+            "note": "疑問詞の what",
+            "contextual": true
+          },
+          {
+            "word": "am",
+            "ja": "（進行形）",
+            "pos": "助動詞",
+            "form": "be の現在形",
+            "note": "進行形を作る be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜すること",
+            "pos": "不定詞の印",
+            "form": "活用なし",
+            "note": "不定詞の to",
+            "contextual": true
+          },
+          {
+            "word": "do",
+            "ja": "する",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Fly down to Nemea, where the pasture is, kill Argus, ",
-        "ja": "ゼウス「放牧地のあるネメアへ飛んでいき、アルゴスを殺せ。"
+        "ja": "ゼウス「放牧地のあるネメアへ飛んでいき、アルゴスを殺せ。",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Fly",
+            "ja": "飛べ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "down",
+            "ja": "下へ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "下の方向",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜へ",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "行き先・到達点を示す前置詞の to",
+            "contextual": true
+          },
+          {
+            "word": "Nemea",
+            "ja": "ネメア",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "where",
+            "ja": "〜するところで",
+            "pos": "関係副詞",
+            "form": "活用なし",
+            "note": "節を導く接続詞の where",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "pasture",
+            "ja": "放牧地",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の三人称単数現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "kill",
+            "ja": "殺せ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "Argus",
+            "ja": "アルゴス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "take Io across the sea to Egypt, and convert her into Isis. ",
-        "ja": "イオを海の向こうのエジプトへ連れていき、イシスに変えるのだ。"
+        "ja": "イオを海の向こうのエジプトへ連れていき、イシスに変えるのだ。",
+        "words": [
+          {
+            "word": "take",
+            "ja": "連れていけ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "Io",
+            "ja": "イオ",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "across",
+            "ja": "〜を越えて",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "sea",
+            "ja": "海",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "相手・対象を示す前置詞の to",
+            "contextual": true
+          },
+          {
+            "word": "Egypt",
+            "ja": "エジプト",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "convert",
+            "ja": "変えよ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "her",
+            "ja": "彼女を",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "into",
+            "ja": "〜の中へ",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "内部への移動を表す into",
+            "contextual": true
+          },
+          {
+            "word": "Isis",
+            "ja": "イシス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "She shall be henceforth an Egyptian Goddess, flood the Nile, regulate the winds, and rescue mariners.",
-        "ja": "今後、彼女はエジプトの女神となり、ナイル川を氾濫させ、風を司り、船乗りを救うのだ。」"
+        "ja": "今後、彼女はエジプトの女神となり、ナイル川を氾濫させ、風を司り、船乗りを救うのだ。」",
+        "words": [
+          {
+            "word": "She",
+            "ja": "彼女は",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "shall",
+            "ja": "〜しよう",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "意志・予言を表す shall",
+            "contextual": true
+          },
+          {
+            "word": "be",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "主語と補語を結ぶ be（原形）",
+            "contextual": true
+          },
+          {
+            "word": "henceforth",
+            "ja": "今後",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "an",
+            "ja": "一人の",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "Egyptian",
+            "ja": "エジプトの",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "Goddess",
+            "ja": "女神",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "flood",
+            "ja": "氾濫させる",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "（訳さない）",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "固有名・称号に付く定冠詞",
+            "contextual": true
+          },
+          {
+            "word": "Nile",
+            "ja": "ナイル川",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "regulate",
+            "ja": "治める",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "winds",
+            "ja": "風",
+            "pos": "名詞",
+            "form": "複数（原形 wind）",
+            "note": "名詞。複数（原形 wind）",
+            "contextual": true,
+            "lemma": "wind"
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "rescue",
+            "ja": "救う",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "mariners",
+            "ja": "船乗りたち",
+            "pos": "名詞",
+            "form": "複数（原形 mariner）",
+            "note": "名詞。複数（原形 mariner）",
+            "contextual": true,
+            "lemma": "mariner"
+          }
+        ]
       }
     ]
   ]

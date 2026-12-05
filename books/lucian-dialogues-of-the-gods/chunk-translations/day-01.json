@@ -4,137 +4,2512 @@
     [
       {
         "en": "Prom. Release me, Zeus; I have suffered enough.",
-        "ja": "プロメテウス「解放してくれ、ゼウス。もう十分に苦しんだ。」"
+        "ja": "プロメテウス「解放してくれ、ゼウス。もう十分に苦しんだ。」",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Release",
+            "ja": "解放する",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私を",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "Zeus",
+            "ja": "ゼウス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "have",
+            "ja": "（完了）",
+            "pos": "助動詞",
+            "form": "現在形",
+            "note": "完了形を作る have",
+            "contextual": true
+          },
+          {
+            "word": "suffered",
+            "ja": "苦しんだ",
+            "pos": "動詞",
+            "form": "suffer の過去分詞",
+            "note": "動詞。suffer の過去分詞",
+            "contextual": true,
+            "lemma": "suffer"
+          },
+          {
+            "word": "enough",
+            "ja": "十分な",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Release you? you? ",
-        "ja": "ゼウス「解放してやれだと？　おまえをか？"
+        "ja": "ゼウス「解放してやれだと？　おまえをか？",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Release",
+            "ja": "解放する",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたを",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなた",
+            "pos": "代名詞",
+            "form": "二人称",
+            "note": "代名詞",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "Why, by rights your irons should be heavier, ",
-        "ja": "いや、本来ならおまえの鉄鎖はもっと重くて当然だ。"
+        "ja": "いや、本来ならおまえの鉄鎖はもっと重くて当然だ。",
+        "words": [
+          {
+            "word": "Why",
+            "ja": "いや（なに）",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "文頭の Why, は驚き・反論を表す間投詞。「なぜ」ではない",
+            "contextual": true
+          },
+          {
+            "word": "by",
+            "ja": "（by rights で）本来なら",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "by rights で「本来なら」",
+            "contextual": true
+          },
+          {
+            "word": "rights",
+            "ja": "（by rights で）本来なら",
+            "pos": "名詞",
+            "form": "複数（原形 right）",
+            "note": "by rights で「本来なら」",
+            "contextual": true,
+            "lemma": "right"
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "irons",
+            "ja": "鎖",
+            "pos": "名詞",
+            "form": "複数（原形 iron）",
+            "note": "名詞。複数（原形 iron）",
+            "contextual": true,
+            "lemma": "iron"
+          },
+          {
+            "word": "should",
+            "ja": "〜すべきだ",
+            "pos": "助動詞",
+            "form": "should（shall の過去形）",
+            "note": "義務・当然の should",
+            "contextual": true
+          },
+          {
+            "word": "be",
+            "ja": "いる",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "場所・状態にある be",
+            "contextual": true
+          },
+          {
+            "word": "heavier",
+            "ja": "より重い",
+            "pos": "形容詞",
+            "form": "heavy の比較級",
+            "note": "形容詞。heavy の比較級",
+            "contextual": true,
+            "lemma": "heavy"
+          }
+        ],
+        "idioms": [
+          {
+            "en": "by rights",
+            "ja": "本来なら",
+            "note": "by rights で「本来なら」"
+          }
+        ]
       },
       {
         "en": "you should have the whole weight of Caucasus upon you, ",
-        "ja": "コーカサス山全体の重みがおまえの身にのしかかり、"
+        "ja": "コーカサス山全体の重みがおまえの身にのしかかり、",
+        "words": [
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "should",
+            "ja": "〜すべきだ",
+            "pos": "助動詞",
+            "form": "should（shall の過去形）",
+            "note": "義務・当然の should",
+            "contextual": true
+          },
+          {
+            "word": "have",
+            "ja": "持っている",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "所有を表す have",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "whole",
+            "ja": "全",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "weight",
+            "ja": "重み",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "Caucasus",
+            "ja": "コーカサス山",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "upon",
+            "ja": "〜の上に",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "接続詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなた",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "and instead of one, a dozen vultures, ",
-        "ja": "しかも禿鷹は一羽ではなく十二羽、"
+        "ja": "しかも禿鷹は一羽ではなく十二羽、",
+        "words": [
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "instead",
+            "ja": "（instead of で）〜の代わりに",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "instead of で「〜の代わりに」",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "one",
+            "ja": "一羽",
+            "pos": "数詞",
+            "form": "活用なし",
+            "note": "数詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "dozen",
+            "ja": "十二の",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "vultures",
+            "ja": "禿鷹たち",
+            "pos": "名詞",
+            "form": "複数（原形 vulture）",
+            "note": "名詞。複数（原形 vulture）",
+            "contextual": true,
+            "lemma": "vulture"
+          }
+        ],
+        "idioms": [
+          {
+            "en": "instead of",
+            "ja": "〜の代わりに",
+            "note": "instead of で「〜の代わりに」"
+          }
+        ]
       },
       {
         "en": "not just pecking at your liver, but scratching out your eyes. ",
-        "ja": "肝臓をつつくだけでなく、目までかき出すべきなのだ。"
+        "ja": "肝臓をつつくだけでなく、目までかき出すべきなのだ。",
+        "words": [
+          {
+            "word": "not",
+            "ja": "〜ない",
+            "pos": "副詞",
+            "form": "活用なし（否定）",
+            "note": "否定の not",
+            "contextual": true
+          },
+          {
+            "word": "just",
+            "ja": "ちょうど",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "just",
+            "contextual": true
+          },
+          {
+            "word": "pecking",
+            "ja": "つついている",
+            "pos": "動詞",
+            "form": "peck の現在分詞",
+            "note": "動詞。peck の現在分詞",
+            "contextual": true,
+            "lemma": "peck"
+          },
+          {
+            "word": "at",
+            "ja": "〜を",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "liver",
+            "ja": "肝臓",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "but",
+            "ja": "しかし",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "逆接の but",
+            "contextual": true
+          },
+          {
+            "word": "scratching",
+            "ja": "かき出している",
+            "pos": "動詞",
+            "form": "scratch の現在分詞",
+            "note": "動詞。scratch の現在分詞",
+            "contextual": true,
+            "lemma": "scratch"
+          },
+          {
+            "word": "out",
+            "ja": "外へ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "外への方向",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "eyes",
+            "ja": "目",
+            "pos": "名詞",
+            "form": "複数（原形 eye）",
+            "note": "名詞。複数（原形 eye）",
+            "contextual": true,
+            "lemma": "eye"
+          }
+        ]
       },
       {
         "en": "You made these abominable human creatures to vex us, you stole our fire, you invented women. ",
-        "ja": "おまえは我々を困らせるためにこの忌まわしい人間どもを造り、我々の火を盗み、女を創り出した。"
+        "ja": "おまえは我々を困らせるためにこの忌まわしい人間どもを造り、我々の火を盗み、女を創り出した。",
+        "words": [
+          {
+            "word": "You",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "made",
+            "ja": "造った",
+            "pos": "動詞",
+            "form": "make の過去形",
+            "note": "動詞。make の過去形",
+            "contextual": true,
+            "lemma": "make"
+          },
+          {
+            "word": "these",
+            "ja": "これらの",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞",
+            "contextual": true
+          },
+          {
+            "word": "abominable",
+            "ja": "忌まわしい",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "human",
+            "ja": "人間の",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "creatures",
+            "ja": "生き物たち",
+            "pos": "名詞",
+            "form": "複数（原形 creature）",
+            "note": "名詞。複数（原形 creature）",
+            "contextual": true,
+            "lemma": "creature"
+          },
+          {
+            "word": "to",
+            "ja": "〜するために",
+            "pos": "不定詞の印",
+            "form": "活用なし",
+            "note": "不定詞の印（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "vex",
+            "ja": "困らせる",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "us",
+            "ja": "私たち",
+            "pos": "代名詞",
+            "form": "一人称複数・目的格",
+            "note": "代名詞",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "stole",
+            "ja": "盗んだ",
+            "pos": "動詞",
+            "form": "steal の過去形",
+            "note": "動詞。steal の過去形",
+            "contextual": true,
+            "lemma": "steal"
+          },
+          {
+            "word": "our",
+            "ja": "私たちの",
+            "pos": "所有格",
+            "form": "一人称複数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "fire",
+            "ja": "火",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "invented",
+            "ja": "創り出した",
+            "pos": "動詞",
+            "form": "invent の過去形",
+            "note": "動詞。invent の過去形",
+            "contextual": true,
+            "lemma": "invent"
+          },
+          {
+            "word": "women",
+            "ja": "女たち",
+            "pos": "名詞",
+            "form": "複数（原形 woman）",
+            "note": "名詞。複数（原形 woman）",
+            "contextual": true,
+            "lemma": "woman"
+          }
+        ]
       },
       {
         "en": "I need not remind you how you overreached me about the meat-offerings; ",
-        "ja": "肉の供物をめぐっておまえが私を出し抜いた手口は、わざわざ思い出させるまでもあるまい。"
+        "ja": "肉の供物をめぐっておまえが私を出し抜いた手口は、わざわざ思い出させるまでもあるまい。",
+        "words": [
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "need",
+            "ja": "〜する必要がある",
+            "pos": "助動詞",
+            "form": "現在形",
+            "note": "助動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "not",
+            "ja": "〜ない",
+            "pos": "副詞",
+            "form": "活用なし（否定）",
+            "note": "否定の not",
+            "contextual": true
+          },
+          {
+            "word": "remind",
+            "ja": "思い出させる",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたを",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "how",
+            "ja": "どのように",
+            "pos": "疑問詞",
+            "form": "活用なし",
+            "note": "疑問詞の how",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "overreached",
+            "ja": "出し抜いた",
+            "pos": "動詞",
+            "form": "overreach の過去形",
+            "note": "動詞。overreach の過去形",
+            "contextual": true,
+            "lemma": "overreach"
+          },
+          {
+            "word": "me",
+            "ja": "私を",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "about",
+            "ja": "〜のことで",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "meat-offerings",
+            "ja": "肉の供物",
+            "pos": "名詞",
+            "form": "複合語・複数",
+            "note": "名詞。複合語・複数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "my portion, bones disguised in fat: yours, all the good.",
-        "ja": "私の取り分は脂で隠した骨、おまえの取り分は上等な部分すべてだった。」"
+        "ja": "私の取り分は脂で隠した骨、おまえの取り分は上等な部分すべてだった。」",
+        "words": [
+          {
+            "word": "my",
+            "ja": "私の",
+            "pos": "所有格",
+            "form": "一人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "portion",
+            "ja": "取り分",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "bones",
+            "ja": "骨",
+            "pos": "名詞",
+            "form": "複数（原形 bone）",
+            "note": "名詞。複数（原形 bone）",
+            "contextual": true,
+            "lemma": "bone"
+          },
+          {
+            "word": "disguised",
+            "ja": "覆い隠された",
+            "pos": "動詞",
+            "form": "disguise の過去分詞",
+            "note": "動詞。disguise の過去分詞",
+            "contextual": true,
+            "lemma": "disguise"
+          },
+          {
+            "word": "in",
+            "ja": "〜で",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "場所・状態を表す in",
+            "contextual": true
+          },
+          {
+            "word": "fat",
+            "ja": "脂身",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "yours",
+            "ja": "あなたのもの",
+            "pos": "名詞",
+            "form": "複数（原形 your）",
+            "note": "所有格",
+            "contextual": true,
+            "lemma": "your"
+          },
+          {
+            "word": "all",
+            "ja": "すべての",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "全部",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "good",
+            "ja": "良い肉・上等な部分",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "all the good は供物の良い肉",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Prom. And have I not been punished enough--riveted to the Caucasus all these years, ",
-        "ja": "プロメテウス「これでもまだ罰を受け足りないというのか――長年コーカサス山に釘付けにされ、"
+        "ja": "プロメテウス「これでもまだ罰を受け足りないというのか――長年コーカサス山に釘付けにされ、",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "And",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "have",
+            "ja": "（完了）",
+            "pos": "助動詞",
+            "form": "現在形",
+            "note": "完了形を作る have",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "not",
+            "ja": "〜ない",
+            "pos": "副詞",
+            "form": "活用なし（否定）",
+            "note": "否定の not",
+            "contextual": true
+          },
+          {
+            "word": "been",
+            "ja": "（受動態）",
+            "pos": "助動詞",
+            "form": "be の過去分詞",
+            "note": "受動態を作る be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "punished",
+            "ja": "罰せられた",
+            "pos": "動詞",
+            "form": "punish の過去分詞",
+            "note": "動詞。punish の過去分詞",
+            "contextual": true,
+            "lemma": "punish"
+          },
+          {
+            "word": "enough",
+            "ja": "十分に",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "副詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "riveted",
+            "ja": "鋲で留められた",
+            "pos": "動詞",
+            "form": "rivet の過去形",
+            "note": "動詞。rivet の過去形",
+            "contextual": true,
+            "lemma": "rivet"
+          },
+          {
+            "word": "to",
+            "ja": "〜に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "（訳さない）",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "固有名・称号に付く定冠詞",
+            "contextual": true
+          },
+          {
+            "word": "Caucasus",
+            "ja": "コーカサス山",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "all",
+            "ja": "すべての",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "全部",
+            "contextual": true
+          },
+          {
+            "word": "these",
+            "ja": "これらの",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞",
+            "contextual": true
+          },
+          {
+            "word": "years",
+            "ja": "年",
+            "pos": "名詞",
+            "form": "複数（原形 year）",
+            "note": "名詞。複数（原形 year）",
+            "contextual": true,
+            "lemma": "year"
+          }
+        ]
       },
       {
         "en": "feeding your bird (on which all worst curses light!) with my liver?",
-        "ja": "おまえの鳥（ありったけの災いがあの鳥に降りかかれ！）に私の肝臓を食わせてきたというのに？」"
+        "ja": "おまえの鳥（ありったけの災いがあの鳥に降りかかれ！）に私の肝臓を食わせてきたというのに？」",
+        "words": [
+          {
+            "word": "feeding",
+            "ja": "餌として与えている",
+            "pos": "動詞",
+            "form": "feed の現在分詞",
+            "note": "動詞。feed の現在分詞",
+            "contextual": true,
+            "lemma": "feed"
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "bird",
+            "ja": "鳥",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "on",
+            "ja": "（on which で）その鳥に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "on which で「その鳥に」",
+            "contextual": true
+          },
+          {
+            "word": "which",
+            "ja": "どれ",
+            "pos": "疑問詞",
+            "form": "活用なし",
+            "note": "疑問詞の which",
+            "contextual": true
+          },
+          {
+            "word": "all",
+            "ja": "すべての",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "全部",
+            "contextual": true
+          },
+          {
+            "word": "worst",
+            "ja": "最悪の",
+            "pos": "形容詞",
+            "form": "bad の最上級",
+            "note": "形容詞。bad の最上級",
+            "contextual": true,
+            "lemma": "bad"
+          },
+          {
+            "word": "curses",
+            "ja": "呪い",
+            "pos": "動詞",
+            "form": "curse の三人称単数現在形",
+            "note": "動詞。curse の三人称単数現在形",
+            "contextual": true,
+            "lemma": "curse"
+          },
+          {
+            "word": "light",
+            "ja": "降りかかる",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "curses light on ～ は呪いが～に降りかかる",
+            "contextual": true
+          },
+          {
+            "word": "with",
+            "ja": "〜を（食わせて）",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "my",
+            "ja": "私の",
+            "pos": "所有格",
+            "form": "一人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "liver",
+            "ja": "肝臓",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "on which",
+            "ja": "その鳥に",
+            "note": "on which で「その鳥に」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. 'Tis not a tithe of your deserts.",
-        "ja": "ゼウス「おまえが受けるべき罰の十分の一にもならん。」"
+        "ja": "ゼウス「おまえが受けるべき罰の十分の一にもならん。」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Tis",
+            "ja": "それは〜だ（'tis = it is）",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "not",
+            "ja": "〜ない",
+            "pos": "副詞",
+            "form": "活用なし（否定）",
+            "note": "否定の not",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "一つの",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "不定冠詞。初めて話題に出るものを導く",
+            "contextual": true
+          },
+          {
+            "word": "tithe",
+            "ja": "十分の一",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "deserts",
+            "ja": "受けるべき報い",
+            "pos": "名詞",
+            "form": "複数（原形 desert）",
+            "note": "名詞。複数（原形 desert）",
+            "contextual": true,
+            "lemma": "desert"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Prom. Consider, I do not ask you to release me for nothing. ",
-        "ja": "プロメテウス「考えてみてくれ。ただで解放してくれと頼んでいるのではない。"
+        "ja": "プロメテウス「考えてみてくれ。ただで解放してくれと頼んでいるのではない。",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Consider",
+            "ja": "考えてみよ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "do",
+            "ja": "（do の助動詞）",
+            "pos": "助動詞",
+            "form": "現在形",
+            "note": "疑問・否定・強調を作る do。訳さない",
+            "contextual": true
+          },
+          {
+            "word": "not",
+            "ja": "〜ない",
+            "pos": "副詞",
+            "form": "活用なし（否定）",
+            "note": "否定の not",
+            "contextual": true
+          },
+          {
+            "word": "ask",
+            "ja": "頼む",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたを",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜すること",
+            "pos": "不定詞の印",
+            "form": "活用なし",
+            "note": "動詞・形容詞に続く不定詞の to",
+            "contextual": true
+          },
+          {
+            "word": "release",
+            "ja": "解放する",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私を",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "for",
+            "ja": "（for nothing で）ただで",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "for nothing で「ただで」",
+            "contextual": true
+          },
+          {
+            "word": "nothing",
+            "ja": "（for nothing で）ただで",
+            "pos": "代名詞",
+            "form": "単数",
+            "note": "for nothing で「ただで」",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "for nothing",
+            "ja": "ただで",
+            "note": "for nothing で「ただで」"
+          }
+        ]
       },
       {
         "en": "I offer you information which is invaluable.",
-        "ja": "金では買えないほど貴重な情報を差し出すのだ。」"
+        "ja": "金では買えないほど貴重な情報を差し出すのだ。」",
+        "words": [
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "offer",
+            "ja": "差し出す",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたに",
+            "pos": "代名詞",
+            "form": "二人称",
+            "note": "間接目的語",
+            "contextual": true
+          },
+          {
+            "word": "information",
+            "ja": "情報",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "which",
+            "ja": "（〜する）ところの",
+            "pos": "関係代名詞",
+            "form": "活用なし",
+            "note": "関係代名詞の which",
+            "contextual": true
+          },
+          {
+            "word": "is",
+            "ja": "〜である",
+            "pos": "動詞",
+            "form": "be の三人称単数現在形",
+            "note": "主語と補語を結ぶ be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "invaluable",
+            "ja": "計り知れないほど貴重な",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Promethean wiles!",
-        "ja": "ゼウス「またプロメテウスお得意の悪知恵か！」"
+        "ja": "ゼウス「またプロメテウスお得意の悪知恵か！」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Promethean",
+            "ja": "プロメテウスお得意の",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "wiles",
+            "ja": "悪知恵",
+            "pos": "名詞",
+            "form": "複数（原形 wile）",
+            "note": "名詞。複数（原形 wile）",
+            "contextual": true,
+            "lemma": "wile"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Prom. Wiles? to what end? you can find the Caucasus another time; and there are chains to be had, if you catch me cheating.",
-        "ja": "プロメテウス「悪知恵だと？　何のために？　コーカサス山はまた見つけられるし、私がだましていると分かれば、鎖だって手に入るだろう。」"
+        "ja": "プロメテウス「悪知恵だと？　何のために？　コーカサス山はまた見つけられるし、私がだましていると分かれば、鎖だって手に入るだろう。」",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Wiles",
+            "ja": "悪知恵",
+            "pos": "名詞",
+            "form": "複数（原形 wile）",
+            "note": "名詞。複数（原形 wile）",
+            "contextual": true,
+            "lemma": "wile"
+          },
+          {
+            "word": "to",
+            "ja": "（to what end で）何のために",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "to what end で「何のために」",
+            "contextual": true
+          },
+          {
+            "word": "what",
+            "ja": "何",
+            "pos": "疑問詞",
+            "form": "活用なし",
+            "note": "疑問詞の what",
+            "contextual": true
+          },
+          {
+            "word": "end",
+            "ja": "目的",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "can",
+            "ja": "〜できる",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "能力・可能の can",
+            "contextual": true
+          },
+          {
+            "word": "find",
+            "ja": "見つける",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "（訳さない）",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "固有名・称号に付く定冠詞",
+            "contextual": true
+          },
+          {
+            "word": "Caucasus",
+            "ja": "コーカサス山",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "another",
+            "ja": "もう一つの",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "another",
+            "contextual": true
+          },
+          {
+            "word": "time",
+            "ja": "（another time で）また別の機会に",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "another time で「また別の機会に」",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "there",
+            "ja": "（存在を表す there）",
+            "pos": "代名詞",
+            "form": "活用なし",
+            "note": "there + be で「〜がある・いる」",
+            "contextual": true
+          },
+          {
+            "word": "are",
+            "ja": "ある",
+            "pos": "動詞",
+            "form": "be の現在形",
+            "note": "there + be で存在を表す",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "chains",
+            "ja": "鎖",
+            "pos": "名詞",
+            "form": "複数（原形 chain）",
+            "note": "名詞。複数（原形 chain）",
+            "contextual": true,
+            "lemma": "chain"
+          },
+          {
+            "word": "to",
+            "ja": "〜するための",
+            "pos": "不定詞の印",
+            "form": "活用なし",
+            "note": "名詞を修飾する不定詞の to",
+            "contextual": true
+          },
+          {
+            "word": "be",
+            "ja": "（受動態）",
+            "pos": "助動詞",
+            "form": "原形",
+            "note": "受動態を作る be",
+            "contextual": true
+          },
+          {
+            "word": "had",
+            "ja": "持っていた",
+            "pos": "動詞",
+            "form": "have の過去分詞",
+            "note": "所有を表す have",
+            "contextual": true,
+            "lemma": "have"
+          },
+          {
+            "word": "if",
+            "ja": "もし〜なら",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "条件を表す if",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "catch",
+            "ja": "捕まえる",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私を",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "cheating",
+            "ja": "だましている",
+            "pos": "動詞",
+            "form": "cheat の現在分詞",
+            "note": "動詞。cheat の現在分詞",
+            "contextual": true,
+            "lemma": "cheat"
+          }
+        ],
+        "idioms": [
+          {
+            "en": "to what end",
+            "ja": "何のために",
+            "note": "to what end で「何のために」"
+          },
+          {
+            "en": "another time",
+            "ja": "また別の機会に",
+            "note": "another time で「また別の機会に」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Tell me first the nature of your 'invaluable' offer.",
-        "ja": "ゼウス「まずは、その『計り知れない価値』があるという申し出の中身を話せ。」"
+        "ja": "ゼウス「まずは、その『計り知れない価値』があるという申し出の中身を話せ。」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Tell",
+            "ja": "話せ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "me",
+            "ja": "私に",
+            "pos": "代名詞",
+            "form": "一人称単数・目的格",
+            "note": "間接目的語",
+            "contextual": true
+          },
+          {
+            "word": "first",
+            "ja": "まず",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "nature",
+            "ja": "中身",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "invaluable",
+            "ja": "計り知れないほど貴重な",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "offer",
+            "ja": "申し出",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Prom. If I tell you your present errand right, will that convince you that I can prophesy too?",
-        "ja": "プロメテウス「今の用向きを言い当てたら、私には予言もできると納得するか？」"
+        "ja": "プロメテウス「今の用向きを言い当てたら、私には予言もできると納得するか？」",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "If",
+            "ja": "〜かどうか",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "間接疑問の if",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "tell",
+            "ja": "言い当てる",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたに",
+            "pos": "代名詞",
+            "form": "二人称",
+            "note": "間接目的語",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "present",
+            "ja": "現在の・今の",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "your present errand は現在の用事",
+            "contextual": true
+          },
+          {
+            "word": "errand",
+            "ja": "用向き",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "right",
+            "ja": "正確に・正しく",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "tell ... right は正しく言い当てる",
+            "contextual": true
+          },
+          {
+            "word": "will",
+            "ja": "〜するだろう",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "未来・意志を表す will",
+            "contextual": true
+          },
+          {
+            "word": "that",
+            "ja": "それ",
+            "pos": "代名詞",
+            "form": "単数",
+            "note": "指示代名詞の that",
+            "contextual": true
+          },
+          {
+            "word": "convince",
+            "ja": "納得させる",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたを",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "that",
+            "ja": "〜ということ",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞節を導く接続詞の that",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "can",
+            "ja": "〜できる",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "能力・可能の can",
+            "contextual": true
+          },
+          {
+            "word": "prophesy",
+            "ja": "予言する",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "too",
+            "ja": "〜もまた",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "追加の too",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Of course it will.",
-        "ja": "ゼウス「もちろんだ。」"
+        "ja": "ゼウス「もちろんだ。」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Of",
+            "ja": "〜の",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "名詞と名詞を結ぶ of",
+            "contextual": true
+          },
+          {
+            "word": "course",
+            "ja": "（of course で）もちろん",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "of course で「もちろん」",
+            "contextual": true
+          },
+          {
+            "word": "it",
+            "ja": "それは",
+            "pos": "代名詞",
+            "form": "三人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "will",
+            "ja": "〜するだろう",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "未来・意志を表す will",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "Of course",
+            "ja": "もちろん",
+            "note": "Of course で「もちろん」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Prom. You are bound on a little visit to Thetis.",
-        "ja": "プロメテウス「テティスをちょっと訪ねに行くところだろう。」"
+        "ja": "プロメテウス「テティスをちょっと訪ねに行くところだろう。」",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "You",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "are",
+            "ja": "（受動態）",
+            "pos": "助動詞",
+            "form": "be の現在形",
+            "note": "受動態を作る be",
+            "contextual": true,
+            "lemma": "be"
+          },
+          {
+            "word": "bound",
+            "ja": "～へ行くところだ",
+            "pos": "動詞",
+            "form": "bind の過去分詞",
+            "note": "be bound on a visit は訪問に向かうところだ",
+            "contextual": true,
+            "lemma": "bind"
+          },
+          {
+            "word": "on",
+            "ja": "（be bound on で）〜に向かって",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "be bound on で「〜に向かって」",
+            "contextual": true
+          },
+          {
+            "word": "a",
+            "ja": "（数量表現の a）",
+            "pos": "冠詞",
+            "form": "不定冠詞",
+            "note": "a little … の一部",
+            "contextual": true
+          },
+          {
+            "word": "little",
+            "ja": "ちょっとした",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          },
+          {
+            "word": "visit",
+            "ja": "訪問",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "to",
+            "ja": "〜へ",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "行き先・到達点を示す前置詞の to",
+            "contextual": true
+          },
+          {
+            "word": "Thetis",
+            "ja": "テティス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Right so far. And the sequel? I trust you now.",
-        "ja": "ゼウス「そこまでは正しい。それで、その先は？　もうおまえを信用するぞ。」"
+        "ja": "ゼウス「そこまでは正しい。それで、その先は？　もうおまえを信用するぞ。」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Right",
+            "ja": "正しい",
+            "pos": "間投詞",
+            "form": "活用なし",
+            "note": "Right so far はここまでは正しい",
+            "contextual": true
+          },
+          {
+            "word": "so",
+            "ja": "（so far で）ここまでは",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "so far で「ここまでは」",
+            "contextual": true
+          },
+          {
+            "word": "far",
+            "ja": "（so far で）ここまでは",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "so far で「ここまでは」",
+            "contextual": true
+          },
+          {
+            "word": "And",
+            "ja": "〜と",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞・代名詞を並べる and",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "sequel",
+            "ja": "続き",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "trust",
+            "ja": "信用",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたを",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "now",
+            "ja": "今",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "時の now",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "so far",
+            "ja": "ここまでは",
+            "note": "so far で「ここまでは」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Prom. Have no dealings with her, Zeus. ",
-        "ja": "プロメテウス「ゼウス、彼女に手を出すな。"
+        "ja": "プロメテウス「ゼウス、彼女に手を出すな。",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Have",
+            "ja": "持っている",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "所有を表す have",
+            "contextual": true
+          },
+          {
+            "word": "no",
+            "ja": "一つも〜ない",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "否定の no",
+            "contextual": true
+          },
+          {
+            "word": "dealings",
+            "ja": "関わり",
+            "pos": "名詞",
+            "form": "複数（原形 dealing）",
+            "note": "名詞。複数（原形 dealing）",
+            "contextual": true,
+            "lemma": "dealing"
+          },
+          {
+            "word": "with",
+            "ja": "〜と",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "相手・同伴を表す with",
+            "contextual": true
+          },
+          {
+            "word": "her",
+            "ja": "彼女",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          },
+          {
+            "word": "Zeus",
+            "ja": "ゼウス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          }
+        ]
       },
       {
         "en": "As sure as Nereus's daughter conceives by you, your child shall mete you the measure you meted to--",
-        "ja": "ネレウスの娘がおまえの子を身ごもれば、その子は必ず、おまえがかつて……にしたのと同じ仕打ちをおまえにするだろう――」"
+        "ja": "ネレウスの娘がおまえの子を身ごもれば、その子は必ず、おまえがかつて……にしたのと同じ仕打ちをおまえにするだろう――」",
+        "words": [
+          {
+            "word": "As",
+            "ja": "（as sure as で）〜と同じくらい",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "as sure as で「〜と同じくらい」",
+            "contextual": true
+          },
+          {
+            "word": "sure",
+            "ja": "（as sure as で）〜するのと同じくらい確実に",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "as sure as で「〜するのと同じくらい確実に」",
+            "contextual": true
+          },
+          {
+            "word": "as",
+            "ja": "（as sure as で）〜するのと同じくらい",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "as sure as で「〜するのと同じくらい」",
+            "contextual": true
+          },
+          {
+            "word": "Nereus's",
+            "ja": "ネレウスの",
+            "pos": "固有名詞",
+            "form": "Nereus's（Nereus + 's の短縮形）",
+            "note": "固有名詞。Nereus's（Nereus + 's の短縮形）",
+            "contextual": true
+          },
+          {
+            "word": "daughter",
+            "ja": "娘",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "conceives",
+            "ja": "身ごもる",
+            "pos": "動詞",
+            "form": "conceive の三人称単数現在形",
+            "note": "動詞。conceive の三人称単数現在形",
+            "contextual": true,
+            "lemma": "conceive"
+          },
+          {
+            "word": "by",
+            "ja": "〜によって（父として）",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなた",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "前置詞の目的語",
+            "contextual": true
+          },
+          {
+            "word": "your",
+            "ja": "あなたの",
+            "pos": "所有格",
+            "form": "二人称・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "child",
+            "ja": "子",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "shall",
+            "ja": "〜しよう",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "意志・予言を表す shall",
+            "contextual": true
+          },
+          {
+            "word": "mete",
+            "ja": "与える（報いを）",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたに",
+            "pos": "代名詞",
+            "form": "二人称",
+            "note": "間接目的語",
+            "contextual": true
+          },
+          {
+            "word": "the",
+            "ja": "その",
+            "pos": "冠詞",
+            "form": "定冠詞",
+            "note": "定冠詞。話題に出た・特定できるものを示す",
+            "contextual": true
+          },
+          {
+            "word": "measure",
+            "ja": "報い・仕打ち",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "mete you the measure は同じ報いを与える",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "meted",
+            "ja": "与えた（報いを）",
+            "pos": "動詞",
+            "form": "mete の過去形",
+            "note": "動詞。mete の過去形",
+            "contextual": true,
+            "lemma": "mete"
+          },
+          {
+            "word": "to",
+            "ja": "〜に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          }
+        ],
+        "idioms": [
+          {
+            "en": "As sure as",
+            "ja": "〜するのと同じくらい確実に",
+            "note": "As sure as で「〜するのと同じくらい確実に」"
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. I shall lose my kingdom, you would say?",
-        "ja": "ゼウス「私が王座を失うと言いたいのか？」"
+        "ja": "ゼウス「私が王座を失うと言いたいのか？」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "shall",
+            "ja": "〜することになる",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "助動詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "lose",
+            "ja": "失う",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "my",
+            "ja": "私の",
+            "pos": "所有格",
+            "form": "一人称単数・所有格",
+            "note": "所有格",
+            "contextual": true
+          },
+          {
+            "word": "kingdom",
+            "ja": "王国（＝天界の王座）",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたは",
+            "pos": "代名詞",
+            "form": "二人称・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "would",
+            "ja": "〜だろう",
+            "pos": "助動詞",
+            "form": "would（will の過去形）",
+            "note": "推量・仮定を表す would",
+            "contextual": true
+          },
+          {
+            "word": "say",
+            "ja": "言う",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Prom. Avert it, Fate! I say only, that union portends this issue.",
-        "ja": "プロメテウス「運命の女神よ、どうかそれを防ぎたまえ！　あの結婚がそうした結末を予兆する、とだけ言っておこう。」"
+        "ja": "プロメテウス「運命の女神よ、どうかそれを防ぎたまえ！　あの結婚がそうした結末を予兆する、とだけ言っておこう。」",
+        "words": [
+          {
+            "word": "Prom",
+            "ja": "プロメテウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Avert",
+            "ja": "防ぎたまえ",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "動詞。原形",
+            "contextual": true
+          },
+          {
+            "word": "it",
+            "ja": "それを",
+            "pos": "代名詞",
+            "form": "三人称単数・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "Fate",
+            "ja": "運命の女神",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "I",
+            "ja": "私は",
+            "pos": "代名詞",
+            "form": "一人称単数・主格",
+            "note": "主語",
+            "contextual": true
+          },
+          {
+            "word": "say",
+            "ja": "言う",
+            "pos": "動詞",
+            "form": "現在形",
+            "note": "動詞。現在形",
+            "contextual": true
+          },
+          {
+            "word": "only",
+            "ja": "ただ〜だけ",
+            "pos": "副詞",
+            "form": "活用なし",
+            "note": "限定の only",
+            "contextual": true
+          },
+          {
+            "word": "that",
+            "ja": "〜ということ",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "名詞節を導く接続詞の that",
+            "contextual": true
+          },
+          {
+            "word": "union",
+            "ja": "結婚",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "portends",
+            "ja": "前兆となる",
+            "pos": "動詞",
+            "form": "portend の三人称単数現在形",
+            "note": "動詞。portend の三人称単数現在形",
+            "contextual": true,
+            "lemma": "portend"
+          },
+          {
+            "word": "this",
+            "ja": "この",
+            "pos": "限定詞",
+            "form": "活用なし",
+            "note": "指示形容詞",
+            "contextual": true
+          },
+          {
+            "word": "issue",
+            "ja": "結末",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          }
+        ]
       }
     ],
     [
       {
         "en": "Zeus. Thetis, farewell! and for this Hephaestus shall set you free.",
-        "ja": "ゼウス「テティスよ、さらばだ！　この礼にヘパイストスにおまえを解放させよう。」"
+        "ja": "ゼウス「テティスよ、さらばだ！　この礼にヘパイストスにおまえを解放させよう。」",
+        "words": [
+          {
+            "word": "Zeus",
+            "ja": "ゼウス（話者名）",
+            "pos": "話者名",
+            "form": "略記",
+            "note": "対話の発言者を示す略記。通常の英単語の意味ではない",
+            "contextual": true
+          },
+          {
+            "word": "Thetis",
+            "ja": "テティス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "farewell",
+            "ja": "さらばだ",
+            "pos": "名詞",
+            "form": "単数",
+            "note": "名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "and",
+            "ja": "そして",
+            "pos": "接続詞",
+            "form": "活用なし",
+            "note": "動作・節をつなぐ and",
+            "contextual": true
+          },
+          {
+            "word": "for",
+            "ja": "〜の礼に",
+            "pos": "前置詞",
+            "form": "活用なし",
+            "note": "前置詞（活用しない）",
+            "contextual": true
+          },
+          {
+            "word": "this",
+            "ja": "これ",
+            "pos": "代名詞",
+            "form": "単数",
+            "note": "指示代名詞",
+            "contextual": true
+          },
+          {
+            "word": "Hephaestus",
+            "ja": "ヘパイストス",
+            "pos": "固有名詞",
+            "form": "単数",
+            "note": "固有名詞。単数",
+            "contextual": true
+          },
+          {
+            "word": "shall",
+            "ja": "〜しよう",
+            "pos": "助動詞",
+            "form": "活用なし（法助動詞）",
+            "note": "意志・予言を表す shall",
+            "contextual": true
+          },
+          {
+            "word": "set",
+            "ja": "自由にする",
+            "pos": "動詞",
+            "form": "原形",
+            "note": "set you free は解放する",
+            "contextual": true
+          },
+          {
+            "word": "you",
+            "ja": "あなたを",
+            "pos": "代名詞",
+            "form": "二人称・目的格",
+            "note": "目的語",
+            "contextual": true
+          },
+          {
+            "word": "free",
+            "ja": "自由な",
+            "pos": "形容詞",
+            "form": "原級",
+            "note": "形容詞。原級",
+            "contextual": true
+          }
+        ]
       }
     ]
   ]
