@@ -1,0 +1,73 @@
+{
+  "id": "card-246",
+  "title": "No.246 法則を名乗る勝利条件",
+  "scenes": [
+    {
+      "id": "246-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "楽しんだ私が勝ち！ ルールを作った私も勝ち！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "人口モメンタムさんは数字で反論してくるので出禁です。",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "246-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 14
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "勝利条件追加！",
+            "法則です！",
+            "価値判断です！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "全員優勝、ただし年齢構成は残ります！",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "246-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "検証可能性を持ってこられたので帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

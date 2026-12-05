@@ -1,0 +1,73 @@
+{
+  "id": "card-247",
+  "title": "No.247 訳文の引っ越し禁止",
+  "scenes": [
+    {
+      "id": "247-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "皮肉は隣のチャンクへ、口調は次の章へ移しました！",
+          "act": "shake"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "原文との住所が一致しないので差し戻しです。",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "247-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "対応！",
+            "照合！",
+            "この訳どこの？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "一対一対応という名の席替え禁止令！",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "247-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "話者の声を保ったまま退場します！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

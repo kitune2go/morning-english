@@ -1,0 +1,716 @@
+[
+  {
+    "_no": 245,
+    "_generatedAt": "2026-12-06T02:00:00+09:00",
+    "sentence": "A period does not become intrinsically denser simply because it contains more events; perceived density also depends on where the observer draws its boundaries.",
+    "phonetic": "ア ピリオド ダズ ノット ビカム イントリンジカリー デンサー シンプリー ビコーズ イット コンテインズ モア イヴェンツ；パーシーヴド デンシティ オールソー ディペンズ オン ウェア ジ オブザーヴァー ドローズ イッツ バウンダリーズ。",
+    "japaneseTranslation": "出来事が多いからといって、ある期間それ自体の密度が本質的に増すわけではありません。知覚される密度は、観察者がどこに区切りを置くかにも左右されます。",
+    "theme": "出来事の数と、時間の区切り方によって変わる経験密度を分けて考える",
+    "coreVerb": "depend",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Perceived density depends on boundaries.",
+        "translation": "知覚される密度は区切りに左右されます。"
+      },
+      "phase2": {
+        "sentence": "Perceived density depends on where an observer draws boundaries.",
+        "translation": "知覚される密度は、観察者がどこに区切りを置くかに左右されます。",
+        "addedChunks": "判断主体(an observer)と区切りの位置(where ... draws boundaries)を追加"
+      },
+      "phase3": {
+        "sentence": "A period may contain many events, but its perceived density depends on its boundaries.",
+        "translation": "ある期間に多くの出来事が含まれていても、その知覚される密度は区切りに左右されます。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "One interval may feel denser than another because their boundaries differ.",
+        "translation": "区切りが異なるため、一方の期間が他方より密度が高く感じられる場合があります。",
+        "comparison": "denser than"
+      },
+      "phase5": {
+        "sentence": "A period does not become intrinsically denser simply because it contains more events; perceived density also depends on where the observer draws its boundaries.",
+        "translation": "出来事が多いからといって、ある期間それ自体の密度が本質的に増すわけではありません。知覚される密度は、観察者がどこに区切りを置くかにも左右されます。",
+        "relativizer": "where"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A period does not become intrinsically denser",
+          "function": "状態",
+          "translation": "ある期間それ自体の密度が本質的に増すわけではありません"
+        },
+        {
+          "text": "simply because it contains more events;",
+          "function": "理由",
+          "translation": "より多くの出来事を含むというだけで"
+        },
+        {
+          "text": "perceived density also depends on",
+          "function": "行動",
+          "translation": "知覚される密度は〜にも左右されます"
+        },
+        {
+          "text": "where the observer draws",
+          "function": "内容",
+          "translation": "観察者がどこに置くか"
+        },
+        {
+          "text": "its boundaries.",
+          "function": "対象",
+          "translation": "その期間の区切りを"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "否定",
+          "name": "does not become",
+          "where": "does not become intrinsically denser",
+          "explanation": "単純な因果関係を否定する。",
+          "rule": "does not + 動詞原形"
+        },
+        {
+          "category": "比較級",
+          "name": "denser",
+          "where": "intrinsically denser",
+          "explanation": "denseの比較級で密度の増加を表す。",
+          "rule": "形容詞 + -er"
+        },
+        {
+          "category": "接続",
+          "name": "simply because節",
+          "where": "simply because it contains more events",
+          "explanation": "「〜というだけで」を示し、主節の否定範囲を明確にする。",
+          "rule": "否定主節 + simply because節"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞perceived",
+          "where": "perceived density",
+          "explanation": "知覚されたものとしてdensityを修飾する。",
+          "rule": "過去分詞 + 名詞"
+        },
+        {
+          "category": "語法",
+          "name": "depend on",
+          "where": "depends on",
+          "explanation": "何によって変わるかをonで示す。",
+          "rule": "depend on + 名詞・節"
+        },
+        {
+          "category": "関係副詞",
+          "name": "whereによる間接疑問",
+          "where": "where the observer draws its boundaries",
+          "explanation": "区切りを置く位置を名詞節として示す。",
+          "rule": "where + 主語 + 動詞"
+        },
+        {
+          "category": "所有格",
+          "name": "itsの照応",
+          "where": "its boundaries",
+          "explanation": "itsは文頭のperiodを指す。",
+          "rule": "所有限定詞 + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A period do not become denser.",
+          "correct": "A period does not become denser.",
+          "why": "単数主語periodにはdoesを使います。"
+        },
+        {
+          "wrong": "Density depends where the boundary is.",
+          "correct": "Density depends on where the boundary is.",
+          "why": "dependの後には前置詞onが必要です。"
+        },
+        {
+          "wrong": "The observer draw its boundaries.",
+          "correct": "The observer draws its boundaries.",
+          "why": "三人称単数主語observerにはdrawsを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Event count and experienced density are not identical measures.",
+          "translation": "出来事の数と経験される密度は同じ尺度ではありません。"
+        },
+        {
+          "text": "The same hours can feel different when their boundaries change.",
+          "translation": "同じ時間でも、区切りが変わると異なって感じられます。"
+        },
+        {
+          "text": "Memory compresses some intervals and expands others.",
+          "translation": "記憶は、ある期間を圧縮し、別の期間を引き延ばします。"
+        }
+      ],
+      "parseTree": "S(A period) Aux(does not) VP(become Adv(intrinsically) C(denser)) AdvCl(Adv(simply) because S(it) V(contains) O(more events)); S(perceived density) Adv(also) VP(depends PP(on WhCl(where S(the observer) V(draws) O(its boundaries))))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not become intrinsically denser",
+          "expanded": "because the number of events and the experience of time are different measures",
+          "nuance": "出来事の数と時間経験を同一視できない理由を示す。"
+        },
+        {
+          "original": "perceived density",
+          "expanded": "since memory selects, groups, and compresses events",
+          "nuance": "記憶の編集作用を理由として補う。"
+        },
+        {
+          "original": "depends on where the observer draws its boundaries",
+          "expanded": "therefore, changing the interval can change the apparent density",
+          "nuance": "区間設定が見かけの密度を変える帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Experienced density is shaped partly by the boundaries chosen for observation.",
+          "translation": "経験される密度は、観察のために選ばれた区切りによって部分的に形作られます。",
+          "note": "密度を主語にして形成要因を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Drawing different boundaries, an observer may perceive a different density of events.",
+          "translation": "異なる区切りを置くことで、観察者は異なる出来事の密度を知覚する場合があります。",
+          "note": "区切る行為を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The selection of temporal boundaries affects the perception of event density.",
+          "translation": "時間的な区切りの選択は、出来事の密度の知覚に影響します。",
+          "note": "selectとperceiveを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "perceived density",
+            "alternatives": [
+              "experienced intensity",
+              "felt concentration",
+              "subjective density"
+            ],
+            "nuance": "客観的な出来事数ではなく、時間がどれほど詰まって感じられるかを指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "単純因果の否定と補足",
+            "sentence": "A does not become B because C; B also depends on D.",
+            "translation": "CだからAがBになるわけではなく、BはDにも左右されます。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A short interval can feel denser than a long one if more memorable events are grouped within it.",
+            "translation": "記憶に残る出来事がまとまっていれば、短い期間が長い期間より密度高く感じられることがあります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the observer changes the boundaries, the apparent density may change as well.",
+            "translation": "観察者が区切りを変えれば、見かけの密度も変わる場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What changes is not time itself but the frame used to perceive it.",
+            "translation": "変わるのは時間そのものではなく、それを知覚するための枠組みです。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Change the interval, and the density changes.",
+            "translation": "期間を変えれば、密度も変わります。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "出来事数と知覚密度を分け、where節で区切りを決める主体を明示しています。"
+    }
+  },
+  {
+    "_no": 246,
+    "_generatedAt": "2026-12-06T02:00:00+09:00",
+    "sentence": "“Those who enjoy life win” expresses a chosen value, whereas population momentum describes a demographic mechanism driven by the existing age structure.",
+    "phonetic": "ゾウズ フー エンジョイ ライフ ウィン エクスプレシズ ア チョウズン ヴァリュー、ウェアアズ ポピュレイション モメンタム ディスクライヴズ ア デモグラフィック メカニズム ドリヴン バイ ジ イグジスティング エイジ ストラクチャー。",
+    "japaneseTranslation": "「人生を楽しんだ人が勝つ」は選び取られた価値を表しますが、人口モメンタムは既存の年齢構成によって動く人口学的な仕組みを記述します。",
+    "theme": "勝利条件として選ばれた価値判断と、人口構成から生じる人口モメンタムを区別する",
+    "coreVerb": "distinguish",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "The two claims differ.",
+        "translation": "二つの主張は異なります。"
+      },
+      "phase2": {
+        "sentence": "A value judgment differs from a demographic description.",
+        "translation": "価値判断は人口学的記述とは異なります。",
+        "addedChunks": "対比対象(a value judgment / a demographic description)を追加"
+      },
+      "phase3": {
+        "sentence": "One claim chooses a value, whereas the other describes a mechanism.",
+        "translation": "一方の主張は価値を選びますが、他方は仕組みを記述します。",
+        "connector": "whereas"
+      },
+      "phase4": {
+        "sentence": "A demographic mechanism is more testable than a personal victory condition.",
+        "translation": "人口学的な仕組みは、個人的な勝利条件より検証しやすいものです。",
+        "comparison": "more testable than"
+      },
+      "phase5": {
+        "sentence": "“Those who enjoy life win” expresses a chosen value, whereas population momentum describes a demographic mechanism driven by the existing age structure.",
+        "translation": "「人生を楽しんだ人が勝つ」は選び取られた価値を表しますが、人口モメンタムは既存の年齢構成によって動く人口学的な仕組みを記述します。",
+        "relativizer": "who"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "“Those who enjoy life win”",
+          "function": "内容",
+          "translation": "「人生を楽しんだ人が勝つ」は"
+        },
+        {
+          "text": "expresses a chosen value,",
+          "function": "行動",
+          "translation": "選び取られた価値を表します"
+        },
+        {
+          "text": "whereas population momentum describes",
+          "function": "接続",
+          "translation": "一方で人口モメンタムは記述します"
+        },
+        {
+          "text": "a demographic mechanism",
+          "function": "対象",
+          "translation": "人口学的な仕組みを"
+        },
+        {
+          "text": "driven by the existing age structure.",
+          "function": "修飾",
+          "translation": "既存の年齢構成によって動く"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "関係詞",
+          "name": "主格関係代名詞who",
+          "where": "Those who enjoy life",
+          "explanation": "人を表すthoseをwho以下で説明する。",
+          "rule": "those who + 動詞"
+        },
+        {
+          "category": "引用",
+          "name": "引用節を主語にする",
+          "where": "“Those who enjoy life win” expresses",
+          "explanation": "引用した命題全体を単数主語として扱う。",
+          "rule": "引用内容 + 単数動詞"
+        },
+        {
+          "category": "分詞",
+          "name": "過去分詞chosen",
+          "where": "a chosen value",
+          "explanation": "選ばれた価値という受動的意味を作る。",
+          "rule": "過去分詞 + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "whereasによる対照",
+          "where": "whereas population momentum describes",
+          "explanation": "二つの性質の違いを明確に対比する。",
+          "rule": "主節, whereas + 節"
+        },
+        {
+          "category": "時制",
+          "name": "一般現在形",
+          "where": "expresses / describes",
+          "explanation": "一般的な性質を現在形で述べる。",
+          "rule": "主語 + 現在形"
+        },
+        {
+          "category": "分詞句",
+          "name": "driven by",
+          "where": "mechanism driven by the existing age structure",
+          "explanation": "仕組みを動かす要因を過去分詞句で示す。",
+          "rule": "名詞 + 過去分詞 + by"
+        },
+        {
+          "category": "冠詞",
+          "name": "特定の構造を示すthe",
+          "where": "the existing age structure",
+          "explanation": "現在存在する年齢構成を特定する。",
+          "rule": "the + 形容詞 + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Those who enjoys life win.",
+          "correct": "Those who enjoy life win.",
+          "why": "先行詞thoseは複数なのでenjoyを使います。"
+        },
+        {
+          "wrong": "The phrase express a value.",
+          "correct": "The phrase expresses a value.",
+          "why": "単数主語phraseにはexpressesを使います。"
+        },
+        {
+          "wrong": "The mechanism is driven from age structure.",
+          "correct": "The mechanism is driven by age structure.",
+          "why": "作用主体・要因はbyで示します。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Enjoyment can be a personal goal without becoming a universal law.",
+          "translation": "楽しむことは個人的な目標になり得ますが、普遍的な法則になるわけではありません。"
+        },
+        {
+          "text": "Population momentum follows from the size and age of existing cohorts.",
+          "translation": "人口モメンタムは、既存の人口集団の規模と年齢から生じます。"
+        },
+        {
+          "text": "A slogan selects a standard of success; a demographic model explains a process.",
+          "translation": "標語は成功の基準を選び、人口学的モデルは過程を説明します。"
+        }
+      ],
+      "parseTree": "S(Quote(Those RelCl(who enjoy life) win)) V(expresses) O(a chosen value), whereas S(population momentum) V(describes) O(a demographic mechanism PartCl(driven PP(by the existing age structure)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "expresses a chosen value",
+          "expanded": "because the statement defines winning through enjoyment",
+          "nuance": "楽しむことを勝利条件として選ぶ点を説明する。"
+        },
+        {
+          "original": "population momentum describes a demographic mechanism",
+          "expanded": "since cohort size continues to affect future births and deaths",
+          "nuance": "人口構成が将来人口へ影響を残す理由を示す。"
+        },
+        {
+          "original": "driven by the existing age structure",
+          "expanded": "therefore, the mechanism can persist even when individual preferences change",
+          "nuance": "個人の価値観と独立して構造が続く帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A standard of victory is chosen by the slogan, while a demographic process is described by population momentum.",
+          "translation": "標語では勝利の基準が選ばれ、人口モメンタムでは人口学的過程が記述されます。",
+          "note": "二つの対象を受動態で対比します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Defining enjoyment as victory, the slogan makes a value judgment rather than a scientific law.",
+          "translation": "楽しむことを勝利と定義することで、この標語は科学法則ではなく価値判断を示します。",
+          "note": "価値設定を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The selection of a value differs from the description of a demographic mechanism.",
+          "translation": "価値の選択は、人口学的な仕組みの記述とは異なります。",
+          "note": "selectとdescribeを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "population momentum",
+            "alternatives": [
+              "demographic momentum",
+              "age-structure momentum",
+              "cohort-driven persistence"
+            ],
+            "nuance": "出生率が変化しても、既存の年齢構成が人口動態へ影響を残す仕組みを指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "価値と記述の対照",
+            "sentence": "A expresses a chosen value, whereas B describes a mechanism driven by C.",
+            "translation": "Aは選ばれた価値を表しますが、BはCによって動く仕組みを記述します。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Population momentum is more empirically testable than the claim that enjoyment defines victory.",
+            "translation": "人口モメンタムは、楽しむことが勝利を定義するという主張より経験的に検証しやすいものです。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a statement defines its own standard of winning, it expresses a value rather than a law.",
+            "translation": "主張が独自の勝利基準を定めるなら、それは法則ではなく価値を表します。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What population momentum explains is persistence in demographic structure, not the meaning of a good life.",
+            "translation": "人口モメンタムが説明するのは人口構造の持続であり、よい人生の意味ではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "One chooses a goal; the other explains a process.",
+            "translation": "一方は目標を選び、他方は過程を説明します。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "価値判断と人口学的機構をwhereasで対照化し、両者を法則という一語で混同しない形にしています。"
+    }
+  },
+  {
+    "_no": 247,
+    "_generatedAt": "2026-12-06T02:00:00+09:00",
+    "sentence": "A faithful translation preserves each speaker’s irony and tone while keeping every chunk aligned with the exact passage it translates.",
+    "phonetic": "ア フェイスフル トランスレイション プリザーヴズ イーチ スピーカーズ アイロニー アンド トーン ワイル キーピング エヴリ チャンク アラインド ウィズ ジ イグザクト パッセージ イット トランスレイツ。",
+    "japaneseTranslation": "忠実な翻訳は、すべてのチャンクをそれが訳す正確な原文箇所に対応させながら、各話者の皮肉と口調を保ちます。",
+    "theme": "対訳チャンクを原文箇所へ正確に対応させつつ、話者の皮肉と口調を保つ",
+    "coreVerb": "preserve",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A translation preserves tone.",
+        "translation": "翻訳は口調を保ちます。"
+      },
+      "phase2": {
+        "sentence": "A faithful translation preserves each speaker’s irony and tone.",
+        "translation": "忠実な翻訳は各話者の皮肉と口調を保ちます。",
+        "addedChunks": "忠実さ(faithful)・話者(each speaker’s)・皮肉(irony)を追加"
+      },
+      "phase3": {
+        "sentence": "A translation preserves tone while its chunks remain aligned with the source.",
+        "translation": "翻訳は、チャンクを原文に対応させながら口調を保ちます。",
+        "connector": "while"
+      },
+      "phase4": {
+        "sentence": "A context-sensitive translation is more faithful than a word-for-word substitution.",
+        "translation": "文脈に即した翻訳は、語を機械的に置き換える訳より忠実です。",
+        "comparison": "more faithful than"
+      },
+      "phase5": {
+        "sentence": "A faithful translation preserves each speaker’s irony and tone while keeping every chunk aligned with the exact passage it translates.",
+        "translation": "忠実な翻訳は、すべてのチャンクをそれが訳す正確な原文箇所に対応させながら、各話者の皮肉と口調を保ちます。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A faithful translation",
+          "function": "対象",
+          "translation": "忠実な翻訳は"
+        },
+        {
+          "text": "preserves each speaker’s irony and tone",
+          "function": "行動",
+          "translation": "各話者の皮肉と口調を保ちます"
+        },
+        {
+          "text": "while keeping every chunk aligned",
+          "function": "接続",
+          "translation": "すべてのチャンクを対応させながら"
+        },
+        {
+          "text": "with the exact passage",
+          "function": "対象",
+          "translation": "正確な原文箇所に"
+        },
+        {
+          "text": "it translates.",
+          "function": "修飾",
+          "translation": "そのチャンクが訳す"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "冠詞",
+          "name": "一般例を導くa",
+          "where": "A faithful translation",
+          "explanation": "忠実な翻訳の一般例を一つの概念として導く。",
+          "rule": "a + 形容詞 + 単数名詞"
+        },
+        {
+          "category": "所有格",
+          "name": "speaker’s",
+          "where": "each speaker’s irony and tone",
+          "explanation": "各話者に属する皮肉と口調を示す。",
+          "rule": "所有格 + 名詞"
+        },
+        {
+          "category": "語法",
+          "name": "preserve + 目的語",
+          "where": "preserves each speaker’s irony and tone",
+          "explanation": "失わずに保つ対象を直接目的語に取る。",
+          "rule": "preserve + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "while + 動名詞",
+          "where": "while keeping",
+          "explanation": "主節と同時に行う方法を示す。",
+          "rule": "while + -ing"
+        },
+        {
+          "category": "動詞型",
+          "name": "keep A aligned with B",
+          "where": "keeping every chunk aligned with the exact passage",
+          "explanation": "AをBに対応した状態に保つ。",
+          "rule": "keep + A + 過去分詞 + with B"
+        },
+        {
+          "category": "限定詞",
+          "name": "every + 単数名詞",
+          "where": "every chunk",
+          "explanation": "すべてを一つずつ対象にする。",
+          "rule": "every + 単数名詞"
+        },
+        {
+          "category": "関係節",
+          "name": "関係代名詞の省略",
+          "where": "the exact passage it translates",
+          "explanation": "passageの後に目的格that/whichが省略されている。",
+          "rule": "名詞 + 主語 + 動詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A faithful translation preserve tone.",
+          "correct": "A faithful translation preserves tone.",
+          "why": "単数主語translationにはpreservesを使います。"
+        },
+        {
+          "wrong": "Every chunks are aligned.",
+          "correct": "Every chunk is aligned.",
+          "why": "everyの後は単数名詞と単数動詞です。"
+        },
+        {
+          "wrong": "The chunks align to the passage.",
+          "correct": "The chunks align with the passage.",
+          "why": "対応関係にはalign withを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Good translation preserves the joke as well as the information.",
+          "translation": "よい翻訳は情報だけでなく冗談も保ちます。"
+        },
+        {
+          "text": "Each chunk should translate only the source passage assigned to it.",
+          "translation": "各チャンクは割り当てられた原文箇所だけを訳すべきです。"
+        },
+        {
+          "text": "Literal accuracy and conversational tone must be checked separately.",
+          "translation": "字義上の正確さと会話の口調は別々に確認する必要があります。"
+        }
+      ],
+      "parseTree": "S(A faithful translation) V(preserves) O(each speaker’s irony and tone) AdvCl(while keeping O(every chunk) C(aligned PP(with the exact passage RelCl([that] it translates))))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "preserves each speaker’s irony and tone",
+          "expanded": "because dialogue communicates attitude as well as literal information",
+          "nuance": "対話では字義だけでなく態度も伝わることを理由として示す。"
+        },
+        {
+          "original": "keeping every chunk aligned",
+          "expanded": "since shifted translations can assign one speaker’s meaning to another passage",
+          "nuance": "訳のずれが話者や箇所を取り違える危険を説明する。"
+        },
+        {
+          "original": "the exact passage it translates",
+          "expanded": "therefore, each source unit and target unit must be audited as a pair",
+          "nuance": "原文と訳文を一対で監査する帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Each speaker’s irony and tone should be preserved while every chunk is kept aligned with its source passage.",
+          "translation": "各話者の皮肉と口調は、各チャンクを原文箇所へ対応させたまま保つべきです。",
+          "note": "保持される要素を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Keeping each chunk aligned with its source, the translator can preserve both meaning and tone.",
+          "translation": "各チャンクを原文に対応させることで、翻訳者は意味と口調の両方を保てます。",
+          "note": "対応作業を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The preservation of tone requires precise alignment between source passages and translated chunks.",
+          "translation": "口調の保持には、原文箇所と翻訳チャンクの正確な対応が必要です。",
+          "note": "preserveとalignを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "keep every chunk aligned",
+            "alternatives": [
+              "maintain one-to-one alignment",
+              "match each chunk to its source",
+              "preserve exact correspondence"
+            ],
+            "nuance": "チャンクの順序だけでなく、各訳文が担当する原文範囲を一致させることを表します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "内容と対応関係の両立",
+            "sentence": "A preserves B while keeping C aligned with D.",
+            "translation": "AはCをDへ対応させながらBを保ちます。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A context-aware translation preserves irony more reliably than isolated word substitution.",
+            "translation": "文脈を踏まえた翻訳は、孤立した単語置換より確実に皮肉を保ちます。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a chunk absorbs words from the next passage, the translation may distort the speaker’s intent.",
+            "translation": "チャンクが次の箇所の語まで取り込めば、翻訳は話者の意図を歪める場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What must remain aligned is not only the wording but also the speaker’s intention.",
+            "translation": "対応を保つべきなのは語句だけでなく、話者の意図でもあります。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Match the passage; preserve the voice.",
+            "translation": "原文箇所を合わせ、話者の声を保ちます。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "翻訳の忠実さを内容・口調・チャンク対応の三点に絞り、20語で明確に述べています。"
+    }
+  }
+]

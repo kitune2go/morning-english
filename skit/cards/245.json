@@ -1,0 +1,73 @@
+{
+  "id": "card-245",
+  "title": "No.245 区切るたびに濃くなる時間",
+  "scenes": [
+    {
+      "id": "245-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "この1分、イベントを12個詰めたので密度12倍です！",
+          "act": "bounce"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は無言なので体感時間が長い。勝ち！",
+          "act": "poke"
+        }
+      ]
+    },
+    {
+      "id": "245-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "screen",
+          "say": [
+            "ここで区切る！",
+            "いや3秒前！",
+            "密度を再計算！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "区切り線を動かすたびに法則が生えます！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "245-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "音読で区切られたので撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
