@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261205-003",
+  "title": "法則は切れ目の外にいる：光より遅い人口",
+  "scenes": [
+    {
+      "id": "de-1205-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "内なる光、人口予測にも使えますかー！？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "モメンタム、止まってくださーい！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1205-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "光！",
+            "出生！",
+            "結果は遅刻！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "遅れて効きまーす！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1205-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "光より先に年齢構成を見ます！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

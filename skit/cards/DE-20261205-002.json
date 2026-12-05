@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261205-002",
+  "title": "法則は切れ目の外にいる：法則の名札",
+  "scenes": [
+    {
+      "id": "de-1205-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "今日からピンク法則です！条件は後付け！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "普遍的に響いたので採用！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1205-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "法則！",
+            "標語！",
+            "条件はどこ！？"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "名札だけ法則！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1205-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "条件を確認して出直します！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
