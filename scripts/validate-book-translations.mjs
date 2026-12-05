@@ -14,7 +14,7 @@ const fail=msg=>errors.push(msg);
 // 2026-12-05 時点の既存作品の未対応件数（上限）。件数は減らすのは自由、増やすとCIが失敗する。
 // ここに載っていない作品（今後の新作）はすべて 0 件が合格条件。
 const LEGACY_BASELINE={
-  "happy-prince":{listingGloss:100,missingPosForm:3472,dictionaryFallback:0},
+  "happy-prince":{listingGloss:0,missingPosForm:3372,dictionaryFallback:0},
   "lucian-dialogues-of-the-gods":{listingGloss:0,missingPosForm:8612,dictionaryFallback:8311}
 };
 
