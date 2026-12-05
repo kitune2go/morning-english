@@ -1,10 +1,10 @@
 # MorningEnglish — エージェント運用規則
 
-作業前に [README.md](README.md) と [対訳品質監査](docs/DAILY_ESSAY_TRANSLATION_QA.md) を必ず読み、既存テンプレート・validator・表示実装に従う。本文、索引、辞書、音声、演出を混同しない。日次更新では既存の重複防止・停止禁止規則を維持する。
+作業前に [README.md](README.md) と [対訳品質監査](docs/DAILY_ESSAY_TRANSLATION_QA.md)（洋書は [洋書の対訳品質監査](docs/BOOK_TRANSLATION_QA.md)）を必ず読み、既存テンプレート・validator・表示実装に従う。本文、索引、辞書、音声、演出を混同しない。日次更新では既存の重複防止・停止禁止規則を維持する。
 
 ## 全単語の文脈訳・公開ゲート（2026-11-29改訂）
 
-通常版・文学版の日次教材に適用する。新規生成、修正、レビューを担当する全エージェントは以下を必須とする。
+通常版・文学版の日次教材と、洋書（books/）の新規登録・修正に適用する。新規生成、修正、レビューを担当する全エージェントは以下を必須とする。
 
 1. 確定した英文を画面と同じトークン化規則で原文順に照合し、冠詞・助動詞・前置詞・代名詞を含む全出現箇所について、語形・品詞・文脈訳・原形と活用（単複、時制、分詞、比較級など）を確定する。活用なしの場合も文法機能を記す。
 2. 辞書の先頭語義を流用しない。例：carry the task＝役目を担う、inherited property＝相続財産、liability＝経済的負担、longer lives の lives＝life の複数形（寿命）、support＝扶養、may＝可能性。訳語の羅列で逃げない。冠詞等は無理に直訳せず機能を説明する。
@@ -21,6 +21,7 @@
 1. チャンクは文単位を基本とし、18語を超える文だけを節（; : -- , や and/which 等の前）で分ける。文をまたぐ、前置詞・冠詞・所有格の直後で切る、名詞の並列や熟語を割る分割は禁止。
 2. 境界は画面の自動分割に任せず、`{en, ja}` としてデータに保存する。下書きは `node scripts/draft-book-chunks.mjs` で作り、目視で手直しする。
 3. 境界を変えたチャンクの `ja` は必ず書き直す。訳を隣のチャンクへずらして流用しない。
-4. `node scripts/draft-book-chunks.mjs --book <slug> --lint` と `node scripts/validate-books.mjs` の規則エラー0件を公開条件とする。
+4. 対訳と単語帳は [docs/BOOK_TRANSLATION_QA.md](docs/BOOK_TRANSLATION_QA.md) に従う。新作は各チャンクに `words`（全トークンの文脈訳・品詞 pos・原形と活用 form）を付け、訳語の列挙や一般辞書だけの登録を完成とみなさない。
+5. `node scripts/draft-book-chunks.mjs --book <slug> --lint`、`node scripts/validate-books.mjs`、`node scripts/validate-book-translations.mjs` のエラー0件を公開条件とする。既存作品の未対応件数は validator の上限値を超えて増やさない。
 
 詳細なデータ形式、対訳監査、既存検証コマンドは品質監査文書を参照する。

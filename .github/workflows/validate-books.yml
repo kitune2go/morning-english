@@ -14,6 +14,8 @@ on:
       - "scripts/lib/**"
       - "scripts/draft-book-chunks.mjs"
       - "docs/BOOK_CHUNKING_RULES.md"
+      - "docs/BOOK_TRANSLATION_QA.md"
+      - "scripts/validate-book-translations.mjs"
       - "scripts/validate-literature-glossary.mjs"
       - "scripts/validate-essay-translations.mjs"
       - "docs/DAILY_ESSAY_TRANSLATION_QA.md"
@@ -31,6 +33,8 @@ on:
       - "scripts/lib/**"
       - "scripts/draft-book-chunks.mjs"
       - "docs/BOOK_CHUNKING_RULES.md"
+      - "docs/BOOK_TRANSLATION_QA.md"
+      - "scripts/validate-book-translations.mjs"
       - "scripts/validate-literature-glossary.mjs"
       - "scripts/build-lazy-indexes.mjs"
       - ".github/workflows/validate-books.yml"
@@ -54,6 +58,8 @@ jobs:
           fi
       - name: Validate book data
         run: node scripts/validate-books.mjs
+      - name: Validate book translations and glossaries
+        run: node scripts/validate-book-translations.mjs
       - name: Validate literature vocabulary
         run: node scripts/validate-literature-glossary.mjs
       - name: Validate daily essay English/Japanese chunk coverage
