@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261206-003",
+  "title": "完成写真の外側：制服は嘘ではない",
+  "scenes": [
+    {
+      "id": "de-1206-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "構築物なので制服を爆破解体しまーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "保存か全壊か！改訂ボタンは見ません！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1206-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "制服！",
+            "普段着！",
+            "改訂！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "自動撤去は禁止です！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1206-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "爆破せず改訂してきます！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
