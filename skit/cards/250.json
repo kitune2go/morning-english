@@ -1,0 +1,73 @@
+{
+  "id": "card-250",
+  "title": "No.250 構築物だから即退場",
+  "scenes": [
+    {
+      "id": "250-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "その制服、構築物なので今すぐ消去！",
+          "act": "poke"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "代替案？ 影響評価？ ラベルを貼ったので終了です！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "250-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "起源！",
+            "影響！",
+            "代替案！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "構築された判定と有害判定を同じ箱へ収納！",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "250-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "検討されたくないので撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

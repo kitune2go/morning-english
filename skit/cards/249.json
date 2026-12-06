@@ -1,0 +1,73 @@
+{
+  "id": "card-249",
+  "title": "No.249 建設完了、請求継続",
+  "scenes": [
+    {
+      "id": "249-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "完成しました！ 維持費は次世代のお席へ置きます！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "猫の点検担当は無言なので報告書ゼロです。",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "249-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 13
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.22,
+          "at": "screen",
+          "say": [
+            "補修！",
+            "更新！",
+            "人員！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "建設テープカットは一日、維持管理は数十年！",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "249-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "撤去費は別会計でお願いします！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

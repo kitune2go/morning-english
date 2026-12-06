@@ -1,0 +1,73 @@
+{
+  "id": "card-248",
+  "title": "No.248 比較基準が逃げる",
+  "scenes": [
+    {
+      "id": "248-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "私、猫よりmore thanです！ 何が？ そこは秘密！",
+          "act": "bounce"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "比較点が逃げたので本質に昇格しました！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "248-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "基準変更！",
+            "まだmore！",
+            "何より？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "基準を動かせば永久more than！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "248-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "比較対象を探しに退場します！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

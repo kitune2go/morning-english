@@ -1,0 +1,716 @@
+[
+  {
+    "_no": 248,
+    "_generatedAt": "2026-12-07T02:00:00+09:00",
+    "sentence": "The phrase “more than” does not describe an intrinsic property; it expresses a relationship to a comparison point that can shift over time.",
+    "phonetic": "ザ フレイズ モア ザン ダズ ノット ディスクライヴ アン イントリンジック プロパティ；イット エクスプレシズ ア リレイションシップ トゥ ア コンパリソン ポイント ザット キャン シフト オーヴァー タイム。",
+    "japaneseTranslation": "「more than」という表現は、本質的な属性を表すのではありません。それは、時間とともに移り得る比較点との関係を表します。",
+    "theme": "MORE THANを固定的な本質ではなく、移動し得る比較点との関係として捉える",
+    "coreVerb": "describe",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "“More than” describes a relationship.",
+        "translation": "「more than」は関係を表します。"
+      },
+      "phase2": {
+        "sentence": "“More than” describes a relationship to a comparison point.",
+        "translation": "「more than」は比較点との関係を表します。",
+        "addedChunks": "比較の基準(a comparison point)を追加"
+      },
+      "phase3": {
+        "sentence": "The relationship changes when the comparison point shifts.",
+        "translation": "比較点が移ると、その関係も変わります。",
+        "connector": "when"
+      },
+      "phase4": {
+        "sentence": "One amount is greater than another only within a stated comparison.",
+        "translation": "ある量が別の量より多いと言えるのは、比較が示されている場合だけです。",
+        "comparison": "greater than"
+      },
+      "phase5": {
+        "sentence": "The phrase “more than” does not describe an intrinsic property; it expresses a relationship to a comparison point that can shift over time.",
+        "translation": "「more than」という表現は、本質的な属性を表すのではありません。それは、時間とともに移り得る比較点との関係を表します。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "The phrase “more than”",
+          "function": "対象",
+          "translation": "「more than」という表現は"
+        },
+        {
+          "text": "does not describe an intrinsic property;",
+          "function": "行動",
+          "translation": "本質的な属性を表すのではありません"
+        },
+        {
+          "text": "it expresses a relationship",
+          "function": "行動",
+          "translation": "それは関係を表します"
+        },
+        {
+          "text": "to a comparison point",
+          "function": "対象",
+          "translation": "比較点との"
+        },
+        {
+          "text": "that can shift over time.",
+          "function": "修飾",
+          "translation": "時間とともに移り得る"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "引用",
+          "name": "引用表現を名詞として扱う",
+          "where": "The phrase “more than”",
+          "explanation": "more thanという表現自体を主語にする。",
+          "rule": "the phrase + 引用"
+        },
+        {
+          "category": "比較表現",
+          "name": "more than",
+          "where": "the phrase “more than”",
+          "explanation": "数量・程度の比較を示す表現を引用する。",
+          "rule": "more than + 比較対象"
+        },
+        {
+          "category": "否定",
+          "name": "does not describe",
+          "where": "does not describe an intrinsic property",
+          "explanation": "固定的属性を表すという解釈を否定する。",
+          "rule": "does not + 動詞原形"
+        },
+        {
+          "category": "冠詞",
+          "name": "an intrinsic property",
+          "where": "an intrinsic property",
+          "explanation": "母音音で始まるintrinsicの前にanを使う。",
+          "rule": "an + 母音音で始まる形容詞 + 名詞"
+        },
+        {
+          "category": "語法",
+          "name": "express + 目的語",
+          "where": "expresses a relationship",
+          "explanation": "何を表すかを直接目的語に取る。",
+          "rule": "express + 名詞"
+        },
+        {
+          "category": "関係詞",
+          "name": "主格関係代名詞that",
+          "where": "that can shift over time",
+          "explanation": "comparison pointを限定して説明する。",
+          "rule": "名詞 + that + 動詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "canによる可能性",
+          "where": "can shift",
+          "explanation": "移り得る可能性を表す。",
+          "rule": "can + 動詞原形"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "The phrase “more than” describe a relationship.",
+          "correct": "The phrase “more than” describes a relationship.",
+          "why": "単数主語phraseにはdescribesを使います。"
+        },
+        {
+          "wrong": "It is not a intrinsic property.",
+          "correct": "It is not an intrinsic property.",
+          "why": "intrinsicは母音音で始まるためanを使います。"
+        },
+        {
+          "wrong": "The comparison point can shifts.",
+          "correct": "The comparison point can shift.",
+          "why": "助動詞canの後は動詞原形です。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A comparison has meaning only when its reference point is clear.",
+          "translation": "比較は基準点が明確な場合にのみ意味を持ちます。"
+        },
+        {
+          "text": "Relative superiority can disappear when the standard changes.",
+          "translation": "相対的な優位は、基準が変わると消えることがあります。"
+        },
+        {
+          "text": "Having more is different from possessing an essential quality.",
+          "translation": "より多く持つことは、本質的な性質を持つこととは異なります。"
+        }
+      ],
+      "parseTree": "S(The phrase “more than”) Aux(does not) V(describe) O(an intrinsic property); S(it) V(expresses) O(a relationship PP(to a comparison point RelCl(that can shift over time)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not describe an intrinsic property",
+          "expanded": "because the judgment requires an external comparison point",
+          "nuance": "判断に外部の比較点が必要な理由を示す。"
+        },
+        {
+          "original": "expresses a relationship",
+          "expanded": "since “more” identifies a difference between two quantities",
+          "nuance": "moreが二つの量の差を示すことを説明する。"
+        },
+        {
+          "original": "that can shift over time",
+          "expanded": "therefore, the same quantity may be judged differently later",
+          "nuance": "基準の移動で同じ量の評価が変わる帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The meaning of “more than” is determined by the comparison point being used.",
+          "translation": "「more than」の意味は、使われている比較点によって決まります。",
+          "note": "意味を主語にして決定要因を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Changing the comparison point, we may change what counts as more.",
+          "translation": "比較点を変えることで、何がより多いとみなされるかも変わり得ます。",
+          "note": "基準変更を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "A shift in the comparison point changes the evaluation of relative quantity.",
+          "translation": "比較点の移動は、相対量の評価を変えます。",
+          "note": "shiftとevaluateを名詞で表します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "comparison point",
+            "alternatives": [
+              "reference point",
+              "baseline",
+              "standard of comparison"
+            ],
+            "nuance": "何を「より多い」と判断するかを決める比較基準です。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "本質否定と関係説明",
+            "sentence": "A is not an intrinsic property; it describes a relationship to B.",
+            "translation": "Aは本質的属性ではなく、Bとの関係を表します。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A relational description is less stable than an intrinsic classification because its baseline can move.",
+            "translation": "関係的な記述は基準が動き得るため、本質的な分類より安定しません。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the comparison point rises, the same amount may no longer count as more.",
+            "translation": "比較点が上がれば、同じ量でももはや「より多い」とみなされない場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters is not the label alone but the reference point behind it.",
+            "translation": "重要なのはラベルだけでなく、その背後にある基準点です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "More than what? Name the baseline.",
+            "translation": "何より多いのか。基準を示しましょう。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "more thanを関係概念として説明し、which節で比較点が移動し得ることを補足しています。"
+    }
+  },
+  {
+    "_no": 249,
+    "_generatedAt": "2026-12-07T02:00:00+09:00",
+    "sentence": "Infrastructure can be built within a few decades, but maintaining it may impose larger costs over a longer period after populations and revenues begin to decline.",
+    "phonetic": "インフラストラクチャー キャン ビー ビルト ウィズイン ア フュー デケイズ、バット メインテイニング イット メイ インポウズ ラージャー コスツ オーヴァー ア ロンガー ピリオド アフター ポピュレイションズ アンド レヴェニューズ ビギン トゥ ディクライン。",
+    "japaneseTranslation": "インフラは数十年で建設できても、人口と歳入が減り始めた後には、その維持がより長い期間にわたって、より大きな費用を課す可能性があります。",
+    "theme": "社会基盤を作る期間と、人口減少後まで続く維持費の非対称性を捉える",
+    "coreVerb": "maintain",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Infrastructure requires maintenance.",
+        "translation": "インフラには維持管理が必要です。"
+      },
+      "phase2": {
+        "sentence": "Infrastructure requires maintenance after construction.",
+        "translation": "インフラには建設後の維持管理が必要です。",
+        "addedChunks": "建設後(after construction)を追加"
+      },
+      "phase3": {
+        "sentence": "Infrastructure can be built quickly, but maintenance continues for decades.",
+        "translation": "インフラは短期間で建設できても、維持管理は数十年続きます。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Maintenance may cost more over time than initial construction suggests.",
+        "translation": "維持管理には、当初の建設から想像される以上の費用が長期的にかかる場合があります。",
+        "comparison": "more than"
+      },
+      "phase5": {
+        "sentence": "Infrastructure can be built within a few decades, but maintaining it may impose larger costs over a longer period after populations and revenues begin to decline.",
+        "translation": "インフラは数十年で建設できても、人口と歳入が減り始めた後には、その維持がより長い期間にわたって、より大きな費用を課す可能性があります。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Infrastructure can be built",
+          "function": "状態",
+          "translation": "インフラは建設できます"
+        },
+        {
+          "text": "within a few decades,",
+          "function": "時間",
+          "translation": "数十年以内に"
+        },
+        {
+          "text": "but maintaining it may impose",
+          "function": "接続",
+          "translation": "しかし、その維持は課す可能性があります"
+        },
+        {
+          "text": "larger costs over a longer period",
+          "function": "対象",
+          "translation": "より長い期間にわたって、より大きな費用を"
+        },
+        {
+          "text": "after populations and revenues begin to decline.",
+          "function": "時間",
+          "translation": "人口と歳入が減り始めた後に"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "受動態",
+          "name": "can be built",
+          "where": "Infrastructure can be built",
+          "explanation": "建設される可能性を受動態で表す。",
+          "rule": "can be + 過去分詞"
+        },
+        {
+          "category": "前置詞",
+          "name": "within + 期間",
+          "where": "within a few decades",
+          "explanation": "期間内に完了できることを示す。",
+          "rule": "within + 期間"
+        },
+        {
+          "category": "数量表現",
+          "name": "a few",
+          "where": "a few decades",
+          "explanation": "少数だが複数の数十年を表す。",
+          "rule": "a few + 複数名詞"
+        },
+        {
+          "category": "動名詞",
+          "name": "maintainingを主語にする",
+          "where": "maintaining it may impose",
+          "explanation": "維持する行為を主語として扱う。",
+          "rule": "動名詞句 + 動詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "mayによる可能性",
+          "where": "may impose",
+          "explanation": "費用を課す可能性を慎重に示す。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "比較級",
+          "name": "larger / longer",
+          "where": "larger costs over a longer period",
+          "explanation": "費用の規模と継続期間を別々の比較級で示す。",
+          "rule": "比較級 + 名詞 / over a + 比較級 + 名詞"
+        },
+        {
+          "category": "時の接続詞",
+          "name": "after節",
+          "where": "after populations and revenues begin to decline",
+          "explanation": "人口と歳入の減少開始後という時点を示す。",
+          "rule": "after + 主語 + 動詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Infrastructure can built quickly.",
+          "correct": "Infrastructure can be built quickly.",
+          "why": "受動態ではcanの後にbeが必要です。"
+        },
+        {
+          "wrong": "Maintaining it may imposes costs.",
+          "correct": "Maintaining it may impose costs.",
+          "why": "助動詞mayの後は動詞原形です。"
+        },
+        {
+          "wrong": "Revenues begins to decline.",
+          "correct": "Revenues begin to decline.",
+          "why": "複数主語revenuesにはbeginを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Construction creates an asset, while maintenance creates a continuing obligation.",
+          "translation": "建設は資産を作りますが、維持管理は継続的な義務を生みます。"
+        },
+        {
+          "text": "A shrinking population can leave fewer taxpayers supporting the same network.",
+          "translation": "人口が縮小すると、同じネットワークを支える納税者が少なくなる場合があります。"
+        },
+        {
+          "text": "The cost of keeping a system working may outlast the political moment that created it.",
+          "translation": "システムを動かし続ける費用は、それを作った政治的時期より長く続く場合があります。"
+        }
+      ],
+      "parseTree": "S(Infrastructure) VP(can be built PP(within a few decades)), but S(GerundCl(maintaining it)) VP(may impose O(larger costs) PP(over a longer period) AdvCl(after S(populations and revenues) VP(begin to decline)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "can be built within a few decades",
+          "expanded": "because concentrated investment can complete construction on a defined schedule",
+          "nuance": "集中的投資で建設工程を完了できる理由を示す。"
+        },
+        {
+          "original": "maintaining it may impose larger costs over a longer period",
+          "expanded": "since inspection, repair, staffing, and replacement recur throughout its life",
+          "nuance": "維持費が反復する内訳を説明する。"
+        },
+        {
+          "original": "after populations and revenues begin to decline",
+          "expanded": "therefore, fewer people may support obligations created during growth",
+          "nuance": "成長期の義務をより少ない人数で支える帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Long-term costs are imposed when infrastructure must be maintained after revenues decline.",
+          "translation": "歳入減少後もインフラを維持しなければならないと、長期費用が課されます。",
+          "note": "費用を主語にして受動態で示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Maintaining networks built during growth, a shrinking society may face rising per-person costs.",
+          "translation": "成長期に作られたネットワークを維持することで、縮小社会は一人当たり費用の増加に直面する場合があります。",
+          "note": "維持行為を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The maintenance of aging infrastructure creates obligations beyond the construction period.",
+          "translation": "老朽化するインフラの維持は、建設期間を越える義務を生みます。",
+          "note": "maintainをmaintenanceへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "maintaining infrastructure",
+            "alternatives": [
+              "upkeeping public assets",
+              "sustaining physical networks",
+              "preserving built systems"
+            ],
+            "nuance": "点検・補修・更新・人員確保を含む継続的な維持管理です。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "建設と維持の対照",
+            "sentence": "A can be built within B, but maintaining it may impose C after D.",
+            "translation": "AはB以内に作れても、Dの後にはその維持がCを課す可能性があります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Building a network may be faster than financing its maintenance throughout its useful life.",
+            "translation": "ネットワークの建設は、耐用期間全体の維持費を賄うことより短期間で済む場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If revenues shrink while the network remains unchanged, maintenance costs may rise per resident.",
+            "translation": "ネットワークが変わらないまま歳入が縮小すれば、住民一人当たりの維持費が増える場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What endures is not only the structure but also the obligation to maintain it.",
+            "translation": "残り続けるのは構造物だけでなく、それを維持する義務でもあります。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Building ends; maintenance remains.",
+            "translation": "建設は終わっても、維持は残ります。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "建設期間と維持義務をbutで対照化し、人口・歳入減少後の負担をmayで慎重に述べています。"
+    }
+  },
+  {
+    "_no": 250,
+    "_generatedAt": "2026-12-07T02:00:00+09:00",
+    "sentence": "Calling a norm socially constructed does not by itself show that the norm is harmful; its effects and alternatives still need to be examined.",
+    "phonetic": "コーリング ア ノーム ソウシャリー コンストラクテッド ダズ ノット バイ イットセルフ ショウ ザット ザ ノーム イズ ハームフル；イッツ イフェクツ アンド オルターナティヴズ スティル ニード トゥ ビー イグザミンド。",
+    "japaneseTranslation": "ある規範を社会的構築物と呼ぶだけでは、その規範が有害だとは示せません。その影響と代替案は、なお検討される必要があります。",
+    "theme": "規範が社会的構築物であることと、その規範が有害であるという評価を分ける",
+    "coreVerb": "examine",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A constructed norm is not automatically harmful.",
+        "translation": "構築された規範が自動的に有害になるわけではありません。"
+      },
+      "phase2": {
+        "sentence": "A socially constructed norm is not automatically harmful.",
+        "translation": "社会的に構築された規範が自動的に有害になるわけではありません。",
+        "addedChunks": "構築の性質(socially constructed)を追加"
+      },
+      "phase3": {
+        "sentence": "A norm may be constructed, but its effects still require examination.",
+        "translation": "規範は構築されたものかもしれませんが、その影響はなお検討を要します。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Examining consequences is more informative than rejecting a norm by its origin alone.",
+        "translation": "結果を検討することは、起源だけで規範を退けることより有益です。",
+        "comparison": "more informative than"
+      },
+      "phase5": {
+        "sentence": "Calling a norm socially constructed does not by itself show that the norm is harmful; its effects and alternatives still need to be examined.",
+        "translation": "ある規範を社会的構築物と呼ぶだけでは、その規範が有害だとは示せません。その影響と代替案は、なお検討される必要があります。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Calling a norm socially constructed",
+          "function": "対象",
+          "translation": "ある規範を社会的構築物と呼ぶことは"
+        },
+        {
+          "text": "does not by itself show",
+          "function": "行動",
+          "translation": "それだけでは示しません"
+        },
+        {
+          "text": "that the norm is harmful;",
+          "function": "内容",
+          "translation": "その規範が有害であることを"
+        },
+        {
+          "text": "its effects and alternatives",
+          "function": "対象",
+          "translation": "その影響と代替案は"
+        },
+        {
+          "text": "still need to be examined.",
+          "function": "状態",
+          "translation": "なお検討される必要があります"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "動名詞",
+          "name": "Callingを主語にする",
+          "where": "Calling a norm socially constructed",
+          "explanation": "呼ぶ行為全体を主語にする。",
+          "rule": "Calling + 目的語 + 補語"
+        },
+        {
+          "category": "動詞型",
+          "name": "call A B",
+          "where": "Calling a norm socially constructed",
+          "explanation": "AをBと呼ぶ構文でconstructedを目的格補語にする。",
+          "rule": "call + A + B"
+        },
+        {
+          "category": "否定",
+          "name": "does not show",
+          "where": "does not by itself show",
+          "explanation": "結論が自動的には導けないことを表す。",
+          "rule": "does not + 動詞原形"
+        },
+        {
+          "category": "強調句",
+          "name": "by itself",
+          "where": "by itself",
+          "explanation": "それ単独ではという限定を加える。",
+          "rule": "by itself"
+        },
+        {
+          "category": "内容節",
+          "name": "that節",
+          "where": "that the norm is harmful",
+          "explanation": "showの内容をthat節で示す。",
+          "rule": "show that + 節"
+        },
+        {
+          "category": "所有格",
+          "name": "itsの照応",
+          "where": "its effects and alternatives",
+          "explanation": "itsはthe normを指す。",
+          "rule": "所有限定詞 + 名詞"
+        },
+        {
+          "category": "受動態",
+          "name": "need to be examined",
+          "where": "need to be examined",
+          "explanation": "検討される必要を受動態で表す。",
+          "rule": "need to be + 過去分詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Calling a norm constructed do not prove harm.",
+          "correct": "Calling a norm constructed does not prove harm.",
+          "why": "動名詞句を単数主語として扱うのでdoesを使います。"
+        },
+        {
+          "wrong": "It does not show the norm harmful.",
+          "correct": "It does not show that the norm is harmful.",
+          "why": "命題内容にはthat節を使うのが自然です。"
+        },
+        {
+          "wrong": "Its effects need examine.",
+          "correct": "Its effects need to be examined.",
+          "why": "受動の必要性にはneed to be examinedを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "The origin of a rule and the consequences of that rule are separate questions.",
+          "translation": "規則の起源と、その規則がもたらす結果は別の問題です。"
+        },
+        {
+          "text": "A convention can be artificial without being useless or unjust.",
+          "translation": "慣習は人工的であっても、無用または不公正とは限りません。"
+        },
+        {
+          "text": "Criticism should identify the harm rather than rely only on the label “constructed.”",
+          "translation": "批判は「構築された」というラベルだけに頼らず、害を特定すべきです。"
+        }
+      ],
+      "parseTree": "S(GerundCl(Calling O(a norm) C(socially constructed))) Aux(does not) Adv(by itself) V(show) O(ThatCl(that the norm is harmful)); S(its effects and alternatives) Adv(still) VP(need Inf(to be examined))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not by itself show that the norm is harmful",
+          "expanded": "because social origin and harmful effect are different claims",
+          "nuance": "社会的起源と有害性が別の主張である理由を示す。"
+        },
+        {
+          "original": "its effects",
+          "expanded": "since a norm may distribute benefits, burdens, or risks unevenly",
+          "nuance": "影響を評価する観点を補う。"
+        },
+        {
+          "original": "alternatives still need to be examined",
+          "expanded": "therefore, criticism should compare feasible replacements as well as the existing rule",
+          "nuance": "批判には代替案の比較も必要という帰結を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A norm should not be judged harmful solely because it is described as socially constructed.",
+          "translation": "規範は、社会的構築物と説明されるという理由だけで有害と判断されるべきではありません。",
+          "note": "規範を主語にして判断の条件を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Examining its effects and alternatives, we can evaluate a norm beyond its origin.",
+          "translation": "影響と代替案を検討することで、起源を越えて規範を評価できます。",
+          "note": "評価方法を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The evaluation of a norm requires an examination of consequences and alternatives.",
+          "translation": "規範の評価には、結果と代替案の検討が必要です。",
+          "note": "evaluateとexamineを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "socially constructed",
+            "alternatives": [
+              "socially created",
+              "institutionally formed",
+              "produced by convention"
+            ],
+            "nuance": "自然に固定されたものではなく、慣習・制度・相互作用によって形成されたことを表します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "起源と評価の分離",
+            "sentence": "Calling A B does not by itself show that A is C; D still needs examination.",
+            "translation": "AをBと呼ぶだけではAがCとは示せず、Dはなお検討を要します。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Evaluating actual effects is more reliable than inferring harm from a label alone.",
+            "translation": "実際の影響を評価することは、ラベルだけから害を推論するより信頼できます。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a norm causes avoidable harm, its constructed origin may help show that it can be changed.",
+            "translation": "規範が回避可能な害を生むなら、構築された起源は変更可能性を示す助けになります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What requires criticism is the harm a norm causes, not merely the fact that people created it.",
+            "translation": "批判を要するのは規範が生む害であり、人が作ったという事実だけではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Constructed does not automatically mean harmful.",
+            "translation": "構築されたことは、自動的に有害を意味しません。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "社会的構築という起源の記述と有害性の評価を分け、effectsとalternativesを検討対象として明示しています。"
+    }
+  }
+]
