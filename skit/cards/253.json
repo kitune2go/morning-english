@@ -1,0 +1,73 @@
+{
+  "id": "card-253",
+  "title": "No.253 値札一枚で全部公平",
+  "scenes": [
+    {
+      "id": "253-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "労働も所有権も交渉力も、一枚の値札へ！",
+          "act": "poke"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "同じ数字になったので同じ根拠です！ たぶん！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "253-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "契約は裏面！",
+            "所有権も裏面！",
+            "交渉力も裏面！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "表に出るのは金額だけ！ 比較しやすい！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "253-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "値札の裏は見ないで撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

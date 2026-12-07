@@ -1,0 +1,74 @@
+{
+  "id": "card-252",
+  "title": "No.252 空いた時間は没収です",
+  "scenes": [
+    {
+      "id": "252-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "8時間の仕事が4時間で終了！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "では残り4時間にも仕事を詰めます！",
+          "style": "shout",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "252-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "余暇！",
+            "賃金！",
+            "値下げ！",
+            "利益！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "分配ルーレット、労働者の操作ボタンはありません！",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "252-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "音読時間だけは返します！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

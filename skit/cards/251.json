@@ -1,0 +1,73 @@
+{
+  "id": "card-251",
+  "title": "No.251 フーとフームの席替え",
+  "scenes": [
+    {
+      "id": "251-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "Whoが主役席！ Whomは目的語席！",
+          "act": "poke"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "でも会話ではWhoが両方の席を取りがち！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "251-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "Who！",
+            "Whom！",
+            "To whom！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "前置詞を前に出すと急に正装します！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "251-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "誰が帰る？ 私が！ Who！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

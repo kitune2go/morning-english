@@ -1,0 +1,715 @@
+[
+  {
+    "_no": 251,
+    "_generatedAt": "2026-12-08T02:04:57+09:00",
+    "sentence": "“Who” serves as a subject, whereas “whom” serves as an object; in everyday English, speakers often replace “whom” with “who,” except after a fronted preposition in formal writing.",
+    "phonetic": "フー サーヴズ アズ ア サブジェクト、ウェアアズ フーム サーヴズ アズ アン オブジェクト；イン エヴリデイ イングリッシュ、スピーカーズ オーフン リプレイス フーム ウィズ フー、イクセプト アフター ア フロンテッド プレポジション イン フォーマル ライティング。",
+    "japaneseTranslation": "whoは主語として機能し、whomは目的語として機能します。日常英語では、正式な文章で前置詞が前置される場合を除き、話者はwhomをwhoに置き換えることがよくあります。",
+    "theme": "WHOとWHOMを主格・目的格・現代の日常用法から区別する",
+    "coreVerb": "replace",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "“Who” serves as a subject.",
+        "translation": "whoは主語として機能します。"
+      },
+      "phase2": {
+        "sentence": "“Who” serves as a subject, and “whom” serves as an object.",
+        "translation": "whoは主語として機能し、whomは目的語として機能します。",
+        "addedChunks": "対照対象(whom as an object)を追加"
+      },
+      "phase3": {
+        "sentence": "“Who” serves as a subject, whereas “whom” serves as an object.",
+        "translation": "whoは主語として機能する一方、whomは目的語として機能します。",
+        "connector": "whereas"
+      },
+      "phase4": {
+        "sentence": "“Who” is more common than “whom” in everyday object position.",
+        "translation": "日常英語の目的格位置では、whomよりwhoの方が一般的です。",
+        "comparison": "more common than"
+      },
+      "phase5": {
+        "sentence": "“Who” serves as a subject, whereas “whom” serves as an object; in everyday English, speakers often replace “whom” with “who,” except after a fronted preposition in formal writing.",
+        "translation": "whoは主語として機能し、whomは目的語として機能します。日常英語では、正式な文章で前置詞が前置される場合を除き、話者はwhomをwhoに置き換えることがよくあります。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "“Who” serves as a subject,",
+          "function": "内容",
+          "translation": "whoは主語として機能し"
+        },
+        {
+          "text": "whereas “whom” serves as an object;",
+          "function": "接続",
+          "translation": "一方、whomは目的語として機能します"
+        },
+        {
+          "text": "in everyday English,",
+          "function": "場所",
+          "translation": "日常英語では"
+        },
+        {
+          "text": "speakers often replace “whom” with “who,”",
+          "function": "行動",
+          "translation": "話者はwhomをwhoに置き換えることがよくあり"
+        },
+        {
+          "text": "except after a fronted preposition in formal writing.",
+          "function": "修飾",
+          "translation": "正式な文章で前置詞が前置される場合を除きます"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "格",
+          "name": "whoの主格",
+          "where": "Who serves as a subject",
+          "explanation": "who自身が動詞servesの主語です。",
+          "rule": "who + 動詞"
+        },
+        {
+          "category": "格",
+          "name": "whomの目的格",
+          "where": "whom serves as an object",
+          "explanation": "whomが目的語の形であることを説明しています。",
+          "rule": "前置詞・動詞の目的語にはwhom（特に正式体）"
+        },
+        {
+          "category": "接続",
+          "name": "whereasによる対照",
+          "where": "whereas whom serves",
+          "explanation": "whoとwhomの文法的役割を対照します。",
+          "rule": "節, whereas + 節"
+        },
+        {
+          "category": "語法",
+          "name": "replace A with B",
+          "where": "replace whom with who",
+          "explanation": "AをBに置き換えるという動詞型です。",
+          "rule": "replace + A + with + B"
+        },
+        {
+          "category": "例外",
+          "name": "except after",
+          "where": "except after a fronted preposition",
+          "explanation": "一般化に対する正式体での例外を示します。",
+          "rule": "except after + 名詞句"
+        },
+        {
+          "category": "頻度",
+          "name": "oftenの位置",
+          "where": "speakers often replace",
+          "explanation": "一般動詞replaceの前に頻度副詞を置きます。",
+          "rule": "主語 + often + 一般動詞"
+        },
+        {
+          "category": "複合形容詞",
+          "name": "fronted preposition",
+          "where": "a fronted preposition",
+          "explanation": "frontedは前置された状態を表す過去分詞由来の形容詞です。",
+          "rule": "過去分詞 + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Whom serves as the subject?",
+          "correct": "Who serves as the subject?",
+          "why": "動詞servesの主語には主格whoを使います。"
+        },
+        {
+          "wrong": "Who did you speak to whom?",
+          "correct": "Who did you speak to?",
+          "why": "同じ目的語をwhoとwhomで二重に置けません。"
+        },
+        {
+          "wrong": "To who did you speak in formal writing?",
+          "correct": "To whom did you speak in formal writing?",
+          "why": "前置詞を前置する正式な形ではwhomが標準です。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Who called you, and whom did you call?",
+          "translation": "誰があなたに電話し、あなたは誰に電話しましたか。"
+        },
+        {
+          "text": "In conversation, “Who did you meet?” is more common than “Whom did you meet?”",
+          "translation": "会話では、Who did you meet?の方がWhom did you meet?より一般的です。"
+        },
+        {
+          "text": "The formal version is “To whom should I send this?”",
+          "translation": "正式な形はTo whom should I send this?です。"
+        }
+      ],
+      "parseTree": "S(Who) V(serves) C(as a subject), whereas S(whom) V(serves) C(as an object); Adv(in everyday English), S(speakers) Adv(often) V(replace) O(whom) C(with who), Adv(except after a fronted preposition in formal writing)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "whereas whom serves as an object",
+          "expanded": "because English distinguishes subject and object case in these pronouns",
+          "nuance": "格の違いを理由として明示します。"
+        },
+        {
+          "original": "speakers often replace whom with who",
+          "expanded": "since spoken English tends to simplify the distinction",
+          "nuance": "日常用法でwhoが広がる理由を示します。"
+        },
+        {
+          "original": "except after a fronted preposition",
+          "expanded": "because fronted prepositions preserve a more formal pattern",
+          "nuance": "例外が正式体に残る理由を補います。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Whom is often replaced by who in everyday English.",
+          "translation": "日常英語ではwhomがwhoに置き換えられることがよくあります。",
+          "note": "置き換えられる語を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Using who in conversation, speakers often avoid a distinction preserved in formal writing.",
+          "translation": "会話でwhoを使うことで、話者は正式な文章に残る区別を避けることがよくあります。",
+          "note": "会話での手段を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The replacement of whom with who is common in everyday speech.",
+          "translation": "日常会話ではwhomからwhoへの置き換えが一般的です。",
+          "note": "replaceをreplacementへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "replace",
+            "alternatives": [
+              "substitute",
+              "use instead of"
+            ],
+            "nuance": "substituteは代用、use instead ofは会話的な言い換えです。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "役割対照",
+            "sentence": "Who marks the subject, while whom marks the object.",
+            "translation": "whoは主語を、whomは目的語を示します。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Who is more common than whom in everyday object position.",
+            "translation": "日常英語の目的格位置ではwhomよりwhoの方が一般的です。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a preposition is fronted in formal writing, whom normally follows it.",
+            "translation": "正式な文章で前置詞を前置するなら、通常はその後にwhomが続きます。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is grammatical role, not the person’s identity, that distinguishes who from whom.",
+            "translation": "whoとwhomを区別するのは人の正体ではなく文法上の役割です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Who: subject. Whom: object, mainly formal.",
+            "translation": "whoは主語。whomは目的語で、主に正式体です。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "主格・目的格の原則と、日常会話でwhomがwhoへ置き換わる傾向、正式体の例外を一文で区別しています。"
+    }
+  },
+  {
+    "_no": 252,
+    "_generatedAt": "2026-12-08T02:04:57+09:00",
+    "sentence": "AI can reduce the time required for a task, but the resulting benefit does not automatically reach workers; distribution rules determine whether it becomes leisure, wages, lower prices, or profit.",
+    "phonetic": "エーアイ キャン リデュース ザ タイム リクワイアド フォー ア タスク、バット ザ リザルティング ベネフィット ダズ ノット オートマティカリー リーチ ワーカーズ；ディストリビューション ルールズ ディターミン ウェザー イット ビカムズ レジャー、ウェイジズ、ロウアー プライシズ、オア プロフィット。",
+    "japaneseTranslation": "AIは作業に必要な時間を減らせますが、その結果生じる恩恵が自動的に労働者へ届くわけではありません。分配規則が、その恩恵が余暇、賃金、値下げ、利益のどれになるかを決めます。",
+    "theme": "AI効率化の成果と、その成果を余暇・賃金・値下げ・利益へ配分する規則を分ける",
+    "coreVerb": "determine",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "AI can reduce time.",
+        "translation": "AIは時間を減らせます。"
+      },
+      "phase2": {
+        "sentence": "AI can reduce the time required for a task.",
+        "translation": "AIは、ある作業に必要な時間を減らせます。",
+        "addedChunks": "対象(the time)と過去分詞修飾(required for a task)を追加"
+      },
+      "phase3": {
+        "sentence": "AI can reduce task time, but the benefit may not reach workers.",
+        "translation": "AIは作業時間を減らせますが、その恩恵は労働者に届かない場合があります。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Shorter hours may benefit workers more directly than additional output does.",
+        "translation": "労働時間の短縮は、追加生産より直接的に労働者へ恩恵を与える場合があります。",
+        "comparison": "more directly than"
+      },
+      "phase5": {
+        "sentence": "AI can reduce the time required for a task, but the resulting benefit does not automatically reach workers.",
+        "translation": "AIは作業に必要な時間を減らせますが、その結果生じる恩恵が自動的に労働者へ届くわけではありません。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "AI can reduce the time required for a task,",
+          "function": "行動",
+          "translation": "AIは作業に必要な時間を減らせますが"
+        },
+        {
+          "text": "but the resulting benefit",
+          "function": "接続",
+          "translation": "その結果生じる恩恵は"
+        },
+        {
+          "text": "does not automatically reach workers;",
+          "function": "結果",
+          "translation": "自動的に労働者へ届くわけではありません"
+        },
+        {
+          "text": "distribution rules determine",
+          "function": "行動",
+          "translation": "分配規則が決めます"
+        },
+        {
+          "text": "whether it becomes leisure, wages, lower prices, or profit.",
+          "function": "内容",
+          "translation": "その恩恵が余暇、賃金、値下げ、利益のどれになるかを"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "can + 動詞原形",
+          "where": "AI can reduce",
+          "explanation": "AIに時間を減らす能力があることを表します。",
+          "rule": "can + 動詞原形"
+        },
+        {
+          "category": "分詞",
+          "name": "requiredの後置修飾",
+          "where": "the time required for a task",
+          "explanation": "作業に必要とされる時間を過去分詞で限定します。",
+          "rule": "名詞 + 過去分詞句"
+        },
+        {
+          "category": "対照",
+          "name": "but",
+          "where": "but the resulting benefit",
+          "explanation": "効率化と恩恵の帰属が別問題であることを示します。",
+          "rule": "節, but + 節"
+        },
+        {
+          "category": "否定",
+          "name": "does not automatically",
+          "where": "does not automatically reach",
+          "explanation": "必ず届くという自動性を否定します。",
+          "rule": "does not + 副詞 + 動詞原形"
+        },
+        {
+          "category": "内容節",
+          "name": "whether節",
+          "where": "whether it becomes",
+          "explanation": "複数の帰結のどれになるかを示します。",
+          "rule": "determine whether + 節"
+        },
+        {
+          "category": "照応",
+          "name": "itの指示対象",
+          "where": "whether it becomes",
+          "explanation": "itはthe resulting benefitを指します。",
+          "rule": "代名詞は直前の単数名詞を受ける"
+        },
+        {
+          "category": "並列",
+          "name": "A, B, C, or D",
+          "where": "leisure, wages, lower prices, or profit",
+          "explanation": "四つの分配先をorで並列します。",
+          "rule": "A, B, C, or D"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "AI can reduces the required time.",
+          "correct": "AI can reduce the required time.",
+          "why": "助動詞canの後は動詞原形reduceを使います。"
+        },
+        {
+          "wrong": "The benefit does not automatically reaches workers.",
+          "correct": "The benefit does not automatically reach workers.",
+          "why": "doesの後は動詞原形reachを使います。"
+        },
+        {
+          "wrong": "Rules determine that whether it becomes profit.",
+          "correct": "Rules determine whether it becomes profit.",
+          "why": "whether節の前にthatを重ねません。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Saving time and sharing the benefit are separate decisions.",
+          "translation": "時間を節約することと恩恵を分けることは別の決定です。"
+        },
+        {
+          "text": "Higher productivity may become shorter hours, higher pay, lower prices, or greater profit.",
+          "translation": "高い生産性は、労働時間短縮、賃上げ、値下げ、利益増のいずれかになり得ます。"
+        },
+        {
+          "text": "Efficiency does not specify who receives the gain.",
+          "translation": "効率化そのものは、誰が利益を受け取るかを指定しません。"
+        }
+      ],
+      "parseTree": "S(AI) Aux(can) V(reduce) O(the time [Part: required for a task]), but S(the resulting benefit) Aux(does not) Adv(automatically) V(reach) O(workers); S(distribution rules) V(determine) O(WhetherCl(whether it becomes leisure, wages, lower prices, or profit))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not automatically reach workers",
+          "expanded": "because technology changes production time, not the rules of distribution",
+          "nuance": "技術変化と分配制度を分けます。"
+        },
+        {
+          "original": "distribution rules determine",
+          "expanded": "since contracts, prices, wages, and ownership allocate the gain",
+          "nuance": "分配を具体化する制度を示します。"
+        },
+        {
+          "original": "whether it becomes leisure, wages, lower prices, or profit",
+          "expanded": "so the same efficiency gain can produce different social outcomes",
+          "nuance": "同じ効率化が異なる結果を生むことを示します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The benefit created by AI is distributed through rules governing time, wages, prices, and profit.",
+          "translation": "AIが生んだ恩恵は、時間・賃金・価格・利益を定める規則を通じて分配されます。",
+          "note": "恩恵を主語にして分配過程を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Reducing task time, AI creates a gain whose recipient remains institutionally determined.",
+          "translation": "作業時間を減らすことで、AIは受取人が制度的に決まる恩恵を生みます。",
+          "note": "効率化を-ing句で前置します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The reduction of required labor time does not guarantee the distribution of its benefit to workers.",
+          "translation": "必要労働時間の削減は、その恩恵が労働者へ分配されることを保証しません。",
+          "note": "reduceとdistributeを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "distribution",
+            "alternatives": [
+              "allocation",
+              "sharing",
+              "division"
+            ],
+            "nuance": "allocationは配分決定、sharingは共有、divisionは分割を強調します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "技術と制度の分離",
+            "sentence": "Technology changes what is possible, while institutions decide who benefits.",
+            "translation": "技術は可能性を変え、制度は誰が恩恵を得るかを決めます。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Shorter hours may benefit workers more directly than additional output does.",
+            "translation": "労働時間短縮は追加生産より直接的に労働者へ恩恵を与える場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If wages fall across the economy, weaker demand may offset part of the efficiency gain.",
+            "translation": "経済全体で賃金が下がれば、需要減少が効率化の利益の一部を相殺する場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters is not only how much time AI saves but also who receives that time.",
+            "translation": "重要なのはAIがどれだけ時間を節約するかだけでなく、その時間を誰が受け取るかです。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Efficiency creates a gain; distribution assigns it.",
+            "translation": "効率化は余剰を生み、分配がその帰属を決めます。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "AIによる時間短縮と成果配分を分け、余暇・賃金・値下げ・利益という帰属先を明示しています。"
+    }
+  },
+  {
+    "_no": 253,
+    "_generatedAt": "2026-12-08T02:04:57+09:00",
+    "sentence": "A monetary price compresses labor, ownership, legal rights, and bargaining power into one number, making unlike claims appear naturally comparable.",
+    "phonetic": "ア マネタリー プライス コンプレシズ レイバー、オーナーシップ、リーガル ライツ、アンド バーゲニング パワー イントゥ ワン ナンバー、メイキング アンライク クレイムズ アピア ナチュラリー コンパラブル。",
+    "japaneseTranslation": "貨幣価格は、労働・所有・法的権利・交渉力を一つの数字へ圧縮し、性質の異なる取得根拠を自然に比較できるもののように見せます。",
+    "theme": "貨幣価格が異質な取得根拠を一つの数字へ圧縮する作用を捉える",
+    "coreVerb": "compress",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A price compresses claims.",
+        "translation": "価格は複数の請求根拠を圧縮します。"
+      },
+      "phase2": {
+        "sentence": "A monetary price compresses different claims into one number.",
+        "translation": "貨幣価格は異なる取得根拠を一つの数字へ圧縮します。",
+        "addedChunks": "手段(monetary)と結果(into one number)を追加"
+      },
+      "phase3": {
+        "sentence": "A price compresses claims because transactions require one amount.",
+        "translation": "取引には一つの金額が必要なので、価格は複数の根拠を圧縮します。",
+        "connector": "because"
+      },
+      "phase4": {
+        "sentence": "A single price looks simpler than the legal and social rules behind it.",
+        "translation": "単一の価格は、その背後にある法的・社会的規則より単純に見えます。",
+        "comparison": "simpler than"
+      },
+      "phase5": {
+        "sentence": "A monetary price compresses labor, ownership, legal rights, and bargaining power into one number.",
+        "translation": "貨幣価格は、労働・所有・法的権利・交渉力を一つの数字へ圧縮します。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A monetary price compresses",
+          "function": "行動",
+          "translation": "貨幣価格は圧縮します"
+        },
+        {
+          "text": "labor, ownership, legal rights, and bargaining power",
+          "function": "対象",
+          "translation": "労働・所有・法的権利・交渉力を"
+        },
+        {
+          "text": "into one number,",
+          "function": "結果",
+          "translation": "一つの数字へ"
+        },
+        {
+          "text": "making unlike claims appear",
+          "function": "結果",
+          "translation": "性質の異なる取得根拠を見せて"
+        },
+        {
+          "text": "naturally comparable.",
+          "function": "状態",
+          "translation": "自然に比較できるもののようにします"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "限定詞",
+          "name": "A monetary price",
+          "where": "A monetary price",
+          "explanation": "一般的な一つの貨幣価格を例として導入します。",
+          "rule": "a + 形容詞 + 単数名詞"
+        },
+        {
+          "category": "動詞型",
+          "name": "compress A into B",
+          "where": "compresses ... into one number",
+          "explanation": "複数の要素を一つの形へ圧縮する構文です。",
+          "rule": "compress + A + into + B"
+        },
+        {
+          "category": "並列",
+          "name": "四項目の並列",
+          "where": "labor, ownership, legal rights, and bargaining power",
+          "explanation": "性質の異なる四つの取得根拠をandで結びます。",
+          "rule": "A, B, C, and D"
+        },
+        {
+          "category": "分詞",
+          "name": "makingの結果用法",
+          "where": "making unlike claims appear",
+          "explanation": "前の内容が生む見え方を現在分詞で補足します。",
+          "rule": "主節, making + 目的語 + 補語"
+        },
+        {
+          "category": "使役",
+          "name": "make A do",
+          "where": "making unlike claims appear",
+          "explanation": "Aを〜のように見せるという使役構文です。",
+          "rule": "make + A + 動詞原形"
+        },
+        {
+          "category": "補語",
+          "name": "appear + 形容詞",
+          "where": "appear naturally comparable",
+          "explanation": "見かけ上の状態を形容詞comparableで示します。",
+          "rule": "appear + 形容詞"
+        },
+        {
+          "category": "副詞",
+          "name": "naturallyの作用域",
+          "where": "naturally comparable",
+          "explanation": "比較可能に見えることが自然視される様子を表します。",
+          "rule": "副詞 + 形容詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A price compress many claims.",
+          "correct": "A price compresses many claims.",
+          "why": "三人称単数主語A priceにはcompressesを使います。"
+        },
+        {
+          "wrong": "It compresses claims to one number.",
+          "correct": "It compresses claims into one number.",
+          "why": "変化後の形にはcompress A into Bが自然です。"
+        },
+        {
+          "wrong": "It makes unlike claims to appear comparable.",
+          "correct": "It makes unlike claims appear comparable.",
+          "why": "使役makeの後はtoなしの動詞原形を使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "One price can hide several different bases of entitlement.",
+          "translation": "一つの価格が、複数の異なる取得権の根拠を隠す場合があります。"
+        },
+        {
+          "text": "A transaction records an amount without recording every rule behind it.",
+          "translation": "取引は金額を記録しますが、その背後のすべての規則は記録しません。"
+        },
+        {
+          "text": "Income does not measure skill alone; ownership and contracts also shape it.",
+          "translation": "所得は技能だけを測るものではなく、所有と契約も所得を形作ります。"
+        }
+      ],
+      "parseTree": "S(A monetary price) V(compresses) O(labor, ownership, legal rights, and bargaining power) C(into one number), Part(making) O(unlike claims) C(appear naturally comparable)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "compresses ... into one number",
+          "expanded": "because a transaction settles on a single monetary amount",
+          "nuance": "一つの金額が必要になる理由を示します。"
+        },
+        {
+          "original": "making unlike claims appear naturally comparable",
+          "expanded": "so different legal and social positions can look like one scale of merit",
+          "nuance": "能力序列へ読み替えられる危険を示します。"
+        },
+        {
+          "original": "labor, ownership, legal rights, and bargaining power",
+          "expanded": "since each can affect what a person is entitled or able to receive",
+          "nuance": "各要素が所得へ作用する経路を補います。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Labor, ownership, rights, and bargaining power are compressed into one monetary amount.",
+          "translation": "労働・所有・権利・交渉力は一つの貨幣額へ圧縮されます。",
+          "note": "圧縮される要素を主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Compressing unlike claims into one number, price can conceal the rules behind distribution.",
+          "translation": "異質な取得根拠を一つの数字へ圧縮することで、価格は分配の背後にある規則を隠し得ます。",
+          "note": "圧縮の作用を-ing句で前置します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The monetary compression of unlike claims can obscure their different legal and social bases.",
+          "translation": "異質な取得根拠の貨幣的圧縮は、それぞれの異なる法的・社会的基盤を見えにくくし得ます。",
+          "note": "compressをcompressionへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "compress",
+            "alternatives": [
+              "reduce",
+              "collapse",
+              "translate"
+            ],
+            "nuance": "reduceは縮小、collapseは差異の消去、translateは別の尺度への変換を強調します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "表面と背後の対照",
+            "sentence": "The price shows the amount, while contracts and rights shape who receives it.",
+            "translation": "価格は金額を示し、契約と権利は誰が受け取るかを形作ります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A single price is easier to compare than the different claims it represents.",
+            "translation": "単一の価格は、それが表す異なる取得根拠より比較しやすいものです。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If we treat income as pure evidence of ability, we may overlook ownership and bargaining power.",
+            "translation": "所得を能力だけの証拠として扱えば、所有と交渉力を見落とす場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What a price records is the transaction amount, not the full justification for distribution.",
+            "translation": "価格が記録するのは取引額であり、分配の完全な正当化ではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "One number, many grounds for payment.",
+            "translation": "一つの数字、支払いを支える多くの根拠。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "価格を圧縮装置として捉え、労働・所有・権利・交渉力という異質な根拠が一尺度に見える仕組みを20語で表しています。"
+    }
+  }
+]
