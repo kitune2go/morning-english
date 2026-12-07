@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261207-003",
+  "title": "数字の仮面：沈黙の記帳",
+  "scenes": [
+    {
+      "id": "de-1207-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "沈黙を同意欄へ自動入力しまーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "発言料と退出料、両方いただきます！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1207-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "退出！",
+            "発言！",
+            "沈黙！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "制約欄は実装予定なし！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1207-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "明日の収入は賭けません！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

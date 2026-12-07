@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261207-004",
+  "title": "数字の仮面：並べられた帳簿",
+  "scenes": [
+    {
+      "id": "de-1207-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "帳簿を一冊に統一！疲労欄は削除！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "利益よし！疲労は別会計でーす！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1207-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "利益！",
+            "疲労！",
+            "帳簿外！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "負債は頁の外で元気です！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1207-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "帳簿を横に並べて帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

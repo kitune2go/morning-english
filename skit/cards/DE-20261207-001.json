@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261207-001",
+  "title": "数字の仮面：一つの数字",
+  "scenes": [
+    {
+      "id": "de-1207-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "ぜんぶ一個の数字にします！便利！雑！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "法律と契約？値札の裏なので見ません！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1207-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "価格！",
+            "権利！",
+            "仮面！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "算術マスク装着完了！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1207-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "値札の裏へ戻ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
