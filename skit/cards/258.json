@@ -1,0 +1,73 @@
+{
+  "id": "card-258",
+  "title": "No.258 反省は物理で残せ",
+  "scenes": [
+    {
+      "id": "258-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "反省しました！ 標語を大きくしました！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "柵と手順書は邪魔なので撤去済み！",
+          "style": "shout",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "258-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.22,
+          "at": "overText",
+          "say": [
+            "安全第一！",
+            "柵は第二！",
+            "手順は第三！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "標語だけなら持ち運びも撤去も簡単！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "258-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "教訓を設備に戻して撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
