@@ -1,0 +1,240 @@
+[
+  {
+    "_no": 258,
+    "_generatedAt": "2026-12-11T02:03:00+09:00",
+    "sentence": "Regret becomes practical only when it is translated into guardrails, foundations, and procedures; a lesson that remains a slogan can disappear when the next generation removes the safeguards.",
+    "phonetic": "リグレット ビカムズ プラクティカル オンリー ウェン イット イズ トランスレイティッド イントゥ ガードレイルズ、ファウンデイションズ、アンド プロシージャーズ；ア レッスン ザット リメインズ ア スローガン キャン ディサピア ウェン ザ ネクスト ジェネレイション リムーヴズ ザ セイフガーズ。",
+    "japaneseTranslation": "反省は、柵・基礎・手順へ変換されて初めて実用的になります。標語のまま残る教訓は、次の世代が安全設備を取り外した時に消えてしまいかねません。",
+    "theme": "反省を標語で終わらせず、物や手順として残す必要を表す",
+    "coreVerb": "translate",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Regret can guide action.",
+        "translation": "反省は行動を導き得ます。"
+      },
+      "phase2": {
+        "sentence": "Regret can be translated into safeguards.",
+        "translation": "反省は安全策へ変換できます。",
+        "addedChunks": "変換先(into safeguards)を追加"
+      },
+      "phase3": {
+        "sentence": "Regret matters when it changes procedures.",
+        "translation": "反省は手順を変える時に意味を持ちます。",
+        "connector": "when"
+      },
+      "phase4": {
+        "sentence": "A physical safeguard lasts longer than a slogan alone.",
+        "translation": "物理的な安全設備は、標語だけより長く残ります。",
+        "comparison": "longer than"
+      },
+      "phase5": {
+        "sentence": "Regret becomes practical only when it is translated into guardrails, foundations, and procedures; a lesson that remains a slogan can disappear when the next generation removes the safeguards.",
+        "translation": "反省は、柵・基礎・手順へ変換されて初めて実用的になります。標語のまま残る教訓は、次の世代が安全設備を取り外した時に消えてしまいかねません。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Regret becomes practical",
+          "function": "状態",
+          "translation": "反省は実用的になります"
+        },
+        {
+          "text": "only when it is translated into guardrails, foundations, and procedures;",
+          "function": "時間",
+          "translation": "柵・基礎・手順へ変換されて初めて"
+        },
+        {
+          "text": "a lesson that remains a slogan",
+          "function": "修飾",
+          "translation": "標語のまま残る教訓は"
+        },
+        {
+          "text": "can disappear",
+          "function": "結果",
+          "translation": "消えてしまいかねません"
+        },
+        {
+          "text": "when the next generation removes the safeguards.",
+          "function": "時間",
+          "translation": "次の世代が安全設備を取り外した時に"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "限定",
+          "name": "only when",
+          "where": "only when it is translated",
+          "explanation": "実用性が生まれる条件を限定します。",
+          "rule": "only when + 節"
+        },
+        {
+          "category": "受動態",
+          "name": "is translated into",
+          "where": "is translated into guardrails",
+          "explanation": "反省が具体的な設備や手順へ変換されることを表します。",
+          "rule": "be translated into + 名詞"
+        },
+        {
+          "category": "並列",
+          "name": "A, B, and C",
+          "where": "guardrails, foundations, and procedures",
+          "explanation": "三種類の具体化を並列します。",
+          "rule": "A, B, and C"
+        },
+        {
+          "category": "関係代名詞",
+          "name": "that",
+          "where": "a lesson that remains a slogan",
+          "explanation": "標語のまま残るlessonを限定します。",
+          "rule": "名詞 + that + 動詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "can + 動詞原形",
+          "where": "can disappear",
+          "explanation": "教訓が消える可能性を表します。",
+          "rule": "can + 動詞原形"
+        },
+        {
+          "category": "時",
+          "name": "when節",
+          "where": "when the next generation removes",
+          "explanation": "安全設備が外される時点を示します。",
+          "rule": "when + 主語 + 動詞"
+        },
+        {
+          "category": "一致",
+          "name": "単数主語 + removes",
+          "where": "the next generation removes",
+          "explanation": "集合を一つの世代として単数扱いします。",
+          "rule": "単数主語 + 三単現-s"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Regret become practical.",
+          "correct": "Regret becomes practical.",
+          "why": "単数主語Regretには三単現のbecomesを使います。"
+        },
+        {
+          "wrong": "is translated to guardrails",
+          "correct": "is translated into guardrails",
+          "why": "別の形へ変換される意味ではtranslate intoを使います。"
+        },
+        {
+          "wrong": "a lesson who remains a slogan",
+          "correct": "a lesson that remains a slogan",
+          "why": "物事を表すlessonにはwhoではなくthatを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A lesson becomes durable when it is built into equipment and procedure.",
+          "translation": "教訓は設備と手順へ組み込まれると長く残るものになります。"
+        },
+        {
+          "text": "Words of regret are fragile unless institutions preserve them in material form.",
+          "translation": "反省の言葉は、制度が物質的な形で保存しなければ脆いものです。"
+        },
+        {
+          "text": "Safety improves when memory becomes design rather than ceremony.",
+          "translation": "記憶が儀式ではなく設計へ変わると、安全性が高まります。"
+        }
+      ],
+      "parseTree": "S(Regret) V(becomes) C(practical) Adv(only when S(it) Aux(is) V(translated) Adv(into guardrails, foundations, and procedures)); S(a lesson Rel(that remains a slogan)) Aux(can) V(disappear) Adv(when S(the next generation) V(removes) O(the safeguards))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "becomes practical",
+          "expanded": "because a physical or procedural change can guide behavior without relying on memory alone",
+          "nuance": "具体化が行動を支える理由を示します。"
+        },
+        {
+          "original": "remains a slogan",
+          "expanded": "since words alone do not constrain later decisions or redesigns",
+          "nuance": "標語だけでは弱い理由を示します。"
+        },
+        {
+          "original": "removes the safeguards",
+          "expanded": "because later users may treat protective features as inconvenient or unnecessary",
+          "nuance": "安全策が失われる経路を示します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A painful lesson is preserved when it is built into safeguards and procedures.",
+          "translation": "つらい教訓は、安全設備や手順へ組み込まれると保存されます。",
+          "note": "lessonを主語にして保存の結果を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Turning regret into design, institutions can preserve memory across generations.",
+          "translation": "反省を設計へ変えることで、制度は記憶を世代を越えて保存できます。",
+          "note": "具体化の方法を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The materialization of regret makes the preservation of safety more durable.",
+          "translation": "反省の物質化は、安全の保存をより持続的にします。",
+          "note": "translateとpreserveを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "safeguard",
+            "alternatives": [
+              "guardrail",
+              "protective measure",
+              "safety feature"
+            ],
+            "nuance": "safeguardは設備・制度の両方を含み、guardrailは物理的な柵の比喩にも使えます。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "記憶の具体化",
+            "sentence": "A lesson survives when it is embedded in objects and routines.",
+            "translation": "教訓は物や日常手順へ埋め込まれると残ります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A built safeguard is more durable than a slogan that depends on memory.",
+            "translation": "作られた安全設備は、記憶に頼る標語より長く残ります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If later users remove the safeguards, the old failure can become possible again.",
+            "translation": "後の利用者が安全設備を外せば、過去の失敗が再び起こり得ます。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What preserves the lesson is not regret alone but its conversion into design.",
+            "translation": "教訓を保存するのは反省だけでなく、それを設計へ変えることです。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Build the lesson into the system.",
+            "translation": "教訓を仕組みへ組み込んでください。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "反省が実効性を持つ条件と、標語だけでは失われ得る弱さを二文相当のセミコロン構造で対照しています。"
+    }
+  }
+]
