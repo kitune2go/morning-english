@@ -1,0 +1,74 @@
+{
+  "id": "card-256",
+  "title": "No.256 必要だけでは求人になりません",
+  "scenes": [
+    {
+      "id": "256-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "介護も農業もインフラも人手不足！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "でも報酬ゲージは別画面です！",
+          "style": "shout",
+          "act": "poke"
+        }
+      ]
+    },
+    {
+      "id": "256-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.22,
+          "at": "overText",
+          "say": [
+            "必要！",
+            "賃金！",
+            "利益！",
+            "人はどこ？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "必要性100点、求人条件は読込中！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "256-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "仕事を作った顔だけ置いて帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
