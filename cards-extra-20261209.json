@@ -1,0 +1,240 @@
+[
+  {
+    "_no": 257,
+    "_generatedAt": "2026-12-11T02:03:00+09:00",
+    "sentence": "Opening a market can create access without equal bargaining power; the harder question is whether participants keep enough leverage to choose their terms after the doors open.",
+    "phonetic": "オープニング ア マーケット キャン クリエイト アクセス ウィズアウト イークワル バーゲニング パワー；ザ ハーダー クエスチョン イズ ウェザー パーティシパンツ キープ イナフ レヴァリッジ トゥ チューズ ゼア タームズ アフター ザ ドアーズ オープン。",
+    "japaneseTranslation": "市場を開けば参加の機会は生まれますが、交渉力まで平等になるとは限りません。より難しい問いは、扉が開いた後も参加者が自分たちの条件を選べるだけの交渉力を保てるかどうかです。",
+    "theme": "市場への参加機会と、開放後に条件を選ぶ交渉力を区別する",
+    "coreVerb": "keep",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A market can open.",
+        "translation": "市場は開かれ得ます。"
+      },
+      "phase2": {
+        "sentence": "Opening a market can create access.",
+        "translation": "市場を開けば参加の機会が生まれ得ます。",
+        "addedChunks": "結果(create access)を追加"
+      },
+      "phase3": {
+        "sentence": "Opening a market can create access, but bargaining power may remain unequal.",
+        "translation": "市場を開けば参加の機会は生まれますが、交渉力は不平等なままかもしれません。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Bargaining power matters more than access alone.",
+        "translation": "交渉力は、参加機会だけよりも重要です。",
+        "comparison": "more than"
+      },
+      "phase5": {
+        "sentence": "Opening a market can create access without equal bargaining power; the harder question is whether participants keep enough leverage to choose their terms after the doors open.",
+        "translation": "市場を開けば参加の機会は生まれますが、交渉力まで平等になるとは限りません。より難しい問いは、扉が開いた後も参加者が自分たちの条件を選べるだけの交渉力を保てるかどうかです。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Opening a market can create access",
+          "function": "行動",
+          "translation": "市場を開けば参加の機会は生まれます"
+        },
+        {
+          "text": "without equal bargaining power;",
+          "function": "状態",
+          "translation": "交渉力まで平等になるとは限りません"
+        },
+        {
+          "text": "the harder question is whether participants keep enough leverage",
+          "function": "内容",
+          "translation": "より難しい問いは、参加者が十分な交渉力を保てるかどうかです"
+        },
+        {
+          "text": "to choose their terms",
+          "function": "目的",
+          "translation": "自分たちの条件を選ぶための"
+        },
+        {
+          "text": "after the doors open.",
+          "function": "時間",
+          "translation": "扉が開いた後も"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "動名詞",
+          "name": "Openingを主語にする",
+          "where": "Opening a market",
+          "explanation": "市場を開く行為全体を主語として扱います。",
+          "rule": "動名詞句 + 動詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "can + 動詞原形",
+          "where": "can create",
+          "explanation": "市場開放が機会を生む可能性を示します。",
+          "rule": "can + 動詞原形"
+        },
+        {
+          "category": "前置詞",
+          "name": "without",
+          "where": "without equal bargaining power",
+          "explanation": "参加機会があっても交渉力の平等は伴わないことを示します。",
+          "rule": "without + 名詞句"
+        },
+        {
+          "category": "比較級",
+          "name": "the harder question",
+          "where": "the harder question",
+          "explanation": "単なる開放より難しい論点を特定します。",
+          "rule": "the + 比較級 + 名詞"
+        },
+        {
+          "category": "内容節",
+          "name": "whether節",
+          "where": "whether participants keep",
+          "explanation": "問いの内容を「保てるかどうか」で示します。",
+          "rule": "be + whether + 節"
+        },
+        {
+          "category": "程度",
+          "name": "enough + 名詞 + to",
+          "where": "enough leverage to choose",
+          "explanation": "条件を選べる程度の交渉力を表します。",
+          "rule": "enough + 名詞 + to不定詞"
+        },
+        {
+          "category": "時間",
+          "name": "after節",
+          "where": "after the doors open",
+          "explanation": "市場開放後という時間条件を示します。",
+          "rule": "after + 主語 + 動詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Opening a market create access.",
+          "correct": "Opening a market can create access.",
+          "why": "可能性を表すには助動詞canを置き、その後を動詞原形にします。"
+        },
+        {
+          "wrong": "without equally bargaining power",
+          "correct": "without equal bargaining power",
+          "why": "名詞powerを修飾するため副詞equallyではなく形容詞equalを使います。"
+        },
+        {
+          "wrong": "whether participants keeps enough leverage",
+          "correct": "whether participants keep enough leverage",
+          "why": "複数主語participantsには動詞原形keepを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Market access does not automatically equal bargaining power.",
+          "translation": "市場への参加機会が自動的に交渉力と等しくなるわけではありません。"
+        },
+        {
+          "text": "An open door matters less if entrants cannot negotiate the terms.",
+          "translation": "参入者が条件を交渉できなければ、開いた扉の意味は小さくなります。"
+        },
+        {
+          "text": "The issue is not only entry but also the power retained after entry.",
+          "translation": "問題は参入だけでなく、参入後に保たれる力にもあります。"
+        }
+      ],
+      "parseTree": "GerundS(Opening a market) Aux(can) V(create) O(access) Adv(without equal bargaining power); S(the harder question) V(is) C(WhetherCl(whether participants keep enough leverage Inf(to choose their terms) Adv(after the doors open)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "create access",
+          "expanded": "because legal or institutional barriers to entry are removed",
+          "nuance": "参加機会が生まれる理由を示します。"
+        },
+        {
+          "original": "without equal bargaining power",
+          "expanded": "since entrants may still differ in capital, information, and negotiating strength",
+          "nuance": "開放と力の平等が別である理由を示します。"
+        },
+        {
+          "original": "keep enough leverage",
+          "expanded": "so they can reject unfavorable terms instead of merely accepting access",
+          "nuance": "交渉力が選択権に結びつくことを示します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Access may be created without bargaining power being equalized.",
+          "translation": "交渉力が平等化されないまま、参加機会だけが作られることがあります。",
+          "note": "accessとpowerを受動態の焦点にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Entering an open market, participants may still lack leverage over the terms.",
+          "translation": "開かれた市場へ参入しても、参加者は条件に対する交渉力を欠く場合があります。",
+          "note": "参入を-ing句で先行状況として示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Market opening does not guarantee the equalization of bargaining power.",
+          "translation": "市場開放は交渉力の平等化を保証しません。",
+          "note": "openとequalizeを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "leverage",
+            "alternatives": [
+              "bargaining power",
+              "negotiating strength",
+              "influence"
+            ],
+            "nuance": "leverageは条件を動かす実効的な力を強調します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "開放と力の分離",
+            "sentence": "Access can expand while negotiating power remains unequal.",
+            "translation": "参加機会が広がっても、交渉力は不平等なままの場合があります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "The ability to reject terms may matter more than formal access alone.",
+            "translation": "条件を拒める能力は、形式的な参加機会だけより重要な場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If participants cannot choose the terms, an open market may offer access without autonomy.",
+            "translation": "参加者が条件を選べなければ、開かれた市場は自律性を伴わない参加機会だけを与えるかもしれません。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters after entry is the leverage to negotiate, not entry alone.",
+            "translation": "参入後に重要なのは参入だけでなく、交渉する力です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Open doors do not equal equal power.",
+            "translation": "扉が開くことと力が平等になることは同じではありません。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "市場開放によるアクセスと、開放後に条件を選べる交渉力を一文の二段構成で明確に分離しています。"
+    }
+  }
+]
