@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261210-001",
+  "title": "整えられた野生：配置された岩",
+  "scenes": [
+    {
+      "id": "de-1210-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "自然っぽく岩を3ミリ右へ！偶然です！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "手つかず感、入念に施工しました！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1210-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "岩！",
+            "草！",
+            "自然演出！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "野生スタイル量産中！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1210-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "人工庭園へ正直に帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261208-003",
+  "title": "仕事のある場所：責任も一緒に運ぶ",
+  "scenes": [
+    {
+      "id": "de-1208-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "空席だけ埋めて制度はそのまま！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "責任は国境でお留守番でーす！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1208-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 8,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "勤務表！",
+            "負担！",
+            "責任！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "改革は明日に配送します！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1208-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "責任も一緒に連れて帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

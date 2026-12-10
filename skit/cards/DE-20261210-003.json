@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261210-003",
+  "title": "整えられた野生：面白さの入口",
+  "scenes": [
+    {
+      "id": "de-1210-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "磨いて閉じる！奇妙なら開けとく！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "面白さは扉を閉め忘れる仕様です！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1210-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 8,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "美しさ！",
+            "面白さ！",
+            "余韻！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "問いは閉じません！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1210-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "扉だけ開けて帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

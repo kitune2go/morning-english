@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261208-001",
+  "title": "仕事のある場所：必要と雇用",
+  "scenes": [
+    {
+      "id": "de-1208-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "必要なら自動で雇用発生！してません！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "必要を所得に変える道、ただいま工事中！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1208-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "必要！",
+            "所得！",
+            "経路！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "需要回路は見えませーん！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1208-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "所得への道を探して帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
