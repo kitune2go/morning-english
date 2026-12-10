@@ -1,0 +1,73 @@
+{
+  "id": "card-255",
+  "title": "No.255 交渉席ごと自動化",
+  "scenes": [
+    {
+      "id": "255-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "生産性アップ！ 分配会議は後日です！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "なお会議までに参加者を自動化します！",
+          "style": "shout",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "255-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "利益！",
+            "補償！",
+            "交渉席どこ？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "席がない人の発言権はゼロ仕様！",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "255-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "交渉力を持って撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
