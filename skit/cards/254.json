@@ -1,0 +1,73 @@
+{
+  "id": "card-254",
+  "title": "No.254 世界黒字選手権",
+  "scenes": [
+    {
+      "id": "254-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "全国家、貿易黒字にしましょう！",
+          "style": "shout"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "相手の赤字は……評価対象外です！",
+          "act": "poke"
+        }
+      ]
+    },
+    {
+      "id": "254-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "輸出！",
+            "黒字！",
+            "相手も黒字！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "帳尻が合わないので地球をもう一個追加！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "254-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "利益と収支は別の列でした！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
