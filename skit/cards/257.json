@@ -1,0 +1,73 @@
+{
+  "id": "card-257",
+  "title": "No.257 開門だけは平等",
+  "scenes": [
+    {
+      "id": "257-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "市場の扉、全開です！ 交渉力は各自持参！",
+          "style": "shout"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "入場無料、条件変更は有料です！",
+          "act": "poke"
+        }
+      ]
+    },
+    {
+      "id": "257-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "開放！",
+            "交渉！",
+            "条件は固定！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "扉の幅と発言力は別メニュー！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "257-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "交渉力を忘れたので取りに戻ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
