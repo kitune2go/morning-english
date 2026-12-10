@@ -1,0 +1,716 @@
+[
+  {
+    "_no": 254,
+    "_generatedAt": "2026-12-09T02:03:06+09:00",
+    "sentence": "Global trade balances sum to zero, but trade itself is not necessarily zero-sum: two countries may both gain from an exchange even though not every country can run a surplus at once.",
+    "phonetic": "グローバル トレイド バランシズ サム トゥ ゼロ、バット トレイド イットセルフ イズ ノット ネセサリリー ゼロ サム：トゥー カントリーズ メイ ボウス ゲイン フロム アン イクスチェインジ、イーヴン ゾウ ノット エヴリ カントリー キャン ラン ア サープラス アット ワンス。",
+    "japaneseTranslation": "世界全体の貿易収支は合計するとゼロになりますが、貿易そのものが必ずしもゼロサムとは限りません。二国が一つの交換からともに利益を得ることは可能ですが、すべての国が同時に黒字を出すことはできません。",
+    "theme": "世界全体で相殺される貿易収支と、交換から双方が得る利益を区別する",
+    "coreVerb": "gain",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Trade can create gains.",
+        "translation": "貿易は利益を生み得ます。"
+      },
+      "phase2": {
+        "sentence": "Two countries may both gain from an exchange.",
+        "translation": "二国が一つの交換からともに利益を得ることがあります。",
+        "addedChunks": "主体(two countries)・相互性(both)・起点(from an exchange)を追加"
+      },
+      "phase3": {
+        "sentence": "Trade balances sum to zero, but trade can still create gains.",
+        "translation": "貿易収支は合計するとゼロですが、貿易はなお利益を生み得ます。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "Mutual gains are broader than a comparison of national surpluses.",
+        "translation": "相互利益は、国家の黒字だけを比べる見方より広い概念です。",
+        "comparison": "broader than"
+      },
+      "phase5": {
+        "sentence": "Global trade balances sum to zero, but trade itself is not necessarily zero-sum: two countries may both gain from an exchange even though not every country can run a surplus at once.",
+        "translation": "世界全体の貿易収支は合計するとゼロになりますが、貿易そのものが必ずしもゼロサムとは限りません。二国が一つの交換からともに利益を得ることは可能ですが、すべての国が同時に黒字を出すことはできません。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Global trade balances sum to zero,",
+          "function": "内容",
+          "translation": "世界全体の貿易収支は合計するとゼロになりますが"
+        },
+        {
+          "text": "but trade itself is not necessarily zero-sum:",
+          "function": "接続",
+          "translation": "貿易そのものが必ずしもゼロサムとは限りません"
+        },
+        {
+          "text": "two countries may both gain from an exchange",
+          "function": "内容",
+          "translation": "二国が一つの交換からともに利益を得ることは可能ですが"
+        },
+        {
+          "text": "even though not every country can run a surplus",
+          "function": "接続",
+          "translation": "すべての国が黒字を出すことはできないとしても"
+        },
+        {
+          "text": "at once.",
+          "function": "時間",
+          "translation": "同時には"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "語法",
+          "name": "sum to + 数値",
+          "where": "balances sum to zero",
+          "explanation": "複数の収支を合計した結果がゼロになることを表します。",
+          "rule": "sum to + 合計値"
+        },
+        {
+          "category": "対照",
+          "name": "but",
+          "where": "but trade itself",
+          "explanation": "収支の相殺と交換利益を対照します。",
+          "rule": "節, but + 節"
+        },
+        {
+          "category": "強意",
+          "name": "itself",
+          "where": "trade itself",
+          "explanation": "収支ではなく貿易そのものへ焦点を当てます。",
+          "rule": "名詞 + itself"
+        },
+        {
+          "category": "部分否定",
+          "name": "not necessarily",
+          "where": "is not necessarily zero-sum",
+          "explanation": "必ずゼロサムだという一般化だけを否定します。",
+          "rule": "be not necessarily + 補語"
+        },
+        {
+          "category": "助動詞",
+          "name": "may + 動詞原形",
+          "where": "may both gain",
+          "explanation": "双方が利益を得る可能性を表します。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "譲歩",
+          "name": "even though",
+          "where": "even though not every country can",
+          "explanation": "相互利益と全国家同時黒字の不可能性を両立させます。",
+          "rule": "主節 + even though + 節"
+        },
+        {
+          "category": "部分否定",
+          "name": "not every",
+          "where": "not every country can run a surplus",
+          "explanation": "すべての国が同時に黒字になれるという命題を否定します。",
+          "rule": "not every + 単数名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Global trade balances sums to zero.",
+          "correct": "Global trade balances sum to zero.",
+          "why": "複数主語balancesには動詞原形sumを使います。"
+        },
+        {
+          "wrong": "Trade is not necessary zero-sum.",
+          "correct": "Trade is not necessarily zero-sum.",
+          "why": "形容詞zero-sumを修飾するには副詞necessarilyを使います。"
+        },
+        {
+          "wrong": "Every countries can run a surplus.",
+          "correct": "Every country can run a surplus.",
+          "why": "everyの後は単数名詞countryを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A bilateral exchange can benefit both sides without giving every country a surplus.",
+          "translation": "二国間の交換は、すべての国を黒字にしなくても双方に利益を与え得ます。"
+        },
+        {
+          "text": "The global balance is zero, but the value created by trade need not be.",
+          "translation": "世界全体の収支はゼロでも、貿易が生む価値までゼロとは限りません。"
+        },
+        {
+          "text": "A surplus is relative to another country; an exchange gain can be mutual.",
+          "translation": "黒字は他国との関係で決まりますが、交換利益は相互的になり得ます。"
+        }
+      ],
+      "parseTree": "S(Global trade balances) V(sum) C(to zero), but S(trade itself) V(is not) Adv(necessarily) C(zero-sum): S(two countries) Aux(may) Adv(both) V(gain) Adv(from an exchange) even though S(not every country) Aux(can) V(run) O(a surplus) Adv(at once)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "balances sum to zero",
+          "expanded": "because one country’s trade surplus corresponds to deficits elsewhere in the global accounts",
+          "nuance": "世界全体の会計上の相殺理由を示します。"
+        },
+        {
+          "original": "two countries may both gain",
+          "expanded": "since each side may value what it receives more than what it gives up",
+          "nuance": "交換利益が双方に生じる条件を示します。"
+        },
+        {
+          "original": "not every country can run a surplus at once",
+          "expanded": "because a surplus is defined relative to counterpart deficits",
+          "nuance": "全国家同時黒字が成立しない理由を示します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Mutual gains can be created even when global trade balances are summed to zero.",
+          "translation": "世界全体の貿易収支を合計するとゼロでも、相互利益は生み出され得ます。",
+          "note": "利益を主語にして受動態へ変えます。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Gaining from the same exchange, both countries can still record different trade balances.",
+          "translation": "同じ交換から利益を得ながら、二国は異なる貿易収支を記録し得ます。",
+          "note": "同時に成立する利益を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The global cancellation of balances does not imply the absence of mutual gains.",
+          "translation": "世界全体で収支が相殺されることは、相互利益が存在しないことを意味しません。",
+          "note": "cancelとbe absentを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "gain",
+            "alternatives": [
+              "benefit",
+              "profit",
+              "advantage"
+            ],
+            "nuance": "benefitは広い便益、profitは金銭的利益、advantageは有利さを強調します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "会計と価値の分離",
+            "sentence": "The accounts cancel out, while the exchange can still benefit both sides.",
+            "translation": "会計上は相殺されても、交換はなお双方に利益を与え得ます。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Mutual gains are broader than a comparison of national surpluses.",
+            "translation": "相互利益は国家の黒字だけを比べる見方より広い概念です。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If every country seeks a surplus, their goals cannot all be satisfied simultaneously.",
+            "translation": "すべての国が黒字を求めれば、その目標が同時にすべて満たされることはありません。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What sums to zero is the balance, not every benefit created by trade.",
+            "translation": "ゼロに合計されるのは収支であり、貿易が生むすべての便益ではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Balances cancel; gains can be mutual.",
+            "translation": "収支は相殺されても、利益は相互的になり得ます。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "世界全体で収支が相殺される会計関係と、交換による相互利益を一文の中で混同せず対照しています。"
+    }
+  },
+  {
+    "_no": 255,
+    "_generatedAt": "2026-12-09T02:03:06+09:00",
+    "sentence": "AI may displace workers before any redistribution occurs, weakening their bargaining power precisely when they need leverage to claim a share of the productivity gain.",
+    "phonetic": "エーアイ メイ ディスプレイス ワーカーズ ビフォー エニー リディストリビューション オカーズ、ウィークニング ゼア バーゲニング パワー プリサイスリー ウェン ゼイ ニード レヴァリッジ トゥ クレイム ア シェア オブ ザ プロダクティヴィティ ゲイン。",
+    "japaneseTranslation": "AIは再分配が行われる前に労働者を仕事から押し出す可能性があり、労働者が生産性向上の利益の分け前を求めるために交渉力を必要とするまさにその時に、その交渉力を弱めかねません。",
+    "theme": "AIによる労働代替が、再分配を求めるための交渉力を先に弱める危険を捉える",
+    "coreVerb": "weaken",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "AI may displace workers.",
+        "translation": "AIは労働者を仕事から押し出す可能性があります。"
+      },
+      "phase2": {
+        "sentence": "AI may displace workers before redistribution occurs.",
+        "translation": "AIは再分配が行われる前に労働者を仕事から押し出す可能性があります。",
+        "addedChunks": "時間条件(before redistribution occurs)を追加"
+      },
+      "phase3": {
+        "sentence": "AI may displace workers before redistribution occurs, so their bargaining power may weaken.",
+        "translation": "AIは再分配前に労働者を押し出し、そのため交渉力が弱まる可能性があります。",
+        "connector": "so"
+      },
+      "phase4": {
+        "sentence": "Lost bargaining power may matter more than the productivity gain itself.",
+        "translation": "失われる交渉力は、生産性向上の利益そのものより重大になり得ます。",
+        "comparison": "more than"
+      },
+      "phase5": {
+        "sentence": "AI may displace workers before any redistribution occurs, weakening their bargaining power precisely when they need leverage to claim a share of the productivity gain.",
+        "translation": "AIは再分配が行われる前に労働者を仕事から押し出す可能性があり、労働者が生産性向上の利益の分け前を求めるために交渉力を必要とするまさにその時に、その交渉力を弱めかねません。",
+        "relativizer": "when"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "AI may displace workers",
+          "function": "行動",
+          "translation": "AIは労働者を仕事から押し出す可能性があり"
+        },
+        {
+          "text": "before any redistribution occurs,",
+          "function": "時間",
+          "translation": "再分配が行われる前に"
+        },
+        {
+          "text": "weakening their bargaining power",
+          "function": "結果",
+          "translation": "労働者の交渉力を弱め"
+        },
+        {
+          "text": "precisely when they need leverage",
+          "function": "時間",
+          "translation": "労働者が交渉力を必要とするまさにその時に"
+        },
+        {
+          "text": "to claim a share of the productivity gain.",
+          "function": "目的",
+          "translation": "生産性向上の利益の分け前を求めるための"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "may + 動詞原形",
+          "where": "AI may displace",
+          "explanation": "労働代替の可能性を断定せず示します。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "語法",
+          "name": "displace + 人",
+          "where": "displace workers",
+          "explanation": "人を従来の仕事・地位から押し出す意味です。",
+          "rule": "displace + 目的語"
+        },
+        {
+          "category": "時",
+          "name": "before節",
+          "where": "before any redistribution occurs",
+          "explanation": "代替が再分配より先に起こり得る順序を示します。",
+          "rule": "主節 + before + 節"
+        },
+        {
+          "category": "分詞",
+          "name": "weakeningの結果用法",
+          "where": "weakening their bargaining power",
+          "explanation": "主節の結果として交渉力が弱まることを補足します。",
+          "rule": "主節, -ing + 目的語"
+        },
+        {
+          "category": "関係副詞",
+          "name": "when",
+          "where": "when they need leverage",
+          "explanation": "交渉力が必要になる時点を導きます。",
+          "rule": "時を示す先行表現 + when + 節"
+        },
+        {
+          "category": "目的",
+          "name": "to不定詞",
+          "where": "to claim a share",
+          "explanation": "交渉力を必要とする目的を表します。",
+          "rule": "need + 名詞 + to + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "a share of",
+          "where": "a share of the productivity gain",
+          "explanation": "全体の利益のうちの一部分を示します。",
+          "rule": "a share of + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "AI may displaces workers.",
+          "correct": "AI may displace workers.",
+          "why": "mayの後は動詞原形displaceを使います。"
+        },
+        {
+          "wrong": "before any redistribution occur",
+          "correct": "before any redistribution occurs",
+          "why": "単数主語redistributionにはoccursを使います。"
+        },
+        {
+          "wrong": "need leverage for claim a share",
+          "correct": "need leverage to claim a share",
+          "why": "目的はto不定詞to claimで表します。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Automation can remove the worker’s leverage before society decides how to share the gain.",
+          "translation": "社会が利益の分け方を決める前に、自動化が労働者の交渉手段を奪うことがあります。"
+        },
+        {
+          "text": "A productivity gain does not guarantee that displaced workers can claim part of it.",
+          "translation": "生産性向上の利益が生じても、押し出された労働者がその一部を求められるとは限りません。"
+        },
+        {
+          "text": "The timing of redistribution matters because bargaining power may disappear first.",
+          "translation": "交渉力が先に消える場合があるため、再分配の時期が重要です。"
+        }
+      ],
+      "parseTree": "S(AI) Aux(may) V(displace) O(workers) Adv(before S(any redistribution) V(occurs)), Part(weakening) O(their bargaining power) Adv(precisely when S(they) V(need) O(leverage) Inf(to claim O(a share of the productivity gain)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "before any redistribution occurs",
+          "expanded": "because technological displacement can proceed faster than political or contractual reform",
+          "nuance": "技術と制度変更の速度差を示します。"
+        },
+        {
+          "original": "weakening their bargaining power",
+          "expanded": "since workers who are no longer needed can lose leverage over wages and conditions",
+          "nuance": "労働需要と交渉力の関係を示します。"
+        },
+        {
+          "original": "to claim a share of the productivity gain",
+          "expanded": "so compensation depends not only on the size of the gain but also on the power to demand it",
+          "nuance": "利益の大きさと請求能力を分けます。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Workers may be displaced before the productivity gain is redistributed.",
+          "translation": "生産性向上の利益が再分配される前に、労働者が仕事から押し出される可能性があります。",
+          "note": "労働者と利益を受動態の主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Losing their role in production, workers may also lose leverage over distribution.",
+          "translation": "生産での役割を失うことで、労働者は分配に対する交渉力も失い得ます。",
+          "note": "役割喪失を-ing句で原因として示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Worker displacement before redistribution can cause a loss of bargaining power.",
+          "translation": "再分配前の労働者代替は、交渉力の喪失を引き起こし得ます。",
+          "note": "displaceとloseを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "leverage",
+            "alternatives": [
+              "bargaining power",
+              "influence",
+              "negotiating strength"
+            ],
+            "nuance": "bargaining powerは交渉上の力、influenceは広い影響力、negotiating strengthは交渉能力を明示します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "速度差",
+            "sentence": "Technology can move faster than the institutions meant to distribute its benefits.",
+            "translation": "技術は、その利益を分配する制度より速く進むことがあります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "The loss of leverage may arrive earlier than any compensating payment.",
+            "translation": "交渉力の喪失は、補償の支払いより先に到来する場合があります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If automation removes labor demand first, workers may have less power to negotiate redistribution.",
+            "translation": "自動化が先に労働需要をなくせば、労働者は再分配を交渉する力を弱める場合があります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What workers may lose first is not income alone but the leverage to claim future gains.",
+            "translation": "労働者が先に失い得るのは所得だけでなく、将来の利益を求める交渉力です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Displacement can precede compensation.",
+            "translation": "労働代替は補償より先に起こり得ます。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "AI代替・再分配・交渉力の時間順序を明示し、利益が存在するだけでは労働者が受け取れないという論点を表しています。"
+    }
+  },
+  {
+    "_no": 256,
+    "_generatedAt": "2026-12-09T02:03:06+09:00",
+    "sentence": "Employers do not create social need; they organize labor as paid activity, while wages and expected profits influence whether workers enter care, farming, infrastructure, or sectors with excess capacity.",
+    "phonetic": "エンプロイヤーズ ドゥー ノット クリエイト ソーシャル ニード；ゼイ オーガナイズ レイバー アズ ペイド アクティヴィティ、ワイル ウェイジズ アンド イクスペクティッド プロフィッツ インフルエンス ウェザー ワーカーズ エンター ケア、ファーミング、インフラストラクチャー、オア セクターズ ウィズ イクセス キャパシティ。",
+    "japaneseTranslation": "雇用主が社会的必要を作るわけではありません。雇用主は労働を有給の活動として組織しますが、労働者が介護・農業・インフラ、あるいは供給力が余っている部門のどこへ入るかには、賃金と期待利益が影響します。",
+    "theme": "社会的に必要な仕事の存在と、雇用として組織され人が配分される条件を区別する",
+    "coreVerb": "organize",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Employers organize labor.",
+        "translation": "雇用主は労働を組織します。"
+      },
+      "phase2": {
+        "sentence": "Employers organize labor as paid activity.",
+        "translation": "雇用主は労働を有給の活動として組織します。",
+        "addedChunks": "役割(as paid activity)を追加"
+      },
+      "phase3": {
+        "sentence": "Employers organize labor, while social need already exists.",
+        "translation": "雇用主は労働を組織しますが、社会的必要はすでに存在します。",
+        "connector": "while"
+      },
+      "phase4": {
+        "sentence": "Pay may direct workers more strongly than social need alone does.",
+        "translation": "報酬は、社会的必要だけの場合より強く労働者の行き先を左右することがあります。",
+        "comparison": "more strongly than"
+      },
+      "phase5": {
+        "sentence": "Employers do not create social need; they organize labor as paid activity, while wages and expected profits influence whether workers enter care, farming, infrastructure, or sectors with excess capacity.",
+        "translation": "雇用主が社会的必要を作るわけではありません。雇用主は労働を有給の活動として組織しますが、労働者が介護・農業・インフラ、あるいは供給力が余っている部門のどこへ入るかには、賃金と期待利益が影響します。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Employers do not create social need;",
+          "function": "内容",
+          "translation": "雇用主が社会的必要を作るわけではありません"
+        },
+        {
+          "text": "they organize labor as paid activity,",
+          "function": "行動",
+          "translation": "雇用主は労働を有給の活動として組織しますが"
+        },
+        {
+          "text": "while wages and expected profits influence",
+          "function": "接続",
+          "translation": "賃金と期待利益が影響します"
+        },
+        {
+          "text": "whether workers enter care, farming, infrastructure,",
+          "function": "内容",
+          "translation": "労働者が介護・農業・インフラへ入るか"
+        },
+        {
+          "text": "or sectors with excess capacity.",
+          "function": "対象",
+          "translation": "あるいは供給力が余っている部門へ入るかに"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "否定",
+          "name": "do not + 動詞原形",
+          "where": "do not create",
+          "explanation": "雇用主が必要そのものを生むという主張を否定します。",
+          "rule": "do not + 動詞原形"
+        },
+        {
+          "category": "語法",
+          "name": "organize A as B",
+          "where": "organize labor as paid activity",
+          "explanation": "労働を有給活動という形に編成する意味です。",
+          "rule": "organize + A + as + B"
+        },
+        {
+          "category": "照応",
+          "name": "they",
+          "where": "they organize",
+          "explanation": "theyは複数主語Employersを受けます。",
+          "rule": "複数名詞 → they"
+        },
+        {
+          "category": "対照",
+          "name": "while",
+          "where": "while wages and expected profits",
+          "explanation": "雇用の組織化と人の配分条件を対照・並置します。",
+          "rule": "節, while + 節"
+        },
+        {
+          "category": "分詞",
+          "name": "expectedの形容詞用法",
+          "where": "expected profits",
+          "explanation": "将来見込まれる利益を過去分詞で修飾します。",
+          "rule": "過去分詞 + 名詞"
+        },
+        {
+          "category": "内容節",
+          "name": "whether節",
+          "where": "influence whether workers enter",
+          "explanation": "労働者がどの部門へ入るかという選択を示します。",
+          "rule": "influence whether + 節"
+        },
+        {
+          "category": "前置詞",
+          "name": "with + 名詞",
+          "where": "sectors with excess capacity",
+          "explanation": "供給力が余っているという部門の特徴を示します。",
+          "rule": "名詞 + with + 名詞句"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Employers does not create need.",
+          "correct": "Employers do not create need.",
+          "why": "複数主語Employersにはdoを使います。"
+        },
+        {
+          "wrong": "They organize labor to paid activity.",
+          "correct": "They organize labor as paid activity.",
+          "why": "AをBとして組織する場合はorganize A as Bです。"
+        },
+        {
+          "wrong": "Profits influence whether workers enters care.",
+          "correct": "Profits influence whether workers enter care.",
+          "why": "複数主語workersには動詞原形enterを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Social need can exist without generating a well-paid job.",
+          "translation": "社会的必要が存在しても、十分な報酬の仕事が生まれるとは限りません。"
+        },
+        {
+          "text": "Employers package necessary tasks into jobs, but they do not create the underlying need.",
+          "translation": "雇用主は必要な作業を仕事としてまとめますが、その根底の必要を作るわけではありません。"
+        },
+        {
+          "text": "Workers follow pay and conditions as well as social necessity.",
+          "translation": "労働者の行き先は社会的必要だけでなく、報酬と労働条件にも左右されます。"
+        }
+      ],
+      "parseTree": "S(Employers) Aux(do not) V(create) O(social need); S(they) V(organize) O(labor) C(as paid activity), while S(wages and expected profits) V(influence) O(WhetherCl(whether workers enter care, farming, infrastructure, or sectors with excess capacity))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "do not create social need",
+          "expanded": "because care, food production, and infrastructure remain necessary before any employer offers a position",
+          "nuance": "雇用以前に必要が存在することを示します。"
+        },
+        {
+          "original": "organize labor as paid activity",
+          "expanded": "by combining tasks, wages, authority, and resources into jobs",
+          "nuance": "事業化が行う組織化を具体化します。"
+        },
+        {
+          "original": "influence whether workers enter",
+          "expanded": "because people must consider income, stability, and working conditions as well as social value",
+          "nuance": "必要性だけでは人が移動しない理由を示します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Socially necessary labor is organized as paid activity by employers and institutions.",
+          "translation": "社会的に必要な労働は、雇用主や制度によって有給活動として組織されます。",
+          "note": "労働を主語にして組織化を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Responding to wages and working conditions, workers may bypass sectors with greater social need.",
+          "translation": "賃金と労働条件に反応することで、労働者は社会的必要の大きい部門を避ける場合があります。",
+          "note": "人の配分条件を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The organization of labor does not amount to the creation of social need.",
+          "translation": "労働の組織化は、社会的必要の創出と同じではありません。",
+          "note": "organizeとcreateを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "organize",
+            "alternatives": [
+              "coordinate",
+              "structure",
+              "arrange"
+            ],
+            "nuance": "coordinateは調整、structureは枠組み化、arrangeは配置を強調します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "必要と雇用の分離",
+            "sentence": "A task can be socially necessary even when no profitable job is built around it.",
+            "translation": "利益の出る雇用が作られていなくても、作業が社会的に必要な場合があります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Pay may direct workers more strongly than social need alone does.",
+            "translation": "報酬は、社会的必要だけの場合より強く労働者の行き先を左右することがあります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If essential sectors offer poor pay or conditions, labor shortages can persist despite obvious need.",
+            "translation": "不可欠な部門の賃金や条件が悪ければ、必要が明白でも人手不足が続き得ます。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What employers create is an organization of paid work, not the underlying social need.",
+            "translation": "雇用主が作るのは有給労働の組織であり、根底の社会的必要そのものではありません。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Need exists; institutions organize; incentives allocate.",
+            "translation": "必要は存在し、制度が組織し、誘因が人を配分します。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "社会的必要・雇用の組織化・報酬による労働配分を三段階に分け、経営者が必要そのものを創造するという混同を避けています。"
+    }
+  }
+]
