@@ -1,0 +1,714 @@
+[
+  {
+    "_no": 259,
+    "_generatedAt": "2026-12-12T02:02:00+09:00",
+    "sentence": "“Should” takes a base verb, while “should be” introduces a state, description, or passive construction; “be” provides the grammatical link that the rest of the sentence requires.",
+    "phonetic": "シュッド テイクス ア ベイス ヴァーブ、ワイル シュッド ビー イントロデューシズ ア ステイト、ディスクリプション、オア パッシヴ コンストラクション；ビー プロヴァイズ ザ グラマティカル リンク ザット ザ レスト オヴ ザ センテンス リクワイアーズ。",
+    "japaneseTranslation": "should の後には動詞の原形が来ます。一方、should be は状態・説明・受動構文を導き、be が文の残りに必要な文法的なつながりを担います。",
+    "theme": "should と should be の文法上の役割を区別する",
+    "coreVerb": "require",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "“Should” takes a verb.",
+        "translation": "should の後には動詞が来ます。"
+      },
+      "phase2": {
+        "sentence": "“Should” takes a base verb.",
+        "translation": "should の後には動詞の原形が来ます。",
+        "addedChunks": "動詞の形(base verb)を追加"
+      },
+      "phase3": {
+        "sentence": "“Should” takes a base verb, while “should be” introduces a state.",
+        "translation": "should の後には動詞の原形が来る一方、should be は状態を導きます。",
+        "connector": "while"
+      },
+      "phase4": {
+        "sentence": "“Should” takes a base verb, while “should be” introduces a state, description, or passive construction.",
+        "translation": "should の後には動詞の原形が来る一方、should be は状態・説明・受動構文を導きます。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "“Should” takes a base verb, while “should be” introduces a state, description, or passive construction; “be” provides the grammatical link that the rest of the sentence requires.",
+        "translation": "should の後には動詞の原形が来ます。一方、should be は状態・説明・受動構文を導き、be が文の残りに必要な文法的なつながりを担います。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "“Should” takes a base verb,",
+          "function": "行動",
+          "translation": "should の後には動詞の原形が来ます"
+        },
+        {
+          "text": "while “should be” introduces",
+          "function": "接続",
+          "translation": "一方、should be は導きます"
+        },
+        {
+          "text": "a state, description, or passive construction;",
+          "function": "対象",
+          "translation": "状態・説明・受動構文を"
+        },
+        {
+          "text": "“be” provides the grammatical link",
+          "function": "行動",
+          "translation": "be が文法的なつながりを担います"
+        },
+        {
+          "text": "that the rest of the sentence requires.",
+          "function": "修飾",
+          "translation": "文の残りに必要な"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "should + 動詞原形",
+          "where": "Should takes a base verb",
+          "explanation": "助動詞shouldの後に原形が続く規則を説明します。",
+          "rule": "should + base verb"
+        },
+        {
+          "category": "対照",
+          "name": "while",
+          "where": "while should be introduces",
+          "explanation": "二つの形の役割を対照します。",
+          "rule": "節, while 節"
+        },
+        {
+          "category": "メタ言語",
+          "name": "語を主語にするShould",
+          "where": "Should takes",
+          "explanation": "shouldという語そのものを単数の主語として扱います。",
+          "rule": "語句名 + 三単現動詞"
+        },
+        {
+          "category": "並列",
+          "name": "A, B, or C",
+          "where": "a state, description, or passive construction",
+          "explanation": "beの後に現れる三種類の補語・構文を並べます。",
+          "rule": "A, B, or C"
+        },
+        {
+          "category": "関係代名詞",
+          "name": "that",
+          "where": "the grammatical link that the rest of the sentence requires",
+          "explanation": "必要とされるlinkを目的格のthat節で限定します。",
+          "rule": "名詞 + that + 主語 + 動詞"
+        },
+        {
+          "category": "一致",
+          "name": "単数主語 + requires",
+          "where": "the rest ... requires",
+          "explanation": "the restを単数としてrequiresを使います。",
+          "rule": "単数主語 + 三単現-s"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Should takes a based verb.",
+          "correct": "Should takes a base verb.",
+          "why": "文法用語はbase verbで、based verbとは言いません。"
+        },
+        {
+          "wrong": "should be introduce a state",
+          "correct": "should be introduces a state",
+          "why": "should beという語句全体を単数主語として扱うためintroducesにします。"
+        },
+        {
+          "wrong": "the link what the sentence requires",
+          "correct": "the link that the sentence requires",
+          "why": "先行詞linkを限定する関係代名詞にはthatを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A modal is followed by a base verb, but be may connect it to a state or a passive form.",
+          "translation": "助動詞の後には原形が続きますが、beはそれを状態や受動形へつなぐことがあります。"
+        },
+        {
+          "text": "In should be ready, be links the subject to the adjective ready.",
+          "translation": "should be readyでは、beが主語と形容詞readyをつなぎます。"
+        },
+        {
+          "text": "In should be repaired, be helps form the passive voice.",
+          "translation": "should be repairedでは、beが受動態を作ります。"
+        }
+      ],
+      "parseTree": "S(Should) V(takes) O(a base verb), Conj(while) S(should be) V(introduces) O(a state, description, or passive construction); S(be) V(provides) O(the grammatical link Rel(that S(the rest of the sentence) V(requires)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "takes a base verb",
+          "expanded": "because modal auxiliaries are followed by the uninflected form of the next verb",
+          "nuance": "原形が必要な文法上の理由を示します。"
+        },
+        {
+          "original": "introduces a state, description, or passive construction",
+          "expanded": "because be can act as a linking verb or help form the passive voice",
+          "nuance": "beの二つの主要な働きを示します。"
+        },
+        {
+          "original": "supplies the grammatical link",
+          "expanded": "because should alone cannot connect a subject directly to an adjective or past participle",
+          "nuance": "beを省けない場合を説明します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A base verb is required after should.",
+          "translation": "should の後には動詞の原形が必要です。",
+          "note": "base verbを主語にして規則を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Linking the subject to a description, be completes the structure.",
+          "translation": "主語を説明へつなぐことで、beが構造を完成させます。",
+          "note": "beの働きを-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The addition of be enables a description or passive construction.",
+          "translation": "beを加えることで、説明や受動構文が可能になります。",
+          "note": "addをadditionへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "base verb",
+            "alternatives": [
+              "bare infinitive",
+              "uninflected verb",
+              "verb base form"
+            ],
+            "nuance": "助動詞の後に置く活用しない動詞形を指します。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "文法規則の対照",
+            "sentence": "X takes a base verb, while X be introduces a complement.",
+            "translation": "Xの後には原形が来る一方、X beは補語を導きます。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Should be carries more grammatical structure than should alone before an adjective.",
+            "translation": "形容詞の前では、should beの方がshould単独より多くの文法構造を担います。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If an adjective follows should, be is normally required.",
+            "translation": "shouldの後に形容詞が続くなら、通常beが必要です。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is be that links the subject to ready in should be ready.",
+            "translation": "should be readyで主語とreadyをつなぐのはbeです。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Use should be before a state or passive form.",
+            "translation": "状態や受動形の前ではshould beを使います。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "shouldとshould beを、語彙の違いではなく後続要素とbeの機能から対照しています。"
+    }
+  },
+  {
+    "_no": 260,
+    "_generatedAt": "2026-12-12T02:02:00+09:00",
+    "sentence": "Culture can turn a disputed allocation of loss into a custom that feels natural, reducing conflict over who must sacrifice while leaving the underlying distribution of power intact.",
+    "phonetic": "カルチャー キャン ターン ア ディスピューティッド アロケイション オヴ ロス イントゥ ア カスタム ザット フィールズ ナチュラル、リデューシング コンフリクト オーヴァー フー マスト サクリファイス ワイル リーヴィング ジ アンダーライイング ディストリビューション オヴ パワー インタクト。",
+    "japaneseTranslation": "文化は、争いのある損失配分を自然に感じられる慣習へ変え、誰が犠牲を負うべきかをめぐる対立を減らす一方で、根底にある権力配分をそのまま残すことがあります。",
+    "theme": "文化が負担配分を自然なものとして定着させる働きを考える",
+    "coreVerb": "allocate",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Culture can shape customs.",
+        "translation": "文化は慣習を形作り得ます。"
+      },
+      "phase2": {
+        "sentence": "Culture can turn an allocation of loss into a custom.",
+        "translation": "文化は損失配分を慣習へ変え得ます。",
+        "addedChunks": "変化の対象と結果を追加"
+      },
+      "phase3": {
+        "sentence": "Culture can turn a disputed allocation of loss into a custom, while power remains uneven.",
+        "translation": "文化は争いのある損失配分を慣習へ変え得ますが、権力は不均等なままです。",
+        "connector": "while"
+      },
+      "phase4": {
+        "sentence": "Culture can turn a disputed allocation of loss into a custom that feels natural.",
+        "translation": "文化は争いのある損失配分を自然に感じられる慣習へ変え得ます。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "Culture can turn a disputed allocation of loss into a custom that feels natural, reducing conflict over who must sacrifice while leaving the underlying distribution of power intact.",
+        "translation": "文化は、争いのある損失配分を自然に感じられる慣習へ変え、誰が犠牲を負うべきかをめぐる対立を減らす一方で、根底にある権力配分をそのまま残すことがあります。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Culture can turn",
+          "function": "行動",
+          "translation": "文化は変えることがあります"
+        },
+        {
+          "text": "a disputed allocation of loss",
+          "function": "対象",
+          "translation": "争いのある損失配分を"
+        },
+        {
+          "text": "into a custom that feels natural,",
+          "function": "結果",
+          "translation": "自然に感じられる慣習へ"
+        },
+        {
+          "text": "reducing conflict over who must sacrifice",
+          "function": "結果",
+          "translation": "誰が犠牲を負うべきかをめぐる対立を減らしながら"
+        },
+        {
+          "text": "while leaving the underlying distribution of power intact.",
+          "function": "接続",
+          "translation": "一方で根底にある権力配分をそのまま残して"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "can + 動詞原形",
+          "where": "Culture can turn",
+          "explanation": "常に起こる断定ではなく起こり得る働きを表します。",
+          "rule": "can + base verb"
+        },
+        {
+          "category": "変化",
+          "name": "turn A into B",
+          "where": "turn ... allocation ... into a custom",
+          "explanation": "AをBへ変える構文です。",
+          "rule": "turn A into B"
+        },
+        {
+          "category": "関係代名詞",
+          "name": "that",
+          "where": "a custom that feels natural",
+          "explanation": "自然に感じられるcustomを限定します。",
+          "rule": "名詞 + that + 動詞"
+        },
+        {
+          "category": "分詞構文",
+          "name": "reducing",
+          "where": "reducing conflict",
+          "explanation": "前の変化に伴う結果を表します。",
+          "rule": "主節, -ing ..."
+        },
+        {
+          "category": "間接疑問",
+          "name": "who must sacrifice",
+          "where": "conflict over who must sacrifice",
+          "explanation": "誰が犠牲を負うかという争点を名詞節で示します。",
+          "rule": "前置詞 + who + 主語相当 + 動詞"
+        },
+        {
+          "category": "対照",
+          "name": "while + -ing",
+          "where": "while leaving",
+          "explanation": "対立が減ることと権力配分が残ることを対照します。",
+          "rule": "while + 現在分詞"
+        },
+        {
+          "category": "補語",
+          "name": "leave O C",
+          "where": "leaving ... distribution ... intact",
+          "explanation": "目的語が変わらず残る状態をintactで示します。",
+          "rule": "leave + 目的語 + 形容詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "turn an allocation to a custom",
+          "correct": "turn an allocation into a custom",
+          "why": "別の形へ変化させる構文はturn A into Bです。"
+        },
+        {
+          "wrong": "a custom who feels natural",
+          "correct": "a custom that feels natural",
+          "why": "物事を表すcustomにはwhoではなくthatを使います。"
+        },
+        {
+          "wrong": "who must sacrifices",
+          "correct": "who must sacrifice",
+          "why": "助動詞mustの後は動詞原形です。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A social custom can make an unequal burden appear ordinary.",
+          "translation": "社会的慣習は不平等な負担を当たり前に見せることがあります。"
+        },
+        {
+          "text": "Shared rituals may settle conflict without changing who holds power.",
+          "translation": "共有された儀礼は、誰が権力を持つかを変えずに対立を収めることがあります。"
+        },
+        {
+          "text": "What feels traditional may once have been a contested political choice.",
+          "translation": "伝統的に感じられるものも、かつては争われた政治的選択だったかもしれません。"
+        }
+      ],
+      "parseTree": "S(Culture) Aux(can) V(turn) O(a disputed allocation of loss) C(into a custom Rel(that feels natural)), Part(reducing O(conflict Prep(over NClause(who must sacrifice))) Conj(while) Part(leaving O(the underlying distribution of power) C(intact))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "turn ... into a custom",
+          "expanded": "because repeated practices can make a contested arrangement seem familiar",
+          "nuance": "慣習化が認識を変える経路を示します。"
+        },
+        {
+          "original": "reducing conflict",
+          "expanded": "because people may stop reopening a question that custom presents as settled",
+          "nuance": "対立が減る可能性を説明します。"
+        },
+        {
+          "original": "leaving ... power intact",
+          "expanded": "because acceptance of an arrangement does not necessarily redistribute authority",
+          "nuance": "受容と権力再配分を区別します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A disputed allocation of loss can be naturalized through custom.",
+          "translation": "争いのある損失配分は慣習を通じて自然なものにされ得ます。",
+          "note": "allocationを主語にして作用を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Presenting the burden as traditional, culture can reduce open conflict.",
+          "translation": "負担を伝統として示すことで、文化は表立った対立を減らし得ます。",
+          "note": "手段を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The naturalization of loss allocation may preserve the distribution of power.",
+          "translation": "損失配分の自然化は権力配分を温存することがあります。",
+          "note": "naturalizeをnaturalizationへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "allocation",
+            "alternatives": [
+              "distribution",
+              "assignment",
+              "apportionment"
+            ],
+            "nuance": "ここでは損失や負担を誰に割り当てるかという配分です。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "社会的変化",
+            "sentence": "A practice can turn A into B while leaving C intact.",
+            "translation": "慣行はCをそのまま残しながらAをBへ変え得ます。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A familiar custom may attract less resistance than an openly imposed rule.",
+            "translation": "慣れた慣習は、公然と押し付けられた規則より抵抗を招きにくいことがあります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a burden is treated as natural, its political origin may become harder to see.",
+            "translation": "負担が自然なものとして扱われると、その政治的起源は見えにくくなることがあります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What remains unchanged is the underlying distribution of power.",
+            "translation": "変わらず残るのは根底にある権力配分です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Custom can naturalize contested burdens.",
+            "translation": "慣習は争われた負担を自然化し得ます。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "canで一般化を抑え、慣習化の効果と権力配分の残存を分詞構文とwhileで対照しています。"
+    }
+  },
+  {
+    "_no": 261,
+    "_generatedAt": "2026-12-12T02:02:00+09:00",
+    "sentence": "A multiview reconstruction may bend when reference images disagree about silhouette, depth, or proportion; more views help only if the system aligns them to one consistent shape.",
+    "phonetic": "ア マルティヴュー リコンストラクション メイ ベンド ウェン レファレンス イメージズ ディサグリー アバウト シルエット、デプス、オア プロポーション；モア ヴューズ ヘルプ オンリー イフ ザ システム アラインズ ゼム トゥ ワン コンシステント シェイプ。",
+    "japaneseTranslation": "多視点再構成は、参照画像の輪郭・奥行き・比率が食い違うと歪むことがあります。視点数を増やすことが役立つのは、システムがそれらを一つの整合した形状へ合わせられる場合だけです。",
+    "theme": "多視点3D再構成で画像間の不一致が歪みを生む条件を説明する",
+    "coreVerb": "align",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A reconstruction may bend.",
+        "translation": "再構成は歪むことがあります。"
+      },
+      "phase2": {
+        "sentence": "A multiview reconstruction may bend when images disagree.",
+        "translation": "多視点再構成は画像が食い違うと歪むことがあります。",
+        "addedChunks": "条件節を追加"
+      },
+      "phase3": {
+        "sentence": "A multiview reconstruction may bend when reference images disagree about shape.",
+        "translation": "多視点再構成は参照画像の形が食い違うと歪むことがあります。",
+        "connector": "when"
+      },
+      "phase4": {
+        "sentence": "A multiview reconstruction may bend when reference images disagree about silhouette, depth, or proportion; more views do not always help.",
+        "translation": "多視点再構成は参照画像の輪郭・奥行き・比率が食い違うと歪むことがあり、視点数を増やせば常に役立つわけではありません。",
+        "comparison": "more"
+      },
+      "phase5": {
+        "sentence": "A multiview reconstruction may bend when reference images disagree about silhouette, depth, or proportion; more views help only if the system aligns them to one consistent shape.",
+        "translation": "多視点再構成は、参照画像の輪郭・奥行き・比率が食い違うと歪むことがあります。視点数を増やすことが役立つのは、システムがそれらを一つの整合した形状へ合わせられる場合だけです。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A multiview reconstruction may bend",
+          "function": "結果",
+          "translation": "多視点再構成は歪むことがあります"
+        },
+        {
+          "text": "when reference images disagree",
+          "function": "時間",
+          "translation": "参照画像が食い違うと"
+        },
+        {
+          "text": "about silhouette, depth, or proportion;",
+          "function": "内容",
+          "translation": "輪郭・奥行き・比率について"
+        },
+        {
+          "text": "more views help only if",
+          "function": "接続",
+          "translation": "視点数を増やすことが役立つのは〜の場合だけです"
+        },
+        {
+          "text": "the system aligns them",
+          "function": "行動",
+          "translation": "システムがそれらを合わせる"
+        },
+        {
+          "text": "to one consistent shape.",
+          "function": "対象",
+          "translation": "一つの整合した形状へ"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "冠詞",
+          "name": "a + 単数名詞",
+          "where": "A multiview reconstruction",
+          "explanation": "一つの一般的な再構成事例を導入します。",
+          "rule": "a + 形容詞 + 単数名詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "may + 動詞原形",
+          "where": "may bend",
+          "explanation": "必ずではなく起こり得る歪みを表します。",
+          "rule": "may + base verb"
+        },
+        {
+          "category": "条件",
+          "name": "when節",
+          "where": "when reference images disagree",
+          "explanation": "歪みが起こり得る条件を示します。",
+          "rule": "when + 主語 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "disagree about",
+          "where": "disagree about silhouette",
+          "explanation": "何について一致しないかをaboutで示します。",
+          "rule": "disagree about + 名詞"
+        },
+        {
+          "category": "限定",
+          "name": "only if",
+          "where": "help only if",
+          "explanation": "視点追加が役立つ必要条件を限定します。",
+          "rule": "only if + 節"
+        },
+        {
+          "category": "代名詞",
+          "name": "them",
+          "where": "aligns them",
+          "explanation": "複数のreference imagesを受けます。",
+          "rule": "複数目的格代名詞"
+        },
+        {
+          "category": "語法",
+          "name": "align A to B",
+          "where": "aligns them to one consistent shape",
+          "explanation": "複数画像を一つの形状基準へ合わせることを表します。",
+          "rule": "align A to B"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "may bends",
+          "correct": "may bend",
+          "why": "助動詞mayの後は動詞原形です。"
+        },
+        {
+          "wrong": "images disagrees",
+          "correct": "images disagree",
+          "why": "複数主語imagesには動詞原形disagreeを使います。"
+        },
+        {
+          "wrong": "aligns them one shape",
+          "correct": "aligns them to one shape",
+          "why": "合わせる基準を示すには前置詞toが必要です。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Conflicting silhouettes can pull a reconstructed surface in different directions.",
+          "translation": "食い違う輪郭は再構成された表面を異なる方向へ引っ張り得ます。"
+        },
+        {
+          "text": "Extra views improve a model only when their geometry is mutually consistent.",
+          "translation": "追加視点がモデルを改善するのは、それらの幾何が互いに整合する場合だけです。"
+        },
+        {
+          "text": "Depth and normal maps can guide shape, but they cannot repair contradictory references by themselves.",
+          "translation": "深度マップと法線マップは形状を導けますが、それだけで矛盾する参照画像を修復することはできません。"
+        }
+      ],
+      "parseTree": "S(A multiview reconstruction) Aux(may) V(bend) Adv(when S(reference images) V(disagree) Prep(about silhouette, depth, or proportion)); S(more views) V(help) Adv(only if S(the system) V(aligns) O(them) Adv(to one consistent shape))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "may bend",
+          "expanded": "because incompatible image evidence can pull the estimated surface toward different shapes",
+          "nuance": "歪みが生じる仕組みを示します。"
+        },
+        {
+          "original": "reference images disagree",
+          "expanded": "because camera angle, lighting, scale, or generated details may not describe the same geometry",
+          "nuance": "画像間不一致の例を示します。"
+        },
+        {
+          "original": "more views help only if",
+          "expanded": "because additional contradictory evidence can reinforce inconsistency instead of resolving it",
+          "nuance": "視点数だけでは十分でない理由を示します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The reconstructed surface may be distorted by inconsistent reference images.",
+          "translation": "再構成された表面は整合しない参照画像によって歪むことがあります。",
+          "note": "surfaceを主語にして原因を示します。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Aligning every view to one shape, the system can reduce geometric conflict.",
+          "translation": "各視点を一つの形状へ合わせることで、システムは幾何的な衝突を減らせます。",
+          "note": "整合処理を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Consistent alignment of the views improves reconstruction stability.",
+          "translation": "視点の一貫した位置合わせは再構成の安定性を高めます。",
+          "note": "alignをalignmentへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "align",
+            "alternatives": [
+              "register",
+              "match",
+              "bring into correspondence"
+            ],
+            "nuance": "ここでは複数視点を同じ3D形状に対応付ける意味です。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "必要条件",
+            "sentence": "More data helps only if the system aligns it consistently.",
+            "translation": "データを増やすことが役立つのは、システムが一貫して整合させる場合だけです。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Three consistent views can be more useful than twelve contradictory ones.",
+            "translation": "整合した3視点は、矛盾する12視点より役立つことがあります。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the silhouettes conflict, the reconstructed surface may warp.",
+            "translation": "輪郭が食い違えば、再構成表面は歪むことがあります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters is not the number of views alone but their geometric consistency.",
+            "translation": "重要なのは視点数だけでなく、それらの幾何的整合性です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Align the views before adding more.",
+            "translation": "視点を増やす前に整合させてください。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "whenで歪みの条件、only ifで追加視点が有効になる必要条件を分け、断定しすぎないmayを使っています。"
+    }
+  }
+]
