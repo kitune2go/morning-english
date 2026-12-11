@@ -1,0 +1,73 @@
+{
+  "id": "card-261",
+  "title": "No.261 視点だけ大量投入",
+  "scenes": [
+    {
+      "id": "261-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "正面は合ってます！ 横は液体です！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "とりあえず視点を十二個に増やしました！",
+          "style": "shout",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "261-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.2,
+          "at": "overText",
+          "say": [
+            "輪郭ちがう！",
+            "奥行きちがう！",
+            "でも多数決！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "一貫性はありませんが、画像枚数は立派です！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "261-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "整合してから追加しまーす！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
