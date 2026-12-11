@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261209-002",
+  "title": "入口を守る看板：コラボという包装",
+  "scenes": [
+    {
+      "id": "de-1209-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "名前を貼って協働、完成！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "中身の接続は次回アップデート！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1209-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "名前！",
+            "包装！",
+            "注意！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "有名名義を増量中！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1209-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "中身を会わせてから帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

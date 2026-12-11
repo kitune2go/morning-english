@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261209-001",
+  "title": "入口を守る看板：開かれていた道楽",
+  "scenes": [
+    {
+      "id": "de-1209-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "富豪が払った！意味は塀を越えた！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "支援者席だけで鑑賞会しません！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1209-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "支援！",
+            "入口！",
+            "開放！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "意味は壁抜け対応です！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1209-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "塀の外まで意味を運びます！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

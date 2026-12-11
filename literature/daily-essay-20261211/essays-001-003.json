@@ -1,0 +1,160 @@
+[
+  {
+    "id": "DE-20261211-001",
+    "sourceTitle": "『一枚では立てない』",
+    "workId": "daily-essay-20261211",
+    "mode": "essay-translation",
+    "chapter": 1,
+    "sentence": 1,
+    "title": "正面だけの完成",
+    "jp": "一枚の画像から作られた立体は、正面では驚くほど似て見えることがある。輪郭も色も顔の位置も合っている。しかし少し回すと、頬が薄く、後頭部が潰れ、衣服が身体へ溶け込む。正面の一致は、立体全体の正しさを保証しない。画像は見えている面を強く拘束するが、隠れた面には沈黙するからである。完成した一枚は、モデルの証明ではなく、最初の検査面にすぎない。",
+    "translationLiteral": "A three-dimensional form made from one image can look surprisingly similar from the front. Its outline, colors, and facial positions match. But when it is turned slightly, the cheeks are thin, the back of the head is crushed, and the clothes melt into the body. Agreement from the front does not guarantee the correctness of the whole volume. An image strongly constrains the visible surface but remains silent about hidden surfaces. One finished picture is not proof of the model, but only the first inspection plane.",
+    "translationNatural": "A three-dimensional model built from one image can look remarkably accurate from the front. Its outline, colors, and facial placement may all match. Turn it slightly, however, and the cheeks may flatten, the back of the head may collapse, or the clothes may merge with the body. Frontal agreement does not guarantee a correct volume, because an image constrains what is visible while remaining silent about hidden surfaces. A finished picture is only the first inspection view, not proof of the model.",
+    "imageUrl": "",
+    "imageCaption": "正面では整って見えるが、回転すると奥行きが崩れる人物モデル",
+    "imagePrompt": "a character model accurate from the front but visibly flattened and collapsed when rotated, front inspection image beside broken hidden geometry, technical literary editorial illustration, no text",
+    "chunks": [
+      {
+        "en": "A three-dimensional model built from one image can look remarkably accurate from the front.",
+        "ja": "一枚の画像から作られた三次元モデルは、正面からは驚くほど正確に見えることがある。"
+      },
+      {
+        "en": "Its outline, colors, and facial placement may all match.",
+        "ja": "輪郭、色、顔の配置はすべて一致するかもしれない。"
+      },
+      {
+        "en": "Turn it slightly, however, and the cheeks may flatten, the back of the head may collapse, or the clothes may merge with the body.",
+        "ja": "しかし少し回すと、頬が平らになり、後頭部が潰れ、衣服が身体と一体化することがある。"
+      },
+      {
+        "en": "Frontal agreement does not guarantee a correct volume, because an image constrains what is visible while remaining silent about hidden surfaces.",
+        "ja": "正面の一致は正しい立体を保証しない。画像は見えるものを拘束する一方、隠れた面について沈黙するからである。"
+      },
+      {
+        "en": "A finished picture is only the first inspection view, not proof of the model.",
+        "ja": "完成した画像は最初の検査視点にすぎず、モデルの証明ではない。"
+      }
+    ],
+    "grammar": [
+      "built from one image は model を修飾する過去分詞句。",
+      "can look は見え方の可能性を表す。",
+      "Turn it ..., and ... は命令形で条件を示す。",
+      "what is visible は constrain の目的語になる融合関係詞節。",
+      "not proof of the model は only と呼応して評価を限定する。"
+    ],
+    "translationNote": "accurate はモデル全体が正しいという断定でなく正面からの見た目。volume は容量でなく三次元の量塊。inspection view は製造・3D確認で用いる検査視点。",
+    "readingPoint": "導入。正面画像の類似度と立体構造の正しさを分け、一枚の成功を全方向の証明にしない。",
+    "keywords": [
+      "3Dモデル",
+      "正面",
+      "輪郭",
+      "奥行き",
+      "隠れた面",
+      "検査"
+    ]
+  },
+  {
+    "id": "DE-20261211-002",
+    "sourceTitle": "『一枚では立てない』",
+    "workId": "daily-essay-20261211",
+    "mode": "essay-translation",
+    "chapter": 2,
+    "sentence": 2,
+    "title": "地図は身体ではない",
+    "jp": "法線マップは面がどちらを向くかを示し、深度マップはカメラからの距離を示す。どちらも強力だが、身体そのものではない。髪の裏側、腕と胴の境界、重なった布の順序は、一つの視点では同じ画像へ投影され得る。地図を増やしても、観測されていない関係が自動的に決まるわけではない。必要なのは情報量だけでなく、複数の視点が同じ立体を指しているという整合性である。",
+    "translationLiteral": "A normal map shows which way a surface faces, and a depth map shows its distance from the camera. Both are powerful, but neither is the body itself. The back of the hair, the boundary between an arm and the torso, and the order of overlapping cloth can be projected into the same image from one viewpoint. Adding maps does not automatically determine relations that were not observed. What is needed is not only more information, but consistency in which multiple views indicate the same volume.",
+    "translationNatural": "A normal map describes the direction of a surface, while a depth map describes its distance from the camera. Both are powerful, but neither is the body itself. From one viewpoint, the back of the hair, the boundary between an arm and the torso, and the order of overlapping cloth can project to the same image. More maps do not automatically settle relationships that were never observed. What matters is not only the amount of information, but whether multiple views agree on the same volume.",
+    "imageUrl": "",
+    "imageCaption": "法線・深度の二枚の地図と、その間でまだ決まらない髪や衣服の立体関係",
+    "imagePrompt": "normal and depth maps floating beside a character whose hidden hair arm torso and layered cloth remain unresolved, multiple cameras seeking geometric agreement, technical editorial illustration, no readable text",
+    "chunks": [
+      {
+        "en": "A normal map describes the direction of a surface, while a depth map describes its distance from the camera.",
+        "ja": "法線マップは面の方向を表し、深度マップはカメラからの距離を表す。"
+      },
+      {
+        "en": "Both are powerful, but neither is the body itself.",
+        "ja": "どちらも強力だが、どちらも身体そのものではない。"
+      },
+      {
+        "en": "From one viewpoint, the back of the hair, the boundary between an arm and the torso, and the order of overlapping cloth can project to the same image.",
+        "ja": "一つの視点からは、髪の裏側、腕と胴の境界、重なった布の順序が同じ画像へ投影され得る。"
+      },
+      {
+        "en": "More maps do not automatically settle relationships that were never observed.",
+        "ja": "地図を増やしても、観測されなかった関係が自動的に確定するわけではない。"
+      },
+      {
+        "en": "What matters is not only the amount of information, but whether multiple views agree on the same volume.",
+        "ja": "重要なのは情報量だけでなく、複数の視点が同じ立体について一致するかどうかである。"
+      }
+    ],
+    "grammar": [
+      "while は法線マップと深度マップの役割を対比する。",
+      "neither is は二つのどちらも該当しないことを示す。",
+      "can project は同じ像へ投影される可能性を表す。",
+      "that were never observed は relationships を修飾する受動態の関係節。",
+      "not only A, but whether B は情報量と視点間整合性を対比する。"
+    ],
+    "translationNote": "normal は普通という意味でなく面の法線。depth はカメラ座標での奥行き。settle は落ち着くのでなく未確定な幾何関係を決着させること。volume は同じ三次元形状を指す。",
+    "readingPoint": "展開。法線と深度を有用な観測地図として認めつつ、不可視領域と遮蔽関係を決めるには視点間の一致が要ると示す。",
+    "keywords": [
+      "法線マップ",
+      "深度マップ",
+      "投影",
+      "遮蔽",
+      "複数視点",
+      "整合性"
+    ]
+  },
+  {
+    "id": "DE-20261211-003",
+    "sourceTitle": "『一枚では立てない』",
+    "workId": "daily-essay-20261211",
+    "mode": "essay-translation",
+    "chapter": 3,
+    "sentence": 3,
+    "title": "足りない面を補うもの",
+    "jp": "優れた生成器は、画像に書かれていない背面まで、それらしく補う。魔法に見えるのは、欠けた情報を無から作るからではない。多くの形から学んだ事前知識を使い、見える証拠と矛盾しにくい候補を選ぶからである。だから結果は、美しくても唯一の正解とは限らない。精度を上げる方法は、事前知識を強くすることと、正面・側面・背面から別々の証拠を渡すことを組み合わせることである。",
+    "translationLiteral": "A capable generator fills in even the back that is not written in the image so that it looks plausible. It seems magical not because it creates missing information from nothing, but because it uses prior knowledge learned from many forms and chooses a candidate that is unlikely to contradict visible evidence. Therefore, even a beautiful result is not necessarily the only correct answer. Accuracy is improved by combining stronger prior knowledge with separate evidence from the front, side, and back.",
+    "translationNatural": "A capable generator can fill in an unseen back with a plausible shape. The result looks magical not because missing information appears from nothing, but because the system uses priors learned from many forms and selects a candidate unlikely to conflict with the visible evidence. A beautiful result is therefore not necessarily the only correct answer. Greater accuracy comes from combining stronger priors with separate evidence from the front, side, and back.",
+    "imageUrl": "",
+    "imageCaption": "見えない背面を複数の候補から選び、正面・側面・背面の証拠で絞り込む生成器",
+    "imagePrompt": "an AI generator choosing among several plausible hidden backs while front side and rear evidence narrow the geometry, beautiful result marked as one candidate not certainty, technical literary illustration, no text",
+    "chunks": [
+      {
+        "en": "A capable generator can fill in an unseen back with a plausible shape.",
+        "ja": "有能な生成器は、見えない背面をもっともらしい形で補える。"
+      },
+      {
+        "en": "The result looks magical not because missing information appears from nothing, but because the system uses priors learned from many forms and selects a candidate unlikely to conflict with the visible evidence.",
+        "ja": "結果が魔法のように見えるのは、欠けた情報が無から現れるためではなく、システムが多くの形から学んだ事前知識を使い、見える証拠と矛盾しにくい候補を選ぶためである。"
+      },
+      {
+        "en": "A beautiful result is therefore not necessarily the only correct answer.",
+        "ja": "したがって、美しい結果が必ずしも唯一の正解とは限らない。"
+      },
+      {
+        "en": "Greater accuracy comes from combining stronger priors with separate evidence from the front, side, and back.",
+        "ja": "より高い精度は、より強い事前知識と、正面・側面・背面からの別々の証拠を組み合わせることで得られる。"
+      }
+    ],
+    "grammar": [
+      "fill in は欠けた部分を補う句動詞。",
+      "not because A, but because B は魔法に見える理由を訂正する。",
+      "learned from many forms は priors を修飾する過去分詞句。",
+      "unlikely to conflict with は候補が証拠と矛盾する可能性の低さを示す。",
+      "comes from combining は精度向上の由来を動名詞で示す。"
+    ],
+    "translationNote": "prior は時間的に前という一般語義でなく、学習済みの形状に関する事前知識。plausible は真実と確定したのでなく証拠と矛盾しにくいこと。fill in は穴埋め。",
+    "readingPoint": "余韻。生成器の巧さを無からの復元ではなく、事前知識による候補選択として読み、美しさと唯一性を分ける。",
+    "keywords": [
+      "生成器",
+      "事前知識",
+      "証拠",
+      "候補",
+      "複数視点",
+      "精度"
+    ]
+  }
+]

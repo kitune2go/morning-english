@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261211-003",
+  "title": "一枚では立てない：足りない面を補うもの",
+  "scenes": [
+    {
+      "id": "de-1211-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "見えない背面、経験で補完しまーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "美しい候補を正解扱い！まだ候補です！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1211-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 8,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "事前知識！",
+            "証拠！",
+            "候補！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "もっともらしさ量産中！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1211-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "唯一性は保証せず帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261211-001",
+  "title": "一枚では立てない：正面だけの完成",
+  "scenes": [
+    {
+      "id": "de-1211-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "正面ヨシ！後頭部は未検査！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "回転禁止なら完成です！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1211-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 9
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "正面！",
+            "側面！",
+            "背面！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "見えてない面を増築中！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1211-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "全方向検査へ回ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
