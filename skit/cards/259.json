@@ -1,0 +1,73 @@
+{
+  "id": "card-259",
+  "title": "No.259 beを勝手に増築",
+  "scenes": [
+    {
+      "id": "259-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "shouldの後ろにbeを置きました！ 意味は後で決めます！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "形容詞も過去分詞も全部be便で配送！",
+          "style": "shout",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "259-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "should be！",
+            "must be！",
+            "may be！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "助動詞だけで状態に着けると思った？ be駅で乗り換えでーす！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "259-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "base verbに戻して撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
