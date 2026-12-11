@@ -1,0 +1,73 @@
+{
+  "id": "card-260",
+  "title": "No.260 伝統フォルダへ移動",
+  "scenes": [
+    {
+      "id": "260-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "犠牲を「伝統」フォルダへ移動しました！"
+        },
+        {
+          "enter": "cat",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "これで配分の相談は終了！ 自然だから！",
+          "style": "shout",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "260-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.22,
+          "at": "overText",
+          "say": [
+            "昔から！",
+            "自然です！",
+            "質問禁止！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "権力配分？ 背景色と同じなので見えませーん！",
+          "act": "wobble"
+        }
+      ]
+    },
+    {
+      "id": "260-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "誰が負担するか聞かれたので撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
