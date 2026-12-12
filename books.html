@@ -146,6 +146,7 @@ progress{width:100%;height:12px;accent-color:#317265}
 
 .tiny{font-size:11px;padding:4px 8px;min-height:28px;border-color:var(--line)}
 .jp{background:#f0f3ed;border-left:3px solid #6e9989;padding:12px;font-size:14px;line-height:1.85;margin:9px 0}
+.paragraph.source-layout{white-space:pre-wrap;overflow-wrap:anywhere}
 .section{margin-top:22px}
 .section h3{border-bottom:1px solid var(--line);padding-bottom:6px}
 .chunks{padding:0;margin:0;list-style:none}
@@ -674,6 +675,7 @@ function render(){
   $("nextDay").disabled=current===sessions.length;
   const paragraphDetails=Array.isArray(data.paragraphDetails)&&data.paragraphDetails.length===data.paragraphs.length?data.paragraphDetails:null;
   $("textContent").innerHTML=data.paragraphs.map((p,i)=>{
+    const sourceLayout=data.paragraphLayout?.[i];
     const jp=translated&&showJp?'<div class="jp" lang="ja">'+safe(data.jp[i])+'</div>':"";
     let detailsHtml="";
     const detail=paragraphDetails&&paragraphDetails[i];
@@ -709,7 +711,7 @@ function render(){
       '<div class="ask-feedback" data-ask-feedback="'+i+'" role="status" aria-live="polite"></div></div>';
     const marked=paragraphMarkFor(current,st)===i+1;
     const bookButton='<button class="btn tiny paragraph-bookmark" data-mark-paragraph="'+(i+1)+'" type="button" aria-pressed="'+marked+'" aria-label="段落'+(i+1)+'を再開位置に'+(marked?'指定済み。解除する':'指定する')+'">'+(marked?'✓ しおり済み（解除）':'□ ここから再開')+'</button>';
-    return '<section class="text-block'+(marked?' bookmarked':'')+'" id="reader-paragraph-'+(i+1)+'"><div class="paragraph-number">PARAGRAPH '+String(i+1).padStart(2,"0")+'</div><p class="paragraph" lang="en">'+safe(p)+'</p><div class="paragraph-actions"><button class="btn tiny" data-read-index="'+i+'" type="button" aria-label="段落'+(i+1)+'を英語で読む">▶ この段落</button>'+bookButton+'</div>'+askBox+jp+detailsHtml+"</section>";
+    return '<section class="text-block'+(marked?' bookmarked':'')+'" id="reader-paragraph-'+(i+1)+'"><div class="paragraph-number">PARAGRAPH '+String(i+1).padStart(2,"0")+'</div><p class="paragraph'+(sourceLayout?' source-layout':'')+'" lang="en">'+safe(sourceLayout||p)+'</p><div class="paragraph-actions"><button class="btn tiny" data-read-index="'+i+'" type="button" aria-label="段落'+(i+1)+'を英語で読む">▶ この段落</button>'+bookButton+'</div>'+askBox+jp+detailsHtml+"</section>";
   }).join("");
   const chunks=paragraphDetails?"":(data.chunks||[]).length?'<section class="section"><h3>チャンク分解</h3><ul class="chunks">'+data.chunks.map(x=>'<li><div class="chunk-en">'+safe(x.en)+'</div><div class="chunk-ja">'+safe(x.ja)+'</div></li>').join("")+"</ul></section>":"";
   const grammar=(data.grammar||[]).length?'<section class="section"><h3>この回の追加文法ポイント</h3><ol class="grammar">'+data.grammar.map(x=>"<li>"+safe(x)+"</li>").join("")+"</ol></section>":"";

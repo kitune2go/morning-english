@@ -30,6 +30,14 @@ for(const b of works){
     check(Array.isArray(d.paragraphs)&&d.paragraphs.length>0,prefix+"paragraphs");
     if(!Array.isArray(d.paragraphs))continue;
     check(d.paragraphs.every(x=>typeof x==="string"&&x.trim().length>0),prefix+"no empty paragraphs");
+    if(d.paragraphLayout!==undefined){
+      const layout=d.paragraphLayout;
+      const normalize=s=>s.trim().replace(/\s+/gu," ");
+      check(layout&&typeof layout==="object"&&!Array.isArray(layout)&&Object.entries(layout).every(([index,original])=>
+        /^(0|[1-9]\d*)$/.test(index)&&typeof d.paragraphs[index]==="string"&&
+        typeof original==="string"&&normalize(original)===normalize(d.paragraphs[index])
+      ),prefix+"paragraph layout must preserve the original text");
+    }
     const count=d.paragraphs.reduce((sum,x)=>sum+(b.wordCountMode==="reader"
       ? (x.match(/[\p{L}]+(?:['’\-][\p{L}]+)*/gu)||[]).length
       : x.trim().split(/\s+/).length),0);
