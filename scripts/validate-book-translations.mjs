@@ -59,7 +59,9 @@ for(const book of read("books-manifest.json")){
         // T2 隣のチャンクと同じ訳（ずれ・コピーの典型）
         const next=chunks[ci+1];
         const nextJa=typeof next==="string"?next:next?.ja;
-        if(ja&&nextJa&&ja.trim()===nextJa.trim())fail(`${where}: 次のチャンクと訳が同一`);
+        const nextEn=typeof next==="object"?next?.en||"":"";
+        const repeatedSource=en.trim()&&en.trim()===nextEn.trim();
+        if(ja&&nextJa&&ja.trim()===nextJa.trim()&&!repeatedSource)fail(`${where}: 次のチャンクと訳が同一`);
         // 熟語（idioms）：本文の連続した語と一致し、訳を一つに絞る
         const tokens=en.match(TOKEN_RE)||[];
         for(const idiom of Array.isArray(c?.idioms)?c.idioms:[]){
