@@ -1,0 +1,73 @@
+{
+  "id": "card-264",
+  "title": "No.264 出生地だけで決める係",
+  "scenes": [
+    {
+      "id": "264-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "ダブリン生まれ！ 活動も全部ダブリン判定！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "ロンドン？ 戯曲？ 社交界？ 地理テストに追加しないで！",
+          "style": "shout",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "264-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.22,
+          "at": "overText",
+          "say": [
+            "出生地！",
+            "活動地！",
+            "別です！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "アイルランド出身、ロンドンで大活躍。両方覚えて！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "264-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ダブリン経由ロンドン行きで撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
