@@ -146,7 +146,7 @@ progress{width:100%;height:12px;accent-color:#317265}
 
 .tiny{font-size:11px;padding:4px 8px;min-height:28px;border-color:var(--line)}
 .jp{background:#f0f3ed;border-left:3px solid #6e9989;padding:12px;font-size:14px;line-height:1.85;margin:9px 0}
-.paragraph.source-layout{white-space:pre-wrap;overflow-wrap:anywhere}
+.paragraph.source-layout,.jp.source-layout{white-space:pre-wrap;overflow-wrap:anywhere}
 .section{margin-top:22px}
 .section h3{border-bottom:1px solid var(--line);padding-bottom:6px}
 .chunks{padding:0;margin:0;list-style:none}
@@ -676,7 +676,8 @@ function render(){
   const paragraphDetails=Array.isArray(data.paragraphDetails)&&data.paragraphDetails.length===data.paragraphs.length?data.paragraphDetails:null;
   $("textContent").innerHTML=data.paragraphs.map((p,i)=>{
     const sourceLayout=data.paragraphLayout?.[i];
-    const jp=translated&&showJp?'<div class="jp" lang="ja">'+safe(data.jp[i])+'</div>':"";
+    const paragraphTranslationClass='jp'+(sourceLayout?' source-layout':'');
+    const jp=translated&&showJp?'<div class="'+paragraphTranslationClass+'" lang="ja">'+safe(data.jp[i])+'</div>':"";
     let detailsHtml="";
     const detail=paragraphDetails&&paragraphDetails[i];
     if(showNotes&&detail){
@@ -693,7 +694,7 @@ function render(){
       detailsHtml='<details class="paragraph-help" open><summary>段落'+(i+1)+'のチャンク・単語解説<span class="counts">'+detail.chunks.length+'チャンク / '+detail.vocabulary.length+'語</span></summary>'+
         '<p class="help-intro" lang="ja">'+(book.chunkTranslationBase&&!book.glossaryData?'各チャンクに日本語対訳と、全単語のこの文での意味（品詞・原形と活用つき）を収録しています。':book.chunkTranslationBase?'この作品にはチャンク対訳があります。確認済みの語義は「文脈訳」として共通辞書より優先します。それ以外の語は一般辞書の意味を表示するため、文脈と照合してください。':book.glossaryData?'本文を意味のまとまりに分割し、冠詞・前置詞・固有名詞を含む全単語の訳語を原文順に表示します。辞書の一般語義は文脈に合わない場合があります。各発言の日本語全訳は折りたたみ表示、チャンク単位の精密な対応訳は未校正です。':'各チャンクには対応する日本語訳を収録しました。「このチャンクの全単語」を開くと、冠詞・前置詞なども含め、全単語の意味と用法を原文の順番で確認できます。')+'</p>'+
         '<p class="paragraph-summary" lang="ja">'+safe(detail.summary)+'</p>'+
-        ((book.glossaryData||book.chunkTranslationBase)&&detail.paragraphTranslation?'<details class="paragraph-translation"><summary>この'+(book.glossaryData?'発言':'段落')+'の日本語全訳を表示</summary><p class="jp" lang="ja">'+safe(detail.paragraphTranslation)+'</p></details>':'')+
+        ((book.glossaryData||book.chunkTranslationBase)&&detail.paragraphTranslation?'<details class="paragraph-translation"><summary>この'+(book.glossaryData?'発言':'段落')+'の日本語全訳を表示</summary><p class="'+paragraphTranslationClass+'" lang="ja">'+safe(detail.paragraphTranslation)+'</p></details>':'')+
         '<h4>全文チャンク分解・日本語訳・全単語の解説</h4><ol class="chunks">'+chunkHtml+'</ol>'+
         '<h4>重要表現・構文</h4><ul class="focus-list">'+expressions+'</ul>'+
         '<h4>段落内の単語・熟語</h4><div class="word-list">'+vocabulary+'</div></details>';
