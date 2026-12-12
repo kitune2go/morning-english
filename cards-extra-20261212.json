@@ -1,0 +1,731 @@
+[
+  {
+    "_no": 262,
+    "_generatedAt": "2026-12-13T02:03:00+09:00",
+    "sentence": "A 5W1H word does not automatically make a sentence a direct question; its function depends on whether it forms an independent question, introduces an embedded question, or connects a relative clause to a noun.",
+    "phonetic": "ア ファイヴ ダブリュー ワン エイチ ワード ダズ ノット オートマティカリー メイク ア センテンス ア ダイレクト クウェスチョン；イッツ ファンクション ディペンズ オン ウェザー イット フォームズ アン インディペンデント クウェスチョン、イントロデューシズ アン エンベディッド クウェスチョン、オア コネクツ ア レラティヴ クローズ トゥ ア ナウン。",
+    "japaneseTranslation": "5W1Hの語があるだけで、文が自動的に直接疑問文になるわけではありません。その働きは、独立した疑問文を作るのか、埋め込み疑問を導くのか、関係節を名詞につなぐのかによって決まります。",
+    "theme": "5W1Hの語を位置だけでなく文中の機能から見分ける",
+    "coreVerb": "depend",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A 5W1H word has several functions.",
+        "translation": "5W1Hの語には複数の働きがあります。"
+      },
+      "phase2": {
+        "sentence": "A 5W1H word can introduce a question or a clause.",
+        "translation": "5W1Hの語は疑問文や節を導けます。",
+        "addedChunks": "二つの用法を追加"
+      },
+      "phase3": {
+        "sentence": "A 5W1H word can introduce a question, but it does not always make the sentence interrogative.",
+        "translation": "5W1Hの語は疑問を導けますが、必ず文全体を疑問文にするわけではありません。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "A 5W1H word does not automatically make a sentence a direct question.",
+        "translation": "5W1Hの語があるだけで、文が自動的に直接疑問文になるわけではありません。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "A 5W1H word does not automatically make a sentence a direct question; its function depends on whether it forms an independent question, introduces an embedded question, or connects a relative clause to a noun.",
+        "translation": "5W1Hの語があるだけで、文が自動的に直接疑問文になるわけではありません。その働きは、独立した疑問文を作るのか、埋め込み疑問を導くのか、関係節を名詞につなぐのかによって決まります。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A 5W1H word does not automatically make",
+          "function": "行動",
+          "translation": "5W1Hの語が自動的に〜にするわけではありません"
+        },
+        {
+          "text": "a sentence a direct question;",
+          "function": "結果",
+          "translation": "文を直接疑問文に"
+        },
+        {
+          "text": "its function depends on whether",
+          "function": "接続",
+          "translation": "その働きは〜かどうかによって決まります"
+        },
+        {
+          "text": "it forms an independent question,",
+          "function": "内容",
+          "translation": "それが独立した疑問文を作るのか"
+        },
+        {
+          "text": "introduces an embedded question,",
+          "function": "内容",
+          "translation": "埋め込み疑問を導くのか"
+        },
+        {
+          "text": "or connects a relative clause to a noun.",
+          "function": "内容",
+          "translation": "または関係節を名詞につなぐのか"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "否定",
+          "name": "does not + 動詞原形",
+          "where": "does not automatically make",
+          "explanation": "自動的に成立するという考えを否定します。",
+          "rule": "does not + base verb"
+        },
+        {
+          "category": "使役",
+          "name": "make O C",
+          "where": "make a sentence a direct question",
+          "explanation": "文を直接疑問文の状態にすることを表します。",
+          "rule": "make + 目的語 + 補語"
+        },
+        {
+          "category": "副詞",
+          "name": "automatically",
+          "where": "not automatically make",
+          "explanation": "語があるだけで機械的に決まるのではないことを示します。",
+          "rule": "副詞 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "depend on",
+          "where": "depends on whether",
+          "explanation": "判断が何に左右されるかを示します。",
+          "rule": "depend on + 名詞節"
+        },
+        {
+          "category": "名詞節",
+          "name": "whether節",
+          "where": "whether it forms an independent question",
+          "explanation": "三つの機能のどれに当たるかを名詞節で示します。",
+          "rule": "whether + 主語 + 動詞"
+        },
+        {
+          "category": "並列",
+          "name": "A, B, or C",
+          "where": "forms ..., introduces ..., or connects ...",
+          "explanation": "三つの可能な働きを並列します。",
+          "rule": "A, B, or C"
+        },
+        {
+          "category": "一致",
+          "name": "単数主語 + -s",
+          "where": "it forms / introduces / connects",
+          "explanation": "itを主語とする三つの動詞に三単現の-sを付けます。",
+          "rule": "単数主語 + 三単現-s"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "does not automatically makes",
+          "correct": "does not automatically make",
+          "why": "doesの後は動詞原形です。"
+        },
+        {
+        "wrong": "depends whether it forms a question",
+        "correct": "depends on whether it forms a question",
+          "why": "dependは前置詞onを伴います。"
+        },
+        {
+          "wrong": "it form an independent question",
+          "correct": "it forms an independent question",
+          "why": "現在形の単数主語itには三単現の-sが必要です。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A wh-word may ask a direct question or introduce a clause inside a statement.",
+          "translation": "wh語は直接疑問を尋ねることも、平叙文内の節を導くこともあります。"
+        },
+        {
+          "text": "Word order and clause function matter more than the first word alone.",
+          "translation": "先頭の語だけより、語順と節の機能の方が重要です。"
+        },
+        {
+          "text": "In “I know what he wants,” what introduces an embedded question rather than a direct one.",
+          "translation": "I know what he wantsでは、whatは直接疑問ではなく埋め込み疑問を導きます。"
+        }
+      ],
+      "parseTree": "S(A 5W1H word) Aux(does not) Adv(automatically) V(make) O(a sentence) C(a direct question); S(its function) V(depends) Prep(on NClause(whether S(it) V(forms) O(an independent question), V(introduces) O(an embedded question), or V(connects) O(a relative clause) Adv(to a noun)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not automatically make",
+          "expanded": "because the same wh-form can perform different grammatical jobs",
+          "nuance": "語形だけで決められない理由を示します。"
+        },
+        {
+          "original": "depends on whether",
+          "expanded": "because clause type is determined by function and structure as well as vocabulary",
+          "nuance": "判断材料を機能と構造へ広げます。"
+        },
+        {
+        "original": "connects a relative clause to a noun",
+          "expanded": "because words such as where and when can connect a noun to information that describes it",
+          "nuance": "非疑問用法の一例を説明します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The sentence type is determined by the word’s function and structure.",
+          "translation": "文の種類は、その語の機能と構造によって決まります。",
+          "note": "sentence typeを主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Introducing an embedded question, the wh-word remains inside a larger statement.",
+          "translation": "埋め込み疑問を導きながら、wh語はより大きな平叙文の中に残ります。",
+          "note": "用法を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Identification of the clause requires attention to function and word order.",
+          "translation": "節の識別には機能と語順への注意が必要です。",
+          "note": "identifyをidentificationへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "embedded question",
+            "alternatives": [
+              "indirect question",
+              "interrogative content clause",
+              "question within a statement"
+            ],
+            "nuance": "文全体ではなく、別の文の一部として入る疑問内容です。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "機能による分類",
+            "sentence": "Its function depends on whether it does A, B, or C.",
+            "translation": "その機能はA・B・Cのどれをするかによって決まります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Clause structure is more reliable than initial position alone.",
+            "translation": "節構造は、文頭にあるという事実だけより信頼できる手掛かりです。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the wh-word introduces a clause inside a statement, the whole sentence may not be a question.",
+            "translation": "wh語が平叙文内の節を導くなら、文全体は疑問文ではないことがあります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What determines the use is the word’s function in the clause.",
+            "translation": "用法を決めるのは、節内での語の機能です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Judge the function, not the position alone.",
+            "translation": "位置だけでなく機能を判断してください。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "直接疑問・埋め込み疑問・関係節を、語の位置ではなく機能で区別する一文です。"
+    }
+  },
+  {
+    "_no": 263,
+    "_generatedAt": "2026-12-13T02:03:00+09:00",
+    "sentence": "A shared project becomes easy for another AI to read when decisions, interfaces, and current tasks are recorded in the repository instead of being scattered across separate conversations.",
+    "phonetic": "ア シェアド プロジェクト ビカムズ イージー フォー アナザー エーアイ トゥ リード ウェン ディシジョンズ、インターフェイシズ、アンド カレント タスクス アー リコーディッド イン ザ リポジトリ インステッド オヴ ビーイング スキャタード アクロス セパレート カンヴァセイションズ。",
+    "japaneseTranslation": "共有プロジェクトは、判断・インターフェース・現在の作業が別々の対話へ散らばらずリポジトリに記録されていると、別のAIにも読み取りやすくなります。",
+    "theme": "AIDOで別のAIが開発状況を素早く読める条件を表す",
+    "coreVerb": "record",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Another AI can read the project.",
+        "translation": "別のAIがプロジェクトを読めます。"
+      },
+      "phase2": {
+        "sentence": "Another AI can read a shared project through its repository.",
+        "translation": "別のAIはリポジトリを通じて共有プロジェクトを読めます。",
+        "addedChunks": "読取経路を追加"
+      },
+      "phase3": {
+        "sentence": "A shared project becomes easy to read when its decisions are recorded.",
+        "translation": "共有プロジェクトは判断が記録されていると読みやすくなります。",
+        "connector": "when"
+      },
+      "phase4": {
+        "sentence": "A shared project becomes easy for another AI to read when decisions, interfaces, and current tasks are recorded in the repository.",
+        "translation": "共有プロジェクトは、判断・インターフェース・現在の作業がリポジトリに記録されていると、別のAIにも読み取りやすくなります。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "A shared project becomes easy for another AI to read when decisions, interfaces, and current tasks are recorded in the repository instead of being scattered across separate conversations.",
+        "translation": "共有プロジェクトは、判断・インターフェース・現在の作業が別々の対話へ散らばらずリポジトリに記録されていると、別のAIにも読み取りやすくなります。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A shared project becomes easy",
+          "function": "状態",
+          "translation": "共有プロジェクトは読みやすくなります"
+        },
+        {
+          "text": "for another AI to read",
+          "function": "対象",
+          "translation": "別のAIにとって"
+        },
+        {
+          "text": "when decisions, interfaces, and current tasks",
+          "function": "時間",
+          "translation": "判断・インターフェース・現在の作業が"
+        },
+        {
+          "text": "are recorded in the repository",
+          "function": "場所",
+          "translation": "リポジトリに記録されていると"
+        },
+        {
+          "text": "instead of being scattered",
+          "function": "比較",
+          "translation": "散らばっている代わりではなく"
+        },
+        {
+          "text": "across separate conversations.",
+          "function": "場所",
+          "translation": "別々の対話へ"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "補語",
+          "name": "become + 形容詞",
+          "where": "becomes easy",
+          "explanation": "プロジェクトが読みやすい状態へ変わることを示します。",
+          "rule": "become + adjective"
+        },
+        {
+          "category": "不定詞",
+          "name": "for A to do",
+          "where": "for another AI to read",
+          "explanation": "誰にとって読みやすいかを明示します。",
+          "rule": "for + 名詞 + to不定詞"
+        },
+        {
+          "category": "条件",
+          "name": "when節",
+          "where": "when decisions ... are recorded",
+          "explanation": "読みやすくなる条件を示します。",
+          "rule": "when + 主語 + 動詞"
+        },
+        {
+          "category": "並列",
+          "name": "A, B, and C",
+          "where": "decisions, interfaces, and current tasks",
+          "explanation": "記録対象を三つ並べます。",
+          "rule": "A, B, and C"
+        },
+        {
+          "category": "受動態",
+          "name": "are recorded",
+          "where": "are recorded in the repository",
+          "explanation": "記録される対象に焦点を置きます。",
+          "rule": "be + 過去分詞"
+        },
+        {
+          "category": "対照",
+          "name": "instead of + -ing",
+          "where": "instead of being scattered",
+          "explanation": "記録される状態と散在する状態を対照します。",
+          "rule": "instead of + gerund"
+        },
+        {
+          "category": "前置詞",
+          "name": "across",
+          "where": "across separate conversations",
+          "explanation": "複数の対話にまたがって散らばる状態を示します。",
+          "rule": "across + 複数名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "becomes easily to read",
+          "correct": "becomes easy to read",
+          "why": "becomeの補語には形容詞easyを使います。"
+        },
+        {
+          "wrong": "tasks is recorded",
+          "correct": "tasks are recorded",
+          "why": "複数主語tasksに合わせてareを使います。"
+        },
+        {
+          "wrong": "instead of be scattered",
+          "correct": "instead of being scattered",
+          "why": "前置詞ofの後には動名詞beingを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A repository can act as shared memory for agents that did not join the earlier conversations.",
+          "translation": "リポジトリは、以前の対話に参加していないエージェントの共有記憶として働けます。"
+        },
+        {
+          "text": "Explicit interfaces let a new agent understand where each component begins and ends.",
+          "translation": "明示されたインターフェースにより、新しいエージェントは各部品の境界を理解できます。"
+        },
+        {
+          "text": "Current task records reduce the need to reconstruct project history from chat logs.",
+          "translation": "現在のタスク記録は、チャットログから開発史を復元する必要を減らします。"
+        }
+      ],
+      "parseTree": "S(A shared project) V(becomes) C(easy Inf(for another AI to read)) Adv(when S(decisions, interfaces, and current tasks) Aux(are) V(recorded) Adv(in the repository) Prep(instead of Ger(being scattered) Adv(across separate conversations)))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "becomes easy ... to read",
+          "expanded": "because the new agent can inspect durable project records without replaying every discussion",
+          "nuance": "把握が速くなる理由を示します。"
+        },
+        {
+          "original": "are recorded in the repository",
+          "expanded": "because repository files remain available across agents and sessions",
+          "nuance": "記録場所の利点を示します。"
+        },
+        {
+          "original": "instead of being scattered",
+          "expanded": "because fragmented decisions force each new reader to rebuild context manually",
+          "nuance": "散在が理解を遅らせる理由を示します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The project state can be understood quickly when its decisions are recorded clearly.",
+          "translation": "判断が明確に記録されていれば、プロジェクト状態は素早く理解できます。",
+          "note": "project stateを主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Reading the repository, another AI can recover the current project context.",
+          "translation": "リポジトリを読むことで、別のAIは現在のプロジェクト文脈を復元できます。",
+          "note": "手段を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Centralized documentation improves the transfer of project context.",
+          "translation": "文書の集中管理はプロジェクト文脈の引き継ぎを改善します。",
+          "note": "documentとtransferを名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "shared project",
+            "alternatives": [
+              "collaborative project",
+              "common codebase",
+              "joint workspace"
+            ],
+            "nuance": "複数の人やAIが同じ状態を参照するプロジェクトです。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "可読性の条件",
+            "sentence": "A system becomes easy for A to read when B is recorded in C.",
+            "translation": "BがCに記録されると、システムはAにとって読みやすくなります。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A structured repository is easier to inspect than a chain of disconnected chats.",
+            "translation": "構造化されたリポジトリは、切れた対話の連鎖より調べやすいものです。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If decisions remain only in chat, a new agent may miss their context.",
+            "translation": "判断がチャットだけに残ると、新しいエージェントは文脈を見落とすことがあります。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What makes the handoff fast is durable, structured project memory.",
+            "translation": "引き継ぎを速くするのは、持続的で構造化されたプロジェクト記憶です。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Record decisions where every agent can read them.",
+            "translation": "すべてのエージェントが読める場所に判断を記録してください。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "AIDOで感じた読取りの速さを、永続的な記録と散在する対話の対照として表現しています。"
+    }
+  },
+  {
+    "_no": 264,
+    "_generatedAt": "2026-12-13T02:03:00+09:00",
+    "sentence": "Although Oscar Wilde was born in Dublin and began his education there, London became the center of his literary career, where he wrote plays and moved through fashionable society.",
+    "phonetic": "オールゾウ オスカー ワイルド ワズ ボーン イン ダブリン アンド ビギャン ヒズ エデュケイション ゼア、ロンドン ビケイム ザ センター オヴ ヒズ リテラリー キャリア、ウェア ヒー ロウト プレイズ アンド ムーヴド スルー ファッショナブル ソサイエティ。",
+    "japaneseTranslation": "オスカー・ワイルドはダブリンで生まれ、そこで教育を受け始めましたが、文学活動の中心はロンドンとなり、そこで戯曲を書き、社交界を行き来しました。",
+    "theme": "アイルランド出身のワイルドとロンドン中心の文学活動を結ぶ",
+    "coreVerb": "become",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Oscar Wilde was born in Dublin.",
+        "translation": "オスカー・ワイルドはダブリンで生まれました。"
+      },
+      "phase2": {
+        "sentence": "Oscar Wilde was born in Dublin and began his education there.",
+        "translation": "オスカー・ワイルドはダブリンで生まれ、そこで教育を受け始めました。",
+        "addedChunks": "初期教育を追加"
+      },
+      "phase3": {
+        "sentence": "Although Oscar Wilde was born in Dublin, London became the center of his literary career.",
+        "translation": "オスカー・ワイルドはダブリンで生まれましたが、文学活動の中心はロンドンとなりました。",
+        "connector": "although"
+      },
+      "phase4": {
+        "sentence": "Although Oscar Wilde was born in Dublin and began his education there, London became the center of his literary career.",
+        "translation": "オスカー・ワイルドはダブリンで生まれ、そこで教育を受け始めましたが、文学活動の中心はロンドンとなりました。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "Although Oscar Wilde was born in Dublin and began his education there, London became the center of his literary career, where he wrote plays and moved through fashionable society.",
+        "translation": "オスカー・ワイルドはダブリンで生まれ、そこで教育を受け始めましたが、文学活動の中心はロンドンとなり、そこで戯曲を書き、社交界を行き来しました。",
+        "relativizer": "where"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Although Oscar Wilde was born in Dublin",
+          "function": "接続",
+          "translation": "オスカー・ワイルドはダブリンで生まれましたが"
+        },
+        {
+          "text": "and began his education there,",
+          "function": "行動",
+          "translation": "そこで教育を受け始め"
+        },
+        {
+          "text": "London became the center",
+          "function": "状態",
+          "translation": "ロンドンが中心となりました"
+        },
+        {
+          "text": "of his literary career,",
+          "function": "修飾",
+          "translation": "彼の文学活動の"
+        },
+        {
+          "text": "where he wrote plays",
+          "function": "場所",
+          "translation": "そこで彼は戯曲を書き"
+        },
+        {
+          "text": "and moved through fashionable society.",
+          "function": "行動",
+          "translation": "社交界を行き来しました"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "譲歩",
+          "name": "Although",
+          "where": "Although Oscar Wilde was born in Dublin",
+          "explanation": "出生地と活動中心地の違いを対照します。",
+          "rule": "Although + 節, 主節"
+        },
+        {
+          "category": "受動態",
+          "name": "was born",
+          "where": "was born in Dublin",
+          "explanation": "出生地を表す定型の受動表現です。",
+          "rule": "be born in + 場所"
+        },
+        {
+          "category": "時制",
+          "name": "過去形",
+          "where": "was / began / became / wrote / moved",
+          "explanation": "生涯の出来事を過去形で述べます。",
+          "rule": "過去の出来事 + 過去形"
+        },
+        {
+          "category": "照応",
+          "name": "there",
+          "where": "began his education there",
+          "explanation": "直前のDublinを受けます。",
+          "rule": "there = 前出の場所"
+        },
+        {
+          "category": "語法",
+          "name": "become the center of",
+          "where": "became the center of his literary career",
+          "explanation": "活動の中心地になったことを表します。",
+          "rule": "become the center of + 名詞"
+        },
+        {
+          "category": "関係副詞",
+          "name": "where",
+          "where": "career, where he wrote plays",
+          "explanation": "文脈上の場所Londonを受け、そこでの活動を補足します。",
+          "rule": "場所, where + 節"
+        },
+        {
+          "category": "並列",
+          "name": "wrote ... and moved ...",
+          "where": "wrote plays and moved through",
+          "explanation": "ロンドンでの二つの活動を並べます。",
+          "rule": "動詞句 + and + 動詞句"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Although he was born in Dublin, but London became the center.",
+          "correct": "Although he was born in Dublin, London became the center.",
+          "why": "although節と主節をbutで二重接続しません。"
+        },
+        {
+          "wrong": "was born at Dublin",
+          "correct": "was born in Dublin",
+          "why": "都市での出生には通常inを使います。"
+        },
+        {
+          "wrong": "London become the center",
+          "correct": "London became the center",
+          "why": "過去の出来事なのでbecameを使います。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Wilde’s Irish origins remained important even as his public career developed in London.",
+          "translation": "公的な活動がロンドンで発展しても、ワイルドのアイルランド出身という背景は重要であり続けました。"
+        },
+        {
+          "text": "Dublin shaped his beginnings, while London provided the main stage for his fame.",
+          "translation": "ダブリンが彼の出発点を形作り、ロンドンが名声の主な舞台となりました。"
+        },
+        {
+          "text": "His career connected Irish origins with the literary and social world of late Victorian London.",
+          "translation": "彼の活動はアイルランドの出自とヴィクトリア朝末期ロンドンの文学・社交界を結びました。"
+        }
+      ],
+      "parseTree": "Sub(Although S(Oscar Wilde) Aux(was) V(born) Adv(in Dublin) and V(began) O(his education) Adv(there)), S(London) V(became) C(the center Prep(of his literary career)), RelAdv(where S(he) V(wrote) O(plays) and V(moved) Adv(through fashionable society))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "began his education there",
+          "expanded": "because Dublin was the setting of his childhood and early schooling",
+          "nuance": "thereの指示先を明確にします。"
+        },
+        {
+          "original": "London became the center",
+          "expanded": "because his major public, theatrical, and social career developed there",
+          "nuance": "活動中心地という意味を補います。"
+        },
+        {
+          "original": "moved through fashionable society",
+          "expanded": "because he became a conspicuous participant in London’s literary and social circles",
+          "nuance": "社交界での活動を説明します。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Wilde’s public career was largely developed in London.",
+          "translation": "ワイルドの公的な活動は主としてロンドンで発展しました。",
+          "note": "careerを主語にします。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Beginning life in Dublin, Wilde later made London the center of his career.",
+          "translation": "ダブリンで人生を始め、ワイルドは後にロンドンを活動の中心にしました。",
+          "note": "出発点を-ing句で示します。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The movement of his career toward London connected him with its literary society.",
+          "translation": "活動のロンドンへの移行が、彼を当地の文学界へ結び付けました。",
+          "note": "moveをmovementへ名詞化します。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "literary career",
+            "alternatives": [
+              "writing career",
+              "career in literature",
+              "public life as a writer"
+            ],
+            "nuance": "執筆だけでなく戯曲・講演・社交を含む文学者としての活動です。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "出自と活動地の対照",
+            "sentence": "Although A began in X, Y became the center of A’s career.",
+            "translation": "AはXで始まりましたが、Yが活動の中心となりました。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "London played a larger role in Wilde’s public career than Dublin did.",
+            "translation": "ワイルドの公的活動では、ダブリンよりロンドンの方が大きな役割を果たしました。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If we look only at his birthplace, we miss the geography of his career.",
+            "translation": "出生地だけを見ると、彼の活動の地理を見落とします。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It was London that became the main stage of his literary career.",
+            "translation": "彼の文学活動の主な舞台となったのはロンドンでした。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Irish-born, Wilde built his public career in London.",
+            "translation": "アイルランド生まれのワイルドは、ロンドンで公的活動を築きました。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "althoughで出生・初期教育と活動中心地を対照し、whereでロンドンでの具体的活動を補足しています。"
+    }
+  }
+]
