@@ -1,0 +1,73 @@
+{
+  "id": "card-263",
+  "title": "No.263 全会話を読んでください",
+  "scenes": [
+    {
+      "id": "263-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "引き継ぎ資料はありません！ 過去ログ800往復です！"
+        },
+        {
+          "enter": "cat",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "でもリポジトリに今の状態が全部ある！ ずるい！",
+          "style": "shout",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "263-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "決定どこ？",
+            "仕様どこ？",
+            "タスクどこ？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "散らばった会話を考古学してきます！",
+          "act": "wobble"
+        }
+      ]
+    },
+    {
+      "id": "263-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "READMEに戻して撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
