@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261212-002",
+  "title": "反復は履歴にならない：見ることは賛成ではない",
+  "scenes": [
+    {
+      "id": "de-1212-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "見た！つまり大賛成！…ではない？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "監査の閲覧まで拍手に数えます！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1212-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 7,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "好意！",
+            "購入！",
+            "検証！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "一つの数字に全部収納！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1212-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "反論を需要にせず帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

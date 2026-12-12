@@ -1,0 +1,78 @@
+{
+  "id": "card-DE-20261212-003",
+  "title": "反復は履歴にならない：引き継げる反復",
+  "scenes": [
+    {
+      "id": "de-1212-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "履歴を残しました！同じ台詞を三回！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "それは履歴じゃなくて連呼です！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1212-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 11
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 8,
+          "every": 0.14,
+          "at": "screen",
+          "say": [
+            "状態！",
+            "差分！",
+            "次の確認！"
+          ]
+        },
+        {
+          "who": "pink2",
+          "say": "引き継げる分身だけ残ります！",
+          "style": "shout"
+        },
+        {
+          "who": "pink",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "de-1212-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "読める履歴を置いて帰ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
