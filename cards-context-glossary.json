@@ -8614,6 +8614,790 @@
           "note": "only ifは必要条件を限定する。"
         }
       ]
+    },
+    "262": {
+      "sentence": "A 5W1H word does not automatically make a sentence a direct question; its function depends on whether it forms an independent question, introduces an embedded question, or connects a relative clause to a noun.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "A",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 1,
+          "surface": "5W1H",
+          "lemma": "5W1H",
+          "pos": "noun modifier",
+          "ja": "5W1Hの",
+          "inflection": "wordを修飾"
+        },
+        {
+          "index": 2,
+          "surface": "word",
+          "lemma": "word",
+          "pos": "noun",
+          "ja": "語",
+          "inflection": "単数形"
+        },
+        {
+          "index": 3,
+          "surface": "does",
+          "lemma": "do",
+          "pos": "auxiliary verb",
+          "ja": "〜する",
+          "inflection": "否定文を作る三人称単数現在形"
+        },
+        {
+          "index": 4,
+          "surface": "not",
+          "lemma": "not",
+          "pos": "adverb",
+          "ja": "〜ない",
+          "inflection": "否定"
+        },
+        {
+          "index": 5,
+          "surface": "automatically",
+          "lemma": "automatically",
+          "pos": "adverb",
+          "ja": "自動的に",
+          "inflection": "makeを修飾"
+        },
+        {
+          "index": 6,
+          "surface": "make",
+          "lemma": "make",
+          "pos": "verb",
+          "ja": "〜にする",
+          "inflection": "doesの後の原形"
+        },
+        {
+          "index": 7,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 8,
+          "surface": "sentence",
+          "lemma": "sentence",
+          "pos": "noun",
+          "ja": "文",
+          "inflection": "単数形・目的語"
+        },
+        {
+          "index": 9,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 10,
+          "surface": "direct",
+          "lemma": "direct",
+          "pos": "adjective",
+          "ja": "直接の",
+          "inflection": "questionを修飾"
+        },
+        {
+          "index": 11,
+          "surface": "question",
+          "lemma": "question",
+          "pos": "noun",
+          "ja": "疑問文",
+          "inflection": "単数形・目的格補語"
+        },
+        {
+          "index": 12,
+          "surface": "its",
+          "lemma": "its",
+          "pos": "possessive determiner",
+          "ja": "その語の",
+          "inflection": "functionを限定"
+        },
+        {
+          "index": 13,
+          "surface": "function",
+          "lemma": "function",
+          "pos": "noun",
+          "ja": "働き",
+          "inflection": "単数形"
+        },
+        {
+          "index": 14,
+          "surface": "depends",
+          "lemma": "depend",
+          "pos": "verb",
+          "ja": "決まる",
+          "inflection": "三人称単数現在形"
+        },
+        {
+          "index": 15,
+          "surface": "on",
+          "lemma": "on",
+          "pos": "preposition",
+          "ja": "〜によって",
+          "inflection": "判断の基準を導く"
+        },
+        {
+          "index": 16,
+          "surface": "whether",
+          "lemma": "whether",
+          "pos": "subordinating conjunction",
+          "ja": "〜かどうか",
+          "inflection": "名詞節を導く"
+        },
+        {
+          "index": 17,
+          "surface": "it",
+          "lemma": "it",
+          "pos": "pronoun",
+          "ja": "その語が",
+          "inflection": "5W1H wordを受ける"
+        },
+        {
+          "index": 18,
+          "surface": "forms",
+          "lemma": "form",
+          "pos": "verb",
+          "ja": "作る",
+          "inflection": "三人称単数現在形"
+        },
+        {
+          "index": 19,
+          "surface": "an",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "母音前の不定冠詞"
+        },
+        {
+          "index": 20,
+          "surface": "independent",
+          "lemma": "independent",
+          "pos": "adjective",
+          "ja": "独立した",
+          "inflection": "questionを修飾"
+        },
+        {
+          "index": 21,
+          "surface": "question",
+          "lemma": "question",
+          "pos": "noun",
+          "ja": "疑問文",
+          "inflection": "単数形"
+        },
+        {
+          "index": 22,
+          "surface": "introduces",
+          "lemma": "introduce",
+          "pos": "verb",
+          "ja": "導く",
+          "inflection": "三人称単数現在形"
+        },
+        {
+          "index": 23,
+          "surface": "an",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "母音前の不定冠詞"
+        },
+        {
+          "index": 24,
+          "surface": "embedded",
+          "lemma": "embed",
+          "pos": "adjective",
+          "ja": "埋め込まれた",
+          "inflection": "過去分詞由来の形容詞"
+        },
+        {
+          "index": 25,
+          "surface": "question",
+          "lemma": "question",
+          "pos": "noun",
+          "ja": "疑問",
+          "inflection": "単数形"
+        },
+        {
+          "index": 26,
+          "surface": "or",
+          "lemma": "or",
+          "pos": "coordinating conjunction",
+          "ja": "または",
+          "inflection": "選択の並列"
+        },
+        {
+          "index": 27,
+          "surface": "connects",
+          "lemma": "connect",
+          "pos": "verb",
+          "ja": "つなぐ",
+          "inflection": "三人称単数現在形"
+        },
+        {
+          "index": 28,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 29,
+          "surface": "relative",
+          "lemma": "relative",
+          "pos": "adjective",
+          "ja": "関係の",
+          "inflection": "clauseを修飾"
+        },
+        {
+          "index": 30,
+          "surface": "clause",
+          "lemma": "clause",
+          "pos": "noun",
+          "ja": "節",
+          "inflection": "単数形"
+        },
+        {
+          "index": 31,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "preposition",
+          "ja": "〜に",
+          "inflection": "接続先を示す"
+        },
+        {
+          "index": 32,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 33,
+          "surface": "noun",
+          "lemma": "noun",
+          "pos": "noun",
+          "ja": "名詞",
+          "inflection": "単数形"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "does not automatically make a sentence a direct question",
+          "ja": "文を自動的に直接疑問文にするわけではない",
+          "note": "make O Cと部分否定を組み合わせる。"
+        },
+        {
+          "text": "depends on whether",
+          "ja": "〜かどうかによって決まる",
+          "note": "whether節が判断基準になる。"
+        },
+        {
+          "text": "connects a relative clause to a noun",
+          "ja": "関係節を名詞につなぐ",
+          "note": "connect A to Bで「AをBにつなぐ」。"
+        }
+      ]
+    },
+    "263": {
+      "sentence": "A shared project becomes easy for another AI to read when decisions, interfaces, and current tasks are recorded in the repository instead of being scattered across separate conversations.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "A",
+          "lemma": "a",
+          "pos": "determiner",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 1,
+          "surface": "shared",
+          "lemma": "share",
+          "pos": "adjective",
+          "ja": "共有された",
+          "inflection": "過去分詞由来の形容詞"
+        },
+        {
+          "index": 2,
+          "surface": "project",
+          "lemma": "project",
+          "pos": "noun",
+          "ja": "プロジェクト",
+          "inflection": "単数形"
+        },
+        {
+          "index": 3,
+          "surface": "becomes",
+          "lemma": "become",
+          "pos": "verb",
+          "ja": "〜になる",
+          "inflection": "三人称単数現在形"
+        },
+        {
+          "index": 4,
+          "surface": "easy",
+          "lemma": "easy",
+          "pos": "adjective",
+          "ja": "読みやすい",
+          "inflection": "補語"
+        },
+        {
+          "index": 5,
+          "surface": "for",
+          "lemma": "for",
+          "pos": "preposition",
+          "ja": "〜にとって",
+          "inflection": "不定詞の意味上の主語を導く"
+        },
+        {
+          "index": 6,
+          "surface": "another",
+          "lemma": "another",
+          "pos": "determiner",
+          "ja": "別の",
+          "inflection": "単数名詞を限定"
+        },
+        {
+          "index": 7,
+          "surface": "AI",
+          "lemma": "AI",
+          "pos": "noun",
+          "ja": "AI",
+          "inflection": "単数形"
+        },
+        {
+          "index": 8,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "infinitive marker",
+          "ja": "〜するには",
+          "inflection": "不定詞標識"
+        },
+        {
+          "index": 9,
+          "surface": "read",
+          "lemma": "read",
+          "pos": "verb",
+          "ja": "読み取る",
+          "inflection": "to不定詞の原形"
+        },
+        {
+          "index": 10,
+          "surface": "when",
+          "lemma": "when",
+          "pos": "subordinating conjunction",
+          "ja": "〜すると",
+          "inflection": "条件節を導く"
+        },
+        {
+          "index": 11,
+          "surface": "decisions",
+          "lemma": "decision",
+          "pos": "noun",
+          "ja": "判断",
+          "inflection": "複数形"
+        },
+        {
+          "index": 12,
+          "surface": "interfaces",
+          "lemma": "interface",
+          "pos": "noun",
+          "ja": "インターフェース",
+          "inflection": "複数形"
+        },
+        {
+          "index": 13,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "coordinating conjunction",
+          "ja": "と",
+          "inflection": "並列"
+        },
+        {
+          "index": 14,
+          "surface": "current",
+          "lemma": "current",
+          "pos": "adjective",
+          "ja": "現在の",
+          "inflection": "tasksを修飾"
+        },
+        {
+          "index": 15,
+          "surface": "tasks",
+          "lemma": "task",
+          "pos": "noun",
+          "ja": "作業",
+          "inflection": "複数形"
+        },
+        {
+          "index": 16,
+          "surface": "are",
+          "lemma": "be",
+          "pos": "auxiliary verb",
+          "ja": "〜される",
+          "inflection": "複数主語の受動態"
+        },
+        {
+          "index": 17,
+          "surface": "recorded",
+          "lemma": "record",
+          "pos": "verb",
+          "ja": "記録される",
+          "inflection": "過去分詞"
+        },
+        {
+          "index": 18,
+          "surface": "in",
+          "lemma": "in",
+          "pos": "preposition",
+          "ja": "〜に",
+          "inflection": "記録場所を導く"
+        },
+        {
+          "index": 19,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "determiner",
+          "ja": "その",
+          "inflection": "特定のrepositoryを限定"
+        },
+        {
+          "index": 20,
+          "surface": "repository",
+          "lemma": "repository",
+          "pos": "noun",
+          "ja": "リポジトリ",
+          "inflection": "単数形"
+        },
+        {
+          "index": 21,
+          "surface": "instead",
+          "lemma": "instead",
+          "pos": "adverb",
+          "ja": "代わりに",
+          "inflection": "ofと一体で対照を作る"
+        },
+        {
+          "index": 22,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "preposition",
+          "ja": "〜ではなく",
+          "inflection": "instead ofを構成"
+        },
+        {
+          "index": 23,
+          "surface": "being",
+          "lemma": "be",
+          "pos": "verb",
+          "ja": "〜であること",
+          "inflection": "動名詞"
+        },
+        {
+          "index": 24,
+          "surface": "scattered",
+          "lemma": "scatter",
+          "pos": "verb",
+          "ja": "散らばっている",
+          "inflection": "過去分詞・受動"
+        },
+        {
+          "index": 25,
+          "surface": "across",
+          "lemma": "across",
+          "pos": "preposition",
+          "ja": "〜にまたがって",
+          "inflection": "分散範囲を導く"
+        },
+        {
+          "index": 26,
+          "surface": "separate",
+          "lemma": "separate",
+          "pos": "adjective",
+          "ja": "別々の",
+          "inflection": "conversationsを修飾"
+        },
+        {
+          "index": 27,
+          "surface": "conversations",
+          "lemma": "conversation",
+          "pos": "noun",
+          "ja": "対話",
+          "inflection": "複数形"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "becomes easy for another AI to read",
+          "ja": "別のAIにとって読み取りやすくなる",
+          "note": "easy for A to doの構文。"
+        },
+        {
+          "text": "instead of being scattered across separate conversations",
+          "ja": "別々の対話へ散らばるのではなく",
+          "note": "instead of + 動名詞で対照する。"
+        }
+      ]
+    },
+    "264": {
+      "sentence": "Although Oscar Wilde was born in Dublin and began his education there, London became the center of his literary career, where he wrote plays and moved through fashionable society.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Although",
+          "lemma": "although",
+          "pos": "subordinating conjunction",
+          "ja": "〜ではあるが",
+          "inflection": "譲歩節を導く"
+        },
+        {
+          "index": 1,
+          "surface": "Oscar",
+          "lemma": "Oscar",
+          "pos": "proper noun",
+          "ja": "オスカー",
+          "inflection": "人名"
+        },
+        {
+          "index": 2,
+          "surface": "Wilde",
+          "lemma": "Wilde",
+          "pos": "proper noun",
+          "ja": "ワイルド",
+          "inflection": "姓"
+        },
+        {
+          "index": 3,
+          "surface": "was",
+          "lemma": "be",
+          "pos": "auxiliary verb",
+          "ja": "〜された",
+          "inflection": "過去形・受動態"
+        },
+        {
+          "index": 4,
+          "surface": "born",
+          "lemma": "bear",
+          "pos": "verb",
+          "ja": "生まれた",
+          "inflection": "過去分詞"
+        },
+        {
+          "index": 5,
+          "surface": "in",
+          "lemma": "in",
+          "pos": "preposition",
+          "ja": "〜で",
+          "inflection": "出生地を導く"
+        },
+        {
+          "index": 6,
+          "surface": "Dublin",
+          "lemma": "Dublin",
+          "pos": "proper noun",
+          "ja": "ダブリン",
+          "inflection": "地名"
+        },
+        {
+          "index": 7,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "coordinating conjunction",
+          "ja": "そして",
+          "inflection": "動詞句を並列"
+        },
+        {
+          "index": 8,
+          "surface": "began",
+          "lemma": "begin",
+          "pos": "verb",
+          "ja": "始めた",
+          "inflection": "過去形"
+        },
+        {
+          "index": 9,
+          "surface": "his",
+          "lemma": "his",
+          "pos": "possessive determiner",
+          "ja": "彼の",
+          "inflection": "educationを限定"
+        },
+        {
+          "index": 10,
+          "surface": "education",
+          "lemma": "education",
+          "pos": "noun",
+          "ja": "教育",
+          "inflection": "不可算名詞"
+        },
+        {
+          "index": 11,
+          "surface": "there",
+          "lemma": "there",
+          "pos": "adverb",
+          "ja": "そこで",
+          "inflection": "Dublinを指す場所副詞"
+        },
+        {
+          "index": 12,
+          "surface": "London",
+          "lemma": "London",
+          "pos": "proper noun",
+          "ja": "ロンドン",
+          "inflection": "地名"
+        },
+        {
+          "index": 13,
+          "surface": "became",
+          "lemma": "become",
+          "pos": "verb",
+          "ja": "〜になった",
+          "inflection": "過去形"
+        },
+        {
+          "index": 14,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "determiner",
+          "ja": "その",
+          "inflection": "特定のcenterを限定"
+        },
+        {
+          "index": 15,
+          "surface": "center",
+          "lemma": "center",
+          "pos": "noun",
+          "ja": "中心",
+          "inflection": "単数形・補語"
+        },
+        {
+          "index": 16,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "preposition",
+          "ja": "〜の",
+          "inflection": "所属関係"
+        },
+        {
+          "index": 17,
+          "surface": "his",
+          "lemma": "his",
+          "pos": "possessive determiner",
+          "ja": "彼の",
+          "inflection": "careerを限定"
+        },
+        {
+          "index": 18,
+          "surface": "literary",
+          "lemma": "literary",
+          "pos": "adjective",
+          "ja": "文学上の",
+          "inflection": "careerを修飾"
+        },
+        {
+          "index": 19,
+          "surface": "career",
+          "lemma": "career",
+          "pos": "noun",
+          "ja": "活動",
+          "inflection": "単数形"
+        },
+        {
+          "index": 20,
+          "surface": "where",
+          "lemma": "where",
+          "pos": "relative adverb",
+          "ja": "そこで",
+          "inflection": "Londonを受ける関係副詞"
+        },
+        {
+          "index": 21,
+          "surface": "he",
+          "lemma": "he",
+          "pos": "pronoun",
+          "ja": "彼が",
+          "inflection": "Oscar Wildeを受ける主格"
+        },
+        {
+          "index": 22,
+          "surface": "wrote",
+          "lemma": "write",
+          "pos": "verb",
+          "ja": "書いた",
+          "inflection": "過去形"
+        },
+        {
+          "index": 23,
+          "surface": "plays",
+          "lemma": "play",
+          "pos": "noun",
+          "ja": "戯曲",
+          "inflection": "複数形"
+        },
+        {
+          "index": 24,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "coordinating conjunction",
+          "ja": "そして",
+          "inflection": "動詞句を並列"
+        },
+        {
+          "index": 25,
+          "surface": "moved",
+          "lemma": "move",
+          "pos": "verb",
+          "ja": "行き来した",
+          "inflection": "過去形"
+        },
+        {
+          "index": 26,
+          "surface": "through",
+          "lemma": "through",
+          "pos": "preposition",
+          "ja": "〜を通って",
+          "inflection": "活動範囲を導く"
+        },
+        {
+          "index": 27,
+          "surface": "fashionable",
+          "lemma": "fashionable",
+          "pos": "adjective",
+          "ja": "上流で流行の",
+          "inflection": "societyを修飾"
+        },
+        {
+          "index": 28,
+          "surface": "society",
+          "lemma": "society",
+          "pos": "noun",
+          "ja": "社交界",
+          "inflection": "不可算名詞"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Although Oscar Wilde was born in Dublin",
+          "ja": "オスカー・ワイルドはダブリンで生まれたが",
+          "note": "althoughが譲歩の背景を示す。"
+        },
+        {
+          "text": "the center of his literary career",
+          "ja": "彼の文学活動の中心",
+          "note": "center ofで活動の中心地を表す。"
+        }
+      ]
     }
   }
 }
