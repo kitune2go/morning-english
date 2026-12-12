@@ -1,0 +1,73 @@
+{
+  "id": "card-262",
+  "title": "No.262 先頭なら全部疑問文",
+  "scenes": [
+    {
+      "id": "262-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "文頭にwhat発見！ はい疑問文！ 採点終了！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "語順と機能？ 位置だけで全部わかります！",
+          "style": "shout",
+          "act": "bounce"
+        }
+      ]
+    },
+    {
+      "id": "262-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.22,
+          "at": "overText",
+          "say": [
+            "Who！",
+            "What！",
+            "疑問！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "埋め込み疑問と関係節は同じ箱へ！",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "262-bye",
+      "when": {
+        "trigger": "dismiss",
+        "reason": "read"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "機能を見分けてから撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
