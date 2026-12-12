@@ -301,6 +301,8 @@ imagePrompt は残す
 
 **収録作品：H・G・ウェルズ『タイム・マシン』** — 1898年版テキスト（Project Gutenberg #35）の全12章＋エピローグを40回（各約800語）に分け、2,900チャンクすべてに日本語対訳、32,443語すべてに文脈訳・品詞・原形と活用、熟語1,079件を登録。データは `books/time-machine/days.json` と `books/time-machine/chunk-translations/day-NN.json`。
 
+**収録作品：ルイス・キャロル『不思議の国のアリス』** — Project Gutenberg #11（2016年GITenberg版）の全12章・38回・805段落を収録。全2,481チャンクに対訳、全26,483語に文脈訳・品詞・原形と活用を付けました。段落ごとの日本語全訳、熟語・構文・言葉遊びの注釈があり、鼠の尾の詩や歌は底本の改行と字下げで読めます。本文と対訳は `books/alice-in-wonderland/` に収録しています。
+
 **チャンク分割ルール：** 洋書のチャンク境界は [docs/BOOK_CHUNKING_RULES.md](docs/BOOK_CHUNKING_RULES.md) に従い、文単位を基本に長文だけ節で分けます。境界はデータとして保存し（『神々の対話』は `chunk-translations/day-NN.json` の `{en, ja}`）、`node scripts/validate-books.mjs` が全作品の境界規則（文をまたがない・前置詞や冠詞で切らない等）を検査します。下書きは `node scripts/draft-book-chunks.mjs --text 原文.txt` で作れます。対訳と単語帳は日次エッセイと同じ公開ゲートを [docs/BOOK_TRANSLATION_QA.md](docs/BOOK_TRANSLATION_QA.md) で定め、`node scripts/validate-book-translations.mjs` で検査します（新作は全単語に文脈訳・品詞・原形と活用が必須）。
 
 **新作登録方法：** `books/slug/days.json` を作り、`books-manifest.json` に `id/title/titleJa/author/description/data/sourceUrl` を登録。日次データは `{day,title,wordCount,paragraphs,jp,chunks,grammar,vocabulary,readingPoint,paragraphDetails}`。翻訳がない日は`jp: []`とします。著作権・原文の利用条件は作品ごとに確認してください。

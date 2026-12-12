@@ -36,6 +36,8 @@ export function prepositionalRelative(chunk){
 // 文末と見なさない略語：敬称（どこでも）と、段落先頭の話者ラベル（Prom. / Zeus. など）
 const ABBREV=/(?:^|\s)(?:Mr|Mrs|Dr|St|Mt)\.$/;
 const SPEAKER_LABEL=/^[A-Z][a-z]{0,5}\.$/;
+const QUOTED_INITIAL=/(?:^|\s)[“"‘'][A-Z]\.$/;
+const SIGNED_SURNAME=/^[A-Z][A-Z'-]+[”"’'](?=\s|[,.!?;:]|$)/;
 
 const CLOSE=`["'”’)\\]]*`;
 // 文末：.!? の後に閉じ引用符、空白、次が大文字か開き引用符
@@ -49,6 +51,8 @@ export function splitSentences(paragraph){
   for(const m of paragraph.matchAll(SENT_END)){
     const before=paragraph.slice(0,m.index+1);
     if(ABBREV.test(before)||SPEAKER_LABEL.test(before))continue;
+    // A quoted capital initial followed by an uppercase surname is one name (e.g. ‘W. RABBIT’).
+    if(QUOTED_INITIAL.test(before)&&SIGNED_SURNAME.test(paragraph.slice(m.index+m[0].length)))continue;
     cuts.push(m.index+m[0].length);
   }
   const out=[];let from=0;

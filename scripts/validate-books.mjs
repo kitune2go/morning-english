@@ -16,6 +16,7 @@ for(const b of works){
   check(typeof b.title==="string"&&!!b.title,"book title");
   check(/^https:\/\//.test(b.sourceUrl),"source URL");
   check(/^books\/[a-z0-9-]+\/[a-z0-9-]+\.json$/.test(b.data),"safe book data path");
+  check(b.wordCountMode===undefined||b.wordCountMode==="reader","book word count mode");
   let days;
   try{days=file(b.data);}catch(e){check(false,"cannot read "+b.data+": "+e.message);continue;}
   check(Array.isArray(days)&&days.length>0,"nonempty book: "+b.id);
@@ -29,7 +30,17 @@ for(const b of works){
     check(Array.isArray(d.paragraphs)&&d.paragraphs.length>0,prefix+"paragraphs");
     if(!Array.isArray(d.paragraphs))continue;
     check(d.paragraphs.every(x=>typeof x==="string"&&x.trim().length>0),prefix+"no empty paragraphs");
-    const count=d.paragraphs.reduce((sum,x)=>sum+x.trim().split(/\s+/).length,0);
+    if(d.paragraphLayout!==undefined){
+      const layout=d.paragraphLayout;
+      const normalize=s=>s.trim().replace(/\s+/gu," ");
+      check(layout&&typeof layout==="object"&&!Array.isArray(layout)&&Object.entries(layout).every(([index,original])=>
+        /^(0|[1-9]\d*)$/.test(index)&&typeof d.paragraphs[index]==="string"&&
+        typeof original==="string"&&normalize(original)===normalize(d.paragraphs[index])
+      ),prefix+"paragraph layout must preserve the original text");
+    }
+    const count=d.paragraphs.reduce((sum,x)=>sum+(b.wordCountMode==="reader"
+      ? (x.match(/[\p{L}]+(?:['’\-][\p{L}]+)*/gu)||[]).length
+      : x.trim().split(/\s+/).length),0);
     check(d.wordCount===count,prefix+"wordCount must match paragraphs");
     words+=count;paras+=d.paragraphs.length;
     check(Array.isArray(d.jp)&&(d.jp.length===0||d.jp.length===d.paragraphs.length),prefix+"translation aligns to all paragraphs or none");
@@ -612,7 +623,12 @@ if(lucianBook?.glossaryData){
     for(const d of days){
       const label=b.id+"/Day "+d.day+" paragraph ";
       if(b.chunkTranslationBase){
-        const stored=file(b.chunkTranslationBase+"/day-"+String(d.day).padStart(2,"0")+".json").paragraphs||[];
+        const chunkPath=b.chunkTranslationBase+"/day-"+String(d.day).padStart(2,"0")+".json";
+        if(!fs.existsSync(path.join(root,chunkPath))){
+          check(false,b.id+"/Day "+d.day+": missing "+chunkPath);
+          continue;
+        }
+        const stored=file(chunkPath).paragraphs||[];
         d.paragraphs.forEach((p,i)=>{
           const list=stored[i];
           check(Array.isArray(list)&&list.every(x=>x&&typeof x.en==="string"),label+(i+1)+": chunk boundaries must be stored as {en, ja}");
