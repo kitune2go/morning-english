@@ -9398,6 +9398,188 @@
           "note": "center ofで活動の中心地を表す。"
         }
       ]
+    },
+    "265": {
+      "sentence": "A development log should record what changed and what remains unfinished, so another agent can resume the work without guessing.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "A",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの記録を限定",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 1,
+          "surface": "development",
+          "lemma": "development",
+          "pos": "名詞",
+          "ja": "開発",
+          "inflection": "logを修飾"
+        },
+        {
+          "index": 2,
+          "surface": "log",
+          "lemma": "log",
+          "pos": "名詞",
+          "ja": "記録",
+          "inflection": "単数"
+        },
+        {
+          "index": 3,
+          "surface": "should",
+          "lemma": "should",
+          "pos": "助動詞",
+          "ja": "〜すべき",
+          "inflection": "義務・提案"
+        },
+        {
+          "index": 4,
+          "surface": "record",
+          "lemma": "record",
+          "pos": "動詞",
+          "ja": "記す",
+          "inflection": "原形"
+        },
+        {
+          "index": 5,
+          "surface": "what",
+          "lemma": "what",
+          "pos": "疑問代名詞",
+          "ja": "何が",
+          "inflection": "埋め込み疑問節の主語"
+        },
+        {
+          "index": 6,
+          "surface": "changed",
+          "lemma": "change",
+          "pos": "動詞",
+          "ja": "変わった",
+          "inflection": "過去形"
+        },
+        {
+          "index": 7,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "接続詞",
+          "ja": "そして",
+          "inflection": "二つの疑問節を並列"
+        },
+        {
+          "index": 8,
+          "surface": "what",
+          "lemma": "what",
+          "pos": "疑問代名詞",
+          "ja": "何が",
+          "inflection": "埋め込み疑問節の主語"
+        },
+        {
+          "index": 9,
+          "surface": "remains",
+          "lemma": "remain",
+          "pos": "動詞",
+          "ja": "〜のままである",
+          "inflection": "三人称単数現在形"
+        },
+        {
+          "index": 10,
+          "surface": "unfinished",
+          "lemma": "unfinished",
+          "pos": "形容詞",
+          "ja": "未完了の",
+          "inflection": "補語"
+        },
+        {
+          "index": 11,
+          "surface": "so",
+          "lemma": "so",
+          "pos": "接続詞",
+          "ja": "そうすれば",
+          "inflection": "結果節"
+        },
+        {
+          "index": 12,
+          "surface": "another",
+          "lemma": "another",
+          "pos": "限定詞",
+          "ja": "別の",
+          "inflection": "agentを限定"
+        },
+        {
+          "index": 13,
+          "surface": "agent",
+          "lemma": "agent",
+          "pos": "名詞",
+          "ja": "エージェント",
+          "inflection": "単数"
+        },
+        {
+          "index": 14,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "助動詞",
+          "ja": "〜できる",
+          "inflection": "可能"
+        },
+        {
+          "index": 15,
+          "surface": "resume",
+          "lemma": "resume",
+          "pos": "動詞",
+          "ja": "再開する",
+          "inflection": "原形"
+        },
+        {
+          "index": 16,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その",
+          "inflection": "作業を特定"
+        },
+        {
+          "index": 17,
+          "surface": "work",
+          "lemma": "work",
+          "pos": "名詞",
+          "ja": "作業",
+          "inflection": "不可算"
+        },
+        {
+          "index": 18,
+          "surface": "without",
+          "lemma": "without",
+          "pos": "前置詞",
+          "ja": "〜せずに",
+          "inflection": "動名詞を伴う"
+        },
+        {
+          "index": 19,
+          "surface": "guessing",
+          "lemma": "guess",
+          "pos": "動詞",
+          "ja": "推測すること",
+          "inflection": "動名詞"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "what changed",
+          "ja": "何が変わったか",
+          "note": "埋め込み疑問節"
+        },
+        {
+          "text": "what remains unfinished",
+          "ja": "何が未完了なのか",
+          "note": "remain + 形容詞"
+        },
+        {
+          "text": "without guessing",
+          "ja": "推測せずに",
+          "note": "without + 動名詞"
+        }
+      ]
     }
   }
 }

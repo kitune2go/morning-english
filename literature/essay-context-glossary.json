@@ -89502,5 +89502,1333 @@
         }
       ]
     }
+  ],
+  "DE-20261214-001": [
+    {
+      "words": {
+        "several": {
+          "ja": "複数の",
+          "pos": "限定詞",
+          "lemma": "several",
+          "form": "数量",
+          "note": "数量"
+        },
+        "ai": {
+          "ja": "人工知能",
+          "pos": "名詞",
+          "lemma": "AI",
+          "form": "名詞を修飾する略語",
+          "note": "AIはartificial intelligenceの略。agentsを修飾する。"
+        },
+        "agents": {
+          "ja": "エージェント",
+          "pos": "名詞",
+          "lemma": "agent",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "can": {
+          "ja": "〜できる",
+          "pos": "助動詞",
+          "lemma": "can",
+          "form": "可能",
+          "note": "可能"
+        },
+        "work": {
+          "ja": "取り組む",
+          "pos": "動詞",
+          "lemma": "work",
+          "form": "原形",
+          "note": "原形"
+        },
+        "on": {
+          "ja": "〜に",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "対象",
+          "note": "対象"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "single": {
+          "ja": "単一の",
+          "pos": "形容詞",
+          "lemma": "single",
+          "form": "原級",
+          "note": "原級"
+        },
+        "project": {
+          "ja": "プロジェクト",
+          "pos": "名詞",
+          "lemma": "project",
+          "form": "単数",
+          "note": "単数"
+        },
+        "but": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "対比",
+          "note": "対比"
+        },
+        "each": {
+          "ja": "それぞれの",
+          "pos": "限定詞",
+          "lemma": "each",
+          "form": "個別",
+          "note": "個別"
+        },
+        "conversation": {
+          "ja": "対話",
+          "pos": "名詞",
+          "lemma": "conversation",
+          "form": "単数",
+          "note": "単数"
+        },
+        "has": {
+          "ja": "持つ",
+          "pos": "動詞",
+          "lemma": "have",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "its": {
+          "ja": "その対話の",
+          "pos": "所有限定詞",
+          "lemma": "its",
+          "form": "所有",
+          "note": "所有"
+        },
+        "own": {
+          "ja": "固有の",
+          "pos": "形容詞",
+          "lemma": "own",
+          "form": "所有の強調",
+          "note": "所有の強調"
+        },
+        "history": {
+          "ja": "履歴",
+          "pos": "名詞",
+          "lemma": "history",
+          "form": "単数",
+          "note": "単数"
+        },
+        "work on": {
+          "ja": "〜に取り組む",
+          "pos": "熟語・構文",
+          "lemma": "work on",
+          "form": "複数語表現",
+          "note": "作業対象を導く"
+        },
+        "its own history": {
+          "ja": "それ自身の履歴",
+          "pos": "熟語・構文",
+          "lemma": "its own history",
+          "form": "複数語表現",
+          "note": "各対話に属する履歴"
+        }
+      },
+      "phrases": [
+        {
+          "en": "work on",
+          "ja": "〜に取り組む",
+          "pattern": "work on + 対象",
+          "note": "作業対象を導く"
+        },
+        {
+          "en": "its own history",
+          "ja": "それ自身の履歴",
+          "pattern": "所有格 + own + 名詞",
+          "note": "各対話に属する履歴"
+        }
+      ]
+    },
+    {
+      "words": {
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "new": {
+          "ja": "新しい",
+          "pos": "形容詞",
+          "lemma": "new",
+          "form": "原級",
+          "note": "原級"
+        },
+        "conversation": {
+          "ja": "対話",
+          "pos": "名詞",
+          "lemma": "conversation",
+          "form": "単数",
+          "note": "単数"
+        },
+        "does": {
+          "ja": "否定を作る",
+          "pos": "助動詞",
+          "lemma": "do",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "not": {
+          "ja": "〜ない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "否定"
+        },
+        "automatically": {
+          "ja": "自動的に",
+          "pos": "副詞",
+          "lemma": "automatically",
+          "form": "基本形",
+          "note": "基本形"
+        },
+        "inherit": {
+          "ja": "引き継ぐ",
+          "pos": "動詞",
+          "lemma": "inherit",
+          "form": "原形",
+          "note": "原形"
+        },
+        "the": {
+          "ja": "その（対象を特定）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "定冠詞"
+        },
+        "decisions": {
+          "ja": "決定事項",
+          "pos": "名詞",
+          "lemma": "decision",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "made": {
+          "ja": "なされた",
+          "pos": "動詞",
+          "lemma": "make",
+          "form": "過去分詞",
+          "note": "過去分詞"
+        },
+        "in": {
+          "ja": "〜で",
+          "pos": "前置詞",
+          "lemma": "in",
+          "form": "場所・範囲",
+          "note": "場所・範囲"
+        },
+        "an": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "an",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "earlier": {
+          "ja": "以前の",
+          "pos": "形容詞",
+          "lemma": "early",
+          "form": "比較級",
+          "note": "比較級"
+        },
+        "one": {
+          "ja": "それ（＝対話）",
+          "pos": "代名詞",
+          "lemma": "one",
+          "form": "単数",
+          "note": "単数"
+        },
+        "does not automatically inherit": {
+          "ja": "自動的に引き継ぐわけではない",
+          "pos": "熟語・構文",
+          "lemma": "does not automatically inherit",
+          "form": "複数語表現",
+          "note": "自動継承を否定"
+        },
+        "decisions made in an earlier one": {
+          "ja": "以前の対話でなされた決定",
+          "pos": "熟語・構文",
+          "lemma": "decisions made in an earlier one",
+          "form": "複数語表現",
+          "note": "made以下がdecisionsを修飾"
+        }
+      },
+      "phrases": [
+        {
+          "en": "does not automatically inherit",
+          "ja": "自動的に引き継ぐわけではない",
+          "pattern": "does not + 副詞 + 動詞",
+          "note": "自動継承を否定"
+        },
+        {
+          "en": "decisions made in an earlier one",
+          "ja": "以前の対話でなされた決定",
+          "pattern": "名詞 + 過去分詞",
+          "note": "made以下がdecisionsを修飾"
+        }
+      ]
+    },
+    {
+      "words": {
+        "opening": {
+          "ja": "開くこと",
+          "pos": "動詞",
+          "lemma": "open",
+          "form": "動名詞",
+          "note": "動名詞"
+        },
+        "more": {
+          "ja": "より多くの",
+          "pos": "限定詞",
+          "lemma": "many",
+          "form": "比較級",
+          "note": "比較級"
+        },
+        "windows": {
+          "ja": "窓",
+          "pos": "名詞",
+          "lemma": "window",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "may": {
+          "ja": "〜かもしれない",
+          "pos": "助動詞",
+          "lemma": "may",
+          "form": "可能性",
+          "note": "可能性"
+        },
+        "increase": {
+          "ja": "増やす",
+          "pos": "動詞",
+          "lemma": "increase",
+          "form": "原形",
+          "note": "原形"
+        },
+        "the": {
+          "ja": "その（対象を特定）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "定冠詞"
+        },
+        "number": {
+          "ja": "数",
+          "pos": "名詞",
+          "lemma": "number",
+          "form": "単数",
+          "note": "単数"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "関係を示す",
+          "note": "関係を示す"
+        },
+        "workers": {
+          "ja": "作業者",
+          "pos": "名詞",
+          "lemma": "worker",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "without": {
+          "ja": "〜せずに",
+          "pos": "前置詞",
+          "lemma": "without",
+          "form": "動名詞を伴う",
+          "note": "動名詞を伴う"
+        },
+        "making": {
+          "ja": "〜にすること",
+          "pos": "動詞",
+          "lemma": "make",
+          "form": "動名詞",
+          "note": "動名詞"
+        },
+        "state": {
+          "ja": "状態",
+          "pos": "名詞",
+          "lemma": "state",
+          "form": "単数",
+          "note": "単数"
+        },
+        "project": {
+          "ja": "プロジェクト",
+          "pos": "名詞",
+          "lemma": "project",
+          "form": "単数",
+          "note": "単数"
+        },
+        "any": {
+          "ja": "少しでも",
+          "pos": "副詞",
+          "lemma": "any",
+          "form": "程度",
+          "note": "程度"
+        },
+        "clearer": {
+          "ja": "より明確な",
+          "pos": "形容詞",
+          "lemma": "clear",
+          "form": "比較級",
+          "note": "比較級"
+        },
+        "the number of workers": {
+          "ja": "作業者の数",
+          "pos": "熟語・構文",
+          "lemma": "the number of workers",
+          "form": "複数語表現",
+          "note": "人数を表す"
+        },
+        "without making the state of the project any clearer": {
+          "ja": "プロジェクトの状態を少しも明確にせずに",
+          "pos": "熟語・構文",
+          "lemma": "without making the state of the project any clearer",
+          "form": "複数語表現",
+          "note": "増員と状態の明確化を区別"
+        }
+      },
+      "phrases": [
+        {
+          "en": "the number of workers",
+          "ja": "作業者の数",
+          "pattern": "the number of + 複数名詞",
+          "note": "人数を表す"
+        },
+        {
+          "en": "without making the state of the project any clearer",
+          "ja": "プロジェクトの状態を少しも明確にせずに",
+          "pattern": "without + 動名詞; make O C",
+          "note": "増員と状態の明確化を区別"
+        }
+      ]
+    }
+  ],
+  "DE-20261214-002": [
+    {
+      "words": {
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "record": {
+          "ja": "記録",
+          "pos": "名詞",
+          "lemma": "record",
+          "form": "単数",
+          "note": "単数"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "関係を示す",
+          "note": "関係を示す"
+        },
+        "completed": {
+          "ja": "完了した",
+          "pos": "形容詞",
+          "lemma": "complete",
+          "form": "過去分詞",
+          "note": "過去分詞"
+        },
+        "changes": {
+          "ja": "変更",
+          "pos": "名詞",
+          "lemma": "change",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "tells": {
+          "ja": "教える",
+          "pos": "動詞",
+          "lemma": "tell",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "us": {
+          "ja": "私たちに",
+          "pos": "代名詞",
+          "lemma": "we",
+          "form": "目的格",
+          "note": "目的格"
+        },
+        "what": {
+          "ja": "何が",
+          "pos": "疑問代名詞",
+          "lemma": "what",
+          "form": "埋め込み疑問節の主語",
+          "note": "what happenedの主語"
+        },
+        "happened": {
+          "ja": "起きた",
+          "pos": "動詞",
+          "lemma": "happen",
+          "form": "過去形",
+          "note": "過去形"
+        },
+        "but": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "対比",
+          "note": "対比"
+        },
+        "it": {
+          "ja": "それ（＝記録）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "主格",
+          "note": "主格"
+        },
+        "does": {
+          "ja": "否定を作る",
+          "pos": "助動詞",
+          "lemma": "do",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "not": {
+          "ja": "〜ない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "否定"
+        },
+        "necessarily": {
+          "ja": "必ず",
+          "pos": "副詞",
+          "lemma": "necessarily",
+          "form": "基本形",
+          "note": "基本形"
+        },
+        "tell": {
+          "ja": "教える",
+          "pos": "動詞",
+          "lemma": "tell",
+          "form": "原形",
+          "note": "原形"
+        },
+        "to": {
+          "ja": "不定詞を導く",
+          "pos": "不定詞標識",
+          "lemma": "to",
+          "form": "文法機能",
+          "note": "文法機能"
+        },
+        "what happened": {
+          "ja": "何が起きたか",
+          "pos": "熟語・構文",
+          "lemma": "what happened",
+          "form": "複数語表現",
+          "note": "埋め込み疑問"
+        },
+        "how": {
+          "ja": "どのように",
+          "pos": "疑問副詞",
+          "lemma": "how",
+          "form": "方法",
+          "note": "how to proceedで方法を表す"
+        },
+        "proceed": {
+          "ja": "先へ進む",
+          "pos": "動詞",
+          "lemma": "proceed",
+          "form": "原形",
+          "note": "作業を先へ進める"
+        },
+        "how to proceed": {
+          "ja": "どう進めばよいか",
+          "pos": "熟語・構文",
+          "lemma": "how to proceed",
+          "form": "複数語表現",
+          "note": "作業の次の進め方"
+        },
+        "does not necessarily": {
+          "ja": "必ずしも〜とは限らない",
+          "pos": "熟語・構文",
+          "lemma": "does not necessarily",
+          "form": "複数語表現",
+          "note": "部分否定"
+        }
+      },
+      "phrases": [
+        {
+          "en": "what happened",
+          "ja": "何が起きたか",
+          "pattern": "what + 動詞",
+          "note": "埋め込み疑問"
+        },
+        {
+          "en": "how to proceed",
+          "ja": "どう進めばよいか",
+          "pattern": "how + to不定詞",
+          "note": "作業の次の進め方"
+        },
+        {
+          "en": "does not necessarily",
+          "ja": "必ずしも〜とは限らない",
+          "pattern": "not necessarily + 動詞",
+          "note": "部分否定"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その（対象を特定）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "定冠詞"
+        },
+        "next": {
+          "ja": "次の",
+          "pos": "形容詞",
+          "lemma": "next",
+          "form": "順序",
+          "note": "順序"
+        },
+        "agent": {
+          "ja": "エージェント",
+          "pos": "名詞",
+          "lemma": "agent",
+          "form": "単数",
+          "note": "単数"
+        },
+        "also": {
+          "ja": "〜も",
+          "pos": "副詞",
+          "lemma": "also",
+          "form": "追加",
+          "note": "追加"
+        },
+        "needs": {
+          "ja": "必要とする",
+          "pos": "動詞",
+          "lemma": "need",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "to": {
+          "ja": "不定詞を導く",
+          "pos": "不定詞標識",
+          "lemma": "to",
+          "form": "文法機能",
+          "note": "文法機能"
+        },
+        "know": {
+          "ja": "知る",
+          "pos": "動詞",
+          "lemma": "know",
+          "form": "原形",
+          "note": "原形"
+        },
+        "which": {
+          "ja": "どの",
+          "pos": "疑問限定詞",
+          "lemma": "which",
+          "form": "名詞を限定",
+          "note": "名詞を限定"
+        },
+        "tasks": {
+          "ja": "作業",
+          "pos": "名詞",
+          "lemma": "task",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "remain": {
+          "ja": "〜のままである",
+          "pos": "動詞",
+          "lemma": "remain",
+          "form": "現在形",
+          "note": "現在形"
+        },
+        "unfinished": {
+          "ja": "未完了の",
+          "pos": "形容詞",
+          "lemma": "unfinished",
+          "form": "補語",
+          "note": "補語"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "並列",
+          "note": "並列"
+        },
+        "where": {
+          "ja": "どこから",
+          "pos": "疑問副詞",
+          "lemma": "where",
+          "form": "場所",
+          "note": "場所"
+        },
+        "resume": {
+          "ja": "再開する",
+          "pos": "動詞",
+          "lemma": "resume",
+          "form": "原形",
+          "note": "原形"
+        },
+        "needs to know": {
+          "ja": "知る必要がある",
+          "pos": "熟語・構文",
+          "lemma": "needs to know",
+          "form": "複数語表現",
+          "note": "必要性"
+        },
+        "where to resume": {
+          "ja": "どこから再開すればよいか",
+          "pos": "熟語・構文",
+          "lemma": "where to resume",
+          "form": "複数語表現",
+          "note": "再開地点"
+        }
+      },
+      "phrases": [
+        {
+          "en": "needs to know",
+          "ja": "知る必要がある",
+          "pattern": "need to + 動詞",
+          "note": "必要性"
+        },
+        {
+          "en": "where to resume",
+          "ja": "どこから再開すればよいか",
+          "pattern": "where + to不定詞",
+          "note": "再開地点"
+        }
+      ]
+    },
+    {
+      "words": {
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "history": {
+          "ja": "履歴",
+          "pos": "名詞",
+          "lemma": "history",
+          "form": "単数",
+          "note": "単数"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "関係を示す",
+          "note": "関係を示す"
+        },
+        "past": {
+          "ja": "過去の",
+          "pos": "形容詞",
+          "lemma": "past",
+          "form": "原級",
+          "note": "原級"
+        },
+        "work": {
+          "ja": "作業",
+          "pos": "名詞",
+          "lemma": "work",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "useful": {
+          "ja": "役に立つ",
+          "pos": "形容詞",
+          "lemma": "useful",
+          "form": "原級",
+          "note": "原級"
+        },
+        "but": {
+          "ja": "しかし",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "対比",
+          "note": "対比"
+        },
+        "it": {
+          "ja": "それ（＝履歴）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "主格",
+          "note": "主格"
+        },
+        "cannot": {
+          "ja": "〜できない",
+          "pos": "助動詞",
+          "lemma": "can",
+          "form": "否定",
+          "note": "否定"
+        },
+        "replace": {
+          "ja": "取って代わる",
+          "pos": "動詞",
+          "lemma": "replace",
+          "form": "原形",
+          "note": "原形"
+        },
+        "clear": {
+          "ja": "明確な",
+          "pos": "形容詞",
+          "lemma": "clear",
+          "form": "原級",
+          "note": "原級"
+        },
+        "account": {
+          "ja": "記述",
+          "pos": "名詞",
+          "lemma": "account",
+          "form": "単数",
+          "note": "単数"
+        },
+        "the": {
+          "ja": "その（対象を特定）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "定冠詞"
+        },
+        "remaining": {
+          "ja": "残りの",
+          "pos": "形容詞",
+          "lemma": "remain",
+          "form": "現在分詞",
+          "note": "現在分詞"
+        },
+        "a clear account of": {
+          "ja": "〜の明確な記述",
+          "pos": "熟語・構文",
+          "lemma": "a clear account of",
+          "form": "複数語表現",
+          "note": "accountは記述という意味"
+        },
+        "remaining work": {
+          "ja": "残りの作業",
+          "pos": "熟語・構文",
+          "lemma": "remaining work",
+          "form": "複数語表現",
+          "note": "未完了の範囲"
+        }
+      },
+      "phrases": [
+        {
+          "en": "a clear account of",
+          "ja": "〜の明確な記述",
+          "pattern": "account of + 名詞",
+          "note": "accountは記述という意味"
+        },
+        {
+          "en": "remaining work",
+          "ja": "残りの作業",
+          "pattern": "remaining + 名詞",
+          "note": "未完了の範囲"
+        }
+      ]
+    }
+  ],
+  "DE-20261214-003": [
+    {
+      "words": {
+        "an": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "an",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "archive": {
+          "ja": "アーカイブ",
+          "pos": "名詞",
+          "lemma": "archive",
+          "form": "単数",
+          "note": "単数"
+        },
+        "can": {
+          "ja": "〜できる",
+          "pos": "助動詞",
+          "lemma": "can",
+          "form": "可能",
+          "note": "可能"
+        },
+        "preserve": {
+          "ja": "保存する",
+          "pos": "動詞",
+          "lemma": "preserve",
+          "form": "原形",
+          "note": "原形"
+        },
+        "years": {
+          "ja": "何年分",
+          "pos": "名詞",
+          "lemma": "year",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "関係を示す",
+          "note": "関係を示す"
+        },
+        "conversations": {
+          "ja": "対話",
+          "pos": "名詞",
+          "lemma": "conversation",
+          "form": "複数形",
+          "note": "複数形"
+        },
+        "without": {
+          "ja": "〜せずに",
+          "pos": "前置詞",
+          "lemma": "without",
+          "form": "動名詞を伴う",
+          "note": "動名詞を伴う"
+        },
+        "forcing": {
+          "ja": "強いること",
+          "pos": "動詞",
+          "lemma": "force",
+          "form": "動名詞",
+          "note": "動名詞"
+        },
+        "anyone": {
+          "ja": "誰かに",
+          "pos": "代名詞",
+          "lemma": "anyone",
+          "form": "目的格",
+          "note": "目的格"
+        },
+        "to": {
+          "ja": "不定詞を導く",
+          "pos": "不定詞標識",
+          "lemma": "to",
+          "form": "文法機能",
+          "note": "文法機能"
+        },
+        "remember": {
+          "ja": "覚える",
+          "pos": "動詞",
+          "lemma": "remember",
+          "form": "原形",
+          "note": "原形"
+        },
+        "them": {
+          "ja": "それら（＝対話）を",
+          "pos": "代名詞",
+          "lemma": "they",
+          "form": "目的格",
+          "note": "目的格"
+        },
+        "all": {
+          "ja": "すべて",
+          "pos": "代名詞",
+          "lemma": "all",
+          "form": "全体",
+          "note": "全体"
+        },
+        "without forcing": {
+          "ja": "強いることなく",
+          "pos": "熟語・構文",
+          "lemma": "without forcing",
+          "form": "複数語表現",
+          "note": "強制を伴わない"
+        },
+        "remember them all": {
+          "ja": "それらをすべて覚える",
+          "pos": "熟語・構文",
+          "lemma": "remember them all",
+          "form": "複数語表現",
+          "note": "themは対話を指す"
+        }
+      },
+      "phrases": [
+        {
+          "en": "without forcing",
+          "ja": "強いることなく",
+          "pattern": "without + 動名詞",
+          "note": "強制を伴わない"
+        },
+        {
+          "en": "remember them all",
+          "ja": "それらをすべて覚える",
+          "pattern": "代名詞 + all",
+          "note": "themは対話を指す"
+        }
+      ]
+    },
+    {
+      "words": {
+        "its": {
+          "ja": "その（＝アーカイブの）",
+          "pos": "所有限定詞",
+          "lemma": "its",
+          "form": "所有",
+          "note": "所有"
+        },
+        "value": {
+          "ja": "価値",
+          "pos": "名詞",
+          "lemma": "value",
+          "form": "単数",
+          "note": "単数"
+        },
+        "grows": {
+          "ja": "増す",
+          "pos": "動詞",
+          "lemma": "grow",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "when": {
+          "ja": "〜するとき",
+          "pos": "接続詞",
+          "lemma": "when",
+          "form": "時間・条件",
+          "note": "時間・条件"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "useful": {
+          "ja": "役に立つ",
+          "pos": "形容詞",
+          "lemma": "useful",
+          "form": "原級",
+          "note": "原級"
+        },
+        "piece": {
+          "ja": "一部分",
+          "pos": "名詞",
+          "lemma": "piece",
+          "form": "単数",
+          "note": "単数"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "関係を示す",
+          "note": "関係を示す"
+        },
+        "the": {
+          "ja": "その（対象を特定）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "定冠詞"
+        },
+        "past": {
+          "ja": "過去",
+          "pos": "名詞",
+          "lemma": "past",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "can": {
+          "ja": "〜できる",
+          "pos": "助動詞",
+          "lemma": "can",
+          "form": "可能",
+          "note": "可能"
+        },
+        "be": {
+          "ja": "受動態を作る",
+          "pos": "助動詞",
+          "lemma": "be",
+          "form": "原形",
+          "note": "原形"
+        },
+        "found": {
+          "ja": "見つけられる",
+          "pos": "動詞",
+          "lemma": "find",
+          "form": "過去分詞",
+          "note": "過去分詞"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "並列",
+          "note": "並列"
+        },
+        "brought": {
+          "ja": "戻される",
+          "pos": "動詞",
+          "lemma": "bring",
+          "form": "過去分詞",
+          "note": "過去分詞"
+        },
+        "back": {
+          "ja": "戻って",
+          "pos": "副詞",
+          "lemma": "back",
+          "form": "方向",
+          "note": "方向"
+        },
+        "into": {
+          "ja": "〜の中へ",
+          "pos": "前置詞",
+          "lemma": "into",
+          "form": "移動先",
+          "note": "移動先"
+        },
+        "current": {
+          "ja": "現在の",
+          "pos": "形容詞",
+          "lemma": "current",
+          "form": "原級",
+          "note": "原級"
+        },
+        "task": {
+          "ja": "作業",
+          "pos": "名詞",
+          "lemma": "task",
+          "form": "単数",
+          "note": "単数"
+        },
+        "can be found": {
+          "ja": "見つけることができる",
+          "pos": "熟語・構文",
+          "lemma": "can be found",
+          "form": "複数語表現",
+          "note": "助動詞付き受動態"
+        },
+        "brought back into": {
+          "ja": "〜へ戻される",
+          "pos": "熟語・構文",
+          "lemma": "brought back into",
+          "form": "複数語表現",
+          "note": "現在の作業へ再投入"
+        }
+      },
+      "phrases": [
+        {
+          "en": "can be found",
+          "ja": "見つけることができる",
+          "pattern": "can be + 過去分詞",
+          "note": "助動詞付き受動態"
+        },
+        {
+          "en": "brought back into",
+          "ja": "〜へ戻される",
+          "pattern": "bring A back into B",
+          "note": "現在の作業へ再投入"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その（対象を特定）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "定冠詞"
+        },
+        "aim": {
+          "ja": "目的",
+          "pos": "名詞",
+          "lemma": "aim",
+          "form": "単数",
+          "note": "単数"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "三人称単数現在",
+          "note": "三人称単数現在"
+        },
+        "not": {
+          "ja": "〜ない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "否定"
+        },
+        "to": {
+          "ja": "不定詞を導く",
+          "pos": "不定詞標識",
+          "lemma": "to",
+          "form": "文法機能",
+          "note": "文法機能"
+        },
+        "keep": {
+          "ja": "保つ",
+          "pos": "動詞",
+          "lemma": "keep",
+          "form": "原形",
+          "note": "原形"
+        },
+        "every": {
+          "ja": "すべての",
+          "pos": "限定詞",
+          "lemma": "every",
+          "form": "個別",
+          "note": "個別"
+        },
+        "conversation": {
+          "ja": "対話",
+          "pos": "名詞",
+          "lemma": "conversation",
+          "form": "単数",
+          "note": "単数"
+        },
+        "open": {
+          "ja": "開いた",
+          "pos": "形容詞",
+          "lemma": "open",
+          "form": "補語",
+          "note": "補語"
+        },
+        "but": {
+          "ja": "〜ではなく",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "not A but B",
+          "note": "not A but B"
+        },
+        "leave": {
+          "ja": "残す",
+          "pos": "動詞",
+          "lemma": "leave",
+          "form": "原形",
+          "note": "原形"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞",
+          "note": "不定冠詞"
+        },
+        "place": {
+          "ja": "場所",
+          "pos": "名詞",
+          "lemma": "place",
+          "form": "単数",
+          "note": "単数"
+        },
+        "from": {
+          "ja": "〜から",
+          "pos": "前置詞",
+          "lemma": "from",
+          "form": "起点",
+          "note": "起点"
+        },
+        "which": {
+          "ja": "そこ（＝場所）",
+          "pos": "関係代名詞",
+          "lemma": "which",
+          "form": "前置詞の目的語",
+          "note": "前置詞の目的語"
+        },
+        "work": {
+          "ja": "作業",
+          "pos": "名詞",
+          "lemma": "work",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "can": {
+          "ja": "〜できる",
+          "pos": "助動詞",
+          "lemma": "can",
+          "form": "可能",
+          "note": "可能"
+        },
+        "begin": {
+          "ja": "始まる",
+          "pos": "動詞",
+          "lemma": "begin",
+          "form": "原形",
+          "note": "原形"
+        },
+        "again": {
+          "ja": "再び",
+          "pos": "副詞",
+          "lemma": "again",
+          "form": "反復",
+          "note": "反復"
+        },
+        "keep every conversation open": {
+          "ja": "すべての対話を開いたままにする",
+          "pos": "熟語・構文",
+          "lemma": "keep every conversation open",
+          "form": "複数語表現",
+          "note": "状態の維持"
+        },
+        "from which": {
+          "ja": "そこから",
+          "pos": "熟語・構文",
+          "lemma": "from which",
+          "form": "複数語表現",
+          "note": "placeを先行詞にする"
+        },
+        "not to keep every conversation open but to leave a place": {
+          "ja": "対話を開いたままにするのではなく場所を残す",
+          "pos": "熟語・構文",
+          "lemma": "not to keep every conversation open but to leave a place",
+          "form": "複数語表現",
+          "note": "対比される二つの目的"
+        }
+      },
+      "phrases": [
+        {
+          "en": "keep every conversation open",
+          "ja": "すべての対話を開いたままにする",
+          "pattern": "keep O C",
+          "note": "状態の維持"
+        },
+        {
+          "en": "from which",
+          "ja": "そこから",
+          "pattern": "前置詞 + 関係代名詞",
+          "note": "placeを先行詞にする"
+        },
+        {
+          "en": "not to keep every conversation open, but to leave a place",
+          "ja": "対話を開いたままにするのではなく場所を残す",
+          "pattern": "not to A but to B",
+          "note": "対比される二つの目的"
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261214-003",
+  "title": "再開できる机",
+  "scenes": [
+    {
+      "id": "DE-20261214-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "過去ログ全部読んで！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "いや必要なところだけでいいのでは？",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261214-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "しおりを挟め！",
+            "まだ読んでる？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261214-003-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "引き継ぎして撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

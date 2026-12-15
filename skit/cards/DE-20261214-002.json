@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261214-002",
+  "title": "履歴と残件",
+  "scenes": [
+    {
+      "id": "DE-20261214-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "完了だけ記録したよ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "残件欄は空白です！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261214-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "残件どこ？",
+            "まだ読んでる？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261214-002-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "引き継ぎして撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

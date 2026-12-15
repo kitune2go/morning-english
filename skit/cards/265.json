@@ -1,0 +1,65 @@
+{
+  "id": "card-265",
+  "title": "No.265 開発ログ係",
+  "scenes": [
+    {
+      "id": "265-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "変更記録、残件もある？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は引き継ぎを待っています！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "265-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "推測で再開禁止！",
+            "残件どこ？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "265-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "引き継ぎして撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

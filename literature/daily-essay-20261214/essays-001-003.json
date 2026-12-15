@@ -1,0 +1,131 @@
+[
+  {
+    "id": "DE-20261214-001",
+    "sourceTitle": "『再開地点のある机』",
+    "workId": "daily-essay-20261214",
+    "mode": "essay-translation",
+    "chapter": 1,
+    "sentence": 1,
+    "title": "三つの入口",
+    "jp": "複数のAIエージェントが一つのプロジェクトに取り組めるが、対話にはそれぞれ固有の履歴がある。新しい対話が以前の対話でなされた決定を自動的に引き継ぐわけではない。窓を増やせば作業者の数は増えるかもしれないが、それによってプロジェクトの状態が少しでも明確になるとは限らない。",
+    "translationLiteral": "Several AI agents can work on one project, but each conversation has a history of its own. A new conversation does not automatically inherit decisions made in a previous conversation. Opening more windows may increase the number of workers without making the project state any clearer.",
+    "translationNatural": "Several AI agents can work on a single project, but each conversation has its own history. A new conversation does not automatically inherit the decisions made in an earlier one. Opening more windows may increase the number of workers without making the state of the project any clearer.",
+    "imageUrl": "",
+    "imageCaption": "三つの端末と一枚の原稿",
+    "imagePrompt": "three terminal windows beside a single manuscript, quiet literary still life",
+    "chunks": [
+      {
+        "en": "Several AI agents can work on a single project, but each conversation has its own history.",
+        "ja": "複数のAIエージェントが一つのプロジェクトに取り組めるが、対話にはそれぞれ固有の履歴がある。"
+      },
+      {
+        "en": "A new conversation does not automatically inherit the decisions made in an earlier one.",
+        "ja": "新しい対話が以前の対話でなされた決定を自動的に引き継ぐわけではない。"
+      },
+      {
+        "en": "Opening more windows may increase the number of workers without making the state of the project any clearer.",
+        "ja": "窓を増やせば作業者の数は増えるかもしれないが、それによってプロジェクトの状態が少しでも明確になるとは限らない。"
+      }
+    ],
+    "grammar": [
+      "can work は可能性を表す助動詞。",
+      "made in an earlier one は過去分詞句で decisions を修飾する。",
+      "Opening more windows は動名詞句の主語。",
+      "make O C は目的語を補語の状態にする構文。"
+    ],
+    "translationNote": "oneは先行するconversationを代用する。windowsは端末画面の比喩。最後の文は増員が状態共有を自動的に実現しないことを示す。",
+    "readingPoint": "作業の入口の数と共有される情報を区別する。",
+    "keywords": [
+      "CLI",
+      "対話",
+      "共有",
+      "開発"
+    ]
+  },
+  {
+    "id": "DE-20261214-002",
+    "sourceTitle": "『再開地点のある机』",
+    "workId": "daily-essay-20261214",
+    "mode": "essay-translation",
+    "chapter": 2,
+    "sentence": 2,
+    "title": "履歴と残件",
+    "jp": "完了した変更の記録は何が起きたかを教えてくれるが、次にどう進めばよいかまで必ず教えてくれるとは限らない。次のエージェントは、どの作業が未完了で、どこから再開すればよいかも知る必要がある。過去の作業の履歴は役に立つが、残りの作業を明確に記した記録に取って代わることはできない。",
+    "translationLiteral": "A record of completed changes tells us what happened, but does not necessarily tell us how we should proceed. The next agent also needs to know which tasks remain unfinished and where to resume. A history of past work is useful, but cannot take the place of a clear description of the work that remains.",
+    "translationNatural": "A record of completed changes tells us what happened, but it does not necessarily tell us how to proceed. The next agent also needs to know which tasks remain unfinished and where to resume. A history of past work is useful, but it cannot replace a clear account of the remaining work.",
+    "imageUrl": "",
+    "imageCaption": "記録の隣に未完了の作業欄がある",
+    "imagePrompt": "work log with a separate list of pending tasks, editorial illustration, no readable text",
+    "chunks": [
+      {
+        "en": "A record of completed changes tells us what happened, but it does not necessarily tell us how to proceed.",
+        "ja": "完了した変更の記録は何が起きたかを教えてくれるが、次にどう進めばよいかまで必ず教えてくれるとは限らない。"
+      },
+      {
+        "en": "The next agent also needs to know which tasks remain unfinished and where to resume.",
+        "ja": "次のエージェントは、どの作業が未完了で、どこから再開すればよいかも知る必要がある。"
+      },
+      {
+        "en": "A history of past work is useful, but it cannot replace a clear account of the remaining work.",
+        "ja": "過去の作業の履歴は役に立つが、残りの作業を明確に記した記録に取って代わることはできない。"
+      }
+    ],
+    "grammar": [
+      "what happened はtellの目的語となる疑問内容。",
+      "not necessarily は必ずしも〜とは限らないという部分否定。",
+      "which tasks remain unfinished は埋め込み疑問。",
+      "cannot replace は代替できないことを表す。"
+    ],
+    "translationNote": "accountはアカウントではなく作業状態の記述。履歴と残件が担う機能を分ける。",
+    "readingPoint": "過去の事実とこれから処理する残件を区別する。",
+    "keywords": [
+      "履歴",
+      "残件",
+      "引き継ぎ",
+      "記録"
+    ]
+  },
+  {
+    "id": "DE-20261214-003",
+    "sourceTitle": "『再開地点のある机』",
+    "workId": "daily-essay-20261214",
+    "mode": "essay-translation",
+    "chapter": 3,
+    "sentence": 3,
+    "title": "再開できる机",
+    "jp": "アーカイブは誰かにすべてを覚えさせなくても、何年分もの対話を保存できる。過去の有用な一部分を見つけ、現在の作業へ戻せるとき、その価値は増す。目指すのはすべての対話を開いたままにすることではなく、作業を再び始められる場所を残すことである。",
+    "translationLiteral": "An archive can preserve conversations spanning years without making anyone remember all of them. Its value increases when a useful part of the past can be found and returned to the present task. The goal is not to keep every conversation open, but to leave a place from which work can start again.",
+    "translationNatural": "An archive can preserve years of conversations without forcing anyone to remember them all. Its value grows when a useful piece of the past can be found and brought back into the current task. The aim is not to keep every conversation open, but to leave a place from which work can begin again.",
+    "imageUrl": "",
+    "imageCaption": "途中の原稿にしおりが置かれた机",
+    "imagePrompt": "an open manuscript marked with a bookmark on a quiet desk, warm restrained editorial illustration",
+    "chunks": [
+      {
+        "en": "An archive can preserve years of conversations without forcing anyone to remember them all.",
+        "ja": "アーカイブは誰かにすべてを覚えさせなくても、何年分もの対話を保存できる。"
+      },
+      {
+        "en": "Its value grows when a useful piece of the past can be found and brought back into the current task.",
+        "ja": "過去の有用な一部分を見つけ、現在の作業へ戻せるとき、その価値は増す。"
+      },
+      {
+        "en": "The aim is not to keep every conversation open, but to leave a place from which work can begin again.",
+        "ja": "目指すのはすべての対話を開いたままにすることではなく、作業を再び始められる場所を残すことである。"
+      }
+    ],
+    "grammar": [
+      "without forcing は前置詞＋動名詞。",
+      "can be found and brought は受動態の並列。",
+      "not to ... but to ... は目的の対比。",
+      "from which は場所を先行詞とする関係節。"
+    ],
+    "translationNote": "archiveは保存された対話の集合、placeは再開に必要な情報がある地点の比喩。",
+    "readingPoint": "保存そのものではなく検索と再利用を結末にする。",
+    "keywords": [
+      "アーカイブ",
+      "再開",
+      "検索",
+      "記憶"
+    ]
+  }
+]

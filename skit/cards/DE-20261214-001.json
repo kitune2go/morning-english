@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261214-001",
+  "title": "三つの入口",
+  "scenes": [
+    {
+      "id": "DE-20261214-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "端末三つ！ ピンクも三人！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "窓だけ増えた！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261214-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "状態を共有！",
+            "まだ読んでる？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261214-001-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "引き継ぎして撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
