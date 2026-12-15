@@ -89969,11 +89969,11 @@
           "note": "目的格"
         },
         "what": {
-          "ja": "何が／何を（疑問内容）",
+          "ja": "何が",
           "pos": "疑問代名詞",
           "lemma": "what",
-          "form": "節の主語または目的語",
-          "note": "節の主語または目的語"
+          "form": "埋め込み疑問節の主語",
+          "note": "what happenedの主語"
         },
         "happened": {
           "ja": "起きた",
@@ -90031,20 +90031,6 @@
           "form": "文法機能",
           "note": "文法機能"
         },
-        "do": {
-          "ja": "する",
-          "pos": "動詞",
-          "lemma": "do",
-          "form": "原形",
-          "note": "原形"
-        },
-        "next": {
-          "ja": "次に",
-          "pos": "副詞",
-          "lemma": "next",
-          "form": "順序",
-          "note": "順序"
-        },
         "what happened": {
           "ja": "何が起きたか",
           "pos": "熟語・構文",
@@ -90052,12 +90038,33 @@
           "form": "複数語表現",
           "note": "埋め込み疑問"
         },
-        "what to do next": {
-          "ja": "次に何をすべきか",
+        "how": {
+          "ja": "どのように",
+          "pos": "疑問副詞",
+          "lemma": "how",
+          "form": "方法",
+          "note": "how to proceedで方法を表す"
+        },
+        "proceed": {
+          "ja": "先へ進む",
+          "pos": "動詞",
+          "lemma": "proceed",
+          "form": "原形",
+          "note": "作業を先へ進める"
+        },
+        "how to proceed": {
+          "ja": "どう進めばよいか",
           "pos": "熟語・構文",
-          "lemma": "what to do next",
+          "lemma": "how to proceed",
           "form": "複数語表現",
-          "note": "次の行動を問う"
+          "note": "作業の次の進め方"
+        },
+        "does not necessarily": {
+          "ja": "必ずしも〜とは限らない",
+          "pos": "熟語・構文",
+          "lemma": "does not necessarily",
+          "form": "複数語表現",
+          "note": "部分否定"
         }
       },
       "phrases": [
@@ -90068,10 +90075,16 @@
           "note": "埋め込み疑問"
         },
         {
-          "en": "what to do next",
-          "ja": "次に何をすべきか",
-          "pattern": "what + to不定詞",
-          "note": "次の行動を問う"
+          "en": "how to proceed",
+          "ja": "どう進めばよいか",
+          "pattern": "how + to不定詞",
+          "note": "作業の次の進め方"
+        },
+        {
+          "en": "does not necessarily",
+          "ja": "必ずしも〜とは限らない",
+          "pattern": "not necessarily + 動詞",
+          "note": "部分否定"
         }
       ]
     },
@@ -90787,6 +90800,13 @@
           "lemma": "from which",
           "form": "複数語表現",
           "note": "placeを先行詞にする"
+        },
+        "not to keep every conversation open but to leave a place": {
+          "ja": "対話を開いたままにするのではなく場所を残す",
+          "pos": "熟語・構文",
+          "lemma": "not to keep every conversation open but to leave a place",
+          "form": "複数語表現",
+          "note": "対比される二つの目的"
         }
       },
       "phrases": [
@@ -90801,6 +90821,12 @@
           "ja": "そこから",
           "pattern": "前置詞 + 関係代名詞",
           "note": "placeを先行詞にする"
+        },
+        {
+          "en": "not to keep every conversation open, but to leave a place",
+          "ja": "対話を開いたままにするのではなく場所を残す",
+          "pattern": "not to A but to B",
+          "note": "対比される二つの目的"
         }
       ]
     }
