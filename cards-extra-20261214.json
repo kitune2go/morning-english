@@ -1,0 +1,232 @@
+[
+  {
+    "_no": 265,
+    "_generatedAt": "2026-12-15T20:00:00+09:00",
+    "sentence": "A development log should record what changed and what remains unfinished, so another agent can resume the work without guessing.",
+    "phonetic": "ア ディヴェラプメント ログ シュッド リコード ワット チェインジド アンド ワット リメインズ アンフィニッシュト、ソウ アナザー エイジェント キャン リズーム ザ ワーク ウィズアウト ゲッシング。",
+    "japaneseTranslation": "開発記録には何が変わり、何が未完了なのかを記すべきです。そうすれば別のエージェントが推測せずに作業を再開できます。",
+    "theme": "開発記録とAIエージェント間の引き継ぎ",
+    "coreVerb": "record",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A log records changes.",
+        "translation": "記録は変更を記す。"
+      },
+      "phase2": {
+        "sentence": "A development log records changes.",
+        "translation": "開発記録は変更を記す。",
+        "addedChunks": "developmentでlogの用途を限定"
+      },
+      "phase3": {
+        "sentence": "A development log should record what changed.",
+        "translation": "開発記録は何が変わったかを記すべきだ。",
+        "connector": "none"
+      },
+      "phase4": {
+        "sentence": "A development log should record what changed and what remains unfinished.",
+        "translation": "開発記録には何が変わり、何が未完了なのかを記すべきだ。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "A development log should record what changed and what remains unfinished.",
+        "translation": "開発記録には何が変わり、何が未完了なのかを記すべきだ。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A development log should record",
+          "function": "行動",
+          "translation": "開発記録には〜を記すべきだ"
+        },
+        {
+          "text": "what changed",
+          "function": "内容",
+          "translation": "何が変わったか"
+        },
+        {
+          "text": "and what remains unfinished,",
+          "function": "接続",
+          "translation": "そして何が未完了なのか"
+        },
+        {
+          "text": "so another agent can resume the work",
+          "function": "結果",
+          "translation": "そうすれば別のエージェントが作業を再開できる"
+        },
+        {
+          "text": "without guessing.",
+          "function": "様態",
+          "translation": "推測せずに"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "助動詞",
+          "name": "should + 原形",
+          "where": "should record",
+          "explanation": "記録すべき内容を示す。",
+          "rule": "should + 動詞原形"
+        },
+        {
+          "category": "名詞節",
+          "name": "埋め込み疑問",
+          "where": "what changed",
+          "explanation": "何が変わったかをrecordの目的語にする。whatは節の主語。",
+          "rule": "what + 動詞"
+        },
+        {
+          "category": "並列",
+          "name": "and",
+          "where": "what changed and what remains unfinished",
+          "explanation": "二つの疑問内容を同じ役割で並べる。",
+          "rule": "A and B"
+        },
+        {
+          "category": "補語",
+          "name": "remain + 形容詞",
+          "where": "remains unfinished",
+          "explanation": "未完了という状態が続くことを表す。",
+          "rule": "remain + C"
+        },
+        {
+          "category": "結果",
+          "name": "so + 節",
+          "where": "so another agent can resume the work",
+          "explanation": "記録の望ましい結果を示す。",
+          "rule": "so + S + V"
+        },
+        {
+          "category": "前置詞",
+          "name": "without + 動名詞",
+          "where": "without guessing",
+          "explanation": "推測を伴わずに行うことを示す。",
+          "rule": "without + V-ing"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "should records",
+          "correct": "should record",
+          "why": "助動詞の後は動詞原形。"
+        },
+        {
+          "wrong": "what remain unfinished",
+          "correct": "what remains unfinished",
+          "why": "ここでのwhatは単数扱いの主語。"
+        },
+        {
+          "wrong": "without to guess",
+          "correct": "without guessing",
+          "why": "前置詞の後に不定詞ではなく動名詞を置く。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A log should show both completed and pending work.",
+          "translation": "記録には完了した作業と保留中の作業の両方を示すべきだ。"
+        },
+        {
+          "text": "Keep a clear log so the next agent can continue.",
+          "translation": "次のエージェントが続けられるよう明確な記録を残そう。"
+        },
+        {
+          "text": "An agent should not have to guess where to resume.",
+          "translation": "エージェントが再開地点を推測する必要がないようにすべきだ。"
+        }
+      ],
+      "parseTree": "S(A development log) Aux(should) V(record) O(what changed and what remains unfinished), [Result: so S(another agent) Aux(can) V(resume) O(the work) Adv(without guessing)]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "record what changed",
+          "expanded": "because the next agent needs a reliable account of the changes",
+          "nuance": "変更記録の必要性を説明する。"
+        },
+        {
+          "original": "what remains unfinished",
+          "expanded": "since completed changes alone do not identify the remaining tasks",
+          "nuance": "残件を記録する理由。"
+        },
+        {
+          "original": "without guessing",
+          "expanded": "because a guess may lead to duplicate work",
+          "nuance": "推測の弊害を示す。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Changes and unfinished tasks should be recorded in a development log.",
+          "translation": "変更と未完了のタスクは開発記録に記すべきだ。",
+          "note": "記録対象を主語にする。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Recording both changes and pending tasks, the team makes handovers easier.",
+          "translation": "変更と保留中のタスクの両方を記録することで、チームは引き継ぎを容易にする。",
+          "note": "記録という手段を分詞で示す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "A record of changes and pending tasks enables a smoother handover.",
+          "translation": "変更と保留中のタスクの記録が、より円滑な引き継ぎを可能にする。",
+          "note": "recordを名詞として使う。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "resume",
+            "alternatives": [
+              "continue",
+              "pick up"
+            ],
+            "nuance": "resumeは中断後の再開を表す。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "結果",
+            "sentence": "Write a clear log, so the next agent can continue.",
+            "translation": "明確な記録を書こう。そうすれば次のエージェントが続けられる。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A precise log is more useful than a list of dates alone.",
+            "translation": "正確な記録は日付だけの一覧より役に立つ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a task is unfinished, record its current state.",
+            "translation": "作業が未完了なら現在の状態を記録しよう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What matters is knowing where to resume.",
+            "translation": "重要なのはどこから再開するかを知ることだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Record changes and pending work.",
+            "translation": "変更と保留中の作業を記録せよ。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 9,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "二つの埋め込み疑問を並べ、結果節とwithout句で引き継ぎの目的を示す。"
+    }
+  }
+]
