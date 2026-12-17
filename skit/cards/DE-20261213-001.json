@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261213-001",
+  "title": "売り場の誘惑",
+  "scenes": [
+    {
+      "id": "DE-20261213-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "箱がいっぱい並んでる！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫、箱に入りました！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261213-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "中身はどこ行く？",
+            "箱の中も散らかり！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261213-001-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "買う前に考えて撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

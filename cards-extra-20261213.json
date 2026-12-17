@@ -1,0 +1,227 @@
+[
+  {
+    "_no": 266,
+    "_generatedAt": "2026-12-13T06:00:00+09:00",
+    "sentence": "Before you buy more storage boxes, decide where each item will live, because a box without a clear place often becomes another pile.",
+    "phonetic": "ビフォー ユー バイ モア ストーリッジ ボクスィズ、ディサイド ウェア イーチ アイテム ウィル リヴ、ビコーズ ア ボックス ウィザウト ア クリア プレイス オーフン ビカムズ アナザー パイル。",
+    "japaneseTranslation": "収納箱を買い足す前に、それぞれの物をどこに置くかを決めましょう。はっきりした置き場所のない箱は、たいてい新たな山になるからです。",
+    "theme": "年末の片付けで、収納用品を買う前に物の置き場所を決める",
+    "coreVerb": "decide",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Decide where items live.",
+        "translation": "物の置き場所を決めよう。"
+      },
+      "phase2": {
+        "sentence": "Decide where each item will live.",
+        "translation": "それぞれの物をどこに置くかを決めよう。",
+        "addedChunks": "eachで一つずつ、willでこれからの置き場所を示す"
+      },
+      "phase3": {
+        "sentence": "Before you buy boxes, decide where each item will live.",
+        "translation": "箱を買う前に、それぞれの物をどこに置くかを決めよう。",
+        "connector": "before"
+      },
+      "phase4": {
+        "sentence": "Before you buy more boxes, decide where each item will live.",
+        "translation": "箱を買い足す前に、それぞれの物をどこに置くかを決めよう。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "Before you buy more storage boxes, decide where each item will live.",
+        "translation": "収納箱を買い足す前に、それぞれの物をどこに置くかを決めよう。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Before you buy more storage boxes,",
+          "function": "時間",
+          "translation": "収納箱を買い足す前に"
+        },
+        {
+          "text": "decide where each item will live,",
+          "function": "行動",
+          "translation": "それぞれの物をどこに置くかを決めよう"
+        },
+        {
+          "text": "because a box without a clear place",
+          "function": "理由",
+          "translation": "というのも、はっきりした置き場所のない箱は"
+        },
+        {
+          "text": "often becomes another pile.",
+          "function": "結果",
+          "translation": "たいてい新たな山になるからだ"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "副詞節",
+          "name": "before + 節",
+          "where": "Before you buy more storage boxes",
+          "explanation": "決める行動より先に来る時点を示す。時の副詞節なので未来のことでも現在形buyを使う。",
+          "rule": "before + S + 現在形"
+        },
+        {
+          "category": "命令文",
+          "name": "動詞の原形で始める",
+          "where": "decide where each item will live",
+          "explanation": "主語を置かずに読み手への助言を表す。",
+          "rule": "動詞原形 + O"
+        },
+        {
+          "category": "名詞節",
+          "name": "間接疑問",
+          "where": "where each item will live",
+          "explanation": "decideの目的語。疑問詞の後は平叙文の語順になる。",
+          "rule": "疑問詞 + S + V"
+        },
+        {
+          "category": "語法",
+          "name": "liveの比喩",
+          "where": "each item will live",
+          "explanation": "物がいつも置かれる定位置を「住む場所」にたとえる口語的な用法。",
+          "rule": "物 + live + 場所"
+        },
+        {
+          "category": "前置詞",
+          "name": "without + 名詞（後置修飾）",
+          "where": "a box without a clear place",
+          "explanation": "without以下がboxを後ろから修飾し、置き場所がない箱を表す。",
+          "rule": "名詞 + without + 名詞"
+        },
+        {
+          "category": "補語",
+          "name": "become + 名詞",
+          "where": "often becomes another pile",
+          "explanation": "状態の変化を表す。oftenは頻度の副詞で一般動詞の前に置く。",
+          "rule": "S + often + become + C"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Before you will buy more storage boxes",
+          "correct": "Before you buy more storage boxes",
+          "why": "時を表す副詞節では未来のことも現在形で表す。"
+        },
+        {
+          "wrong": "decide where will each item live",
+          "correct": "decide where each item will live",
+          "why": "間接疑問では主語と助動詞を倒置しない。"
+        },
+        {
+          "wrong": "often becomes other pile",
+          "correct": "often becomes another pile",
+          "why": "単数の可算名詞にはanotherを使う。otherは単独で単数名詞を限定しない。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Give every item a home before you buy boxes.",
+          "translation": "箱を買う前に、すべての物に定位置を与えよう。"
+        },
+        {
+          "text": "Choose a place for each item first, and buy storage later.",
+          "translation": "まずそれぞれの物の場所を選び、収納用品は後で買おう。"
+        },
+        {
+          "text": "A box with no assigned place tends to turn into clutter.",
+          "translation": "決まった置き場所のない箱は散らかりになりがちだ。"
+        }
+      ],
+      "parseTree": "[Time: Before S(you) V(buy) O(more storage boxes)], V(decide) O(where S(each item) Aux(will) V(live)), [Reason: because S(a box without a clear place) Adv(often) V(becomes) C(another pile)]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "decide where each item will live",
+          "expanded": "because a fixed place tells you where to return each thing",
+          "nuance": "定位置が戻す場所を教えるという理由。"
+        },
+        {
+          "original": "before you buy more storage boxes",
+          "expanded": "since the right size of a box depends on what it will hold",
+          "nuance": "箱の大きさは中身で決まるため先に決める。"
+        },
+        {
+          "original": "becomes another pile",
+          "expanded": "because items without a place are set down wherever there is space",
+          "nuance": "場所がないと空いた所に置かれていく。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A place for each item should be decided before more boxes are bought.",
+          "translation": "箱を買い足す前に、それぞれの物の置き場所が決められるべきだ。",
+          "note": "決める対象を主語にする。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If a box has no clear place, it often becomes another pile.",
+          "translation": "箱にはっきりした置き場所がなければ、それはたいてい新たな山になる。",
+          "note": "理由節を条件として言い換える。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Deciding each item's place comes before buying storage.",
+          "translation": "それぞれの物の置き場所を決めることが、収納用品を買うことより先に来る。",
+          "note": "二つの行動を動名詞で並べる。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "pile",
+            "alternatives": [
+              "heap",
+              "stack"
+            ],
+            "nuance": "pileは無造作に積み重なった物の山。stackはきちんと積んだ物にも使う。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "時間",
+            "sentence": "Before you buy anything, check what you already have.",
+            "translation": "何かを買う前に、すでに持っている物を確かめよう。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A labeled shelf is more useful than an extra box.",
+            "translation": "ラベルを付けた棚は、余分な箱より役に立つ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If an item has no place, it will end up on the floor.",
+            "translation": "物に置き場所がなければ、結局床に置かれることになる。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the place, not the box, that keeps a room tidy.",
+            "translation": "部屋を整えておくのは、箱ではなく置き場所だ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Place first, boxes later.",
+            "translation": "まず場所、箱は後。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "before節と命令文で順序を示し、because節で箱だけ買う失敗の理由を述べる。liveの比喩は口語的。"
+    }
+  }
+]

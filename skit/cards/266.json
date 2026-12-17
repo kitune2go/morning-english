@@ -1,0 +1,65 @@
+{
+  "id": "card-266",
+  "title": "No.266 収納箱係",
+  "scenes": [
+    {
+      "id": "266-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "箱を買う前に置き場所！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は箱に入りたいだけです！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "266-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "その箱、どこに置く？",
+            "山がもう一つ！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "266-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "定位置へ撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

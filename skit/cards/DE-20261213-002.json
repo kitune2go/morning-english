@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261213-002",
+  "title": "定位置という住所",
+  "scenes": [
+    {
+      "id": "DE-20261213-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "物にも住所がある！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫の住所はこたつです！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261213-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "使ったら戻す！",
+            "また同じ物買った？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261213-002-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "住所へ帰って撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

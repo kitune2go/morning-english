@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261213-003",
+  "title": "一年後への質問",
+  "scenes": [
+    {
+      "id": "DE-20261213-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "来年の今日、使ってる？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は毎日使ってます！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261213-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "答え浮かんだ？",
+            "箱に入れる前に！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261213-003-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "手放して撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
