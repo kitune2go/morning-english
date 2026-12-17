@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261215-001",
+  "title": "時間の割合ではない",
+  "scenes": [
+    {
+      "id": "DE-20261215-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "一日の三割ずっと雨？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は窓から見てます！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261215-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "それ時間じゃない！",
+            "数字の中身は？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261215-001-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "誤解を置いて撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261215-003",
+  "title": "傘の判断",
+  "scenes": [
+    {
+      "id": "DE-20261215-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "外れじゃないよ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は濡れたくないです！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261215-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "荷物も考えて！",
+            "傘いる？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261215-003-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "傘を持って撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "_no": 267,
+    "_generatedAt": "2026-12-15T06:00:00+09:00",
+    "sentence": "A 30 percent chance of rain does not mean that it will rain for 30 percent of the day; it means that about three in ten such forecasts are followed by rain.",
+    "phonetic": "ア サーティ パーセント チャンス オヴ レイン ダズ ノット ミーン ザット イット ウィル レイン フォー サーティ パーセント オヴ ザ デイ；イット ミーンズ ザット アバウト スリー イン テン サッチ フォーキャスツ アー フォロウド バイ レイン。",
+    "japaneseTranslation": "降水確率30パーセントは、一日の30パーセントの時間に雨が降るという意味ではありません。そのような予報が出たときの約十回に三回は雨が降る、という意味です。",
+    "theme": "降水確率30パーセントを、雨の時間の割合ではなく予報後に雨が降る頻度として読む",
+    "coreVerb": "mean",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A chance does not mean time.",
+        "translation": "確率は時間を意味しない。"
+      },
+      "phase2": {
+        "sentence": "A 30 percent chance of rain does not mean time.",
+        "translation": "降水確率30パーセントは時間を意味しない。",
+        "addedChunks": "30 percentとof rainで確率の種類と大きさを限定"
+      },
+      "phase3": {
+        "sentence": "A 30 percent chance of rain does not mean that it will rain.",
+        "translation": "降水確率30パーセントは、雨が降るという意味ではない。",
+        "connector": "that"
+      },
+      "phase4": {
+        "sentence": "A 30 percent chance of rain does not mean that it will rain for 30 percent of the day.",
+        "translation": "降水確率30パーセントは、一日の30パーセントの時間に雨が降るという意味ではない。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "A 30 percent chance of rain does not mean that it will rain for 30 percent of the day.",
+        "translation": "降水確率30パーセントは、一日の30パーセントの時間に雨が降るという意味ではない。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A 30 percent chance of rain",
+          "function": "対象",
+          "translation": "降水確率30パーセントは"
+        },
+        {
+          "text": "does not mean that it will rain",
+          "function": "行動",
+          "translation": "雨が降るという意味ではない"
+        },
+        {
+          "text": "for 30 percent of the day;",
+          "function": "時間",
+          "translation": "一日の30パーセントの時間に"
+        },
+        {
+          "text": "it means that about three in ten such forecasts",
+          "function": "内容",
+          "translation": "そのような予報の約十回に三回は"
+        },
+        {
+          "text": "are followed by rain.",
+          "function": "結果",
+          "translation": "その後に雨が降るという意味だ"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "名詞句",
+          "name": "数 + percent chance of + 名詞",
+          "where": "A 30 percent chance of rain",
+          "explanation": "30 percentがchanceを修飾し、of rainで何の確率かを示す。percentは数詞の後でも複数形にしない。",
+          "rule": "a + 数 + percent + chance of + 名詞"
+        },
+        {
+          "category": "名詞節",
+          "name": "mean that + 節",
+          "where": "does not mean that it will rain",
+          "explanation": "数字が意味する内容をthat節で示し、does notで否定する。",
+          "rule": "S + mean + that + S + V"
+        },
+        {
+          "category": "代名詞",
+          "name": "天候のit",
+          "where": "it will rain",
+          "explanation": "天気を表す文の形式上の主語。特定の物は指さない。",
+          "rule": "it + rain / snow"
+        },
+        {
+          "category": "前置詞",
+          "name": "for + 期間",
+          "where": "for 30 percent of the day",
+          "explanation": "雨が降り続く時間の長さを表す。",
+          "rule": "for + 期間"
+        },
+        {
+          "category": "句読点",
+          "name": "セミコロン",
+          "where": "the day; it means",
+          "explanation": "否定した解釈と正しい解釈の二つの独立節を対比的につなぐ。後半のitは降水確率30パーセントを指す。",
+          "rule": "節; 節"
+        },
+        {
+          "category": "受動態",
+          "name": "be followed by",
+          "where": "are followed by rain",
+          "explanation": "予報の後に雨が来ることを、予報を主語にして表す。",
+          "rule": "S + be followed by + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A 30 percents chance of rain",
+          "correct": "A 30 percent chance of rain",
+          "why": "名詞を修飾する数量表現ではpercentを複数形にしない。"
+        },
+        {
+          "wrong": "it will rains",
+          "correct": "it will rain",
+          "why": "助動詞willの後は動詞の原形。"
+        },
+        {
+          "wrong": "three in ten such forecast are followed",
+          "correct": "three in ten such forecasts are followed",
+          "why": "三つの予報を指すので可算名詞forecastは複数形にする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "A 30 percent forecast is about likelihood, not duration.",
+          "translation": "30パーセントの予報は可能性の話であって、雨の長さの話ではない。"
+        },
+        {
+          "text": "Rain follows about three of every ten such forecasts.",
+          "translation": "そのような予報の十回のうち約三回は、その後に雨が降る。"
+        },
+        {
+          "text": "Thirty percent tells you how often rain comes, not how long it lasts.",
+          "translation": "三十パーセントは雨がどれくらいの頻度で来るかを示し、どれだけ続くかは示さない。"
+        }
+      ],
+      "parseTree": "S(A 30 percent chance of rain) Aux(does not) V(mean) O(that S(it) Aux(will) V(rain) Adv(for 30 percent of the day)); S(it) V(means) O(that S(about three in ten such forecasts) V(are followed) Adv(by rain))."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "does not mean that it will rain for 30 percent of the day",
+          "expanded": "because the number measures likelihood rather than the length of rain",
+          "nuance": "数字が測るものは長さではないという理由。"
+        },
+        {
+          "original": "about three in ten such forecasts",
+          "expanded": "since the figure comes from comparing many past forecasts with actual rainfall",
+          "nuance": "多数の予報と実際の雨を照らし合わせた数字であること。"
+        },
+        {
+          "original": "are followed by rain",
+          "expanded": "so even a short shower is consistent with the forecast",
+          "nuance": "短い雨でも予報と矛盾しない結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "強調構文",
+          "sentence": "It is frequency, not duration, that a 30 percent chance of rain describes.",
+          "translation": "降水確率30パーセントが表すのは、長さではなく頻度だ。",
+          "note": "It is ... that で表す対象を強調する。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If ten such forecasts are issued, rain follows about three of them.",
+          "translation": "そのような予報が十回出されれば、そのうち約三回は雨が降る。",
+          "note": "割合を条件と結果に分ける。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The meaning of a 30 percent chance is frequency, not duration.",
+          "translation": "30パーセントという確率の意味は、長さではなく頻度だ。",
+          "note": "meanを名詞meaningにする。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "chance",
+            "alternatives": [
+              "probability",
+              "likelihood"
+            ],
+            "nuance": "天気予報の日常表現ではchance of rainが一般的。probabilityはより数学的。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "否定と言い換え",
+            "sentence": "Silence does not mean agreement; it means the question was not heard.",
+            "translation": "沈黙は同意を意味しない。質問が聞こえなかったという意味だ。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A 70 percent chance of rain is more worrying than a 30 percent one.",
+            "translation": "降水確率70パーセントは30パーセントより心配だ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the chance of rain is high, take an umbrella.",
+            "translation": "降水確率が高ければ傘を持っていこう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What the number shows is how often rain follows.",
+            "translation": "その数字が示すのは、雨がどれくらいの頻度で続くかだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Thirty percent: likelihood, not hours.",
+            "translation": "三十パーセントは可能性であって時間ではない。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "否定とセミコロンで誤解と正しい意味を対比する。32語とやや長いが、二つの節の役割は明確。"
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261215-002",
+  "title": "百回の予報",
+  "scenes": [
+    {
+      "id": "DE-20261215-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "百回中三十回！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は数えるの飽きました！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261215-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "一ミリ以上！",
+            "時間帯ごとの話！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261215-002-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "定義を覚えて撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "card-267",
+  "title": "No.267 降水確率係",
+  "scenes": [
+    {
+      "id": "267-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "三割の時間ずっと雨？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は外に出ない派です！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "267-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "十回に三回！",
+            "時間じゃなくて頻度！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "267-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "傘を持って撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
