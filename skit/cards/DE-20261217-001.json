@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261217-001",
+  "title": "四時半の暗さ",
+  "scenes": [
+    {
+      "id": "DE-20261217-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "もう暗い！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫はもう寝ます！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261217-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "まだ四時半！",
+            "冬至はまだ先！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261217-001-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "暗くなる前に撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

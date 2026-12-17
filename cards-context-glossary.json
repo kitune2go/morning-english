@@ -10299,6 +10299,220 @@
           "note": "ここでは慣用句の「結局」ではなく文字どおりの時点"
         }
       ]
+    },
+    "269": {
+      "sentence": "The winter solstice brings the shortest day of the year, but in Tokyo the earliest sunset comes in early December, weeks before the solstice.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "The",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（冬至を特定）",
+          "inflection": "定冠詞"
+        },
+        {
+          "index": 1,
+          "surface": "winter",
+          "lemma": "winter",
+          "pos": "名詞",
+          "ja": "冬",
+          "inflection": "solsticeを修飾"
+        },
+        {
+          "index": 2,
+          "surface": "solstice",
+          "lemma": "solstice",
+          "pos": "名詞",
+          "ja": "至（冬至）",
+          "inflection": "単数"
+        },
+        {
+          "index": 3,
+          "surface": "brings",
+          "lemma": "bring",
+          "pos": "動詞",
+          "ja": "もたらす",
+          "inflection": "三人称単数現在"
+        },
+        {
+          "index": 4,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "（最上級に付く定冠詞）",
+          "inflection": "定冠詞"
+        },
+        {
+          "index": 5,
+          "surface": "shortest",
+          "lemma": "short",
+          "pos": "形容詞",
+          "ja": "最も短い",
+          "inflection": "最上級"
+        },
+        {
+          "index": 6,
+          "surface": "day",
+          "lemma": "day",
+          "pos": "名詞",
+          "ja": "昼（日）",
+          "inflection": "単数"
+        },
+        {
+          "index": 7,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "前置詞",
+          "ja": "〜のうちで",
+          "inflection": "最上級の範囲"
+        },
+        {
+          "index": 8,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（その年を特定）",
+          "inflection": "定冠詞"
+        },
+        {
+          "index": 9,
+          "surface": "year",
+          "lemma": "year",
+          "pos": "名詞",
+          "ja": "年",
+          "inflection": "単数"
+        },
+        {
+          "index": 10,
+          "surface": "but",
+          "lemma": "but",
+          "pos": "接続詞",
+          "ja": "しかし",
+          "inflection": "対比"
+        },
+        {
+          "index": 11,
+          "surface": "in",
+          "lemma": "in",
+          "pos": "前置詞",
+          "ja": "〜では",
+          "inflection": "場所"
+        },
+        {
+          "index": 12,
+          "surface": "Tokyo",
+          "lemma": "Tokyo",
+          "pos": "固有名詞",
+          "ja": "東京",
+          "inflection": "地名"
+        },
+        {
+          "index": 13,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "（最上級に付く定冠詞）",
+          "inflection": "定冠詞"
+        },
+        {
+          "index": 14,
+          "surface": "earliest",
+          "lemma": "early",
+          "pos": "形容詞",
+          "ja": "最も早い",
+          "inflection": "最上級"
+        },
+        {
+          "index": 15,
+          "surface": "sunset",
+          "lemma": "sunset",
+          "pos": "名詞",
+          "ja": "日の入り",
+          "inflection": "単数"
+        },
+        {
+          "index": 16,
+          "surface": "comes",
+          "lemma": "come",
+          "pos": "動詞",
+          "ja": "訪れる",
+          "inflection": "三人称単数現在"
+        },
+        {
+          "index": 17,
+          "surface": "in",
+          "lemma": "in",
+          "pos": "前置詞",
+          "ja": "〜に",
+          "inflection": "時期"
+        },
+        {
+          "index": 18,
+          "surface": "early",
+          "lemma": "early",
+          "pos": "形容詞",
+          "ja": "上旬の",
+          "inflection": "原級（Decemberを修飾）"
+        },
+        {
+          "index": 19,
+          "surface": "December",
+          "lemma": "December",
+          "pos": "固有名詞",
+          "ja": "十二月",
+          "inflection": "月名"
+        },
+        {
+          "index": 20,
+          "surface": "weeks",
+          "lemma": "week",
+          "pos": "名詞",
+          "ja": "数週間",
+          "inflection": "複数形（beforeを修飾する数量）"
+        },
+        {
+          "index": 21,
+          "surface": "before",
+          "lemma": "before",
+          "pos": "前置詞",
+          "ja": "〜の前に",
+          "inflection": "時間"
+        },
+        {
+          "index": 22,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（冬至を特定）",
+          "inflection": "定冠詞"
+        },
+        {
+          "index": 23,
+          "surface": "solstice",
+          "lemma": "solstice",
+          "pos": "名詞",
+          "ja": "冬至",
+          "inflection": "単数（前出のwinter solsticeを指す）"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "the shortest day of the year",
+          "ja": "一年で最も短い日",
+          "note": "the + 最上級 + of + 範囲"
+        },
+        {
+          "text": "the earliest sunset",
+          "ja": "最も早い日の入り",
+          "note": "the + 最上級"
+        },
+        {
+          "text": "weeks before the solstice",
+          "ja": "冬至の数週間前",
+          "note": "期間 + before + 名詞"
+        }
+      ]
     }
   }
 }

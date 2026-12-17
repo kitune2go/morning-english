@@ -1,0 +1,227 @@
+[
+  {
+    "_no": 269,
+    "_generatedAt": "2026-12-17T06:00:00+09:00",
+    "sentence": "The winter solstice brings the shortest day of the year, but in Tokyo the earliest sunset comes in early December, weeks before the solstice.",
+    "phonetic": "ザ ウィンター ソルスティス ブリングズ ザ ショーティスト デイ オヴ ジ イヤー、バット イン トウキョウ ジ アーリエスト サンセット カムズ イン アーリー ディセンバー、ウィークス ビフォー ザ ソルスティス。",
+    "japaneseTranslation": "冬至は一年で昼が最も短い日ですが、東京で日の入りが最も早くなるのは十二月上旬で、冬至の数週間前です。",
+    "theme": "冬至の昼の短さと、東京で日の入りが最も早い時期のずれを分ける",
+    "coreVerb": "bring",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "The solstice brings a short day.",
+        "translation": "冬至は短い昼をもたらす。"
+      },
+      "phase2": {
+        "sentence": "The winter solstice brings a short day.",
+        "translation": "冬至は短い昼をもたらす。",
+        "addedChunks": "winterで夏至ではなく冬至と特定"
+      },
+      "phase3": {
+        "sentence": "The winter solstice brings a short day, but the earliest sunset comes before it.",
+        "translation": "冬至は昼が短いが、最も早い日の入りはそれより前に来る。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "The winter solstice brings the shortest day of the year.",
+        "translation": "冬至は一年で最も短い昼をもたらす。",
+        "comparison": "shortest"
+      },
+      "phase5": {
+        "sentence": "The winter solstice brings the shortest day of the year.",
+        "translation": "冬至は一年で最も短い昼をもたらす。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "The winter solstice brings the shortest day of the year,",
+          "function": "内容",
+          "translation": "冬至は一年で昼が最も短い日だ"
+        },
+        {
+          "text": "but in Tokyo",
+          "function": "場所",
+          "translation": "しかし東京では"
+        },
+        {
+          "text": "the earliest sunset comes in early December,",
+          "function": "時間",
+          "translation": "最も早い日の入りは十二月上旬に来る"
+        },
+        {
+          "text": "weeks before the solstice.",
+          "function": "修飾",
+          "translation": "冬至の数週間前に"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "動詞",
+          "name": "bring（無生物主語）",
+          "where": "The winter solstice brings the shortest day",
+          "explanation": "冬至という時期を主語にし、最も短い昼が訪れることを表す。",
+          "rule": "時期 + bring + 名詞"
+        },
+        {
+          "category": "比較",
+          "name": "the + 最上級 + of + 範囲",
+          "where": "the shortest day of the year",
+          "explanation": "一年という範囲の中で最も短いことを示す。",
+          "rule": "the + -est + of + 範囲"
+        },
+        {
+          "category": "前置詞",
+          "name": "in + 地名",
+          "where": "in Tokyo",
+          "explanation": "日の入りの時期が場所によって変わるため、対象の地域を限定する。",
+          "rule": "in + 都市名"
+        },
+        {
+          "category": "比較",
+          "name": "the earliest",
+          "where": "the earliest sunset",
+          "explanation": "earlyの最上級。日の入り時刻が一年で最も早いことを表す。",
+          "rule": "the + earliest + 名詞"
+        },
+        {
+          "category": "前置詞",
+          "name": "in early + 月",
+          "where": "in early December",
+          "explanation": "月の上旬を表す。",
+          "rule": "in early / mid / late + 月"
+        },
+        {
+          "category": "修飾",
+          "name": "数量 + before",
+          "where": "weeks before the solstice",
+          "explanation": "weeksがbeforeの前に置かれ、どれだけ前かを表す。直前の時期を補足する。",
+          "rule": "期間 + before + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "brings the most short day of the year",
+          "correct": "brings the shortest day of the year",
+          "why": "shortは一音節なので最上級は-estを付ける。"
+        },
+        {
+          "wrong": "comes at early December",
+          "correct": "comes in early December",
+          "why": "月や上旬・下旬にはinを使う。"
+        },
+        {
+          "wrong": "weeks ago the solstice",
+          "correct": "weeks before the solstice",
+          "why": "agoは現在から過去を数える副詞で、名詞の前に置けない。ある時点より前はbeforeを使う。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Daylight is shortest at the solstice, yet sunsets are earliest in early December.",
+          "translation": "昼は冬至に最も短いが、日の入りは十二月上旬に最も早い。"
+        },
+        {
+          "text": "In Tokyo, the sun sets earliest a few weeks before the shortest day.",
+          "translation": "東京では、最も昼の短い日の数週間前に日の入りが最も早くなる。"
+        },
+        {
+          "text": "The shortest day and the earliest sunset fall on different dates.",
+          "translation": "最も短い昼と最も早い日の入りは別の日付に来る。"
+        }
+      ],
+      "parseTree": "S(The winter solstice) V(brings) O(the shortest day of the year), but [Place: in Tokyo] S(the earliest sunset) V(comes) Adv(in early December), Adv(weeks before the solstice)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "the earliest sunset comes in early December",
+          "expanded": "because the time when the sun stands due south shifts later through December",
+          "nuance": "南中時刻が十二月を通して遅くなるという理由。"
+        },
+        {
+          "original": "brings the shortest day of the year",
+          "expanded": "since the sun stays lowest in the sky around that date",
+          "nuance": "その頃に太陽の高さが最も低いことによる。"
+        },
+        {
+          "original": "weeks before the solstice",
+          "expanded": "so sunsets are already getting later while daylight is still shrinking",
+          "nuance": "昼が縮む間にも日の入りは遅くなり始める結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "In Tokyo, the earliest sunset is seen in early December.",
+          "translation": "東京では、最も早い日の入りは十二月上旬に見られる。",
+          "note": "日の入りを受け身の主語にする。"
+        },
+        {
+          "type": "対照",
+          "sentence": "While the solstice has the shortest day, the earliest sunset comes weeks earlier.",
+          "translation": "冬至が最も短い昼を持つ一方で、最も早い日の入りは数週間早く来る。",
+          "note": "whileで二つの時期を対照する。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The timing of the earliest sunset differs from that of the shortest day.",
+          "translation": "最も早い日の入りの時期は、最も短い昼の時期とは異なる。",
+          "note": "時期をtimingという名詞で比べる。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "sunset",
+            "alternatives": [
+              "sundown",
+              "dusk"
+            ],
+            "nuance": "sunsetとsundownは日が沈む時刻。duskは日没後の薄暗い時間帯。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "対比",
+            "sentence": "The coldest month is not always the darkest one.",
+            "translation": "最も寒い月が、いつも最も暗い月とは限らない。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Sunset in early December is earlier than sunset on the solstice.",
+            "translation": "十二月上旬の日の入りは、冬至の日の入りより早い。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If you watch the clock in late December, you will see sunsets getting later.",
+            "translation": "十二月下旬に時計を見ていれば、日の入りが遅くなっていくのがわかる。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is in early December, not on the solstice, that the sun sets earliest.",
+            "translation": "日の入りが最も早いのは、冬至ではなく十二月上旬だ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Shortest day: the solstice. Earliest sunset: early December.",
+            "translation": "最も短い昼は冬至、最も早い日の入りは十二月上旬。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "二つの最上級をbutで対比し、weeks beforeで時期のずれを補足する。場所をTokyoに限定して事実の範囲を明確にしている。"
+    }
+  }
+]

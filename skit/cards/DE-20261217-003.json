@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261217-003",
+  "title": "ずれていく正午",
+  "scenes": [
+    {
+      "id": "DE-20261217-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "正午がずれていく！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は日なたを追いかけます！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261217-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "日の入りは遅く！",
+            "日の出も遅く！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261217-003-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "日なたへ撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

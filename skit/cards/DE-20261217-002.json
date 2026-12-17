@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261217-002",
+  "title": "昼の長さと時刻",
+  "scenes": [
+    {
+      "id": "DE-20261217-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "短い日と早い夕暮れは別！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は時計を読めません！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261217-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "長さ？",
+            "それとも時刻？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261217-002-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "時計を見て撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

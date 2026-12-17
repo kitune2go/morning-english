@@ -1,0 +1,65 @@
+{
+  "id": "card-269",
+  "title": "No.269 夕暮れ係",
+  "scenes": [
+    {
+      "id": "269-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "四時半でもう暗い！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫はこたつで冬至待ち！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "269-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "冬至はまだ先！",
+            "日の入りが先！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "269-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "暗くなる前に撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
