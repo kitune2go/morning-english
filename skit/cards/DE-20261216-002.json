@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261216-002",
+  "title": "足りない数と余る数",
+  "scenes": [
+    {
+      "id": "DE-20261216-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "今日は何個焼く？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は雨の日は来ません！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261216-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "多すぎ？",
+            "少なすぎ？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261216-002-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ちょうどを探して撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

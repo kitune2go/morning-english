@@ -1,0 +1,227 @@
+[
+  {
+    "_no": 268,
+    "_generatedAt": "2026-12-16T06:00:00+09:00",
+    "sentence": "A bakery that sells out before closing may miss a few late customers, but it also throws away less bread at the end of the day.",
+    "phonetic": "ア ベイカリー ザット セルズ アウト ビフォー クロウズィング メイ ミス ア フュー レイト カスタマーズ、バット イット オールソウ スロウズ アウェイ レス ブレッド アット ジ エンド オヴ ザ デイ。",
+    "japaneseTranslation": "閉店前に売り切れるパン屋は、遅く来る数人の客を逃すかもしれませんが、一日の終わりに捨てるパンも少なくなります。",
+    "theme": "閉店前の売り切れを、販売機会の損失と廃棄の少なさの両面から見る",
+    "coreVerb": "sell",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A bakery sells out.",
+        "translation": "パン屋が売り切れる。"
+      },
+      "phase2": {
+        "sentence": "A bakery sells out before closing.",
+        "translation": "パン屋が閉店前に売り切れる。",
+        "addedChunks": "before closingで売り切れる時点を加える"
+      },
+      "phase3": {
+        "sentence": "A bakery sells out before closing, but it throws away less bread.",
+        "translation": "パン屋は閉店前に売り切れるが、捨てるパンは少ない。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "A bakery that sells out early throws away less bread.",
+        "translation": "早く売り切れるパン屋は、捨てるパンが少ない。",
+        "comparison": "less"
+      },
+      "phase5": {
+        "sentence": "A bakery that sells out before closing may miss a few late customers.",
+        "translation": "閉店前に売り切れるパン屋は、遅く来る数人の客を逃すかもしれない。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A bakery that sells out before closing",
+          "function": "対象",
+          "translation": "閉店前に売り切れるパン屋は"
+        },
+        {
+          "text": "may miss a few late customers,",
+          "function": "結果",
+          "translation": "遅く来る数人の客を逃すかもしれない"
+        },
+        {
+          "text": "but it also throws away less bread",
+          "function": "比較",
+          "translation": "しかし捨てるパンも少なくなる"
+        },
+        {
+          "text": "at the end of the day.",
+          "function": "時間",
+          "translation": "一日の終わりに"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "関係詞",
+          "name": "主格の関係代名詞that",
+          "where": "A bakery that sells out before closing",
+          "explanation": "that以下がbakeryを後ろから説明する。先行詞が単数なのでsellsになる。",
+          "rule": "名詞 + that + V"
+        },
+        {
+          "category": "句動詞",
+          "name": "sell out",
+          "where": "sells out",
+          "explanation": "商品がすべて売れてなくなることを表す。店を主語にできる。",
+          "rule": "S + sell out"
+        },
+        {
+          "category": "前置詞",
+          "name": "before + 動名詞",
+          "where": "before closing",
+          "explanation": "closingは動名詞で「閉店すること」。主語を言わずに時点を示す。",
+          "rule": "before + V-ing"
+        },
+        {
+          "category": "助動詞",
+          "name": "may（可能性）",
+          "where": "may miss a few late customers",
+          "explanation": "必ずではないが起こり得る損失を表す。",
+          "rule": "may + 動詞原形"
+        },
+        {
+          "category": "数量",
+          "name": "a few と less",
+          "where": "a few late customers / less bread",
+          "explanation": "a fewは可算名詞の複数形、lessは不可算名詞breadに付く。",
+          "rule": "a few + 複数名詞 / less + 不可算名詞"
+        },
+        {
+          "category": "句動詞",
+          "name": "throw away",
+          "where": "throws away less bread",
+          "explanation": "捨てる。目的語が長いときは副詞awayを動詞の直後に置く。",
+          "rule": "throw away + O"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A bakery that sell out before closing",
+          "correct": "A bakery that sells out before closing",
+          "why": "関係代名詞の先行詞bakeryが単数なので、動詞は三人称単数現在形。"
+        },
+        {
+          "wrong": "may misses a few late customers",
+          "correct": "may miss a few late customers",
+          "why": "助動詞mayの後は動詞の原形。"
+        },
+        {
+          "wrong": "throws away fewer bread",
+          "correct": "throws away less bread",
+          "why": "breadは不可算名詞なのでfewerではなくlessを使う。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Selling out early means fewer late sales but less waste.",
+          "translation": "早く売り切れることは、遅い時間の売り上げが減る一方で廃棄も減ることを意味する。"
+        },
+        {
+          "text": "When the shelves are empty before closing, little bread is thrown away.",
+          "translation": "閉店前に棚が空になれば、捨てられるパンはほとんどない。"
+        },
+        {
+          "text": "An early sellout may cost a few sales, but it saves bread from the bin.",
+          "translation": "早い売り切れは少しの売り上げを失うかもしれないが、パンをごみ箱行きから救う。"
+        }
+      ],
+      "parseTree": "S(A bakery [that V(sells out) Adv(before closing)]) Aux(may) V(miss) O(a few late customers), but S(it) Adv(also) V(throws away) O(less bread) Adv(at the end of the day)."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "may miss a few late customers",
+          "expanded": "because nothing is left for people who arrive just before closing",
+          "nuance": "閉店間際の客に残る商品がないという理由。"
+        },
+        {
+          "original": "throws away less bread",
+          "expanded": "since unsold bread is usually discarded after closing",
+          "nuance": "売れ残りは閉店後に捨てられることが多い。"
+        },
+        {
+          "original": "sells out before closing",
+          "expanded": "because the bakery baked a cautious amount",
+          "nuance": "控えめに焼いた結果として売り切れる。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Less bread is thrown away by a bakery that sells out before closing.",
+          "translation": "閉店前に売り切れるパン屋では、捨てられるパンが少なくなる。",
+          "note": "捨てられるパンを主語にする。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If a bakery sells out before closing, it may miss a few late customers.",
+          "translation": "パン屋が閉店前に売り切れると、遅く来る数人の客を逃すかもしれない。",
+          "note": "関係詞節を条件節に言い換える。"
+        },
+        {
+          "type": "分詞構文",
+          "sentence": "Selling out before closing, a bakery throws away less bread.",
+          "translation": "閉店前に売り切れることで、パン屋は捨てるパンを減らす。",
+          "note": "売り切れを分詞で手段として示す。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "sell out",
+            "alternatives": [
+              "run out",
+              "be sold out"
+            ],
+            "nuance": "sell outは売れてなくなること。run outは理由を問わず在庫が尽きること。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "対比",
+            "sentence": "An early closing may lose some sales, but it also saves energy.",
+            "translation": "早い閉店は売り上げを少し失うかもしれないが、電力の節約にもなる。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Baking a little less is better than throwing bread away.",
+            "translation": "パンを捨てるより、少し控えめに焼くほうがよい。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If you want a particular loaf, come before noon.",
+            "translation": "特定のパンが欲しければ、昼前に来よう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the leftover bread that the baker worries about most.",
+            "translation": "パン職人が最も気にしているのは売れ残りのパンだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Sold out early, less waste.",
+            "translation": "早めの売り切れ、少ない廃棄。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "関係詞節で店を限定し、may と but で損失と利点を対比する。at the end of the dayは慣用句ではなく文字どおりの時点。"
+    }
+  }
+]

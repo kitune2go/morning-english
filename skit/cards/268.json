@@ -1,0 +1,65 @@
+{
+  "id": "card-268",
+  "title": "No.268 売り切れ係",
+  "scenes": [
+    {
+      "id": "268-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "もう売り切れ！？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫はパンの耳待ちです！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "268-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "捨てるパン減った！",
+            "遅い客は逃した！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "268-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "完売して撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

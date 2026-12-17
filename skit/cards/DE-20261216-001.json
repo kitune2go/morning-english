@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261216-001",
+  "title": "夕方の空の棚",
+  "scenes": [
+    {
+      "id": "DE-20261216-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "棚が空っぽ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫、パンの匂いだけ嗅いでます！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261216-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "残念？",
+            "それとも完売の記録？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261216-001-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "空の棚を見て撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

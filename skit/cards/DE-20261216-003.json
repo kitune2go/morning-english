@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261216-003",
+  "title": "札の意味",
+  "scenes": [
+    {
+      "id": "DE-20261216-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "本日は売り切れ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は明日早起きします！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261216-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "失敗じゃない！",
+            "明日は何個？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261216-003-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "札を掛けて撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
