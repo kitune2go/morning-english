@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261218-002",
+  "title": "紙が言えること",
+  "scenes": [
+    {
+      "id": "DE-20261218-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "紙を一枚どうぞ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は乗ってません！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261218-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "遅れたのは列車！",
+            "乗った証明じゃない！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261218-002-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "紙をしまって撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

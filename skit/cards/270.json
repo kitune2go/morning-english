@@ -1,0 +1,65 @@
+{
+  "id": "card-270",
+  "title": "No.270 証明書係",
+  "scenes": [
+    {
+      "id": "270-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "電車が遅れた！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は改札で通せんぼ！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "270-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "遅れは紙に書いてある！",
+            "遅刻かどうかは別！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "270-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "次の電車で出発！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

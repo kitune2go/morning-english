@@ -1,0 +1,227 @@
+[
+  {
+    "_no": 270,
+    "_generatedAt": "2026-12-18T06:00:00+09:00",
+    "sentence": "A delay certificate shows how late the train ran, but your school or workplace decides whether to count you as late.",
+    "phonetic": "ア ディレイ サーティフィケット ショウズ ハウ レイト ザ トレイン ラン、バット ユア スクール オア ワークプレイス ディサイズ ウェザー トゥ カウント ユー アズ レイト。",
+    "japaneseTranslation": "遅延証明書は電車がどれだけ遅れたかを示しますが、あなたを遅刻扱いにするかどうかは学校や職場が決めます。",
+    "theme": "遅延証明書が示す列車の遅れという事実と、遅刻として扱うかどうかの判断を分ける",
+    "coreVerb": "show",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A certificate shows the delay.",
+        "translation": "証明書は遅れを示す。"
+      },
+      "phase2": {
+        "sentence": "A delay certificate shows the train's delay.",
+        "translation": "遅延証明書は電車の遅れを示す。",
+        "addedChunks": "delayで何の証明書かを特定し、train'sで遅れたものを示す"
+      },
+      "phase3": {
+        "sentence": "A delay certificate shows the train's delay, but your workplace decides the rest.",
+        "translation": "遅延証明書は電車の遅れを示すが、その先は職場が決める。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "A delay certificate shows how late the train ran.",
+        "translation": "遅延証明書は電車がどれだけ遅れたかを示す。",
+        "comparison": "none"
+      },
+      "phase5": {
+        "sentence": "A delay certificate shows how late the train ran.",
+        "translation": "遅延証明書は電車がどれだけ遅れたかを示す。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A delay certificate shows",
+          "function": "行動",
+          "translation": "遅延証明書は示す"
+        },
+        {
+          "text": "how late the train ran,",
+          "function": "内容",
+          "translation": "電車がどれだけ遅れたかを"
+        },
+        {
+          "text": "but your school or workplace decides",
+          "function": "接続",
+          "translation": "しかし学校や職場が決める"
+        },
+        {
+          "text": "whether to count you as late.",
+          "function": "内容",
+          "translation": "あなたを遅刻扱いにするかどうかを"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "名詞",
+          "name": "名詞 + 名詞（複合名詞）",
+          "where": "A delay certificate",
+          "explanation": "delayがcertificateの前に置かれ、何についての証明書かを表す。",
+          "rule": "名詞 + 名詞"
+        },
+        {
+          "category": "節",
+          "name": "how + 副詞 + S + V（間接疑問）",
+          "where": "how late the train ran",
+          "explanation": "showsの目的語となる名詞節。遅れの程度を表す。疑問文の語順にしない。",
+          "rule": "how + 形容詞/副詞 + 主語 + 動詞"
+        },
+        {
+          "category": "動詞",
+          "name": "run late",
+          "where": "the train ran late",
+          "explanation": "runは列車が運行すること。run lateで「遅れて運行する」。ranはrunの過去形。",
+          "rule": "run + late / on time"
+        },
+        {
+          "category": "接続",
+          "name": "A or B（主語の並列）",
+          "where": "your school or workplace",
+          "explanation": "学校か職場のどちらか、読み手に当てはまる方を指す。orで結ぶので動詞は三人称単数のdecides。",
+          "rule": "A or B + 単数動詞"
+        },
+        {
+          "category": "不定詞",
+          "name": "whether to + 動詞原形",
+          "where": "whether to count you as late",
+          "explanation": "「〜するかどうか」を表す名詞句。decidesの目的語になる。",
+          "rule": "decide whether to + 原形"
+        },
+        {
+          "category": "動詞",
+          "name": "count A as B",
+          "where": "count you as late",
+          "explanation": "AをBとみなす・扱う。ここでは遅刻として扱うこと。",
+          "rule": "count + 目的語 + as + 補語"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "shows how late was the train",
+          "correct": "shows how late the train ran",
+          "why": "間接疑問は疑問文の語順にせず、主語 + 動詞の順に置く。"
+        },
+        {
+          "wrong": "your school or workplace decide",
+          "correct": "your school or workplace decides",
+          "why": "A or B が主語のとき、動詞は近い方の名詞（単数のworkplace）に合わせる。"
+        },
+        {
+          "wrong": "decides whether count you as late",
+          "correct": "decides whether to count you as late",
+          "why": "whetherの後に動詞を続けるときはto不定詞にする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "The certificate records the train's delay; your workplace decides whether you were late.",
+          "translation": "証明書は電車の遅れを記録し、あなたが遅刻したかどうかは職場が決める。"
+        },
+        {
+          "text": "A delay certificate proves the delay, not how your school will treat it.",
+          "translation": "遅延証明書が証明するのは遅れであって、学校がそれをどう扱うかではない。"
+        },
+        {
+          "text": "The railway reports the delay, and your workplace judges your lateness.",
+          "translation": "鉄道会社は遅れを報告し、職場はあなたの遅刻を判断する。"
+        }
+      ],
+      "parseTree": "S(A delay certificate) V(shows) O[how late S(the train) V(ran)], but S(your school or workplace) V(decides) O[whether to count you as late]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "shows how late the train ran",
+          "expanded": "because the railway company records the delay of each train",
+          "nuance": "鉄道会社が列車ごとの遅れを記録しているという理由。"
+        },
+        {
+          "original": "your school or workplace decides",
+          "expanded": "since each place has its own rules about lateness",
+          "nuance": "遅刻の扱いは場所ごとの決まりによるという理由。"
+        },
+        {
+          "original": "whether to count you as late",
+          "expanded": "so the same delay may be treated differently in different places",
+          "nuance": "同じ遅れでも場所によって扱いが変わり得るという結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Whether you are counted as late is decided by your school or workplace.",
+          "translation": "遅刻扱いになるかどうかは、学校や職場によって決められる。",
+          "note": "判断の内容を受け身の主語にする。"
+        },
+        {
+          "type": "対照",
+          "sentence": "While a delay certificate shows the delay, your workplace makes the decision.",
+          "translation": "遅延証明書が遅れを示す一方で、判断するのは職場だ。",
+          "note": "whileで事実と判断を対照する。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The certificate gives the length of the delay, not a judgment about your lateness.",
+          "translation": "証明書が示すのは遅れの長さであり、あなたの遅刻についての判断ではない。",
+          "note": "遅れの程度をlengthという名詞で表す。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "certificate",
+            "alternatives": [
+              "proof",
+              "record"
+            ],
+            "nuance": "certificateは発行元が正式に証明する書類。proofは証拠全般、recordは記録。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "対比",
+            "sentence": "A record shows what happened; a rule decides what it means.",
+            "translation": "記録は何が起きたかを示し、決まりはそれが何を意味するかを決める。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A web certificate is easier to get than a paper one at the gate.",
+            "translation": "ウェブの証明書は、改札で受け取る紙の証明書より手に入れやすい。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If your train runs late, you can show the certificate to your teacher.",
+            "translation": "電車が遅れたら、証明書を先生に見せることができる。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is your workplace, not the railway, that decides whether you were late.",
+            "translation": "遅刻したかどうかを決めるのは、鉄道会社ではなく職場だ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Delay: shown by the railway. Lateness: judged by your workplace.",
+            "translation": "遅れは鉄道会社が示し、遅刻は職場が判断する。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "how lateの間接疑問で遅れの程度を示し、butの後でwhether to countを使って判断の主体を分ける。lateが二度出るが、前は運行の遅れ、後は遅刻という別の意味として機能している。"
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261218-001",
+  "title": "改札の前の列",
+  "scenes": [
+    {
+      "id": "DE-20261218-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "列ができてる！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は最後尾です！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261218-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "ウェブでも見られる！",
+            "並ばなくていい！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261218-001-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "改札を通って出発！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

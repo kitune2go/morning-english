@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261218-003",
+  "title": "決めるのは人",
+  "scenes": [
+    {
+      "id": "DE-20261218-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "決まりはどこ？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は寝坊です！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261218-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "事実が先！",
+            "判断はあと！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261218-003-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "言い訳せずに撤収！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

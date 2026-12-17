@@ -10513,6 +10513,196 @@
           "note": "期間 + before + 名詞"
         }
       ]
+    },
+    "270": {
+      "sentence": "A delay certificate shows how late the train ran, but your school or workplace decides whether to count you as late.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "A",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "（一枚の証明書を示す不定冠詞）",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 1,
+          "surface": "delay",
+          "lemma": "delay",
+          "pos": "名詞",
+          "ja": "遅延",
+          "inflection": "certificateを修飾する名詞"
+        },
+        {
+          "index": 2,
+          "surface": "certificate",
+          "lemma": "certificate",
+          "pos": "名詞",
+          "ja": "証明書",
+          "inflection": "単数"
+        },
+        {
+          "index": 3,
+          "surface": "shows",
+          "lemma": "show",
+          "pos": "動詞",
+          "ja": "示す",
+          "inflection": "三人称単数現在"
+        },
+        {
+          "index": 4,
+          "surface": "how",
+          "lemma": "how",
+          "pos": "副詞",
+          "ja": "どれだけ",
+          "inflection": "疑問副詞（間接疑問を導く）"
+        },
+        {
+          "index": 5,
+          "surface": "late",
+          "lemma": "late",
+          "pos": "副詞",
+          "ja": "遅れて",
+          "inflection": "原級（run lateで遅れて運行する）"
+        },
+        {
+          "index": 6,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（遅れた電車を特定）",
+          "inflection": "定冠詞"
+        },
+        {
+          "index": 7,
+          "surface": "train",
+          "lemma": "train",
+          "pos": "名詞",
+          "ja": "電車",
+          "inflection": "単数"
+        },
+        {
+          "index": 8,
+          "surface": "ran",
+          "lemma": "run",
+          "pos": "動詞",
+          "ja": "運行した",
+          "inflection": "過去形"
+        },
+        {
+          "index": 9,
+          "surface": "but",
+          "lemma": "but",
+          "pos": "接続詞",
+          "ja": "しかし",
+          "inflection": "対比"
+        },
+        {
+          "index": 10,
+          "surface": "your",
+          "lemma": "your",
+          "pos": "代名詞",
+          "ja": "あなたの",
+          "inflection": "所有格"
+        },
+        {
+          "index": 11,
+          "surface": "school",
+          "lemma": "school",
+          "pos": "名詞",
+          "ja": "学校",
+          "inflection": "単数"
+        },
+        {
+          "index": 12,
+          "surface": "or",
+          "lemma": "or",
+          "pos": "接続詞",
+          "ja": "または",
+          "inflection": "選択（学校か職場か）"
+        },
+        {
+          "index": 13,
+          "surface": "workplace",
+          "lemma": "workplace",
+          "pos": "名詞",
+          "ja": "職場",
+          "inflection": "単数"
+        },
+        {
+          "index": 14,
+          "surface": "decides",
+          "lemma": "decide",
+          "pos": "動詞",
+          "ja": "決める",
+          "inflection": "三人称単数現在"
+        },
+        {
+          "index": 15,
+          "surface": "whether",
+          "lemma": "whether",
+          "pos": "接続詞",
+          "ja": "〜かどうか",
+          "inflection": "whether + to不定詞"
+        },
+        {
+          "index": 16,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "不定詞マーカー",
+          "ja": "〜する（不定詞）",
+          "inflection": "whether to + 原形"
+        },
+        {
+          "index": 17,
+          "surface": "count",
+          "lemma": "count",
+          "pos": "動詞",
+          "ja": "みなす",
+          "inflection": "原形（count A as B）"
+        },
+        {
+          "index": 18,
+          "surface": "you",
+          "lemma": "you",
+          "pos": "代名詞",
+          "ja": "あなたを",
+          "inflection": "目的格"
+        },
+        {
+          "index": 19,
+          "surface": "as",
+          "lemma": "as",
+          "pos": "前置詞",
+          "ja": "〜として",
+          "inflection": "count A as B の as"
+        },
+        {
+          "index": 20,
+          "surface": "late",
+          "lemma": "late",
+          "pos": "形容詞",
+          "ja": "遅刻の",
+          "inflection": "原級（補語：遅刻した状態）"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "A delay certificate",
+          "ja": "遅延証明書",
+          "note": "名詞 + 名詞の複合名詞"
+        },
+        {
+          "text": "how late the train ran",
+          "ja": "電車がどれだけ遅れたか",
+          "note": "how + 副詞 + S + V の間接疑問。run late＝遅れて運行する"
+        },
+        {
+          "text": "whether to count you as late",
+          "ja": "あなたを遅刻扱いにするかどうか",
+          "note": "whether to + 原形、count A as B＝AをBとみなす"
+        }
+      ]
     }
   }
 }
