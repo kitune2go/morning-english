@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261219-002",
+  "title": "二日遅い目安",
+  "scenes": [
+    {
+      "id": "DE-20261219-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "二日のびた！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫も二日ゆっくり！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261219-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "目安は約束じゃない！",
+            "早めが安心！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261219-002-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "早めに出して出発！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "_no": 271,
+    "_generatedAt": "2026-12-19T06:00:00+09:00",
+    "sentence": "This year, New Year's cards posted by December 27 are expected to arrive on New Year's Day, so work backward from the 27th to plan when to write them.",
+    "phonetic": "ディス イヤー、ニュー イヤーズ カーズ ポウスティッド バイ ディセンバー トゥエンティセヴンス アー イクスペクティッド トゥ アライヴ オン ニュー イヤーズ デイ、ソウ ワーク バックワード フロム ザ トゥエンティセヴンス トゥ プラン ウェン トゥ ライト ゼム。",
+    "japaneseTranslation": "今年は、12月27日までに出した年賀状は元日に届く見込みなので、27日から逆算して、いつ書くかを計画しましょう。",
+    "theme": "年賀状が元日に届く差し出し目安日（今年は12月27日）から逆算して、書く日を決める",
+    "coreVerb": "expect",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Cards arrive on New Year's Day.",
+        "translation": "はがきは元日に届く。"
+      },
+      "phase2": {
+        "sentence": "New Year's cards posted by December 27 arrive on New Year's Day.",
+        "translation": "12月27日までに出した年賀状は元日に届く。",
+        "addedChunks": "New Year'sで何のはがきかを特定し、posted by December 27で出す期限を加える"
+      },
+      "phase3": {
+        "sentence": "New Year's cards posted by December 27 arrive on New Year's Day, so plan ahead.",
+        "translation": "12月27日までに出した年賀状は元日に届くので、前もって計画しよう。",
+        "connector": "so"
+      },
+      "phase4": {
+        "sentence": "Cards posted by December 27 are more likely to arrive on time than cards posted later.",
+        "translation": "12月27日までに出したはがきは、それより後に出したはがきより期日どおりに届きやすい。",
+        "comparison": "more likely ... than"
+      },
+      "phase5": {
+        "sentence": "This year, New Year's cards posted by December 27 are expected to arrive on New Year's Day.",
+        "translation": "今年は、12月27日までに出した年賀状は元日に届く見込みだ。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "This year,",
+          "function": "時間",
+          "translation": "今年は"
+        },
+        {
+          "text": "New Year's cards posted by December 27",
+          "function": "対象",
+          "translation": "12月27日までに出された年賀状は"
+        },
+        {
+          "text": "are expected to arrive on New Year's Day,",
+          "function": "状態",
+          "translation": "元日に届く見込みだ"
+        },
+        {
+          "text": "so work backward from the 27th",
+          "function": "行動",
+          "translation": "だから27日から逆算して"
+        },
+        {
+          "text": "to plan when to write them.",
+          "function": "目的",
+          "translation": "いつ書くかを計画しよう"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "分詞",
+          "name": "過去分詞の後置修飾",
+          "where": "New Year's cards posted by December 27",
+          "explanation": "postedがcardsを後ろから修飾し「出された年賀状」を表す。cardsは出される側なので過去分詞。",
+          "rule": "名詞 + 過去分詞 + 語句"
+        },
+        {
+          "category": "前置詞",
+          "name": "by + 時点（期限）",
+          "where": "posted by December 27",
+          "explanation": "byは「〜までに」。その時点までに一度行えばよい期限を表す。",
+          "rule": "by + 日付・時刻"
+        },
+        {
+          "category": "動詞",
+          "name": "be expected to + 原形",
+          "where": "are expected to arrive",
+          "explanation": "「〜する見込みだ」。確実な約束ではなく、予定・見通しを表す。",
+          "rule": "be expected to + 動詞原形"
+        },
+        {
+          "category": "接続",
+          "name": "so（結果）+ 命令文",
+          "where": "so work backward from the 27th",
+          "explanation": "前半の事実を受けて、だからこうしよう、と行動を促す。workは命令文の原形。",
+          "rule": "S + V, so + 命令文"
+        },
+        {
+          "category": "動詞",
+          "name": "work backward from A",
+          "where": "work backward from the 27th",
+          "explanation": "Aの時点から逆方向に考える、つまり逆算する。the 27thは前に出た12月27日を指す。",
+          "rule": "work backward from + 時点"
+        },
+        {
+          "category": "不定詞",
+          "name": "疑問詞 + to不定詞",
+          "where": "when to write them",
+          "explanation": "「いつ〜するか」を表す名詞句で、planの目的語。themは年賀状を指す。",
+          "rule": "when / what / how + to + 原形"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "cards posted until December 27",
+          "correct": "cards posted by December 27",
+          "why": "untilはその時点まで状態や動作が続く場合に使う。一度出せばよい期限にはbyを使う。"
+        },
+        {
+          "wrong": "are expected arriving on New Year's Day",
+          "correct": "are expected to arrive on New Year's Day",
+          "why": "be expected の後は to + 動詞原形を続ける。"
+        },
+        {
+          "wrong": "to plan when write them",
+          "correct": "to plan when to write them",
+          "why": "疑問詞の後に主語を置かずに動詞を続けるときは to不定詞にする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Cards posted by December 27 should reach people on New Year's Day, so start from the 27th when you plan.",
+          "translation": "12月27日までに出したはがきは元日に相手に届くはずなので、計画するときは27日から考え始めよう。"
+        },
+        {
+          "text": "To have your cards arrive on New Year's Day, mail them by December 27 this year.",
+          "translation": "年賀状を元日に届けるには、今年は12月27日までに出そう。"
+        },
+        {
+          "text": "The New Year's Day delivery date is fixed, so decide your writing days from the posting deadline.",
+          "translation": "元日という配達日は決まっているので、差し出しの締め切りから書く日を決めよう。"
+        }
+      ],
+      "parseTree": "[This year], S(New Year's cards [posted by December 27]) V(are expected) C(to arrive on New Year's Day), so V(work) backward [from the 27th] [to plan O(when to write them)]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "are expected to arrive on New Year's Day",
+          "expanded": "because the post office starts sorting New Year's cards in advance",
+          "nuance": "郵便局が年賀状を前もって仕分けし始めるからという理由。"
+        },
+        {
+          "original": "so work backward from the 27th",
+          "expanded": "since the date of arrival cannot be moved",
+          "nuance": "届く日は動かせないので、そこから逆に考えるという理由。"
+        },
+        {
+          "original": "to plan when to write them",
+          "expanded": "so that you will not have to rush on the last night",
+          "nuance": "最後の夜に慌てずに済むようにするという結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "能動態",
+          "sentence": "This year, Japan Post expects to deliver cards posted by December 27 on New Year's Day.",
+          "translation": "今年、日本郵便は12月27日までに出されたはがきを元日に届ける見込みだ。",
+          "note": "配達する側を主語にして能動態にする。"
+        },
+        {
+          "type": "条件",
+          "sentence": "If you post your New Year's cards by December 27, they should arrive on New Year's Day.",
+          "translation": "年賀状を12月27日までに出せば、元日に届くはずだ。",
+          "note": "期限をif節の条件として表す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The posting deadline for New Year's Day delivery is December 27 this year.",
+          "translation": "元日配達のための差し出し期限は、今年は12月27日だ。",
+          "note": "「出す期限」をthe posting deadlineという名詞句にまとめる。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "post",
+            "alternatives": [
+              "mail",
+              "send"
+            ],
+            "nuance": "postとmailはどちらも郵便で出すこと（postはイギリス英語寄り、mailはアメリカ英語寄り）。sendは送る手段を問わない。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "逆算",
+            "sentence": "Start from the arrival date and count back to today.",
+            "translation": "届く日から始めて、今日まで逆に数えよう。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Writing a card early is easier than writing it on the last night.",
+            "translation": "はがきを早めに書くほうが、最後の夜に書くより楽だ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If you miss the deadline, your card may arrive after New Year's Day.",
+            "translation": "締め切りを過ぎると、はがきは元日より後に届くかもしれない。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the arrival date, not the writing date, that you should plan from.",
+            "translation": "計画の起点にすべきなのは、書く日ではなく届く日だ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Post by December 27, arrive on January 1.",
+            "translation": "12月27日までに出せば、1月1日に届く。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "前半は過去分詞の後置修飾とbe expected toで見込みを示し、soの後の命令文で行動へつなぐ。to plan when to writeとtoが続くが、目的と疑問詞＋不定詞の別の働きとして読み分けられる。"
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "id": "card-271",
+  "title": "No.271 年賀状係",
+  "scenes": [
+    {
+      "id": "271-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "年賀状を書かなきゃ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫の分は肉球で押す！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "271-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "27日までに出す！",
+            "元日から数える！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "271-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ポストへ出発！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

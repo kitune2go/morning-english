@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261219-001",
+  "title": "明日からの受付",
+  "scenes": [
+    {
+      "id": "DE-20261219-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "列が短い！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "受付は明日から！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261219-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "20日から受付！",
+            "27日までに出す！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261219-001-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ポストを探しに出発！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "card-DE-20261219-003",
+  "title": "書く日を決める",
+  "scenes": [
+    {
+      "id": "DE-20261219-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "住所はどこ？"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "猫は肉球で一言！",
+          "act": "hop"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261219-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "届く日から数える！",
+            "最後の夜は慌てない！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-20261219-003-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "書き終えて出発！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
