@@ -1,0 +1,638 @@
+{
+ "format": "psd-builder-model",
+ "version": 1,
+ "created": "2026-12-19T06:16:19.212Z",
+ "size": [
+  1280,
+  1280
+ ],
+ "skin": "rgb(252,233,215)",
+ "g": {
+  "cx": 640,
+  "eyeY": 273.5,
+  "De": 103,
+  "headCy": 245.5,
+  "headRx": 108,
+  "headRy": 118,
+  "neckY": 363,
+  "headBot": 363,
+  "feet": [
+   640,
+   1209
+  ],
+  "neck": [
+   640,
+   363
+  ],
+  "HAIR": {
+   "H0": 30.44585912559296,
+   "S0": 0.5065502183406114
+  }
+ },
+ "rig": {
+  "nodes": [
+   {
+    "id": "root",
+    "name": "体の傾き",
+    "parent": null,
+    "type": "rot",
+    "pv": [
+     0.5,
+     0.9445
+    ],
+    "drives": [
+     {
+      "p": "bz",
+      "a": 1.4
+     }
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0
+   },
+   {
+    "id": "bodyXY",
+    "name": "体の向き",
+    "parent": "root",
+    "type": "warp",
+    "pv": [
+     0.5,
+     0.4792
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0,
+    "rx": 0.1931,
+    "ry": 0.2575,
+    "depth": 0.008,
+    "base": 0,
+    "px": "bx",
+    "py": "by"
+   },
+   {
+    "id": "breath",
+    "name": "呼吸",
+    "parent": "bodyXY",
+    "type": "warp",
+    "pv": [
+     0.5,
+     0.3907
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0,
+    "rx": 0.1448,
+    "ry": 0.1127,
+    "depth": 0.0028,
+    "base": 0,
+    "px": "none",
+    "py": "breath"
+   },
+   {
+    "id": "neck",
+    "name": "首",
+    "parent": "breath",
+    "type": "rot",
+    "pv": [
+     0.5,
+     0.2836
+    ],
+    "drives": [
+     {
+      "p": "bx",
+      "a": 1.5
+     }
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0
+   },
+   {
+    "id": "headZ",
+    "name": "顔の傾き",
+    "parent": "neck",
+    "type": "rot",
+    "pv": [
+     0.5,
+     0.2836
+    ],
+    "drives": [
+     {
+      "p": "az",
+      "a": 3.4
+     }
+    ],
+    "sx": 0.0044,
+    "sy": 0.0032,
+    "breath": 0
+   },
+   {
+    "id": "face",
+    "name": "顔の輪郭",
+    "parent": "headZ",
+    "type": "warp",
+    "pv": [
+     0.5,
+     0.1936
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0,
+    "rx": 0.1368,
+    "ry": 0.1408,
+    "depth": 0.004,
+    "base": 0,
+    "px": "ax",
+    "py": "ay"
+   },
+   {
+    "id": "eyeL",
+    "name": "左目",
+    "parent": "headZ",
+    "type": "warp",
+    "pv": [
+     0.4598,
+     0.2137
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0,
+    "rx": 0.0402,
+    "ry": 0.0322,
+    "depth": 0.0052,
+    "base": 0.8,
+    "px": "ax",
+    "py": "ay"
+   },
+   {
+    "id": "eyeR",
+    "name": "右目",
+    "parent": "headZ",
+    "type": "warp",
+    "pv": [
+     0.5402,
+     0.2137
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0,
+    "rx": 0.0402,
+    "ry": 0.0322,
+    "depth": 0.0052,
+    "base": 0.8,
+    "px": "ax",
+    "py": "ay"
+   },
+   {
+    "id": "mouth",
+    "name": "口",
+    "parent": "headZ",
+    "type": "warp",
+    "pv": [
+     0.4992,
+     0.2562
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0,
+    "rx": 0.0322,
+    "ry": 0.0241,
+    "depth": 0.0056,
+    "base": 0.85,
+    "px": "ax",
+    "py": "ay"
+   },
+   {
+    "id": "bangsW",
+    "name": "前髪",
+    "parent": "headZ",
+    "type": "warp",
+    "pv": [
+     0.4992,
+     0.1547
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0,
+    "rx": 0.1127,
+    "ry": 0.0724,
+    "depth": 0.002,
+    "base": 0.5,
+    "px": "ax",
+    "py": "ay"
+   },
+   {
+    "id": "armL",
+    "name": "左腕",
+    "parent": "breath",
+    "type": "rot",
+    "pv": [
+     0.4314,
+     0.3267
+    ],
+    "drives": [
+     {
+      "p": "arm",
+      "a": 20
+     },
+     {
+      "p": "al",
+      "a": 22
+     },
+     {
+      "p": "bz",
+      "a": -2
+     }
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0
+   },
+   {
+    "id": "armR",
+    "name": "右腕",
+    "parent": "breath",
+    "type": "rot",
+    "pv": [
+     0.5684,
+     0.3267
+    ],
+    "drives": [
+     {
+      "p": "arm",
+      "a": -20
+     },
+     {
+      "p": "ar",
+      "a": -22
+     },
+     {
+      "p": "bz",
+      "a": -2
+     }
+    ],
+    "sx": 0,
+    "sy": 0,
+    "breath": 0
+   }
+  ],
+  "parts": {
+   "backHair": {
+    "node": "headZ",
+    "glue": true
+   },
+   "body": {
+    "node": "breath",
+    "glue": false
+   },
+   "armL": {
+    "node": "armL",
+    "glue": false
+   },
+   "armR": {
+    "node": "armR",
+    "glue": false
+   },
+   "head": {
+    "node": "face",
+    "glue": false
+   },
+   "eyeWL": {
+    "node": "eyeL",
+    "glue": false
+   },
+   "irisL": {
+    "node": "eyeL",
+    "glue": false
+   },
+   "lidL": {
+    "node": "eyeL",
+    "glue": false
+   },
+   "eyeClosedL": {
+    "node": "eyeL",
+    "glue": false
+   },
+   "lashL": {
+    "node": "eyeL",
+    "glue": false
+   },
+   "eyeWR": {
+    "node": "eyeR",
+    "glue": false
+   },
+   "irisR": {
+    "node": "eyeR",
+    "glue": false
+   },
+   "lidR": {
+    "node": "eyeR",
+    "glue": false
+   },
+   "eyeClosedR": {
+    "node": "eyeR",
+    "glue": false
+   },
+   "lashR": {
+    "node": "eyeR",
+    "glue": false
+   },
+   "browL": {
+    "node": "face",
+    "glue": false
+   },
+   "browR": {
+    "node": "face",
+    "glue": false
+   },
+   "mouthClosed": {
+    "node": "mouth",
+    "glue": false
+   },
+   "mouthOpen": {
+    "node": "mouth",
+    "glue": false
+   },
+   "mouthI": {
+    "node": "mouth",
+    "glue": false
+   },
+   "mouthU": {
+    "node": "mouth",
+    "glue": false
+   },
+   "bangs": {
+    "node": "bangsW",
+    "glue": false
+   },
+   "acc": {
+    "node": "headZ",
+    "glue": false
+   }
+  }
+ },
+ "parts": [
+  {
+   "n": "backHair",
+   "x": 409,
+   "y": 83,
+   "w": 462,
+   "h": 309,
+   "g": "glue",
+   "hair": "back",
+   "mesh": [
+    6,
+    8
+   ],
+   "fr": 0
+  },
+  {
+   "n": "body",
+   "x": 413,
+   "y": 295,
+   "w": 451,
+   "h": 915,
+   "g": "body",
+   "fr": 0
+  },
+  {
+   "n": "armL",
+   "x": 356,
+   "y": 397,
+   "w": 228,
+   "h": 337,
+   "g": "armL",
+   "pv": [
+    552.1789568345324,
+    418.16
+   ],
+   "fr": 0
+  },
+  {
+   "n": "armR",
+   "x": 696,
+   "y": 398,
+   "w": 224,
+   "h": 336,
+   "g": "armR",
+   "pv": [
+    727.5761061946903,
+    418.16
+   ],
+   "fr": 0
+  },
+  {
+   "n": "head",
+   "x": 533,
+   "y": 128,
+   "w": 216,
+   "h": 236,
+   "g": "head",
+   "fr": 0
+  },
+  {
+   "n": "eyeWL",
+   "x": 563,
+   "y": 250,
+   "w": 51,
+   "h": 49,
+   "g": "head",
+   "kind": "eyeW",
+   "c": [
+    588.5,
+    273.5
+   ],
+   "bw": 50,
+   "bh": 48,
+   "fr": 0
+  },
+  {
+   "n": "irisL",
+   "x": 575,
+   "y": 254,
+   "w": 36,
+   "h": 44,
+   "g": "head",
+   "kind": "iris",
+   "fr": 0
+  },
+  {
+   "n": "lidL",
+   "x": 551,
+   "y": 237,
+   "w": 76,
+   "h": 68,
+   "g": "head",
+   "kind": "lid",
+   "fr": 2
+  },
+  {
+   "n": "eyeClosedL",
+   "x": 551,
+   "y": 234,
+   "w": 70,
+   "h": 72,
+   "g": "head",
+   "fr": 0
+  },
+  {
+   "n": "lashL",
+   "x": 551,
+   "y": 239,
+   "w": 63,
+   "h": 53,
+   "g": "head",
+   "kind": "lash",
+   "eh": 48,
+   "fr": 0
+  },
+  {
+   "n": "eyeWR",
+   "x": 666,
+   "y": 250,
+   "w": 51,
+   "h": 49,
+   "g": "head",
+   "kind": "eyeW",
+   "c": [
+    691.5,
+    273.5
+   ],
+   "bw": 50,
+   "bh": 48,
+   "fr": 0
+  },
+  {
+   "n": "irisR",
+   "x": 668,
+   "y": 254,
+   "w": 37,
+   "h": 44,
+   "g": "head",
+   "kind": "iris",
+   "fr": 0
+  },
+  {
+   "n": "lidR",
+   "x": 654,
+   "y": 237,
+   "w": 76,
+   "h": 68,
+   "g": "head",
+   "kind": "lid",
+   "fr": 2
+  },
+  {
+   "n": "eyeClosedR",
+   "x": 659,
+   "y": 235,
+   "w": 70,
+   "h": 71,
+   "g": "head",
+   "fr": 0
+  },
+  {
+   "n": "lashR",
+   "x": 666,
+   "y": 239,
+   "w": 64,
+   "h": 54,
+   "g": "head",
+   "kind": "lash",
+   "eh": 48,
+   "fr": 0
+  },
+  {
+   "n": "browL",
+   "x": 560,
+   "y": 213,
+   "w": 49,
+   "h": 18,
+   "g": "head",
+   "kind": "brow",
+   "fr": 0
+  },
+  {
+   "n": "browR",
+   "x": 670,
+   "y": 212,
+   "w": 48,
+   "h": 18,
+   "g": "head",
+   "kind": "brow",
+   "fr": 0
+  },
+  {
+   "n": "mouthClosed",
+   "x": 613,
+   "y": 320,
+   "w": 57,
+   "h": 17,
+   "g": "head",
+   "zone": [
+    640,
+    331.255,
+    28.896,
+    43.4
+   ],
+   "fr": 0
+  },
+  {
+   "n": "mouthOpen",
+   "x": 620,
+   "y": 307,
+   "w": 38,
+   "h": 42,
+   "g": "head",
+   "kind": "mopen",
+   "top": 307,
+   "fr": 0
+  },
+  {
+   "n": "mouthI",
+   "x": 597,
+   "y": 318,
+   "w": 90,
+   "h": 34,
+   "g": "head",
+   "kind": "mform",
+   "top": 307,
+   "fr": 0
+  },
+  {
+   "n": "mouthU",
+   "x": 617,
+   "y": 320,
+   "w": 45,
+   "h": 15,
+   "g": "head",
+   "kind": "mform",
+   "top": 307,
+   "fr": 0
+  },
+  {
+   "n": "bangs",
+   "x": 507,
+   "y": 22,
+   "w": 264,
+   "h": 352,
+   "g": "head",
+   "hair": "bangs",
+   "mesh": [
+    6,
+    4
+   ],
+   "d": 7.0040000000000004,
+   "fr": 0
+  },
+  {
+   "n": "acc",
+   "x": 494,
+   "y": 95,
+   "w": 293,
+   "h": 240,
+   "g": "head",
+   "fr": 0
+  }
+ ]
+}
