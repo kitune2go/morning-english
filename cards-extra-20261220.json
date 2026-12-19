@@ -1,0 +1,232 @@
+[
+  {
+    "_no": 272,
+    "_generatedAt": "2026-12-20T02:40:00+09:00",
+    "sentence": "Rather than asking one large model to handle everything, give each small local model a single skill, and let a larger model combine their answers into a summary.",
+    "phonetic": "ラザー ザン アスキング ワン ラージ マドル トゥ ハンドル エヴリスィング、ギヴ イーチ スモール ロウカル マドル ア スィングル スキル、アンド レット ア ラージャー マドル カンバイン ゼア アンサーズ イントゥ ア サマリー。",
+    "japaneseTranslation": "一つの大きなモデルにすべてを任せるのではなく、小さなローカルモデルそれぞれに一つの技能を割り当て、より大きなモデルにそれらの答えを一つの要約へまとめさせよう。",
+    "theme": "一つの大きなAIに全部を頼まず、技能ごとの小さなローカルモデルと、答えを束ねる大きなモデルに役割を分ける",
+    "coreVerb": "give",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Give each model a skill.",
+        "translation": "それぞれのモデルに技能を与えよう。"
+      },
+      "phase2": {
+        "sentence": "Give each small local model a single skill.",
+        "translation": "小さなローカルモデルそれぞれに一つの技能を与えよう。",
+        "addedChunks": "small localでどのモデルかを特定し、singleで技能を一つに絞る"
+      },
+      "phase3": {
+        "sentence": "Give each small local model a single skill, and let a larger model combine their answers.",
+        "translation": "小さなローカルモデルそれぞれに一つの技能を与え、より大きなモデルにそれらの答えをまとめさせよう。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "A small model with one skill can be more reliable than a large model that tries to do everything.",
+        "translation": "一つの技能を持つ小さなモデルは、何でもやろうとする大きなモデルより信頼できることがある。",
+        "comparison": "more reliable ... than"
+      },
+      "phase5": {
+        "sentence": "Rather than asking one large model to handle everything, give each small local model a single skill.",
+        "translation": "一つの大きなモデルにすべてを任せるのではなく、小さなローカルモデルそれぞれに一つの技能を与えよう。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Rather than asking one large model",
+          "function": "比較",
+          "translation": "一つの大きなモデルに頼むのではなく"
+        },
+        {
+          "text": "to handle everything,",
+          "function": "内容",
+          "translation": "すべてを処理するよう"
+        },
+        {
+          "text": "give each small local model a single skill,",
+          "function": "行動",
+          "translation": "小さなローカルモデルそれぞれに一つの技能を与え"
+        },
+        {
+          "text": "and let a larger model",
+          "function": "行動",
+          "translation": "そして、より大きなモデルに"
+        },
+        {
+          "text": "combine their answers into a summary.",
+          "function": "結果",
+          "translation": "それらの答えを一つの要約にまとめさせよう"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "接続",
+          "name": "rather than + 動名詞",
+          "where": "Rather than asking one large model",
+          "explanation": "「〜するのではなく」。後に続く命令文と対比して、選ばない方法を先に示す。",
+          "rule": "Rather than + -ing, 命令文"
+        },
+        {
+          "category": "動詞",
+          "name": "ask + O + to不定詞",
+          "where": "asking one large model to handle everything",
+          "explanation": "「Oに〜するよう頼む」。modelが頼まれる側、handleが頼む内容。",
+          "rule": "ask + 人・物 + to + 原形"
+        },
+        {
+          "category": "動詞",
+          "name": "give + O1 + O2（二重目的語）",
+          "where": "give each small local model a single skill",
+          "explanation": "「O1にO2を与える」。each small local modelが受け手、a single skillが与えるもの。",
+          "rule": "give + 受け手 + 与えるもの"
+        },
+        {
+          "category": "動詞",
+          "name": "使役 let + O + 原形",
+          "where": "let a larger model combine their answers",
+          "explanation": "「Oに〜させる（任せる）」。letの後は to を付けない原形。",
+          "rule": "let + O + 動詞原形"
+        },
+        {
+          "category": "前置詞",
+          "name": "combine A into B",
+          "where": "combine their answers into a summary",
+          "explanation": "「AをまとめてBにする」。intoは変化の結果を表す。theirは小さなモデルたちを指す。",
+          "rule": "combine + A + into + B"
+        },
+        {
+          "category": "比較",
+          "name": "比較級の形容詞 larger",
+          "where": "a larger model",
+          "explanation": "前に出た小さなモデルと比べて「より大きな」。thanを省いても比較の相手は文脈から分かる。",
+          "rule": "形容詞 + -er + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Rather than ask one large model to handle everything",
+          "correct": "Rather than asking one large model to handle everything",
+          "why": "文頭のrather thanの後は、ここでは動名詞にする方が自然で、後の命令文との対比がはっきりする。"
+        },
+        {
+          "wrong": "let a larger model to combine their answers",
+          "correct": "let a larger model combine their answers",
+          "why": "使役のletの後の動詞は to を付けない原形にする。"
+        },
+        {
+          "wrong": "give each small local models a single skill",
+          "correct": "give each small local model a single skill",
+          "why": "eachの後の名詞は単数形にする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Split the work by skill among small local models, and have a larger model write the summary.",
+          "translation": "仕事を技能ごとに小さなローカルモデルへ分け、より大きなモデルに要約を書かせよう。"
+        },
+        {
+          "text": "Each small model handles one skill, while a larger model brings their answers together.",
+          "translation": "小さなモデルはそれぞれ一つの技能を受け持ち、より大きなモデルがその答えを束ねる。"
+        },
+        {
+          "text": "Instead of one model doing everything, use several specialists and one model that summarizes.",
+          "translation": "一つのモデルに全部をやらせる代わりに、何体かの専門モデルと、まとめ役のモデルを一つ使おう。"
+        }
+      ],
+      "parseTree": "[Rather than asking O(one large model) C(to handle everything)], V(give) O1(each small local model) O2(a single skill), and V(let) O(a larger model) C(combine their answers [into a summary])."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "give each small local model a single skill",
+          "expanded": "because a narrow task is easier for a small model to do well",
+          "nuance": "狭い仕事なら小さなモデルでもうまくこなしやすいからという理由。"
+        },
+        {
+          "original": "Rather than asking one large model to handle everything",
+          "expanded": "since a large model uses more memory and time on every request",
+          "nuance": "大きなモデルは毎回の依頼でより多くのメモリと時間を使うからという理由。"
+        },
+        {
+          "original": "let a larger model combine their answers into a summary",
+          "expanded": "so that the separate answers become one result you can read",
+          "nuance": "ばらばらの答えが、読める一つの結果になるようにという目的。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Each small local model is given a single skill, and their answers are combined by a larger model.",
+          "translation": "小さなローカルモデルはそれぞれ一つの技能を与えられ、その答えはより大きなモデルによってまとめられる。",
+          "note": "与えられる側・まとめられる側を主語にして受動態にする。"
+        },
+        {
+          "type": "条件",
+          "sentence": "If each small model has a single skill, a larger model only needs to combine their answers.",
+          "translation": "小さなモデルがそれぞれ一つの技能を持てば、より大きなモデルは答えをまとめるだけでよい。",
+          "note": "役割分担をif節の条件として表す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The division of skills among small models and the summary by a larger one make a simple design.",
+          "translation": "小さなモデル間での技能の分担と、より大きなモデルによる要約が、簡潔な設計になる。",
+          "note": "「分ける」「まとめる」をdivision、summaryという名詞にまとめる。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "handle",
+            "alternatives": [
+              "deal with",
+              "take care of"
+            ],
+            "nuance": "handleは仕事や問題を処理する一般的な語。deal withは問題への対処、take care ofは引き受けて片付ける感じが強い。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "分担",
+            "sentence": "Give each member one job, and let one person check the whole.",
+            "translation": "それぞれの人に一つの仕事を与え、一人に全体を確認させよう。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A small model with one job is faster than a large model with ten jobs.",
+            "translation": "仕事が一つの小さなモデルは、仕事が十ある大きなモデルより速い。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If one model fails, the others can still do their parts.",
+            "translation": "一つのモデルが失敗しても、ほかのモデルは自分の分担をこなせる。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the way you divide the work, not the size of the model, that matters most.",
+            "translation": "最も大事なのは、モデルの大きさではなく、仕事の分け方だ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Small models for skills, a large model for the summary.",
+            "translation": "技能には小さなモデル、要約には大きなモデル。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "rather than + 動名詞で選ばない方法を先に示し、二つの命令文 give と let で役割の分担を並べる。modelが三回出るが、one large / each small local / a larger と修飾語で区別できる。"
+    }
+  }
+]

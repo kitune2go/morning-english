@@ -1,0 +1,71 @@
+{
+  "id": "card-272",
+  "title": "No.272 小さな専門家たち",
+  "scenes": [
+    {
+      "id": "272-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "大きなモデルさん、全部お願い！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "…重すぎて止まった！",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "272-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "わたし翻訳係！",
+            "わたし計算係！",
+            "わたし要約係！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "係が多すぎて会議が始まらない！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "272-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "まとめ役を呼んでくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

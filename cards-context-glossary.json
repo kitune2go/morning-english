@@ -10967,6 +10967,257 @@
           "note": "疑問詞 + to不定詞。themは年賀状"
         }
       ]
+    },
+    "272": {
+      "sentence": "Rather than asking one large model to handle everything, give each small local model a single skill, and let a larger model combine their answers into a summary.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Rather",
+          "lemma": "rather",
+          "pos": "副詞",
+          "ja": "むしろ（rather thanで「〜ではなく」）",
+          "inflection": "原級（rather thanの一部）"
+        },
+        {
+          "index": 1,
+          "surface": "than",
+          "lemma": "than",
+          "pos": "前置詞",
+          "ja": "〜よりも（rather thanで「〜ではなく」）",
+          "inflection": "rather thanの一部（後に動名詞）"
+        },
+        {
+          "index": 2,
+          "surface": "asking",
+          "lemma": "ask",
+          "pos": "動詞",
+          "ja": "頼むこと",
+          "inflection": "動名詞（rather thanの目的語）"
+        },
+        {
+          "index": 3,
+          "surface": "one",
+          "lemma": "one",
+          "pos": "限定詞",
+          "ja": "一つの",
+          "inflection": "数（one large model）"
+        },
+        {
+          "index": 4,
+          "surface": "large",
+          "lemma": "large",
+          "pos": "形容詞",
+          "ja": "大きな",
+          "inflection": "原級"
+        },
+        {
+          "index": 5,
+          "surface": "model",
+          "lemma": "model",
+          "pos": "名詞",
+          "ja": "モデル（AIの言語モデル）",
+          "inflection": "単数（askingの目的語）"
+        },
+        {
+          "index": 6,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "不定詞マーカー",
+          "ja": "（handleを不定詞にする）",
+          "inflection": "to不定詞（ask O to doの一部）"
+        },
+        {
+          "index": 7,
+          "surface": "handle",
+          "lemma": "handle",
+          "pos": "動詞",
+          "ja": "処理する（こなす）",
+          "inflection": "原形"
+        },
+        {
+          "index": 8,
+          "surface": "everything",
+          "lemma": "everything",
+          "pos": "代名詞",
+          "ja": "すべて",
+          "inflection": "不定代名詞（handleの目的語）"
+        },
+        {
+          "index": 9,
+          "surface": "give",
+          "lemma": "give",
+          "pos": "動詞",
+          "ja": "与える（割り当てる）",
+          "inflection": "原形（命令文）"
+        },
+        {
+          "index": 10,
+          "surface": "each",
+          "lemma": "each",
+          "pos": "限定詞",
+          "ja": "それぞれの",
+          "inflection": "単数名詞を伴う"
+        },
+        {
+          "index": 11,
+          "surface": "small",
+          "lemma": "small",
+          "pos": "形容詞",
+          "ja": "小さな",
+          "inflection": "原級"
+        },
+        {
+          "index": 12,
+          "surface": "local",
+          "lemma": "local",
+          "pos": "形容詞",
+          "ja": "手元で動く（ローカルの）",
+          "inflection": "原級"
+        },
+        {
+          "index": 13,
+          "surface": "model",
+          "lemma": "model",
+          "pos": "名詞",
+          "ja": "モデル",
+          "inflection": "単数（giveの間接目的語）"
+        },
+        {
+          "index": 14,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 15,
+          "surface": "single",
+          "lemma": "single",
+          "pos": "形容詞",
+          "ja": "ただ一つの",
+          "inflection": "原級"
+        },
+        {
+          "index": 16,
+          "surface": "skill",
+          "lemma": "skill",
+          "pos": "名詞",
+          "ja": "技能",
+          "inflection": "単数（giveの直接目的語）"
+        },
+        {
+          "index": 17,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "接続詞",
+          "ja": "そして",
+          "inflection": "等位接続詞（二つの命令文を結ぶ）"
+        },
+        {
+          "index": 18,
+          "surface": "let",
+          "lemma": "let",
+          "pos": "動詞",
+          "ja": "〜させる（任せる）",
+          "inflection": "原形（命令文・使役 let + O + 原形）"
+        },
+        {
+          "index": 19,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 20,
+          "surface": "larger",
+          "lemma": "large",
+          "pos": "形容詞",
+          "ja": "より大きな",
+          "inflection": "比較級"
+        },
+        {
+          "index": 21,
+          "surface": "model",
+          "lemma": "model",
+          "pos": "名詞",
+          "ja": "モデル",
+          "inflection": "単数（letの目的語）"
+        },
+        {
+          "index": 22,
+          "surface": "combine",
+          "lemma": "combine",
+          "pos": "動詞",
+          "ja": "まとめる（組み合わせる）",
+          "inflection": "原形（let O + 原形）"
+        },
+        {
+          "index": 23,
+          "surface": "their",
+          "lemma": "they",
+          "pos": "限定詞",
+          "ja": "それらの（＝小さなモデルたちの）",
+          "inflection": "所有限定詞・三人称複数"
+        },
+        {
+          "index": 24,
+          "surface": "answers",
+          "lemma": "answer",
+          "pos": "名詞",
+          "ja": "答え",
+          "inflection": "複数"
+        },
+        {
+          "index": 25,
+          "surface": "into",
+          "lemma": "into",
+          "pos": "前置詞",
+          "ja": "〜に（まとめた結果）",
+          "inflection": "変化の結果を表す（combine A into B）"
+        },
+        {
+          "index": 26,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞"
+        },
+        {
+          "index": 27,
+          "surface": "summary",
+          "lemma": "summary",
+          "pos": "名詞",
+          "ja": "要約（まとめ）",
+          "inflection": "単数"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Rather than asking one large model to handle everything",
+          "ja": "一つの大きなモデルにすべてを処理するよう頼むのではなく",
+          "note": "rather than + 動名詞＝〜するのではなく。ask O to do＝Oに〜するよう頼む"
+        },
+        {
+          "text": "give each small local model a single skill",
+          "ja": "小さなローカルモデルそれぞれに一つの技能を与える",
+          "note": "give O1 O2の二重目的語。eachの後は単数名詞"
+        },
+        {
+          "text": "let a larger model combine their answers",
+          "ja": "より大きなモデルにそれらの答えをまとめさせる",
+          "note": "使役 let + O + 原形。theirは小さなモデルたちを指す"
+        },
+        {
+          "text": "combine their answers into a summary",
+          "ja": "答えを一つの要約にまとめる",
+          "note": "combine A into B＝AをまとめてBにする"
+        }
+      ]
     }
   }
 }
