@@ -6,12 +6,18 @@
 (function(){
 'use strict';
 if(window.__pinkchan)return;window.__pinkchan=true;
-const BASE=(document.currentScript&&document.currentScript.src)?new URL('assets/pinkchan/',document.currentScript.src).href:'assets/pinkchan/';
+const ROOT=(document.currentScript&&document.currentScript.src)?new URL('./',document.currentScript.src).href:'';
+// 選べるキャラ。足すときは assets/<dir>/ に PSDビルダーの .model.zip を展開し、ここに1行足す（base.png は不要）
+const CHARS={pink:{label:'ピンクちゃん',dir:'assets/pinkchan/'},yellow:{label:'イエローちゃん',dir:'assets/yellow/'}};
+let BASE=ROOT+CHARS.pink.dir;
 const KEY='pinkchan-settings';
 // 設定：show=ピンクちゃんを出す／sub=字幕／react=リアクション（端末に記憶）
-const CFG={show:true,sub:true,react:true,size:'medium'};
+const CFG={show:true,sub:true,react:true,size:'medium',char:'pink'};
 try{Object.assign(CFG,JSON.parse(localStorage.getItem(KEY)||'{}'));if(localStorage.getItem('pinkchan-visible')==='0')CFG.show=false}catch(e){}
 if(!['small','medium','large'].includes(CFG.size))CFG.size='medium';
+if(!CHARS[CFG.char])CFG.char='pink';
+BASE=ROOT+CHARS[CFG.char].dir;
+const charName=()=>CHARS[CFG.char].label;
 if(!CFG.position||!Number.isFinite(CFG.position.x)||!Number.isFinite(CFG.position.y))delete CFG.position;
 const saveCfg=()=>{try{localStorage.setItem(KEY,JSON.stringify(CFG))}catch(e){}};
 const cl=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t;
@@ -35,13 +41,16 @@ const css=`
 .pc-hide{display:none!important}
 @media print{.pc-wrap,.pc-tab,.pc-cap,.pc-menu{display:none!important}}`;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
-const wrap=document.createElement('div');wrap.className='pc-wrap';wrap.setAttribute('role','group');wrap.setAttribute('aria-label','ピンクちゃん');
-const cv=document.createElement('canvas');cv.tabIndex=0;cv.setAttribute('role','img');cv.setAttribute('aria-label','ピンクちゃん。ドラッグ、または矢印キーで移動できます');cv.title='ドラッグで移動・タップで設定';wrap.appendChild(cv);
-const xb=document.createElement('button');xb.className='pc-x';xb.type='button';xb.textContent='×';xb.title='ピンクちゃんをしまう';xb.setAttribute('aria-label','ピンクちゃんをしまう');wrap.appendChild(xb);
-const tab=document.createElement('button');tab.className='pc-tab';tab.type='button';tab.textContent='ピンクちゃん';tab.title='ピンクちゃんを出す';
+const wrap=document.createElement('div');wrap.className='pc-wrap';wrap.setAttribute('role','group');wrap.setAttribute('aria-label',charName());
+const cv=document.createElement('canvas');cv.tabIndex=0;cv.setAttribute('role','img');cv.setAttribute('aria-label',charName()+'。ドラッグ、または矢印キーで移動できます');cv.title='ドラッグで移動・タップで設定';wrap.appendChild(cv);
+const xb=document.createElement('button');xb.className='pc-x';xb.type='button';xb.textContent='×';xb.title=charName()+'をしまう';xb.setAttribute('aria-label',charName()+'をしまう');wrap.appendChild(xb);
+const tab=document.createElement('button');tab.className='pc-tab';tab.type='button';tab.textContent=charName();tab.title=charName()+'を出す';
 const cap=document.createElement('div');cap.className='pc-cap';cap.setAttribute('aria-live','off');const capIn=document.createElement('div');capIn.className='pc-capin';cap.appendChild(capIn);
 const menu=document.createElement('div');menu.className='pc-menu pc-hide';
 function renderMenu(){menu.innerHTML='';const b=(label,fn)=>{const e=document.createElement('button');e.type='button';e.textContent=label;e.onclick=ev=>{ev.stopPropagation();fn()};return e};
+ const chars=document.createElement('div');chars.className='pc-row';
+ for(const k in CHARS){const button=b(CHARS[k].label,()=>switchChar(k));button.setAttribute('aria-pressed',String(CFG.char===k));chars.appendChild(button)}
+ menu.appendChild(chars);
  menu.appendChild(b('字幕：'+(CFG.sub?'オン':'オフ'),()=>{CFG.sub=!CFG.sub;saveCfg();renderMenu();if(!CFG.sub)cap.classList.remove('on')}));
  menu.appendChild(b('リアクション：'+(CFG.react?'オン':'オフ'),()=>{CFG.react=!CFG.react;saveCfg();renderMenu()}));
  const row=document.createElement('div');row.className='pc-row';
@@ -51,6 +60,9 @@ function renderMenu(){menu.innerHTML='';const b=(label,fn)=>{const e=document.cr
  for(const [label,size] of [['小','small'],['中','medium'],['大','large']]){const button=b('サイズ：'+label,()=>{CFG.size=size;saveCfg();renderMenu();fit()});button.setAttribute('aria-pressed',String(CFG.size===size));sizes.appendChild(button)}
  menu.appendChild(sizes);menu.appendChild(b('位置を左下に戻す',()=>{delete CFG.position;saveCfg();layout()}));
  menu.appendChild(b('しまう',()=>{setVisible(false)}))}
+function switchChar(k){if(!CHARS[k]||k===CFG.char)return;CFG.char=k;saveCfg();BASE=ROOT+CHARS[k].dir;
+ const nm=charName();wrap.setAttribute('aria-label',nm);cv.setAttribute('aria-label',nm+'。ドラッグ、または矢印キーで移動できます');xb.title=nm+'をしまう';xb.setAttribute('aria-label',nm+'をしまう');tab.textContent=nm;tab.title=nm+'を出す';
+ renderMenu();load().then(()=>react('wave',true)).catch(e=>console.warn(nm+'を読み込めませんでした',e))}
 function setVisible(v){CFG.show=v;saveCfg();wrap.classList.toggle('pc-hide',!v);tab.classList.toggle('pc-hide',v);cap.classList.toggle('solo',!v);menu.classList.add('pc-hide');fit()}
 xb.onclick=e=>{e.stopPropagation();setVisible(false)};tab.onclick=e=>{if(performance.now()<suppressClickUntil){e.preventDefault();return}setVisible(true)};
 // 本人をタップすると設定とリアクションのメニュー。ついでに手を振る
@@ -128,6 +140,7 @@ const HEADG=/^(head|cheek|eyeW|iris|lid|eyeClosed|lash|brow|mouth|bangs|acc|back
 /* ---------- モデルの読み込み ---------- */
 const loadImg=src=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=()=>rej(new Error(src));i.src=src});
 async function load(){
+ ready=false;L={};PARTNODE={};GLUE={};MAT={};NODES=[];box=null;
  const m=await (await fetch(BASE+'model.json')).json();
  if(m.format!=='psd-builder-model'||m.version>1)throw new Error('モデルの形式が違います');
  [W,H]=m.size;G=m.g;SKIN=m.skin||SKIN;
@@ -171,11 +184,15 @@ function drawEye(s){const w=L['eyeW'+s],ir=L['iris'+s],lid=L['lid'+s],ce=L['eyeC
  if(eoF<.98&&lid){const lc=tmp('l'+s,lid.w,lid.h),lg=lc.getContext('2d');lg.globalCompositeOperation='source-over';lg.clearRect(0,0,lid.w,lid.h);lg.drawImage(lid.img,0,0);lg.globalCompositeOperation='source-in';const top=w.y-lid.y,cut=top+(w.h+2)*(1-eoF)*.92;lg.fillStyle=SKIN;lg.fillRect(0,0,lid.w,eoF<.12?lid.h:cut);lg.globalCompositeOperation='source-over';ctx.drawImage(lc,lid.x,lid.y)}}
 function drawLayer(p){const n=p.n;
  if(n==='eyeWL'){drawEye('L');return}if(n==='eyeWR'){drawEye('R');return}if(n.startsWith('iris')||n.startsWith('lid')||n.startsWith('eyeClosed'))return;
- if(n==='mouthClosed'||n==='mouthI'||n==='mouthU')return;
+ if(n==='mouthI'||n==='mouthU')return;   // 開いた口（mouthOpen）の番で、形に合わせて入れ替えて描く
+ // 口は部品の切り替え（PSDビルダー #5）：開き a に合わせて、閉じ口は 1-a、開いた口は a。開いた口が無いモデルは閉じ口のまま
+ if(n==='mouthClosed'){const a=L.mouthOpen?cl(moF*3,0,1):0;if(a>.99)return;ctx.globalAlpha*=1-a;ctx.drawImage(p.img,p.x,p.y);return}
  if(p.kind==='lash'){const ce=L['eyeClosed'+n.slice(-1)];if(xoMode||(ce&&eoF<.4))return;ctx.translate(0,(1-eoF)*(p.eh||10)*.8);ctx.drawImage(p.img,p.x,p.y);return}
  if(p.kind==='brow'){ctx.translate(0,-P.br*.06*G.De);ctx.drawImage(p.img,p.x,p.y);return}
  if(p.kind==='cheek'){ctx.globalAlpha*=cl(P.ch,0,1);ctx.drawImage(p.img,p.x,p.y);return}
- if(n==='mouthOpen'){const a=cl(moF*3,0,1);if(a<.01)return;if(P.mf>.35&&L.mouthI)p=L.mouthI;else if(P.mf<-.35&&L.mouthU)p=L.mouthU;ctx.save();ctx.globalAlpha=a;const top=(p.top||p.y)+2;ctx.translate(0,top);ctx.scale(1,.35+.65*moF);ctx.translate(0,-top);ctx.drawImage(p.img,p.x,p.y);ctx.restore();return}
+ // 開いた口は閉じ口の中心から上下に開く（PSDビルダー #8。上端基準だと開き始めに口が上へ浮く）
+ if(n==='mouthOpen'){const a=cl(moF*3,0,1);if(a<.01)return;if(P.mf>.35&&L.mouthI)p=L.mouthI;else if(P.mf<-.35&&L.mouthU)p=L.mouthU;ctx.save();ctx.globalAlpha=a;const mc=L.mouthClosed,top=mc?mc.y+mc.h/2:(p.top||p.y)+2;ctx.translate(0,top);
+ ctx.scale(1,.35+.65*moF);ctx.translate(0,-top);ctx.drawImage(p.img,p.x,p.y);ctx.restore();return}
  ctx.drawImage(p.img,p.x,p.y)}
 function fit(){layout();if(!box)return;dpr=Math.min(2,window.devicePixelRatio||1);const w=wrap.clientWidth||144,h=wrap.clientHeight||162;cv.width=Math.max(1,w*dpr|0);cv.height=Math.max(1,h*dpr|0);sc=Math.max(w/box.w,h/box.h);ox=(w-box.w*sc)/2-box.x*sc;oy=(h-box.h*sc)-box.y*sc}
 window.addEventListener('resize',fit);
