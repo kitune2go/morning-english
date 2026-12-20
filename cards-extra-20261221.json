@@ -1,0 +1,237 @@
+[
+  {
+    "_no": 273,
+    "_generatedAt": "2026-12-21T02:40:00+09:00",
+    "sentence": "Instead of generating a new video for every page, make one clip of the character holding an empty frame, and then insert each handwritten page into that frame.",
+    "phonetic": "インステッド オヴ ジェネレイティング ア ニュー ヴィディオウ フォー エヴリ ペイジ、メイク ワン クリップ オヴ ザ キャラクター ホウルディング アン エンプティ フレイム、アンド ゼン インサート イーチ ハンドリトゥン ペイジ イントゥ ザット フレイム。",
+    "japaneseTranslation": "ページごとに新しい動画を生成するのではなく、空の額縁を持つキャラクターの映像を一本作り、それから手書きのページを一枚ずつその額縁にはめ込もう。",
+    "theme": "ページごとに動画を作り直さず、変わらない部分（空の額縁を掲げる映像）を先に一本作り、変わる中身（手書きのページ）をあとからはめ込む",
+    "coreVerb": "make",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Make one clip.",
+        "translation": "映像を一本作ろう。"
+      },
+      "phase2": {
+        "sentence": "Make one clip of the character holding an empty frame.",
+        "translation": "空の額縁を持つキャラクターの映像を一本作ろう。",
+        "addedChunks": "of the character holding an empty frameで映像の中身を特定する"
+      },
+      "phase3": {
+        "sentence": "Make one clip of the character holding an empty frame, and then insert each page into it.",
+        "translation": "空の額縁を持つキャラクターの映像を一本作り、それから各ページをそこへはめ込もう。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "Reusing one clip is faster than generating a new video for every page.",
+        "translation": "一本の映像を使い回すほうが、ページごとに新しい動画を生成するより速い。",
+        "comparison": "faster ... than"
+      },
+      "phase5": {
+        "sentence": "Instead of generating a new video for every page, make one clip of the character holding an empty frame.",
+        "translation": "ページごとに新しい動画を生成するのではなく、空の額縁を持つキャラクターの映像を一本作ろう。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Instead of generating a new video",
+          "function": "比較",
+          "translation": "新しい動画を生成する代わりに"
+        },
+        {
+          "text": "for every page,",
+          "function": "対象",
+          "translation": "ページごとに"
+        },
+        {
+          "text": "make one clip of the character",
+          "function": "行動",
+          "translation": "キャラクターの映像を一本作り"
+        },
+        {
+          "text": "holding an empty frame,",
+          "function": "状態",
+          "translation": "空の額縁を持っている"
+        },
+        {
+          "text": "and then insert each handwritten page",
+          "function": "行動",
+          "translation": "それから手書きのページを一枚ずつはめ込もう"
+        },
+        {
+          "text": "into that frame.",
+          "function": "場所",
+          "translation": "その額縁の中へ"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "接続",
+          "name": "instead of + 動名詞",
+          "where": "Instead of generating a new video",
+          "explanation": "「〜する代わりに」。後の命令文と対比して、選ばない方法を先に示す。ofは前置詞なので動詞は-ingにする。",
+          "rule": "Instead of + -ing, 命令文"
+        },
+        {
+          "category": "前置詞",
+          "name": "for every + 単数名詞",
+          "where": "for every page",
+          "explanation": "「〜ごとに」。everyの後は単数名詞。ページの数だけ動画を作ることを表す。",
+          "rule": "for every + 単数名詞"
+        },
+        {
+          "category": "修飾",
+          "name": "名詞 + 現在分詞（後置修飾）",
+          "where": "the character holding an empty frame",
+          "explanation": "holding an empty frameがcharacterを後ろから修飾し「空の額縁を持っているキャラクター」。",
+          "rule": "名詞 + -ing + 目的語"
+        },
+        {
+          "category": "接続",
+          "name": "and then による手順",
+          "where": "and then insert each handwritten page",
+          "explanation": "「そして、それから」。二つの命令文を作業の順番どおりに並べる。",
+          "rule": "命令文, and then 命令文"
+        },
+        {
+          "category": "前置詞",
+          "name": "insert A into B",
+          "where": "insert each handwritten page into that frame",
+          "explanation": "「AをBにはめ込む（差し込む）」。intoは中へ入る動きを表す。",
+          "rule": "insert + A + into + B"
+        },
+        {
+          "category": "限定詞",
+          "name": "each + 単数名詞 / 指示の that",
+          "where": "each handwritten page / that frame",
+          "explanation": "eachは一つずつ順にの意味で単数名詞を取る。thatは前に出たan empty frameを指し「その額縁」。",
+          "rule": "each + 単数名詞、that + 既出の名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Instead of generate a new video for every page",
+          "correct": "Instead of generating a new video for every page",
+          "why": "instead ofのofは前置詞なので、後の動詞は動名詞にする。"
+        },
+        {
+          "wrong": "for every pages",
+          "correct": "for every page",
+          "why": "everyの後の名詞は単数形にする。"
+        },
+        {
+          "wrong": "insert each handwritten pages into that frame",
+          "correct": "insert each handwritten page into that frame",
+          "why": "eachの後の名詞は単数形にする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Make the clip of the empty frame once, and swap in a new handwritten page each time.",
+          "translation": "空の額縁の映像は一度だけ作り、毎回新しい手書きのページを差し替えよう。"
+        },
+        {
+          "text": "Rather than rendering a video per page, reuse one clip of the empty frame and fill it with each page.",
+          "translation": "ページごとに動画を書き出すのではなく、空の額縁の映像を一本使い回し、各ページで満たそう。"
+        },
+        {
+          "text": "Only the page changes, so prepare the framed clip first and add the page later.",
+          "translation": "変わるのはページだけなので、額縁の映像を先に用意し、ページはあとから加えよう。"
+        }
+      ],
+      "parseTree": "[Instead of generating O(a new video) [for every page]], V(make) O(one clip [of the character [holding an empty frame]]), and then V(insert) O(each handwritten page) [into that frame]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "make one clip of the character holding an empty frame",
+          "expanded": "because the gesture and the expression stay the same every time",
+          "nuance": "掲げるしぐさや表情は毎回同じだからという理由。"
+        },
+        {
+          "original": "Instead of generating a new video for every page",
+          "expanded": "since generating a video takes time for each request",
+          "nuance": "動画の生成は依頼のたびに時間がかかるからという理由。"
+        },
+        {
+          "original": "insert each handwritten page into that frame",
+          "expanded": "so that only the part that changes has to be added",
+          "nuance": "変わる部分だけを加えればよいようにという目的。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "One clip of the character holding an empty frame is made, and each handwritten page is inserted into it.",
+          "translation": "空の額縁を持つキャラクターの映像が一本作られ、手書きのページが一枚ずつそこへはめ込まれる。",
+          "note": "作られる映像、はめ込まれるページを主語にする。"
+        },
+        {
+          "type": "条件",
+          "sentence": "If you make one clip of the empty frame first, you only need to insert a new page each time.",
+          "translation": "空の額縁の映像を先に一本作れば、毎回新しいページをはめ込むだけで済む。",
+          "note": "手順をif節の条件として表す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The reuse of one framed clip saves the generation of a new video for every page.",
+          "translation": "額縁の映像を一本使い回すことで、ページごとの新しい動画の生成が省ける。",
+          "note": "「使い回す」「生成する」をreuse、generationという名詞にする。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "insert",
+            "alternatives": [
+              "fit",
+              "place"
+            ],
+            "nuance": "insertは差し込む・はめ込む動き。fitは形に合わせてぴったり入れる感じ、placeは置くだけの中立的な語。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "手順",
+            "sentence": "Build the template first, and then fill in the details.",
+            "translation": "先にひな形を作り、それから細部を埋めよう。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Changing one page is quicker than making a whole new video.",
+            "translation": "ページを一枚替えるほうが、動画を丸ごと作り直すより早い。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the frame stays the same, only the page needs to change.",
+            "translation": "額縁が同じままなら、替えるのはページだけでよい。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the frame, not the page, that you should make first.",
+            "translation": "先に作るべきなのは、ページではなく額縁のほうだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "One frame first, every page later.",
+            "translation": "額縁は先に一つ、ページはあとから全部。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "instead of + 動名詞で選ばない方法を先に示し、make と insert の二つの命令文を and then で手順どおりに並べる。frame が二回出るが、an empty frame から that frame へと指示語で同じ額縁だと分かる。"
+    }
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "id": "card-273",
+  "title": "No.273 空の額縁を使い回す",
+  "scenes": [
+    {
+      "id": "273-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "一ページごとに撮り直し！アクション！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……百ページ目で腕が上がらない！",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "273-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "額縁は一回だけ！",
+            "ページだけ交換！",
+            "はい次のページ！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "使い回しって最高！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "273-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "額縁、置きっぱなしにしておくね！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

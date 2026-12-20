@@ -1,0 +1,74 @@
+{
+  "id": "card-DE-20261221-003",
+  "title": "空の額縁を先に作る：全部を見ない目",
+  "scenes": [
+    {
+      "id": "de-1221-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "わたし、メッシュの目利き係！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "メッシュ以外は見ません！猫も見ません！",
+          "act": "wobble"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1221-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "わたし音の係！",
+            "わたし画像の係！",
+            "わたし見ない係！"
+          ]
+        },
+        {
+          "who": "pink",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "de-1221-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "自分の額縁に戻ります！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "card-DE-20261221-002",
+  "title": "空の額縁を先に作る：空の額縁",
+  "scenes": [
+    {
+      "id": "de-1221-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "中身はまだです！額縁だけ先に掲げます！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……腕がしびれてきた！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "poke"
+        }
+      ]
+    },
+    {
+      "id": "de-1221-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.25,
+          "at": "overText",
+          "say": [
+            "空です！",
+            "まだ空です！",
+            "ずっと空です！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "誰か早く書いてー！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1221-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ページが届いたら呼んでね！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
