@@ -1,0 +1,75 @@
+{
+  "id": "card-274",
+  "title": "No.274 コメントはページをよけて",
+  "scenes": [
+    {
+      "id": "274-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "コメント、全部ここに集合〜！"
+        },
+        {
+          "enter": "cat",
+          "at": "overText"
+        },
+        {
+          "who": "pink",
+          "say": "……猫さん、そこ額縁の上！どいて！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "274-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "右から左へ〜！",
+            "まんべんなく〜！",
+            "額縁はよけて〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "均等に散らばるの、意外とむずかしい！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "274-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ページの上だけは空けておくね！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

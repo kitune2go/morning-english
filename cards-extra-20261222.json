@@ -1,0 +1,237 @@
+[
+  {
+    "_no": 274,
+    "_generatedAt": "2026-12-22T02:40:00+09:00",
+    "sentence": "Spread the comments evenly across the screen so that they never cover the handwritten page in the frame.",
+    "phonetic": "スプレッド ザ コメンツ イーヴンリー アクロース ザ スクリーン、ソウ ザット ゼイ ネヴァー カヴァー ザ ハンドリトゥン ペイジ イン ザ フレイム。",
+    "japaneseTranslation": "額縁の中の手書きのページを決して覆わないように、コメントを画面全体にまんべんなく散らそう。",
+    "theme": "画面を賑わす流れるコメントを全体にまんべんなく散らしつつ、主役である額縁の中の手書きページには決して重ねない",
+    "coreVerb": "spread",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Spread the comments.",
+        "translation": "コメントを散らそう。"
+      },
+      "phase2": {
+        "sentence": "Spread the comments evenly across the screen.",
+        "translation": "コメントを画面全体にまんべんなく散らそう。",
+        "addedChunks": "evenly across the screenで散らし方（偏りなく）と範囲（画面全体）を加える"
+      },
+      "phase3": {
+        "sentence": "Spread the comments evenly, and keep them off the page.",
+        "translation": "コメントをまんべんなく散らし、ページの上には乗せないようにしよう。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "Comments spread evenly are easier to read than comments packed into one corner.",
+        "translation": "まんべんなく散らしたコメントは、一つの隅に詰め込まれたコメントより読みやすい。",
+        "comparison": "easier ... than"
+      },
+      "phase5": {
+        "sentence": "Spread the comments evenly across the screen.",
+        "translation": "コメントを画面全体にまんべんなく散らそう。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Spread the comments",
+          "function": "行動",
+          "translation": "コメントを散らそう"
+        },
+        {
+          "text": "evenly",
+          "function": "様態",
+          "translation": "まんべんなく"
+        },
+        {
+          "text": "across the screen",
+          "function": "場所",
+          "translation": "画面全体に"
+        },
+        {
+          "text": "so that they never cover",
+          "function": "目的",
+          "translation": "決して覆わないように"
+        },
+        {
+          "text": "the handwritten page",
+          "function": "対象",
+          "translation": "手書きのページを"
+        },
+        {
+          "text": "in the frame.",
+          "function": "場所",
+          "translation": "額縁の中の"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "文型",
+          "name": "命令文（動詞の原形で始める）",
+          "where": "Spread the comments",
+          "explanation": "主語を言わずに動詞の原形から始め、作業の指示を表す。spreadは原形・過去形・過去分詞が同じ形。",
+          "rule": "動詞の原形 + 目的語"
+        },
+        {
+          "category": "修飾",
+          "name": "様態の副詞 evenly",
+          "where": "Spread the comments evenly",
+          "explanation": "evenlyは「偏りなく、まんべんなく」。動詞と目的語の後に置き、散らし方を説明する。形容詞evenのままでは動詞を修飾できない。",
+          "rule": "動詞 + 目的語 + 副詞"
+        },
+        {
+          "category": "前置詞",
+          "name": "across + 範囲",
+          "where": "across the screen",
+          "explanation": "acrossは「〜の全体にわたって」。画面の一部ではなく端から端まで広げることを表す。",
+          "rule": "across + 場所の名詞"
+        },
+        {
+          "category": "接続",
+          "name": "so that + 主語 + 動詞（目的）",
+          "where": "so that they never cover",
+          "explanation": "「〜するように」。前の命令の目的を節で示す。theyは前のthe commentsを指す。",
+          "rule": "命令文 + so that + 主語 + 動詞"
+        },
+        {
+          "category": "否定",
+          "name": "頻度の副詞 never",
+          "where": "they never cover",
+          "explanation": "neverは「一度も〜ない」。一般動詞の前に置き、notより強く例外なしの否定を表す。",
+          "rule": "主語 + never + 動詞"
+        },
+        {
+          "category": "修飾",
+          "name": "前置詞句の後置修飾",
+          "where": "the handwritten page in the frame",
+          "explanation": "in the frameが後ろからpageを修飾し「額縁の中のページ」。守る対象を特定する。",
+          "rule": "名詞 + in + 場所"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Spread the comments even across the screen",
+          "correct": "Spread the comments evenly across the screen",
+          "why": "動詞spreadを修飾するので、形容詞evenではなく副詞evenlyにする。"
+        },
+        {
+          "wrong": "so that they never covers the handwritten page",
+          "correct": "so that they never cover the handwritten page",
+          "why": "主語theyは複数なので、動詞に三人称単数の-sを付けない。"
+        },
+        {
+          "wrong": "so that they don't never cover the handwritten page",
+          "correct": "so that they never cover the handwritten page",
+          "why": "neverだけで否定になるので、don'tと重ねると二重否定になる。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Scatter the comments over the whole screen, but keep them clear of the handwritten page.",
+          "translation": "コメントを画面全体に散らしつつ、手書きのページからは離しておこう。"
+        },
+        {
+          "text": "Let the comments flow everywhere except over the framed page.",
+          "translation": "額縁のページの上以外は、どこにでもコメントを流そう。"
+        },
+        {
+          "text": "Distribute the comments evenly, leaving the frame uncovered.",
+          "translation": "額縁を覆わないままにして、コメントを均等に配置しよう。"
+        }
+      ],
+      "parseTree": "V(Spread) O(the comments) [evenly] [across the screen] [so that S(they) [never] V(cover) O(the handwritten page [in the frame])]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "Spread the comments evenly",
+          "expanded": "because comments crowded into one area are hard to read",
+          "nuance": "一か所に固まったコメントは読みにくいからという理由。"
+        },
+        {
+          "original": "so that they never cover the handwritten page",
+          "expanded": "since the page is the main subject of the video",
+          "nuance": "ページが動画の主役だからという理由。"
+        },
+        {
+          "original": "across the screen",
+          "expanded": "so that the whole screen feels lively",
+          "nuance": "画面全体が賑やかに見えるようにという目的。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The comments are spread evenly across the screen so that the handwritten page is never covered.",
+          "translation": "手書きのページが決して覆われないように、コメントは画面全体にまんべんなく散らされる。",
+          "note": "コメントとページを主語にして受け身で言い換える。"
+        },
+        {
+          "type": "条件",
+          "sentence": "If the comments are spread evenly, they will not pile up on the handwritten page.",
+          "translation": "コメントをまんべんなく散らせば、手書きのページの上に積み重ならない。",
+          "note": "散らすことを条件、重ならないことを結果として表す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "An even spread of comments keeps the handwritten page visible.",
+          "translation": "コメントを均等に散らすことで、手書きのページが見えたままになる。",
+          "note": "「まんべんなく散らすこと」をan even spreadという名詞句にする。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "cover",
+            "alternatives": [
+              "hide",
+              "block"
+            ],
+            "nuance": "coverは上に重なって覆う。hideは見えなくすることに重点、blockは視界や通り道をふさぐ感じ。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "目的",
+            "sentence": "Place the labels carefully so that they never hide the chart.",
+            "translation": "ラベルがグラフを決して隠さないように、慎重に配置しよう。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Comments spread across the screen are less distracting than comments stacked in the center.",
+            "translation": "画面全体に散らしたコメントは、中央に積み重なったコメントより気が散りにくい。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a comment reaches the frame, move it to another row.",
+            "translation": "コメントが額縁にかかるなら、別の段へ移そう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What must stay visible is the handwritten page, not the comments.",
+            "translation": "見えたままにしなければならないのは、コメントではなく手書きのページだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Comments everywhere, never on the page.",
+            "translation": "コメントはどこにでも、ただしページの上には決して。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "命令文に様態の副詞evenlyと範囲のacrossを続け、so that節で目的を示す。neverで例外なしの否定をはっきりさせ、in the frameで守る対象を特定している。"
+    }
+  }
+]

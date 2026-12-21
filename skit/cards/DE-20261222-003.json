@@ -1,0 +1,75 @@
+{
+  "id": "card-DE-20261222-003",
+  "title": "弾幕は字をよけて流れる：中身の見えない核",
+  "scenes": [
+    {
+      "id": "de-1222-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "取り込みボタン、ポチッ！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……今の、何を取り込んだんだっけ？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "poke"
+        }
+      ]
+    },
+    {
+      "id": "de-1222-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 4,
+          "every": 0.3,
+          "at": "screen",
+          "say": [
+            "枠が尽きました！",
+            "次のAIへパス！",
+            "親方、お願いします！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "わたし、ボタン係です！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1222-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "中身はあとで聞いておきます！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

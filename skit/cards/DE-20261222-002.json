@@ -1,0 +1,70 @@
+{
+  "id": "card-DE-20261222-002",
+  "title": "弾幕は字をよけて流れる：よけて流れる",
+  "scenes": [
+    {
+      "id": "de-1222-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textTop"
+        },
+        {
+          "who": "pink",
+          "say": "はい、字の上は通行止めでーす！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "弾幕のみなさん、こちら迂回路です！",
+          "act": "wobble"
+        }
+      ]
+    },
+    {
+      "id": "de-1222-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.25,
+          "at": "edgeRight",
+          "say": [
+            "よけまーす",
+            "よけまーす",
+            "AA職人参上！"
+          ]
+        },
+        {
+          "who": "pink",
+          "act": "spin"
+        }
+      ]
+    },
+    {
+      "id": "de-1222-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "真ん中は静かにしておきます！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261222-001",
+  "title": "弾幕は字をよけて流れる：流れる声",
+  "scenes": [
+    {
+      "id": "de-1222-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "観客のみなさん、こんばんは！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……観客、猫さんしかいない！"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1222-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 6,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "うまい！",
+            "ここ好き",
+            "8888",
+            "初見です"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "全部わたしが書きました！",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1222-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "本物の観客、来るまで待ってます！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
