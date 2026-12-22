@@ -1,0 +1,77 @@
+{
+  "id": "card-DE-20261223-004",
+  "title": "無駄は後から決まる：つながる先",
+  "scenes": [
+    {
+      "id": "de-1223-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "ぜんぶ一本の線でつなぎま〜す！",
+          "act": "spin"
+        },
+        {
+          "enter": "cat",
+          "at": "overText"
+        },
+        {
+          "who": "pink",
+          "say": "……猫さんまでつながっちゃった！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "still"
+        }
+      ]
+    },
+    {
+      "id": "de-1223-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "つながった！",
+            "ここも！",
+            "線が長い！",
+            "どこまで〜？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "つなぐ先を決めるのは、わたしの手！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1223-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "線の続きは、また明日！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

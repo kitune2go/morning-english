@@ -1,0 +1,237 @@
+[
+  {
+    "_no": 275,
+    "_generatedAt": "2026-12-23T02:40:00+09:00",
+    "sentence": "Finish the core system first, so that the screens you have already built will not go to waste later.",
+    "phonetic": "フィニッシュ ザ コア システム ファースト、ソウ ザット ザ スクリーンズ ユー ハヴ オールレディ ビルト ウィル ノット ゴウ トゥ ウェイスト レイター。",
+    "japaneseTranslation": "すでに作った画面が後で無駄にならないように、まず中心の仕組みを完成させよう。",
+    "theme": "作りかけのものを抱えたまま次々に手を広げず、中心の仕組みから先に仕上げることで、すでに作った部分を後で無駄にしない作業の順番",
+    "coreVerb": "finish",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Finish the core system.",
+        "translation": "中心の仕組みを完成させよう。"
+      },
+      "phase2": {
+        "sentence": "Finish the core system first.",
+        "translation": "まず中心の仕組みを完成させよう。",
+        "addedChunks": "firstで順番（ほかの作業より先に）を加える"
+      },
+      "phase3": {
+        "sentence": "Finish the core system first, and then connect the screens to it.",
+        "translation": "まず中心の仕組みを完成させ、それから画面をそれにつなごう。",
+        "connector": "and then"
+      },
+      "phase4": {
+        "sentence": "Finishing the core first is less wasteful than polishing the screens first.",
+        "translation": "中心を先に仕上げるほうが、画面を先に磨くより無駄が少ない。",
+        "comparison": "less ... than"
+      },
+      "phase5": {
+        "sentence": "Finish the core system first.",
+        "translation": "まず中心の仕組みを完成させよう。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Finish the core system",
+          "function": "行動",
+          "translation": "中心の仕組みを完成させよう"
+        },
+        {
+          "text": "first,",
+          "function": "修飾",
+          "translation": "まず"
+        },
+        {
+          "text": "so that",
+          "function": "目的",
+          "translation": "〜するように"
+        },
+        {
+          "text": "the screens you have already built",
+          "function": "内容",
+          "translation": "すでに作った画面が"
+        },
+        {
+          "text": "will not go to waste",
+          "function": "結果",
+          "translation": "無駄にならない"
+        },
+        {
+          "text": "later.",
+          "function": "時間",
+          "translation": "後で"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "文型",
+          "name": "命令文（動詞の原形で始める）",
+          "where": "Finish the core system",
+          "explanation": "主語を言わずに動詞の原形から始め、作業の指示や提案を表す。",
+          "rule": "動詞の原形 + 目的語"
+        },
+        {
+          "category": "修飾",
+          "name": "順序の副詞 first",
+          "where": "the core system first",
+          "explanation": "firstは文末に置くと「（ほかより）先に、まず」。順番を決める働きをする。",
+          "rule": "動詞 + 目的語 + first"
+        },
+        {
+          "category": "接続",
+          "name": "so that + 主語 + will（目的）",
+          "where": "so that the screens ... will not go to waste",
+          "explanation": "「〜するように」。前の命令の目的を節で示す。未来の結果なのでwillを使う。",
+          "rule": "命令文 + so that + 主語 + will + 動詞"
+        },
+        {
+          "category": "修飾",
+          "name": "関係代名詞の省略",
+          "where": "the screens you have already built",
+          "explanation": "screensの後に目的格のthatが省略されている。you have already builtがscreensを後ろから修飾する。",
+          "rule": "名詞 + (that) + 主語 + 動詞"
+        },
+        {
+          "category": "時制",
+          "name": "現在完了（完了）",
+          "where": "you have already built",
+          "explanation": "have + 過去分詞で「もう作ってある」。alreadyはhaveと過去分詞の間に置く。",
+          "rule": "have + already + 過去分詞"
+        },
+        {
+          "category": "熟語",
+          "name": "go to waste",
+          "where": "will not go to waste",
+          "explanation": "「無駄になる」。goは「（ある状態に）なる」、wasteは不可算名詞で冠詞を付けない。",
+          "rule": "go to waste"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "so that the screens you have already built will not go to a waste",
+          "correct": "so that the screens you have already built will not go to waste",
+          "why": "go to wasteのwasteは不可算名詞として使うので、aを付けない。"
+        },
+        {
+          "wrong": "the screens you have built already will not go to waste",
+          "correct": "the screens you have already built will not go to waste",
+          "why": "文末のalreadyも誤りではないが、完了を示す基本の位置はhaveと過去分詞の間。"
+        },
+        {
+          "wrong": "Finish the core system first, so that the screens you have already build",
+          "correct": "Finish the core system first, so that the screens you have already built",
+          "why": "現在完了はhave + 過去分詞。buildの過去分詞はbuilt。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Complete the core first so that nothing you have built ends up wasted.",
+          "translation": "作ったものが一つも無駄に終わらないように、まず中心を完成させよう。"
+        },
+        {
+          "text": "Get the core working before anything else, or the screens may be wasted.",
+          "translation": "何より先に中心を動くようにしよう。さもないと画面が無駄になるかもしれない。"
+        },
+        {
+          "text": "Build the core first, and the screens you already have will still be useful.",
+          "translation": "まず中心を作れば、すでにある画面は役に立ち続ける。"
+        }
+      ],
+      "parseTree": "V(Finish) O(the core system) [first], [so that S(the screens [(that) you have already built]) V(will not go) [to waste] [later]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "Finish the core system first",
+          "expanded": "because every screen depends on the core system",
+          "nuance": "すべての画面が中心の仕組みに頼っているからという理由。"
+        },
+        {
+          "original": "so that the screens ... will not go to waste",
+          "expanded": "since screens without a working core cannot be used",
+          "nuance": "中心が動かなければ画面は使えないからという理由。"
+        },
+        {
+          "original": "later",
+          "expanded": "when you finally connect everything",
+          "nuance": "最後に全部をつなぐ時に、という時点の補足。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The core system should be finished first, so that the screens will not be wasted.",
+          "translation": "画面が無駄にされないように、中心の仕組みが先に完成させられるべきだ。",
+          "note": "仕組みと画面を主語にして受け身で言い換える。"
+        },
+        {
+          "type": "条件",
+          "sentence": "If you finish the core system first, the screens you have built will not go to waste.",
+          "translation": "中心の仕組みを先に完成させれば、作った画面は無駄にならない。",
+          "note": "先に仕上げることを条件、無駄にならないことを結果として表す。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Finishing the core first keeps the screens from going to waste.",
+          "translation": "中心を先に仕上げることが、画面を無駄にしないでおく。",
+          "note": "動名詞Finishingを主語にし、keep A from -ingで「Aが〜しないようにする」。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "go to waste",
+            "alternatives": [
+              "be wasted",
+              "end up unused"
+            ],
+            "nuance": "go to wasteは「せっかくのものが無駄になる」。be wastedは受け身で中立、end up unusedは「結局使われずに終わる」。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "目的",
+            "sentence": "Write the outline first so that the chapters you have drafted will fit together.",
+            "translation": "下書きした章がうまくつながるように、まず骨組みを書こう。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Building the core first takes longer at the start, but it wastes less work in the end.",
+            "translation": "中心を先に作ると最初は時間がかかるが、最後に無駄になる作業は少ない。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the core changes later, the screens may have to be rebuilt.",
+            "translation": "後で中心が変われば、画面を作り直さなければならないかもしれない。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "What decides whether the screens are wasted is the order of the work.",
+            "translation": "画面が無駄になるかどうかを決めるのは、作業の順番だ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Core first, screens later, nothing wasted.",
+            "translation": "中心が先、画面は後、無駄はなし。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "命令文に順序の副詞firstを添え、so that節で目的を示す。関係代名詞を省いたthe screens you have already builtと熟語go to wasteで、すでに作った部分を守るという狙いを一文にまとめている。"
+    }
+  }
+]

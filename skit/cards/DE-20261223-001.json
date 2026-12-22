@@ -1,0 +1,77 @@
+{
+  "id": "card-DE-20261223-001",
+  "title": "無駄は後から決まる：焚かれる光",
+  "scenes": [
+    {
+      "id": "de-1223-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "本日はお集まりいただき……",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……フラッシュ焚いてるの、わたしだった！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1223-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "カシャッ",
+            "カシャカシャ",
+            "こっち向いて！",
+            "重大発表！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "記者も観客も、ぜんぶ自前です！",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1223-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "会見、自作自演でおしまい！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

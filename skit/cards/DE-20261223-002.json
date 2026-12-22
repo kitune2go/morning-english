@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261223-002",
+  "title": "無駄は後から決まる：拾われる声",
+  "scenes": [
+    {
+      "id": "de-1223-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "流れていったコメント、虫取り網で回収〜！",
+          "act": "bounce"
+        },
+        {
+          "enter": "cat",
+          "at": "edgeLeft"
+        },
+        {
+          "who": "cat",
+          "act": "poke"
+        },
+        {
+          "who": "pink",
+          "say": "猫さん、それ食べ物じゃなくてアイデアの種！"
+        }
+      ]
+    },
+    {
+      "id": "de-1223-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "拾って〜",
+            "種です",
+            "次のネタ",
+            "芽が出た？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "観客に相談するアプリ作者、わたしです！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1223-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "拾った種、植木鉢に入れとくね！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

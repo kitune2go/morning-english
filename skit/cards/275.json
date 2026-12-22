@@ -1,0 +1,75 @@
+{
+  "id": "card-275",
+  "title": "No.275 中心から先に",
+  "scenes": [
+    {
+      "id": "275-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "見て見て、画面だけ百枚できた！"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……え、中身がない？　全部ハリボテ！？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "275-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 12
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "中心が先〜！",
+            "画面は後〜！",
+            "無駄にしない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "順番を守れば、ハリボテも役に立つ！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "275-bye",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "まず真ん中から仕上げてくるね！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

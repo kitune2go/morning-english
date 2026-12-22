@@ -109153,5 +109153,3400 @@
         }
       ]
     }
+  ],
+  "DE-20261223-001": [
+    {
+      "words": {
+        "i": {
+          "ja": "私（書き手本人）",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "asked": {
+          "ja": "頼んだ",
+          "pos": "動詞",
+          "lemma": "ask",
+          "form": "過去形（ask that + 節）",
+          "note": "過去形（ask that + 節）"
+        },
+        "that": {
+          "ja": "〜ということを（頼んだ内容を導く）",
+          "pos": "接続詞",
+          "lemma": "that",
+          "form": "名詞節を導く（ask の目的語）",
+          "note": "名詞節を導く（ask の目的語）"
+        },
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞（初めて話題に出る新しい版）",
+          "note": "不定冠詞（初めて話題に出る新しい版）"
+        },
+        "new": {
+          "ja": "新しい",
+          "pos": "形容詞",
+          "lemma": "new",
+          "form": "原級",
+          "note": "原級"
+        },
+        "version": {
+          "ja": "版",
+          "pos": "名詞",
+          "lemma": "version",
+          "form": "単数（that節の主語）",
+          "note": "単数（that節の主語）"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "所属を表す（動画の版）",
+          "note": "所属を表す（動画の版）"
+        },
+        "the": {
+          "ja": "その（例の）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（前に作った発表動画と、作業用のリポジトリを指す）",
+          "note": "定冠詞（前に作った発表動画と、作業用のリポジトリを指す）"
+        },
+        "framed-page": {
+          "ja": "額縁に入れたページの",
+          "pos": "形容詞",
+          "lemma": "framed-page",
+          "form": "複合形容詞（framed＋page。announcement を修飾）",
+          "note": "複合形容詞（framed＋page。announcement を修飾）"
+        },
+        "announcement": {
+          "ja": "発表",
+          "pos": "名詞",
+          "lemma": "announcement",
+          "form": "単数（video を修飾する名詞）",
+          "note": "単数（video を修飾する名詞）"
+        },
+        "video": {
+          "ja": "動画",
+          "pos": "名詞",
+          "lemma": "video",
+          "form": "単数",
+          "note": "単数"
+        },
+        "be": {
+          "ja": "〜される（受動態を作る）",
+          "pos": "助動詞",
+          "lemma": "be",
+          "form": "原形（要求の that節で使う仮定法現在。be pushed で受動態）",
+          "note": "原形（要求の that節で使う仮定法現在。be pushed で受動態）"
+        },
+        "pushed": {
+          "ja": "（リポジトリに）上げられる",
+          "pos": "動詞",
+          "lemma": "push",
+          "form": "過去分詞（be pushed の受動態。Git の push）",
+          "note": "過去分詞（be pushed の受動態。Git の push）"
+        },
+        "to": {
+          "ja": "〜へ",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "行き先を表す",
+          "note": "行き先を表す"
+        },
+        "repository": {
+          "ja": "リポジトリ（作品の置き場所）",
+          "pos": "名詞",
+          "lemma": "repository",
+          "form": "単数",
+          "note": "単数"
+        },
+        "be pushed": {
+          "ja": "上げられる",
+          "pos": "熟語・構文",
+          "lemma": "be pushed",
+          "form": "受動態（be + 過去分詞）",
+          "note": "受動態（be + 過去分詞）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "asked that a new version of the framed-page announcement video be pushed",
+          "ja": "動画の新しい版を上げてもらうよう頼んだ",
+          "pattern": "ask that + 主語 + 動詞の原形",
+          "note": "要求を表す that節では動詞が原形になる（仮定法現在）。be pushed は受動態で、上げる作業は他者（AI）がする"
+        }
+      ]
+    },
+    {
+      "words": {
+        "this": {
+          "ja": "この（今度の）",
+          "pos": "限定詞",
+          "lemma": "this",
+          "form": "指示形容詞（いま頼んだ新しい版を指す）",
+          "note": "指示形容詞（いま頼んだ新しい版を指す）"
+        },
+        "version": {
+          "ja": "版",
+          "pos": "名詞",
+          "lemma": "version",
+          "form": "単数（主語）",
+          "note": "単数（主語）"
+        },
+        "adds": {
+          "ja": "加える（付けている）",
+          "pos": "動詞",
+          "lemma": "add",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "camera": {
+          "ja": "カメラの",
+          "pos": "名詞",
+          "lemma": "camera",
+          "form": "単数（flashes を修飾する名詞）",
+          "note": "単数（flashes を修飾する名詞）"
+        },
+        "flashes": {
+          "ja": "フラッシュ（閃光）",
+          "pos": "名詞",
+          "lemma": "flash",
+          "form": "複数（flash + es）",
+          "note": "複数（flash + es）"
+        },
+        "and": {
+          "ja": "と",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "並列（二つの名詞句をつなぐ）",
+          "note": "並列（二つの名詞句をつなぐ）"
+        },
+        "shutter": {
+          "ja": "シャッターの",
+          "pos": "名詞",
+          "lemma": "shutter",
+          "form": "単数（sounds を修飾する名詞）",
+          "note": "単数（sounds を修飾する名詞）"
+        },
+        "sounds": {
+          "ja": "音",
+          "pos": "名詞",
+          "lemma": "sound",
+          "form": "複数",
+          "note": "複数"
+        },
+        "like": {
+          "ja": "〜のような",
+          "pos": "前置詞",
+          "lemma": "like",
+          "form": "類似を表す",
+          "note": "類似を表す"
+        },
+        "those": {
+          "ja": "それら（＝フラッシュと音）",
+          "pos": "代名詞",
+          "lemma": "those",
+          "form": "複数の指示代名詞（前の名詞の繰り返しを避ける）",
+          "note": "複数の指示代名詞（前の名詞の繰り返しを避ける）"
+        },
+        "at": {
+          "ja": "〜での",
+          "pos": "前置詞",
+          "lemma": "at",
+          "form": "場面・催しを表す",
+          "note": "場面・催しを表す"
+        },
+        "a": {
+          "ja": "ある（一般的な）",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞（特定しない記者会見）",
+          "note": "不定冠詞（特定しない記者会見）"
+        },
+        "press": {
+          "ja": "報道の",
+          "pos": "名詞",
+          "lemma": "press",
+          "form": "単数（conference を修飾する名詞）",
+          "note": "単数（conference を修飾する名詞）"
+        },
+        "conference": {
+          "ja": "会見",
+          "pos": "名詞",
+          "lemma": "conference",
+          "form": "単数",
+          "note": "単数"
+        },
+        "press conference": {
+          "ja": "記者会見",
+          "pos": "熟語・構文",
+          "lemma": "press conference",
+          "form": "複合名詞（単数）",
+          "note": "複合名詞（単数）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "like those at a press conference",
+          "ja": "記者会見でのそれ（フラッシュと音）のような",
+          "pattern": "like + those + 前置詞句",
+          "note": "those は camera flashes and shutter sounds を受け、同じ名詞を繰り返さない"
+        }
+      ]
+    },
+    {
+      "words": {
+        "white": {
+          "ja": "白い",
+          "pos": "形容詞",
+          "lemma": "white",
+          "form": "原級",
+          "note": "原級"
+        },
+        "light": {
+          "ja": "光",
+          "pos": "名詞",
+          "lemma": "light",
+          "form": "不可算（光そのもの）",
+          "note": "不可算（光そのもの）"
+        },
+        "bursts": {
+          "ja": "はじける",
+          "pos": "動詞",
+          "lemma": "burst",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "again": {
+          "ja": "再び",
+          "pos": "副詞",
+          "lemma": "again",
+          "form": "again and again の一部",
+          "note": "again and again の一部"
+        },
+        "and": {
+          "ja": "そして（並べてつなぐ）",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "並列（again and again の中と、三つの節の最後の前）",
+          "note": "並列（again and again の中と、三つの節の最後の前）"
+        },
+        "again and again": {
+          "ja": "何度も",
+          "pos": "熟語・構文",
+          "lemma": "again and again",
+          "form": "副詞句（繰り返し）",
+          "note": "副詞句（繰り返し）"
+        },
+        "the": {
+          "ja": "その（会見の場の）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（目の前の場面の音）",
+          "note": "定冠詞（目の前の場面の音）"
+        },
+        "clicking": {
+          "ja": "カシャカシャという音",
+          "pos": "名詞",
+          "lemma": "click",
+          "form": "動名詞由来の名詞（click + ing）",
+          "note": "動名詞由来の名詞（click + ing）"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "音の出どころを表す",
+          "note": "音の出どころを表す"
+        },
+        "shutters": {
+          "ja": "シャッター",
+          "pos": "名詞",
+          "lemma": "shutter",
+          "form": "複数",
+          "note": "複数"
+        },
+        "piles": {
+          "ja": "重なる",
+          "pos": "動詞",
+          "lemma": "pile",
+          "form": "現在形・三人称単数（piles up の一部）",
+          "note": "現在形・三人称単数（piles up の一部）"
+        },
+        "up": {
+          "ja": "積み上がって",
+          "pos": "副詞",
+          "lemma": "up",
+          "form": "piles up の一部（増えていく方向）",
+          "note": "piles up の一部（増えていく方向）"
+        },
+        "piles up": {
+          "ja": "積み重なる",
+          "pos": "熟語・構文",
+          "lemma": "pile up",
+          "form": "句動詞（現在形・三人称単数）",
+          "note": "句動詞（現在形・三人称単数）"
+        },
+        "danmaku": {
+          "ja": "弾幕（画面を流れるコメントの群れ）",
+          "pos": "名詞",
+          "lemma": "danmaku",
+          "form": "不可算（日本語由来の語）",
+          "note": "不可算（日本語由来の語）"
+        },
+        "flows": {
+          "ja": "流れる",
+          "pos": "動詞",
+          "lemma": "flow",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "over": {
+          "ja": "〜の上を",
+          "pos": "前置詞",
+          "lemma": "over",
+          "form": "上を覆って移動することを表す",
+          "note": "上を覆って移動することを表す"
+        },
+        "it": {
+          "ja": "それ（＝光と音の場面）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・目的格（over の目的語）",
+          "note": "三人称単数・目的格（over の目的語）"
+        },
+        "all": {
+          "ja": "全部",
+          "pos": "代名詞",
+          "lemma": "all",
+          "form": "it all で it を強める",
+          "note": "it all で it を強める"
+        },
+        "it all": {
+          "ja": "その全部",
+          "pos": "熟語・構文",
+          "lemma": "it all",
+          "form": "代名詞 + all（全体を強調）",
+          "note": "代名詞 + all（全体を強調）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "again and again",
+          "ja": "何度も",
+          "pattern": "again and again",
+          "note": "同じ語を and で重ねて繰り返しを表す副詞句"
+        },
+        {
+          "en": "the clicking of shutters piles up",
+          "ja": "シャッターの音が積み重なる",
+          "pattern": "pile up",
+          "note": "pile up は「積み重なる」。音が次々に重なっていく様子"
+        }
+      ]
+    },
+    {
+      "words": {
+        "a": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞（a single と a major announcement の二か所。どちらも数えられる名詞の前）",
+          "note": "不定冠詞（a single と a major announcement の二か所。どちらも数えられる名詞の前）"
+        },
+        "single": {
+          "ja": "たった一枚の",
+          "pos": "形容詞",
+          "lemma": "single",
+          "form": "原級（数の少なさを強める）",
+          "note": "原級（数の少なさを強める）"
+        },
+        "handwritten": {
+          "ja": "手書きの",
+          "pos": "形容詞",
+          "lemma": "handwritten",
+          "form": "過去分詞由来の形容詞（hand + written）",
+          "note": "過去分詞由来の形容詞（hand + written）"
+        },
+        "page": {
+          "ja": "ページ",
+          "pos": "名詞",
+          "lemma": "page",
+          "form": "単数（主語）",
+          "note": "単数（主語）"
+        },
+        "looks": {
+          "ja": "見える",
+          "pos": "動詞",
+          "lemma": "look",
+          "form": "現在形・三人称単数（look like の一部）",
+          "note": "現在形・三人称単数（look like の一部）"
+        },
+        "like": {
+          "ja": "〜のように",
+          "pos": "前置詞",
+          "lemma": "like",
+          "form": "look like の一部（類似）",
+          "note": "look like の一部（類似）"
+        },
+        "looks like": {
+          "ja": "〜のように見える",
+          "pos": "熟語・構文",
+          "lemma": "look like",
+          "form": "look like + 名詞（現在形・三人称単数）",
+          "note": "look like + 名詞（現在形・三人称単数）"
+        },
+        "major": {
+          "ja": "重大な",
+          "pos": "形容詞",
+          "lemma": "major",
+          "form": "原級",
+          "note": "原級"
+        },
+        "announcement": {
+          "ja": "発表",
+          "pos": "名詞",
+          "lemma": "announcement",
+          "form": "単数（like の目的語）",
+          "note": "単数（like の目的語）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "looks like a major announcement",
+          "ja": "重大な発表のように見える",
+          "pattern": "look like + 名詞",
+          "note": "look like の後には名詞が来る。形容詞なら look + 形容詞"
+        }
+      ]
+    },
+    {
+      "words": {
+        "yet": {
+          "ja": "けれど",
+          "pos": "接続詞",
+          "lemma": "yet",
+          "form": "逆接（文頭で前の内容に反する事実を示す）",
+          "note": "逆接（文頭で前の内容に反する事実を示す）"
+        },
+        "both": {
+          "ja": "両方とも",
+          "pos": "接続詞",
+          "lemma": "both",
+          "form": "both A and B の一部",
+          "note": "both A and B の一部"
+        },
+        "the": {
+          "ja": "その（いま述べた）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（動画の光とコメントを指す）",
+          "note": "定冠詞（動画の光とコメントを指す）"
+        },
+        "flashing": {
+          "ja": "光る（焚かれる）",
+          "pos": "形容詞",
+          "lemma": "flashing",
+          "form": "現在分詞由来の形容詞（flash + ing）",
+          "note": "現在分詞由来の形容詞（flash + ing）"
+        },
+        "lights": {
+          "ja": "光",
+          "pos": "名詞",
+          "lemma": "light",
+          "form": "複数（一つ一つのフラッシュ）",
+          "note": "複数（一つ一つのフラッシュ）"
+        },
+        "and": {
+          "ja": "と",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "both A and B の一部",
+          "note": "both A and B の一部"
+        },
+        "comments": {
+          "ja": "コメント",
+          "pos": "名詞",
+          "lemma": "comment",
+          "form": "複数",
+          "note": "複数"
+        },
+        "are": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "現在形・複数（主語は both A and B）",
+          "note": "現在形・複数（主語は both A and B）"
+        },
+        "devices": {
+          "ja": "仕掛け",
+          "pos": "名詞",
+          "lemma": "device",
+          "form": "複数",
+          "note": "複数"
+        },
+        "set": {
+          "ja": "用意された",
+          "pos": "動詞",
+          "lemma": "set",
+          "form": "過去分詞（set up の一部。原形・過去形・過去分詞が同形）",
+          "note": "過去分詞（set up の一部。原形・過去形・過去分詞が同形）"
+        },
+        "up": {
+          "ja": "整えて",
+          "pos": "副詞",
+          "lemma": "up",
+          "form": "set up の一部",
+          "note": "set up の一部"
+        },
+        "set up": {
+          "ja": "用意された（仕組まれた）",
+          "pos": "熟語・構文",
+          "lemma": "set up",
+          "form": "句動詞の過去分詞（devices を後ろから修飾）",
+          "note": "句動詞の過去分詞（devices を後ろから修飾）"
+        },
+        "on": {
+          "ja": "〜の側に",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "位置（側）を表す",
+          "note": "位置（側）を表す"
+        },
+        "my": {
+          "ja": "私の",
+          "pos": "限定詞",
+          "lemma": "my",
+          "form": "所有格（一人称単数）",
+          "note": "所有格（一人称単数）"
+        },
+        "own": {
+          "ja": "自分自身の",
+          "pos": "形容詞",
+          "lemma": "own",
+          "form": "my own で所有を強める",
+          "note": "my own で所有を強める"
+        },
+        "side": {
+          "ja": "側",
+          "pos": "名詞",
+          "lemma": "side",
+          "form": "単数",
+          "note": "単数"
+        },
+        "my own": {
+          "ja": "私自身の",
+          "pos": "熟語・構文",
+          "lemma": "my own",
+          "form": "所有格 + own（所有の強調）",
+          "note": "所有格 + own（所有の強調）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "both the flashing lights and the comments",
+          "ja": "光るフラッシュとコメントの両方",
+          "pattern": "both A and B",
+          "note": "both A and B が主語なので動詞は複数の are"
+        },
+        {
+          "en": "devices set up on my own side",
+          "ja": "自分の側で用意された仕掛け",
+          "pattern": "名詞 + 過去分詞句",
+          "note": "set up 以下が devices を後ろから修飾する"
+        }
+      ]
+    },
+    {
+      "words": {
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "plan": {
+          "ja": "〜するつもりだ",
+          "pos": "動詞",
+          "lemma": "plan",
+          "form": "現在形（plan to の一部）",
+          "note": "現在形（plan to の一部）"
+        },
+        "to": {
+          "ja": "〜すること（不定詞を作る）",
+          "pos": "不定詞マーカー",
+          "lemma": "to",
+          "form": "to不定詞（plan to + 原形）",
+          "note": "to不定詞（plan to + 原形）"
+        },
+        "plan to": {
+          "ja": "〜するつもりだ",
+          "pos": "熟語・構文",
+          "lemma": "plan to",
+          "form": "plan to + 動詞の原形",
+          "note": "plan to + 動詞の原形"
+        },
+        "build": {
+          "ja": "組み込む",
+          "pos": "動詞",
+          "lemma": "build",
+          "form": "原形（build A into B の一部）",
+          "note": "原形（build A into B の一部）"
+        },
+        "it": {
+          "ja": "それ（＝新しい版の発表機能）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・目的格",
+          "note": "三人称単数・目的格"
+        },
+        "into": {
+          "ja": "〜の中へ",
+          "pos": "前置詞",
+          "lemma": "into",
+          "form": "build A into B の一部（組み込む先）",
+          "note": "build A into B の一部（組み込む先）"
+        },
+        "the": {
+          "ja": "その（自分の）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（作っているアプリと最新版を指す）",
+          "note": "定冠詞（作っているアプリと最新版を指す）"
+        },
+        "app": {
+          "ja": "アプリ",
+          "pos": "名詞",
+          "lemma": "app",
+          "form": "単数",
+          "note": "単数"
+        },
+        "after": {
+          "ja": "〜してから",
+          "pos": "前置詞",
+          "lemma": "after",
+          "form": "後に動名詞を取る",
+          "note": "後に動名詞を取る"
+        },
+        "pulling": {
+          "ja": "取り込むこと",
+          "pos": "動詞",
+          "lemma": "pull",
+          "form": "動名詞（after の目的語。Git の pull）",
+          "note": "動名詞（after の目的語。Git の pull）"
+        },
+        "latest": {
+          "ja": "最新の",
+          "pos": "形容詞",
+          "lemma": "late",
+          "form": "最上級",
+          "note": "最上級"
+        },
+        "version": {
+          "ja": "版",
+          "pos": "名詞",
+          "lemma": "version",
+          "form": "単数",
+          "note": "単数"
+        },
+        "onto": {
+          "ja": "〜へ（〜の上に）",
+          "pos": "前置詞",
+          "lemma": "onto",
+          "form": "移動先を表す",
+          "note": "移動先を表す"
+        },
+        "my": {
+          "ja": "私の",
+          "pos": "限定詞",
+          "lemma": "my",
+          "form": "所有格",
+          "note": "所有格"
+        },
+        "own": {
+          "ja": "自分の",
+          "pos": "形容詞",
+          "lemma": "own",
+          "form": "my own で所有を強める",
+          "note": "my own で所有を強める"
+        },
+        "computer": {
+          "ja": "パソコン",
+          "pos": "名詞",
+          "lemma": "computer",
+          "form": "単数",
+          "note": "単数"
+        },
+        "my own": {
+          "ja": "自分自身の",
+          "pos": "熟語・構文",
+          "lemma": "my own",
+          "form": "所有格 + own（所有の強調）",
+          "note": "所有格 + own（所有の強調）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "build it into the app",
+          "ja": "それをアプリに組み込む",
+          "pattern": "build A into B",
+          "note": "A を B の一部として組み込む"
+        },
+        {
+          "en": "after pulling the latest version",
+          "ja": "最新版を取り込んでから",
+          "pattern": "after + 動名詞",
+          "note": "前置詞 after の後は動詞の -ing 形"
+        }
+      ]
+    },
+    {
+      "words": {
+        "so": {
+          "ja": "これまで（so far の一部）",
+          "pos": "副詞",
+          "lemma": "so",
+          "form": "so far の一部",
+          "note": "so far の一部"
+        },
+        "far": {
+          "ja": "ここまで（so far の一部）",
+          "pos": "副詞",
+          "lemma": "far",
+          "form": "so far の一部",
+          "note": "so far の一部"
+        },
+        "so far": {
+          "ja": "今のところ",
+          "pos": "熟語・構文",
+          "lemma": "so far",
+          "form": "副詞句（現在までの範囲）",
+          "note": "副詞句（現在までの範囲）"
+        },
+        "all": {
+          "ja": "すべての",
+          "pos": "限定詞",
+          "lemma": "all",
+          "form": "all the + 名詞",
+          "note": "all the + 名詞"
+        },
+        "the": {
+          "ja": "その（会場の）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（動画の中の会場を指す）",
+          "note": "定冠詞（動画の中の会場を指す）"
+        },
+        "excitement": {
+          "ja": "賑わい",
+          "pos": "名詞",
+          "lemma": "excitement",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "in": {
+          "ja": "〜の（〜の中の）",
+          "pos": "前置詞",
+          "lemma": "in",
+          "form": "場所（会場の中）",
+          "note": "場所（会場の中）"
+        },
+        "hall": {
+          "ja": "会場",
+          "pos": "名詞",
+          "lemma": "hall",
+          "form": "単数（動画の中の発表の場）",
+          "note": "単数（動画の中の発表の場）"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "現在形・三人称単数（主語は all the excitement）",
+          "note": "現在形・三人称単数（主語は all the excitement）"
+        },
+        "something": {
+          "ja": "もの",
+          "pos": "代名詞",
+          "lemma": "something",
+          "form": "不定代名詞（後ろの I prepared myself が修飾）",
+          "note": "不定代名詞（後ろの I prepared myself が修飾）"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格（関係詞が省略された節の主語）",
+          "note": "一人称単数・主格（関係詞が省略された節の主語）"
+        },
+        "prepared": {
+          "ja": "用意した",
+          "pos": "動詞",
+          "lemma": "prepare",
+          "form": "過去形",
+          "note": "過去形"
+        },
+        "myself": {
+          "ja": "自分で",
+          "pos": "代名詞",
+          "lemma": "myself",
+          "form": "再帰代名詞（強調用法：他人ではなく自分で）",
+          "note": "再帰代名詞（強調用法：他人ではなく自分で）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "something I prepared myself",
+          "ja": "自分で用意したもの",
+          "pattern": "名詞 + (that) + 主語 + 動詞",
+          "note": "目的格の関係代名詞が省略されている。myself は「自分で」の強調"
+        }
+      ]
+    }
+  ],
+  "DE-20261223-002": [
+    {
+      "words": {
+        "that": {
+          "ja": "その（あの）",
+          "pos": "限定詞",
+          "lemma": "that",
+          "form": "指示形容詞（前章と同じ日を指す）",
+          "note": "指示形容詞（前章と同じ日を指す）"
+        },
+        "day": {
+          "ja": "日",
+          "pos": "名詞",
+          "lemma": "day",
+          "form": "単数（that day で副詞のように時を表す）",
+          "note": "単数（that day で副詞のように時を表す）"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "came": {
+          "ja": "（考えが）出てきた",
+          "pos": "動詞",
+          "lemma": "come",
+          "form": "過去形（came up with の一部）",
+          "note": "過去形（came up with の一部）"
+        },
+        "up": {
+          "ja": "浮かんで",
+          "pos": "副詞",
+          "lemma": "up",
+          "form": "came up with の一部",
+          "note": "came up with の一部"
+        },
+        "with": {
+          "ja": "〜を",
+          "pos": "前置詞",
+          "lemma": "with",
+          "form": "came up with の一部",
+          "note": "came up with の一部"
+        },
+        "came up with": {
+          "ja": "〜を思いついた",
+          "pos": "熟語・構文",
+          "lemma": "come up with",
+          "form": "句動詞（過去形）",
+          "note": "句動詞（過去形）"
+        },
+        "one": {
+          "ja": "一つ",
+          "pos": "限定詞",
+          "lemma": "one",
+          "form": "数詞（one more の一部）",
+          "note": "数詞（one more の一部）"
+        },
+        "more": {
+          "ja": "さらに",
+          "pos": "形容詞",
+          "lemma": "many",
+          "form": "比較級（one more で「もう一つ」）",
+          "note": "比較級（one more で「もう一つ」）"
+        },
+        "one more": {
+          "ja": "もう一つの",
+          "pos": "熟語・構文",
+          "lemma": "one more",
+          "form": "数 + more",
+          "note": "数 + more"
+        },
+        "idea": {
+          "ja": "考え（思いつき）",
+          "pos": "名詞",
+          "lemma": "idea",
+          "form": "単数",
+          "note": "単数"
+        }
+      },
+      "phrases": [
+        {
+          "en": "came up with one more idea",
+          "ja": "もう一つの考えを思いついた",
+          "pattern": "come up with + 名詞",
+          "note": "考えや案を「思いつく」句動詞。三語で一つの他動詞として働く"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その（思いついた）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（前文の one more idea を指す）",
+          "note": "定冠詞（前文の one more idea を指す）"
+        },
+        "plan": {
+          "ja": "案",
+          "pos": "名詞",
+          "lemma": "plan",
+          "form": "単数（主語）",
+          "note": "単数（主語）"
+        },
+        "was": {
+          "ja": "〜だった",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "過去形・三人称単数",
+          "note": "過去形・三人称単数"
+        },
+        "to": {
+          "ja": "〜すること（不定詞を作る）",
+          "pos": "不定詞マーカー",
+          "lemma": "to",
+          "form": "名詞的用法のto不定詞（go, pick, feed の三つにかかる）",
+          "note": "名詞的用法のto不定詞（go, pick, feed の三つにかかる）"
+        },
+        "go": {
+          "ja": "進む",
+          "pos": "動詞",
+          "lemma": "go",
+          "form": "原形（to不定詞）",
+          "note": "原形（to不定詞）"
+        },
+        "one": {
+          "ja": "一つの",
+          "pos": "限定詞",
+          "lemma": "one",
+          "form": "数詞",
+          "note": "数詞"
+        },
+        "step": {
+          "ja": "段階（一歩）",
+          "pos": "名詞",
+          "lemma": "step",
+          "form": "単数",
+          "note": "単数"
+        },
+        "further": {
+          "ja": "さらに先へ",
+          "pos": "副詞",
+          "lemma": "far",
+          "form": "比較級（程度がさらに進むこと）",
+          "note": "比較級（程度がさらに進むこと）"
+        },
+        "go one step further": {
+          "ja": "もう一歩先へ進む",
+          "pos": "熟語・構文",
+          "lemma": "go one step further",
+          "form": "慣用句（動詞の原形）",
+          "note": "慣用句（動詞の原形）"
+        },
+        "pick": {
+          "ja": "拾う",
+          "pos": "動詞",
+          "lemma": "pick",
+          "form": "原形（pick up の一部。to が共通でかかる）",
+          "note": "原形（pick up の一部。to が共通でかかる）"
+        },
+        "up": {
+          "ja": "拾い上げて",
+          "pos": "副詞",
+          "lemma": "up",
+          "form": "pick up の一部",
+          "note": "pick up の一部"
+        },
+        "pick up": {
+          "ja": "拾い上げる",
+          "pos": "熟語・構文",
+          "lemma": "pick up",
+          "form": "句動詞（原形）",
+          "note": "句動詞（原形）"
+        },
+        "niconico-style": {
+          "ja": "ニコニコ動画風の",
+          "pos": "形容詞",
+          "lemma": "Niconico-style",
+          "form": "複合形容詞（Niconico＋style）",
+          "note": "複合形容詞（Niconico＋style）"
+        },
+        "comments": {
+          "ja": "コメント",
+          "pos": "名詞",
+          "lemma": "comment",
+          "form": "複数（pick up の目的語）",
+          "note": "複数（pick up の目的語）"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格（目的格の関係代名詞が省略された節の主語）",
+          "note": "一人称単数・主格（目的格の関係代名詞が省略された節の主語）"
+        },
+        "had": {
+          "ja": "〜させた",
+          "pos": "動詞",
+          "lemma": "have",
+          "form": "過去形（使役 have + 人 + 原形）",
+          "note": "過去形（使役 have + 人 + 原形）"
+        },
+        "an": {
+          "ja": "一つの（ある）",
+          "pos": "冠詞",
+          "lemma": "an",
+          "form": "不定冠詞（母音で始まる AI の前）",
+          "note": "不定冠詞（母音で始まる AI の前）"
+        },
+        "ai": {
+          "ja": "AI",
+          "pos": "名詞",
+          "lemma": "AI",
+          "form": "単数（使役の相手）",
+          "note": "単数（使役の相手）"
+        },
+        "write": {
+          "ja": "書く",
+          "pos": "動詞",
+          "lemma": "write",
+          "form": "原形（使役 have の後なので to なし）",
+          "note": "原形（使役 have の後なので to なし）"
+        },
+        "had an ai write": {
+          "ja": "AIに書かせた",
+          "pos": "熟語・構文",
+          "lemma": "have + 人 + 原形",
+          "form": "使役（過去形）",
+          "note": "使役（過去形）"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "並列（三つ目の動作をつなぐ）",
+          "note": "並列（三つ目の動作をつなぐ）"
+        },
+        "feed": {
+          "ja": "回す（材料として与える）",
+          "pos": "動詞",
+          "lemma": "feed",
+          "form": "原形（feed A into B。to が共通でかかる）",
+          "note": "原形（feed A into B。to が共通でかかる）"
+        },
+        "them": {
+          "ja": "それら（＝AIが書いたコメント）",
+          "pos": "代名詞",
+          "lemma": "they",
+          "form": "三人称複数・目的格",
+          "note": "三人称複数・目的格"
+        },
+        "into": {
+          "ja": "〜へ",
+          "pos": "前置詞",
+          "lemma": "into",
+          "form": "feed A into B の一部（材料を入れる先）",
+          "note": "feed A into B の一部（材料を入れる先）"
+        },
+        "my": {
+          "ja": "私の",
+          "pos": "限定詞",
+          "lemma": "my",
+          "form": "所有格",
+          "note": "所有格"
+        },
+        "next": {
+          "ja": "次の",
+          "pos": "形容詞",
+          "lemma": "next",
+          "form": "原級",
+          "note": "原級"
+        },
+        "idea": {
+          "ja": "アイデア",
+          "pos": "名詞",
+          "lemma": "idea",
+          "form": "単数",
+          "note": "単数"
+        }
+      },
+      "phrases": [
+        {
+          "en": "go one step further",
+          "ja": "もう一歩先へ進む",
+          "pattern": "go one step further",
+          "note": "further は far の比較級。今ある段階のさらに先へ進むこと"
+        },
+        {
+          "en": "the Niconico-style comments I had an AI write",
+          "ja": "AIに書かせたニコニコ動画風のコメント",
+          "pattern": "名詞 + 主語 + have + 人 + 原形",
+          "note": "comments の後に関係代名詞 that が省略されている。have an AI write は使役"
+        },
+        {
+          "en": "feed them into my next idea",
+          "ja": "それらを次のアイデアへ回す",
+          "pattern": "feed A into B",
+          "note": "A を材料として B に入れる"
+        }
+      ]
+    },
+    {
+      "words": {
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "have": {
+          "ja": "（現在完了を作る）",
+          "pos": "助動詞",
+          "lemma": "have",
+          "form": "現在形（have not started で現在完了の否定）",
+          "note": "現在形（have not started で現在完了の否定）"
+        },
+        "not": {
+          "ja": "〜ない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "否定"
+        },
+        "started": {
+          "ja": "取りかかった",
+          "pos": "動詞",
+          "lemma": "start",
+          "form": "過去分詞（現在完了。started on の一部）",
+          "note": "過去分詞（現在完了。started on の一部）"
+        },
+        "on": {
+          "ja": "〜に（取りかかる対象）",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "start on の一部",
+          "note": "start on の一部"
+        },
+        "started on": {
+          "ja": "〜に手を付けた",
+          "pos": "熟語・構文",
+          "lemma": "start on",
+          "form": "句動詞（過去分詞）",
+          "note": "句動詞（過去分詞）"
+        },
+        "it": {
+          "ja": "それ（＝その案）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・目的格",
+          "note": "三人称単数・目的格"
+        },
+        "yet": {
+          "ja": "まだ",
+          "pos": "副詞",
+          "lemma": "yet",
+          "form": "否定文で「まだ〜ない」",
+          "note": "否定文で「まだ〜ない」"
+        },
+        "but": {
+          "ja": "けれど",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "逆接",
+          "note": "逆接"
+        },
+        "this": {
+          "ja": "この",
+          "pos": "限定詞",
+          "lemma": "this",
+          "form": "指示形容詞（いまの思いつきを指す）",
+          "note": "指示形容詞（いまの思いつきを指す）"
+        },
+        "thought": {
+          "ja": "思いつき",
+          "pos": "名詞",
+          "lemma": "thought",
+          "form": "単数（主語。think の過去形と同じ形の名詞）",
+          "note": "単数（主語。think の過去形と同じ形の名詞）"
+        },
+        "reverses": {
+          "ja": "逆にする",
+          "pos": "動詞",
+          "lemma": "reverse",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（向きと仕掛けを特定する）",
+          "note": "定冠詞（向きと仕掛けを特定する）"
+        },
+        "direction": {
+          "ja": "向き",
+          "pos": "名詞",
+          "lemma": "direction",
+          "form": "単数",
+          "note": "単数"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "所属",
+          "note": "所属"
+        },
+        "whole": {
+          "ja": "全体の",
+          "pos": "形容詞",
+          "lemma": "whole",
+          "form": "原級",
+          "note": "原級"
+        },
+        "device": {
+          "ja": "仕掛け",
+          "pos": "名詞",
+          "lemma": "device",
+          "form": "単数（弾幕を生む仕組み）",
+          "note": "単数（弾幕を生む仕組み）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "I have not started on it yet",
+          "ja": "まだそれに手を付けていない",
+          "pattern": "have not + 過去分詞 + yet",
+          "note": "現在完了の否定と yet で「まだ〜していない」"
+        }
+      ]
+    },
+    {
+      "words": {
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "had": {
+          "ja": "（過去完了を作る）",
+          "pos": "助動詞",
+          "lemma": "have",
+          "form": "過去形（had made で過去完了）",
+          "note": "過去形（had made で過去完了）"
+        },
+        "made": {
+          "ja": "作った",
+          "pos": "動詞",
+          "lemma": "make",
+          "form": "過去分詞（過去完了）",
+          "note": "過去分詞（過去完了）"
+        },
+        "the": {
+          "ja": "その（例の）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（弾幕と画面を指す）",
+          "note": "定冠詞（弾幕と画面を指す）"
+        },
+        "danmaku": {
+          "ja": "弾幕",
+          "pos": "名詞",
+          "lemma": "danmaku",
+          "form": "不可算（日本語由来の語）",
+          "note": "不可算（日本語由来の語）"
+        },
+        "as": {
+          "ja": "〜として",
+          "pos": "前置詞",
+          "lemma": "as",
+          "form": "役割・資格を表す",
+          "note": "役割・資格を表す"
+        },
+        "decoration": {
+          "ja": "飾り",
+          "pos": "名詞",
+          "lemma": "decoration",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "to": {
+          "ja": "〜するための（不定詞を作る）",
+          "pos": "不定詞マーカー",
+          "lemma": "to",
+          "form": "目的を表すto不定詞",
+          "note": "目的を表すto不定詞"
+        },
+        "liven": {
+          "ja": "賑わす",
+          "pos": "動詞",
+          "lemma": "liven",
+          "form": "原形（liven up の一部）",
+          "note": "原形（liven up の一部）"
+        },
+        "up": {
+          "ja": "活気づけて",
+          "pos": "副詞",
+          "lemma": "up",
+          "form": "liven up の一部",
+          "note": "liven up の一部"
+        },
+        "liven up": {
+          "ja": "賑やかにする",
+          "pos": "熟語・構文",
+          "lemma": "liven up",
+          "form": "句動詞（原形）",
+          "note": "句動詞（原形）"
+        },
+        "screen": {
+          "ja": "画面",
+          "pos": "名詞",
+          "lemma": "screen",
+          "form": "単数",
+          "note": "単数"
+        }
+      },
+      "phrases": [
+        {
+          "en": "as decoration to liven up the screen",
+          "ja": "画面を賑やかにするための飾りとして",
+          "pattern": "as + 名詞 + to不定詞",
+          "note": "as は「〜として」。to liven up は目的を表す"
+        }
+      ]
+    },
+    {
+      "words": {
+        "those": {
+          "ja": "それらの",
+          "pos": "限定詞",
+          "lemma": "those",
+          "form": "指示形容詞（複数。弾幕の言葉を指す）",
+          "note": "指示形容詞（複数。弾幕の言葉を指す）"
+        },
+        "words": {
+          "ja": "言葉",
+          "pos": "名詞",
+          "lemma": "word",
+          "form": "複数（主語）",
+          "note": "複数（主語）"
+        },
+        "were": {
+          "ja": "（受動態を作る）",
+          "pos": "助動詞",
+          "lemma": "be",
+          "form": "過去形・複数（were written で受動態）",
+          "note": "過去形・複数（were written で受動態）"
+        },
+        "written": {
+          "ja": "書かれた",
+          "pos": "動詞",
+          "lemma": "write",
+          "form": "過去分詞（受動態）",
+          "note": "過去分詞（受動態）"
+        },
+        "on": {
+          "ja": "〜に基づいて",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "on the assumption that の一部",
+          "note": "on the assumption that の一部"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（前提と、左の端を特定）",
+          "note": "定冠詞（前提と、左の端を特定）"
+        },
+        "assumption": {
+          "ja": "前提",
+          "pos": "名詞",
+          "lemma": "assumption",
+          "form": "単数",
+          "note": "単数"
+        },
+        "that": {
+          "ja": "〜という（前提の中身を示す）",
+          "pos": "接続詞",
+          "lemma": "that",
+          "form": "同格の that（assumption の内容）",
+          "note": "同格の that（assumption の内容）"
+        },
+        "on the assumption that": {
+          "ja": "〜という前提で",
+          "pos": "熟語・構文",
+          "lemma": "on the assumption that",
+          "form": "前置詞句 + 同格節",
+          "note": "前置詞句 + 同格節"
+        },
+        "they": {
+          "ja": "それら（＝その言葉）",
+          "pos": "代名詞",
+          "lemma": "they",
+          "form": "三人称複数・主格",
+          "note": "三人称複数・主格"
+        },
+        "would": {
+          "ja": "〜だろう",
+          "pos": "助動詞",
+          "lemma": "will",
+          "form": "過去形（過去から見た未来）",
+          "note": "過去形（過去から見た未来）"
+        },
+        "be": {
+          "ja": "（受動態を作る）",
+          "pos": "助動詞",
+          "lemma": "be",
+          "form": "原形（would be skimmed で受動態）",
+          "note": "原形（would be skimmed で受動態）"
+        },
+        "skimmed": {
+          "ja": "読み流される",
+          "pos": "動詞",
+          "lemma": "skim",
+          "form": "過去分詞（受動態）",
+          "note": "過去分詞（受動態）"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "並列",
+          "note": "並列"
+        },
+        "then": {
+          "ja": "そのあと",
+          "pos": "副詞",
+          "lemma": "then",
+          "form": "順序",
+          "note": "順序"
+        },
+        "slide": {
+          "ja": "滑っていく",
+          "pos": "動詞",
+          "lemma": "slide",
+          "form": "原形（would に続く）",
+          "note": "原形（would に続く）"
+        },
+        "away": {
+          "ja": "去って",
+          "pos": "副詞",
+          "lemma": "away",
+          "form": "slide away の一部",
+          "note": "slide away の一部"
+        },
+        "slide away": {
+          "ja": "滑るように去る",
+          "pos": "熟語・構文",
+          "lemma": "slide away",
+          "form": "句動詞（原形）",
+          "note": "句動詞（原形）"
+        },
+        "off": {
+          "ja": "〜から外へ",
+          "pos": "前置詞",
+          "lemma": "off",
+          "form": "離れることを表す",
+          "note": "離れることを表す"
+        },
+        "left": {
+          "ja": "左の",
+          "pos": "形容詞",
+          "lemma": "left",
+          "form": "原級",
+          "note": "原級"
+        },
+        "edge": {
+          "ja": "端",
+          "pos": "名詞",
+          "lemma": "edge",
+          "form": "単数",
+          "note": "単数"
+        }
+      },
+      "phrases": [
+        {
+          "en": "on the assumption that they would be skimmed",
+          "ja": "読み流されるという前提で",
+          "pattern": "on the assumption that + 節",
+          "note": "that は assumption の中身を示す同格の接続詞。would は過去から見た未来"
+        }
+      ]
+    },
+    {
+      "words": {
+        "if": {
+          "ja": "もし〜なら",
+          "pos": "接続詞",
+          "lemma": "if",
+          "form": "条件",
+          "note": "条件"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "pick": {
+          "ja": "拾う",
+          "pos": "動詞",
+          "lemma": "pick",
+          "form": "現在形（pick ... up の一部）",
+          "note": "現在形（pick ... up の一部）"
+        },
+        "them": {
+          "ja": "それら（＝流れ去るはずの言葉）",
+          "pos": "代名詞",
+          "lemma": "they",
+          "form": "三人称複数・目的格（pick と read の目的語）",
+          "note": "三人称複数・目的格（pick と read の目的語）"
+        },
+        "up": {
+          "ja": "拾い上げて",
+          "pos": "副詞",
+          "lemma": "up",
+          "form": "pick ... up の一部（目的語が代名詞なので間に入る）",
+          "note": "pick ... up の一部（目的語が代名詞なので間に入る）"
+        },
+        "pick them up": {
+          "ja": "それらを拾い上げる",
+          "pos": "熟語・構文",
+          "lemma": "pick up",
+          "form": "句動詞（代名詞の目的語は pick と up の間に置く）",
+          "note": "句動詞（代名詞の目的語は pick と up の間に置く）"
+        },
+        "and": {
+          "ja": "そして",
+          "pos": "接続詞",
+          "lemma": "and",
+          "form": "並列",
+          "note": "並列"
+        },
+        "read": {
+          "ja": "読む",
+          "pos": "動詞",
+          "lemma": "read",
+          "form": "現在形（条件節の中）",
+          "note": "現在形（条件節の中）"
+        },
+        "again": {
+          "ja": "もう一度",
+          "pos": "副詞",
+          "lemma": "again",
+          "form": "反復",
+          "note": "反復"
+        },
+        "the": {
+          "ja": "その（例の）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（前に出た飾り）",
+          "note": "定冠詞（前に出た飾り）"
+        },
+        "decoration": {
+          "ja": "飾り",
+          "pos": "名詞",
+          "lemma": "decoration",
+          "form": "単数扱い（主語）",
+          "note": "単数扱い（主語）"
+        },
+        "turns": {
+          "ja": "変わる",
+          "pos": "動詞",
+          "lemma": "turn",
+          "form": "現在形・三人称単数（turns into の一部）",
+          "note": "現在形・三人称単数（turns into の一部）"
+        },
+        "into": {
+          "ja": "〜に",
+          "pos": "前置詞",
+          "lemma": "into",
+          "form": "turn into の一部（変化の結果）",
+          "note": "turn into の一部（変化の結果）"
+        },
+        "turns into": {
+          "ja": "〜に変わる",
+          "pos": "熟語・構文",
+          "lemma": "turn into",
+          "form": "句動詞（現在形・三人称単数）",
+          "note": "句動詞（現在形・三人称単数）"
+        },
+        "seeds": {
+          "ja": "種",
+          "pos": "名詞",
+          "lemma": "seed",
+          "form": "複数（比喩：次のアイデアの元）",
+          "note": "複数（比喩：次のアイデアの元）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "If I pick them up and read them again",
+          "ja": "それらを拾い上げて読み直すなら",
+          "pattern": "If + 主語 + 現在形",
+          "note": "実現しうる条件なので現在形。pick them up は代名詞を間に挟む"
+        },
+        {
+          "en": "the decoration turns into seeds",
+          "ja": "飾りが種に変わる",
+          "pattern": "turn into + 名詞",
+          "note": "「〜に変わる」。変化の結果を into で示す"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（自分が作った観客、最初の相手を特定）",
+          "note": "定冠詞（自分が作った観客、最初の相手を特定）"
+        },
+        "audience": {
+          "ja": "観客",
+          "pos": "名詞",
+          "lemma": "audience",
+          "form": "単数（集合名詞）",
+          "note": "単数（集合名詞）"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格（省略された関係詞節と before 節の主語）",
+          "note": "一人称単数・主格（省略された関係詞節と before 節の主語）"
+        },
+        "built": {
+          "ja": "作った",
+          "pos": "動詞",
+          "lemma": "build",
+          "form": "過去形（audience (that) I built）",
+          "note": "過去形（audience (that) I built）"
+        },
+        "might": {
+          "ja": "〜かもしれない",
+          "pos": "助動詞",
+          "lemma": "might",
+          "form": "may の過去形（弱い推量）",
+          "note": "may の過去形（弱い推量）"
+        },
+        "before": {
+          "ja": "〜する前に",
+          "pos": "接続詞",
+          "lemma": "before",
+          "form": "時を表す",
+          "note": "時を表す"
+        },
+        "know": {
+          "ja": "気づく",
+          "pos": "動詞",
+          "lemma": "know",
+          "form": "現在形",
+          "note": "現在形"
+        },
+        "it": {
+          "ja": "そのこと（状況）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・目的格（漠然とした状況を指す）",
+          "note": "三人称単数・目的格（漠然とした状況を指す）"
+        },
+        "before i know it": {
+          "ja": "いつの間にか",
+          "pos": "熟語・構文",
+          "lemma": "before I know it",
+          "form": "慣用句（気づく前に）",
+          "note": "慣用句（気づく前に）"
+        },
+        "become": {
+          "ja": "〜になる",
+          "pos": "動詞",
+          "lemma": "become",
+          "form": "原形（might の後）",
+          "note": "原形（might の後）"
+        },
+        "first": {
+          "ja": "最初の",
+          "pos": "形容詞",
+          "lemma": "first",
+          "form": "序数",
+          "note": "序数"
+        },
+        "partner": {
+          "ja": "相手",
+          "pos": "名詞",
+          "lemma": "partner",
+          "form": "単数",
+          "note": "単数"
+        },
+        "consult": {
+          "ja": "相談する",
+          "pos": "動詞",
+          "lemma": "consult",
+          "form": "現在形（partner (whom) I consult）",
+          "note": "現在形（partner (whom) I consult）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "before I know it",
+          "ja": "いつの間にか",
+          "pattern": "before + 主語 + know it",
+          "note": "気づく前に、という慣用句。文中に挿入している"
+        },
+        {
+          "en": "the first partner I consult",
+          "ja": "私が相談する最初の相手",
+          "pattern": "名詞 + 主語 + 動詞",
+          "note": "目的格の関係代名詞が省略されている"
+        }
+      ]
+    }
+  ],
+  "DE-20261223-003": [
+    {
+      "words": {
+        "on": {
+          "ja": "〜に（日を表す）",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "特定の日を表す",
+          "note": "特定の日を表す"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（the same の一部）",
+          "note": "定冠詞（the same の一部）"
+        },
+        "same": {
+          "ja": "同じ",
+          "pos": "形容詞",
+          "lemma": "same",
+          "form": "the same + 名詞",
+          "note": "the same + 名詞"
+        },
+        "day": {
+          "ja": "日",
+          "pos": "名詞",
+          "lemma": "day",
+          "form": "単数",
+          "note": "単数"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "also": {
+          "ja": "〜も",
+          "pos": "副詞",
+          "lemma": "also",
+          "form": "追加",
+          "note": "追加"
+        },
+        "thought": {
+          "ja": "考えた",
+          "pos": "動詞",
+          "lemma": "think",
+          "form": "過去形（thought about の一部）",
+          "note": "過去形（thought about の一部）"
+        },
+        "about": {
+          "ja": "〜について",
+          "pos": "前置詞",
+          "lemma": "about",
+          "form": "話題",
+          "note": "話題"
+        },
+        "thought about": {
+          "ja": "〜について考えた",
+          "pos": "熟語・構文",
+          "lemma": "think about",
+          "form": "動詞 + 前置詞（過去形）",
+          "note": "動詞 + 前置詞（過去形）"
+        },
+        "my": {
+          "ja": "私の",
+          "pos": "限定詞",
+          "lemma": "my",
+          "form": "所有格",
+          "note": "所有格"
+        },
+        "system": {
+          "ja": "仕組み",
+          "pos": "名詞",
+          "lemma": "system",
+          "form": "単数",
+          "note": "単数"
+        },
+        "for": {
+          "ja": "〜のための",
+          "pos": "前置詞",
+          "lemma": "for",
+          "form": "用途",
+          "note": "用途"
+        },
+        "making": {
+          "ja": "作ること",
+          "pos": "動詞",
+          "lemma": "make",
+          "form": "動名詞（for の目的語）",
+          "note": "動名詞（for の目的語）"
+        },
+        "d": {
+          "ja": "3D（立体の）の D",
+          "pos": "形容詞",
+          "lemma": "3D",
+          "form": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）",
+          "note": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）"
+        },
+        "models": {
+          "ja": "モデル",
+          "pos": "名詞",
+          "lemma": "model",
+          "form": "複数",
+          "note": "複数"
+        },
+        "which": {
+          "ja": "それ（＝その仕組み）を",
+          "pos": "関係代名詞",
+          "lemma": "which",
+          "form": "非制限用法・目的格（先行詞は my system）",
+          "note": "非制限用法・目的格（先行詞は my system）"
+        },
+        "have": {
+          "ja": "（現在完了を作る）",
+          "pos": "助動詞",
+          "lemma": "have",
+          "form": "現在形（have left で現在完了）",
+          "note": "現在形（have left で現在完了）"
+        },
+        "left": {
+          "ja": "〜のままにしてきた",
+          "pos": "動詞",
+          "lemma": "leave",
+          "form": "過去分詞（leave O C「OをCのままにする」）",
+          "note": "過去分詞（leave O C「OをCのままにする」）"
+        },
+        "half-finished": {
+          "ja": "作りかけの",
+          "pos": "形容詞",
+          "lemma": "half-finished",
+          "form": "複合形容詞（half＋finished。left の補語）",
+          "note": "複合形容詞（half＋finished。left の補語）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "my system for making 3D models",
+          "ja": "3Dモデルを作るための自分の仕組み",
+          "pattern": "名詞 + for + 動名詞",
+          "note": "for making で用途を表す"
+        },
+        {
+          "en": "which I have left half-finished",
+          "ja": "それを作りかけのままにしてある",
+          "pattern": ", which + 主語 + leave O C",
+          "note": "コンマ付きの which は補足説明（非制限用法）。leave O C は「O を C の状態のままにする」"
+        }
+      ]
+    },
+    {
+      "words": {
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "really": {
+          "ja": "本当に",
+          "pos": "副詞",
+          "lemma": "really",
+          "form": "強調",
+          "note": "強調"
+        },
+        "want": {
+          "ja": "〜したい",
+          "pos": "動詞",
+          "lemma": "want",
+          "form": "現在形（want to の一部）",
+          "note": "現在形（want to の一部）"
+        },
+        "to": {
+          "ja": "〜すること（不定詞を作る）",
+          "pos": "不定詞マーカー",
+          "lemma": "to",
+          "form": "to不定詞（want to + 原形）",
+          "note": "to不定詞（want to + 原形）"
+        },
+        "want to": {
+          "ja": "〜したい",
+          "pos": "熟語・構文",
+          "lemma": "want to",
+          "form": "want to + 動詞の原形",
+          "note": "want to + 動詞の原形"
+        },
+        "finish": {
+          "ja": "完成させる",
+          "pos": "動詞",
+          "lemma": "finish",
+          "form": "原形",
+          "note": "原形"
+        },
+        "this": {
+          "ja": "この",
+          "pos": "限定詞",
+          "lemma": "this",
+          "form": "指示形容詞（this one）",
+          "note": "指示形容詞（this one）"
+        },
+        "one": {
+          "ja": "もの（＝この仕組み）",
+          "pos": "代名詞",
+          "lemma": "one",
+          "form": "前に出た system の繰り返しを避ける",
+          "note": "前に出た system の繰り返しを避ける"
+        },
+        "it": {
+          "ja": "（時を表す主語）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "形式的な主語（時の it）",
+          "note": "形式的な主語（時の it）"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "about": {
+          "ja": "そろそろ（ほぼ）",
+          "pos": "副詞",
+          "lemma": "about",
+          "form": "it is about time の一部",
+          "note": "it is about time の一部"
+        },
+        "time": {
+          "ja": "頃合い",
+          "pos": "名詞",
+          "lemma": "time",
+          "form": "単数",
+          "note": "単数"
+        },
+        "it is about time": {
+          "ja": "もうそういう頃合いだ",
+          "pos": "熟語・構文",
+          "lemma": "it is about time",
+          "form": "慣用表現（さすがにもう〜すべき時だ）",
+          "note": "慣用表現（さすがにもう〜すべき時だ）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "it is about time",
+          "ja": "もうそういう頃合いだ",
+          "pattern": "It is about time (+ 主語 + 過去形)",
+          "note": "「そろそろ〜してもいい頃だ」。ここでは節を省き、日本語の「さすがに」の感覚を表す"
+        }
+      ]
+    },
+    {
+      "words": {
+        "so": {
+          "ja": "だから",
+          "pos": "接続詞",
+          "lemma": "so",
+          "form": "結果",
+          "note": "結果"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "chose": {
+          "ja": "選んだ（決めた）",
+          "pos": "動詞",
+          "lemma": "choose",
+          "form": "過去形",
+          "note": "過去形"
+        },
+        "an": {
+          "ja": "一つの",
+          "pos": "冠詞",
+          "lemma": "an",
+          "form": "不定冠詞（母音で始まる order の前）",
+          "note": "不定冠詞（母音で始まる order の前）"
+        },
+        "order": {
+          "ja": "順番",
+          "pos": "名詞",
+          "lemma": "order",
+          "form": "単数",
+          "note": "単数"
+        },
+        "first": {
+          "ja": "まず",
+          "pos": "副詞",
+          "lemma": "first",
+          "form": "順序",
+          "note": "順序"
+        },
+        "complete": {
+          "ja": "仕上げる",
+          "pos": "動詞",
+          "lemma": "complete",
+          "form": "原形（順番の中身を動詞の原形で並べる）",
+          "note": "原形（順番の中身を動詞の原形で並べる）"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（特定の仕組み・道具を指す）",
+          "note": "定冠詞（特定の仕組み・道具を指す）"
+        },
+        "system": {
+          "ja": "仕組み",
+          "pos": "名詞",
+          "lemma": "system",
+          "form": "単数（開発をまとめる仕組みと、3Dの仕組みの二か所）",
+          "note": "単数（開発をまとめる仕組みと、3Dの仕組みの二か所）"
+        },
+        "that": {
+          "ja": "〜する（仕組み）",
+          "pos": "関係代名詞",
+          "lemma": "that",
+          "form": "主格（先行詞は the system）",
+          "note": "主格（先行詞は the system）"
+        },
+        "organizes": {
+          "ja": "まとめる",
+          "pos": "動詞",
+          "lemma": "organize",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "all": {
+          "ja": "全部",
+          "pos": "代名詞",
+          "lemma": "all",
+          "form": "all of + 名詞",
+          "note": "all of + 名詞"
+        },
+        "of": {
+          "ja": "〜の",
+          "pos": "前置詞",
+          "lemma": "of",
+          "form": "all of の一部（全体のうちの範囲）",
+          "note": "all of の一部（全体のうちの範囲）"
+        },
+        "all of": {
+          "ja": "〜のすべて",
+          "pos": "熟語・構文",
+          "lemma": "all of",
+          "form": "代名詞 + of（全体）",
+          "note": "代名詞 + of（全体）"
+        },
+        "my": {
+          "ja": "私の",
+          "pos": "限定詞",
+          "lemma": "my",
+          "form": "所有格",
+          "note": "所有格"
+        },
+        "development": {
+          "ja": "開発",
+          "pos": "名詞",
+          "lemma": "development",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "then": {
+          "ja": "そのあとで",
+          "pos": "副詞",
+          "lemma": "then",
+          "form": "順序",
+          "note": "順序"
+        },
+        "connect": {
+          "ja": "つなぐ",
+          "pos": "動詞",
+          "lemma": "connect",
+          "form": "原形（connect A to B）",
+          "note": "原形（connect A to B）"
+        },
+        "d": {
+          "ja": "3D（立体の）の D",
+          "pos": "形容詞",
+          "lemma": "3D",
+          "form": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）",
+          "note": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）"
+        },
+        "to": {
+          "ja": "〜に",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "connect A to B の一部（つなぐ先）",
+          "note": "connect A to B の一部（つなぐ先）"
+        },
+        "ai": {
+          "ja": "AIの",
+          "pos": "名詞",
+          "lemma": "AI",
+          "form": "単数（tools を修飾する名詞）",
+          "note": "単数（tools を修飾する名詞）"
+        },
+        "tools": {
+          "ja": "道具",
+          "pos": "名詞",
+          "lemma": "tool",
+          "form": "複数",
+          "note": "複数"
+        },
+        "on": {
+          "ja": "〜上の",
+          "pos": "前置詞",
+          "lemma": "on",
+          "form": "機器の上で動くことを表す",
+          "note": "機器の上で動くことを表す"
+        },
+        "own": {
+          "ja": "自分の",
+          "pos": "形容詞",
+          "lemma": "own",
+          "form": "my own で所有を強める",
+          "note": "my own で所有を強める"
+        },
+        "computer": {
+          "ja": "パソコン",
+          "pos": "名詞",
+          "lemma": "computer",
+          "form": "単数",
+          "note": "単数"
+        },
+        "my own": {
+          "ja": "自分自身の",
+          "pos": "熟語・構文",
+          "lemma": "my own",
+          "form": "所有格 + own（所有の強調）",
+          "note": "所有格 + own（所有の強調）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "first complete the system that organizes all of my development, then connect the 3D system",
+          "ja": "まず〜を仕上げ、そのあとで〜をつなぐ",
+          "pattern": "first + 原形, then + 原形",
+          "note": "コロンの後で順番の中身を動詞の原形で並べる"
+        },
+        {
+          "en": "connect the 3D system to the AI tools",
+          "ja": "3Dの仕組みをAIの道具につなぐ",
+          "pattern": "connect A to B",
+          "note": "A を B につなぐ"
+        }
+      ]
+    },
+    {
+      "words": {
+        "that": {
+          "ja": "その（そういう）",
+          "pos": "限定詞",
+          "lemma": "that",
+          "form": "指示形容詞（that way の一部）",
+          "note": "指示形容詞（that way の一部）"
+        },
+        "way": {
+          "ja": "やり方",
+          "pos": "名詞",
+          "lemma": "way",
+          "form": "単数（that way の一部）",
+          "note": "単数（that way の一部）"
+        },
+        "that way": {
+          "ja": "そうすれば",
+          "pos": "熟語・構文",
+          "lemma": "that way",
+          "form": "副詞句（その方法なら）",
+          "note": "副詞句（その方法なら）"
+        },
+        "the": {
+          "ja": "その（すでにある）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞",
+          "note": "定冠詞"
+        },
+        "screens": {
+          "ja": "画面",
+          "pos": "名詞",
+          "lemma": "screen",
+          "form": "複数（主語）",
+          "note": "複数（主語）"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格（screens (that) I have built）",
+          "note": "一人称単数・主格（screens (that) I have built）"
+        },
+        "have": {
+          "ja": "（現在完了を作る）",
+          "pos": "助動詞",
+          "lemma": "have",
+          "form": "現在形（have built で現在完了）",
+          "note": "現在形（have built で現在完了）"
+        },
+        "already": {
+          "ja": "すでに",
+          "pos": "副詞",
+          "lemma": "already",
+          "form": "完了",
+          "note": "完了"
+        },
+        "built": {
+          "ja": "作った",
+          "pos": "動詞",
+          "lemma": "build",
+          "form": "過去分詞（現在完了）",
+          "note": "過去分詞（現在完了）"
+        },
+        "will": {
+          "ja": "〜ことになる",
+          "pos": "助動詞",
+          "lemma": "will",
+          "form": "未来",
+          "note": "未来"
+        },
+        "not": {
+          "ja": "〜ない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "否定"
+        },
+        "go": {
+          "ja": "なる",
+          "pos": "動詞",
+          "lemma": "go",
+          "form": "原形（go to waste の一部）",
+          "note": "原形（go to waste の一部）"
+        },
+        "to": {
+          "ja": "〜に（状態への変化）",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "go to waste の一部",
+          "note": "go to waste の一部"
+        },
+        "waste": {
+          "ja": "無駄",
+          "pos": "名詞",
+          "lemma": "waste",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "go to waste": {
+          "ja": "無駄になる",
+          "pos": "熟語・構文",
+          "lemma": "go to waste",
+          "form": "慣用句（will not と共に否定）",
+          "note": "慣用句（will not と共に否定）"
+        },
+        "either": {
+          "ja": "〜も（…ない）",
+          "pos": "副詞",
+          "lemma": "either",
+          "form": "否定文で「〜もまた」",
+          "note": "否定文で「〜もまた」"
+        }
+      },
+      "phrases": [
+        {
+          "en": "will not go to waste either",
+          "ja": "〜も無駄にならない",
+          "pattern": "go to waste / not ... either",
+          "note": "go to waste は「無駄になる」。否定文の「〜も」は too ではなく either"
+        }
+      ]
+    },
+    {
+      "words": {
+        "only": {
+          "ja": "〜して初めて",
+          "pos": "副詞",
+          "lemma": "only",
+          "form": "only after で強調。文頭に出て倒置を起こす",
+          "note": "only after で強調。文頭に出て倒置を起こす"
+        },
+        "after": {
+          "ja": "〜のあとで",
+          "pos": "前置詞",
+          "lemma": "after",
+          "form": "時",
+          "note": "時"
+        },
+        "that": {
+          "ja": "それ（＝その順番の作業）",
+          "pos": "代名詞",
+          "lemma": "that",
+          "form": "指示代名詞（after の目的語）",
+          "note": "指示代名詞（after の目的語）"
+        },
+        "will": {
+          "ja": "〜する",
+          "pos": "助動詞",
+          "lemma": "will",
+          "form": "未来。Only after that が文頭のため主語の前に出る（倒置）",
+          "note": "未来。Only after that が文頭のため主語の前に出る（倒置）"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "take": {
+          "ja": "引き受ける",
+          "pos": "動詞",
+          "lemma": "take",
+          "form": "原形（take on の一部）",
+          "note": "原形（take on の一部）"
+        },
+        "on": {
+          "ja": "取り組んで",
+          "pos": "副詞",
+          "lemma": "on",
+          "form": "take on の一部",
+          "note": "take on の一部"
+        },
+        "take on": {
+          "ja": "〜に取り組む",
+          "pos": "熟語・構文",
+          "lemma": "take on",
+          "form": "句動詞（原形）",
+          "note": "句動詞（原形）"
+        },
+        "d": {
+          "ja": "3D（立体の制作）の D",
+          "pos": "名詞",
+          "lemma": "3D",
+          "form": "3D＝three-dimensional の略。ここでは「3Dの制作」という名詞（数字 3 は語に数えない）",
+          "note": "3D＝three-dimensional の略。ここでは「3Dの制作」という名詞（数字 3 は語に数えない）"
+        },
+        "in": {
+          "ja": "〜で（〜の状態で）",
+          "pos": "前置詞",
+          "lemma": "in",
+          "form": "in earnest の一部",
+          "note": "in earnest の一部"
+        },
+        "earnest": {
+          "ja": "本気",
+          "pos": "名詞",
+          "lemma": "earnest",
+          "form": "in earnest の一部",
+          "note": "in earnest の一部"
+        },
+        "in earnest": {
+          "ja": "本格的に",
+          "pos": "熟語・構文",
+          "lemma": "in earnest",
+          "form": "副詞句",
+          "note": "副詞句"
+        }
+      },
+      "phrases": [
+        {
+          "en": "Only after that will I take on",
+          "ja": "それのあとで初めて取り組む",
+          "pattern": "Only + 副詞句 + 助動詞 + 主語",
+          "note": "only を含む語句が文頭に出ると、助動詞が主語の前に出る倒置になる"
+        },
+        {
+          "en": "in earnest",
+          "ja": "本格的に",
+          "pattern": "in earnest",
+          "note": "「本気で、本格的に」という副詞句"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（the moment の一部）",
+          "note": "定冠詞（the moment の一部）"
+        },
+        "moment": {
+          "ja": "瞬間",
+          "pos": "名詞",
+          "lemma": "moment",
+          "form": "単数（主語）",
+          "note": "単数（主語）"
+        },
+        "you": {
+          "ja": "人（一般の人）",
+          "pos": "代名詞",
+          "lemma": "you",
+          "form": "総称の you（作る人一般）",
+          "note": "総称の you（作る人一般）"
+        },
+        "make": {
+          "ja": "作る",
+          "pos": "動詞",
+          "lemma": "make",
+          "form": "現在形（moment (when) you make）",
+          "note": "現在形（moment (when) you make）"
+        },
+        "something": {
+          "ja": "何か",
+          "pos": "代名詞",
+          "lemma": "something",
+          "form": "不定代名詞",
+          "note": "不定代名詞"
+        },
+        "half-finished": {
+          "ja": "作りかけの",
+          "pos": "形容詞",
+          "lemma": "half-finished",
+          "form": "複合形容詞（something を後ろから修飾）",
+          "note": "複合形容詞（something を後ろから修飾）"
+        },
+        "does": {
+          "ja": "（否定文を作る）",
+          "pos": "助動詞",
+          "lemma": "do",
+          "form": "現在形・三人称単数（主語は the moment）",
+          "note": "現在形・三人称単数（主語は the moment）"
+        },
+        "not": {
+          "ja": "〜ない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "否定"
+        },
+        "decide": {
+          "ja": "決める",
+          "pos": "動詞",
+          "lemma": "decide",
+          "form": "原形",
+          "note": "原形"
+        },
+        "whether": {
+          "ja": "〜かどうか",
+          "pos": "接続詞",
+          "lemma": "whether",
+          "form": "名詞節を導く（decide の目的語）",
+          "note": "名詞節を導く（decide の目的語）"
+        },
+        "it": {
+          "ja": "それ（＝作りかけのもの）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・主格",
+          "note": "三人称単数・主格"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "waste": {
+          "ja": "無駄",
+          "pos": "名詞",
+          "lemma": "waste",
+          "form": "不可算（補語）",
+          "note": "不可算（補語）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "The moment you make something half-finished",
+          "ja": "作りかけのものを作る瞬間",
+          "pattern": "the moment + 主語 + 動詞",
+          "note": "moment の後に関係副詞 when が省略されている。something は形容詞を後ろに置く"
+        },
+        {
+          "en": "whether it is waste",
+          "ja": "それが無駄かどうか",
+          "pattern": "whether + 節",
+          "note": "「〜かどうか」を表す名詞節で decide の目的語"
+        }
+      ]
+    },
+    {
+      "words": {
+        "that": {
+          "ja": "そのこと（＝無駄かどうか）",
+          "pos": "代名詞",
+          "lemma": "that",
+          "form": "指示代名詞（主語）",
+          "note": "指示代名詞（主語）"
+        },
+        "is": {
+          "ja": "（受動態を作る）",
+          "pos": "助動詞",
+          "lemma": "be",
+          "form": "現在形・三人称単数（is decided で受動態）",
+          "note": "現在形・三人称単数（is decided で受動態）"
+        },
+        "decided": {
+          "ja": "決められる",
+          "pos": "動詞",
+          "lemma": "decide",
+          "form": "過去分詞（受動態）",
+          "note": "過去分詞（受動態）"
+        },
+        "later": {
+          "ja": "後から",
+          "pos": "副詞",
+          "lemma": "late",
+          "form": "比較級由来の副詞",
+          "note": "比較級由来の副詞"
+        },
+        "by": {
+          "ja": "〜によって",
+          "pos": "前置詞",
+          "lemma": "by",
+          "form": "受動態で決め手を示す",
+          "note": "受動態で決め手を示す"
+        },
+        "what": {
+          "ja": "何に（〜もの）",
+          "pos": "関係代名詞",
+          "lemma": "what",
+          "form": "先行詞を含む関係代名詞（to の目的語）",
+          "note": "先行詞を含む関係代名詞（to の目的語）"
+        },
+        "it": {
+          "ja": "それ（＝作りかけのもの）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・主格",
+          "note": "三人称単数・主格"
+        },
+        "connects": {
+          "ja": "つながる",
+          "pos": "動詞",
+          "lemma": "connect",
+          "form": "現在形・三人称単数（connect to の一部）",
+          "note": "現在形・三人称単数（connect to の一部）"
+        },
+        "to": {
+          "ja": "〜に",
+          "pos": "前置詞",
+          "lemma": "to",
+          "form": "文末に残った前置詞（what を目的語にとる）",
+          "note": "文末に残った前置詞（what を目的語にとる）"
+        },
+        "connects to": {
+          "ja": "〜につながる",
+          "pos": "熟語・構文",
+          "lemma": "connect to",
+          "form": "動詞 + 前置詞（現在形・三人称単数）",
+          "note": "動詞 + 前置詞（現在形・三人称単数）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "by what it connects to",
+          "ja": "それが何につながるかによって",
+          "pattern": "by + what + 主語 + 動詞 + 前置詞",
+          "note": "what は to の目的語。前置詞が文末に残る形"
+        }
+      ]
+    }
+  ],
+  "DE-20261223-004": [
+    {
+      "words": {
+        "once": {
+          "ja": "いったん〜したら",
+          "pos": "接続詞",
+          "lemma": "once",
+          "form": "時・条件を表す",
+          "note": "時・条件を表す"
+        },
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（3Dの接続と、手書きのノートを特定）",
+          "note": "定冠詞（3Dの接続と、手書きのノートを特定）"
+        },
+        "d": {
+          "ja": "3D（立体の）の D",
+          "pos": "形容詞",
+          "lemma": "3D",
+          "form": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）",
+          "note": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）"
+        },
+        "connection": {
+          "ja": "接続",
+          "pos": "名詞",
+          "lemma": "connection",
+          "form": "単数（主語）",
+          "note": "単数（主語）"
+        },
+        "works": {
+          "ja": "うまく動く",
+          "pos": "動詞",
+          "lemma": "work",
+          "form": "現在形・三人称単数（時の節なので未来のことでも現在形）",
+          "note": "現在形・三人称単数（時の節なので未来のことでも現在形）"
+        },
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格",
+          "note": "一人称単数・主格"
+        },
+        "want": {
+          "ja": "〜したい",
+          "pos": "動詞",
+          "lemma": "want",
+          "form": "現在形（want to の一部）",
+          "note": "現在形（want to の一部）"
+        },
+        "to": {
+          "ja": "〜すること（不定詞を作る）",
+          "pos": "不定詞マーカー",
+          "lemma": "to",
+          "form": "to不定詞（want to + 原形）",
+          "note": "to不定詞（want to + 原形）"
+        },
+        "want to": {
+          "ja": "〜したい",
+          "pos": "熟語・構文",
+          "lemma": "want to",
+          "form": "want to + 動詞の原形",
+          "note": "want to + 動詞の原形"
+        },
+        "link": {
+          "ja": "つなぐ",
+          "pos": "動詞",
+          "lemma": "link",
+          "form": "原形（link A with B）",
+          "note": "原形（link A with B）"
+        },
+        "it": {
+          "ja": "それ（＝3Dの仕組み）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・目的格",
+          "note": "三人称単数・目的格"
+        },
+        "with": {
+          "ja": "〜と",
+          "pos": "前置詞",
+          "lemma": "with",
+          "form": "link A with B の一部（相手）",
+          "note": "link A with B の一部（相手）"
+        },
+        "notebook": {
+          "ja": "ノート",
+          "pos": "名詞",
+          "lemma": "notebook",
+          "form": "単数",
+          "note": "単数"
+        },
+        "that": {
+          "ja": "〜する（ノート）",
+          "pos": "関係代名詞",
+          "lemma": "that",
+          "form": "主格（先行詞は the notebook）",
+          "note": "主格（先行詞は the notebook）"
+        },
+        "answers": {
+          "ja": "応える",
+          "pos": "動詞",
+          "lemma": "answer",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "my": {
+          "ja": "私の",
+          "pos": "限定詞",
+          "lemma": "my",
+          "form": "所有格",
+          "note": "所有格"
+        },
+        "handwriting": {
+          "ja": "手書き（の文字や絵）",
+          "pos": "名詞",
+          "lemma": "handwriting",
+          "form": "不可算",
+          "note": "不可算"
+        },
+        "too": {
+          "ja": "〜とも",
+          "pos": "副詞",
+          "lemma": "too",
+          "form": "文末で追加を表す",
+          "note": "文末で追加を表す"
+        }
+      },
+      "phrases": [
+        {
+          "en": "Once the 3D connection works",
+          "ja": "いったん3Dの接続が動いたら",
+          "pattern": "once + 主語 + 現在形",
+          "note": "時・条件の節では未来のことでも現在形を使う"
+        },
+        {
+          "en": "link it with the notebook that answers my handwriting",
+          "ja": "それを手書きに応えるノートとつなぐ",
+          "pattern": "link A with B / 名詞 + that + 動詞",
+          "note": "that は主格の関係代名詞で notebook を説明する"
+        }
+      ]
+    },
+    {
+      "words": {
+        "i": {
+          "ja": "私",
+          "pos": "代名詞",
+          "lemma": "I",
+          "form": "一人称単数・主格（主節と what 節の主語）",
+          "note": "一人称単数・主格（主節と what 節の主語）"
+        },
+        "want": {
+          "ja": "〜したい",
+          "pos": "動詞",
+          "lemma": "want",
+          "form": "現在形",
+          "note": "現在形"
+        },
+        "to": {
+          "ja": "〜すること（不定詞を作る）",
+          "pos": "不定詞マーカー",
+          "lemma": "to",
+          "form": "to不定詞（want to と be able to の二か所）",
+          "note": "to不定詞（want to と be able to の二か所）"
+        },
+        "want to": {
+          "ja": "〜したい",
+          "pos": "熟語・構文",
+          "lemma": "want to",
+          "form": "want to + 動詞の原形",
+          "note": "want to + 動詞の原形"
+        },
+        "be": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "原形（be able to の一部）",
+          "note": "原形（be able to の一部）"
+        },
+        "able": {
+          "ja": "できる",
+          "pos": "形容詞",
+          "lemma": "able",
+          "form": "be able to の一部",
+          "note": "be able to の一部"
+        },
+        "be able to": {
+          "ja": "〜できる",
+          "pos": "熟語・構文",
+          "lemma": "be able to",
+          "form": "be able to + 動詞の原形",
+          "note": "be able to + 動詞の原形"
+        },
+        "make": {
+          "ja": "作る",
+          "pos": "動詞",
+          "lemma": "make",
+          "form": "原形",
+          "note": "原形"
+        },
+        "d": {
+          "ja": "3D（立体の）の D",
+          "pos": "形容詞",
+          "lemma": "3D",
+          "form": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）",
+          "note": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）"
+        },
+        "models": {
+          "ja": "モデル",
+          "pos": "名詞",
+          "lemma": "model",
+          "form": "複数",
+          "note": "複数"
+        },
+        "from": {
+          "ja": "〜から",
+          "pos": "前置詞",
+          "lemma": "from",
+          "form": "材料・出どころ",
+          "note": "材料・出どころ"
+        },
+        "what": {
+          "ja": "〜もの",
+          "pos": "関係代名詞",
+          "lemma": "what",
+          "form": "先行詞を含む関係代名詞（from の目的語）",
+          "note": "先行詞を含む関係代名詞（from の目的語）"
+        },
+        "draw": {
+          "ja": "描く",
+          "pos": "動詞",
+          "lemma": "draw",
+          "form": "現在形",
+          "note": "現在形"
+        },
+        "in": {
+          "ja": "〜に",
+          "pos": "前置詞",
+          "lemma": "in",
+          "form": "場所",
+          "note": "場所"
+        },
+        "that": {
+          "ja": "その（さっきの）",
+          "pos": "限定詞",
+          "lemma": "that",
+          "form": "指示形容詞（前文のノートを指す）",
+          "note": "指示形容詞（前文のノートを指す）"
+        },
+        "notebook": {
+          "ja": "ノート",
+          "pos": "名詞",
+          "lemma": "notebook",
+          "form": "単数",
+          "note": "単数"
+        }
+      },
+      "phrases": [
+        {
+          "en": "want to be able to make",
+          "ja": "作れるようになりたい",
+          "pattern": "want to + be able to + 原形",
+          "note": "助動詞 can は to の後に置けないので be able to を使う"
+        },
+        {
+          "en": "from what I draw",
+          "ja": "私が描いたものから",
+          "pattern": "前置詞 + what + 主語 + 動詞",
+          "note": "what は「〜するもの」で from の目的語"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その（これまで述べた）",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（それぞれ前章までに出たものを指す）",
+          "note": "定冠詞（それぞれ前章までに出たものを指す）"
+        },
+        "framed": {
+          "ja": "額縁に入れた",
+          "pos": "形容詞",
+          "lemma": "framed",
+          "form": "過去分詞由来の形容詞",
+          "note": "過去分詞由来の形容詞"
+        },
+        "announcement": {
+          "ja": "発表",
+          "pos": "名詞",
+          "lemma": "announcement",
+          "form": "単数",
+          "note": "単数"
+        },
+        "flowing": {
+          "ja": "流れる",
+          "pos": "形容詞",
+          "lemma": "flowing",
+          "form": "現在分詞由来の形容詞",
+          "note": "現在分詞由来の形容詞"
+        },
+        "danmaku": {
+          "ja": "弾幕",
+          "pos": "名詞",
+          "lemma": "danmaku",
+          "form": "不可算（日本語由来の語）",
+          "note": "不可算（日本語由来の語）"
+        },
+        "half-built": {
+          "ja": "作りかけの",
+          "pos": "形容詞",
+          "lemma": "half-built",
+          "form": "複合形容詞（half＋built）",
+          "note": "複合形容詞（half＋built）"
+        },
+        "screens": {
+          "ja": "画面",
+          "pos": "名詞",
+          "lemma": "screen",
+          "form": "複数",
+          "note": "複数"
+        },
+        "d": {
+          "ja": "3D（立体の）の D",
+          "pos": "形容詞",
+          "lemma": "3D",
+          "form": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）",
+          "note": "3D＝three-dimensional の略（画面の分割規則では数字 3 を語に数えない）"
+        },
+        "shapes": {
+          "ja": "立体（形）",
+          "pos": "名詞",
+          "lemma": "shape",
+          "form": "複数",
+          "note": "複数"
+        },
+        "that": {
+          "ja": "〜する（立体）",
+          "pos": "関係代名詞",
+          "lemma": "that",
+          "form": "主格（先行詞は the 3D shapes）",
+          "note": "主格（先行詞は the 3D shapes）"
+        },
+        "have": {
+          "ja": "（現在完了を作る）",
+          "pos": "助動詞",
+          "lemma": "have",
+          "form": "現在形（have not taken で現在完了の否定）",
+          "note": "現在形（have not taken で現在完了の否定）"
+        },
+        "not": {
+          "ja": "〜ない",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "否定",
+          "note": "否定"
+        },
+        "yet": {
+          "ja": "まだ",
+          "pos": "副詞",
+          "lemma": "yet",
+          "form": "否定と共に「まだ〜ない」",
+          "note": "否定と共に「まだ〜ない」"
+        },
+        "taken": {
+          "ja": "取った（なった）",
+          "pos": "動詞",
+          "lemma": "take",
+          "form": "過去分詞（take form の一部）",
+          "note": "過去分詞（take form の一部）"
+        },
+        "form": {
+          "ja": "形",
+          "pos": "名詞",
+          "lemma": "form",
+          "form": "不可算（take form の一部）",
+          "note": "不可算（take form の一部）"
+        },
+        "taken form": {
+          "ja": "形になった",
+          "pos": "熟語・構文",
+          "lemma": "take form",
+          "form": "動詞 + 名詞（過去分詞。形を成す）",
+          "note": "動詞 + 名詞（過去分詞。形を成す）"
+        }
+      },
+      "phrases": [
+        {
+          "en": "the 3D shapes that have not yet taken form",
+          "ja": "まだ形になっていない3Dの立体",
+          "pattern": "名詞 + that + have not yet + 過去分詞",
+          "note": "take form は「形を成す」。yet は have not の後に置いてもよい"
+        },
+        {
+          "en": "The framed announcement, the flowing danmaku, the half-built screens",
+          "ja": "額縁の発表、流れる弾幕、作りかけの画面",
+          "pattern": "名詞句の列挙 + コロン",
+          "note": "動詞のない名詞句を並べ、コロンの後でまとめて受ける"
+        }
+      ]
+    },
+    {
+      "words": {
+        "things": {
+          "ja": "もの",
+          "pos": "名詞",
+          "lemma": "thing",
+          "form": "複数（主語。コロンの前の並びをまとめる）",
+          "note": "複数（主語。コロンの前の並びをまとめる）"
+        },
+        "that": {
+          "ja": "〜した（もの）",
+          "pos": "関係代名詞",
+          "lemma": "that",
+          "form": "主格（先行詞は things）",
+          "note": "主格（先行詞は things）"
+        },
+        "once": {
+          "ja": "かつて",
+          "pos": "副詞",
+          "lemma": "once",
+          "form": "過去のある時",
+          "note": "過去のある時"
+        },
+        "seemed": {
+          "ja": "見えた",
+          "pos": "動詞",
+          "lemma": "seem",
+          "form": "過去形（seem + 形容詞）",
+          "note": "過去形（seem + 形容詞）"
+        },
+        "scattered": {
+          "ja": "ばらばらな",
+          "pos": "形容詞",
+          "lemma": "scattered",
+          "form": "過去分詞由来の形容詞（seemed の補語）",
+          "note": "過去分詞由来の形容詞（seemed の補語）"
+        },
+        "are": {
+          "ja": "（進行形を作る）",
+          "pos": "助動詞",
+          "lemma": "be",
+          "form": "現在形・複数（are beginning で現在進行形）",
+          "note": "現在形・複数（are beginning で現在進行形）"
+        },
+        "beginning": {
+          "ja": "始めている",
+          "pos": "動詞",
+          "lemma": "begin",
+          "form": "現在分詞（進行形）",
+          "note": "現在分詞（進行形）"
+        },
+        "to": {
+          "ja": "〜すること（不定詞を作る）",
+          "pos": "不定詞マーカー",
+          "lemma": "to",
+          "form": "to不定詞（begin to + 原形）",
+          "note": "to不定詞（begin to + 原形）"
+        },
+        "connect": {
+          "ja": "つながる",
+          "pos": "動詞",
+          "lemma": "connect",
+          "form": "原形（自動詞）",
+          "note": "原形（自動詞）"
+        },
+        "along": {
+          "ja": "〜に沿って",
+          "pos": "前置詞",
+          "lemma": "along",
+          "form": "経路",
+          "note": "経路"
+        },
+        "a": {
+          "ja": "一本の",
+          "pos": "冠詞",
+          "lemma": "a",
+          "form": "不定冠詞（a single の一部）",
+          "note": "不定冠詞（a single の一部）"
+        },
+        "single": {
+          "ja": "たった一つの",
+          "pos": "形容詞",
+          "lemma": "single",
+          "form": "原級",
+          "note": "原級"
+        },
+        "line": {
+          "ja": "線",
+          "pos": "名詞",
+          "lemma": "line",
+          "form": "単数",
+          "note": "単数"
+        }
+      },
+      "phrases": [
+        {
+          "en": "things that once seemed scattered",
+          "ja": "かつてばらばらに見えていたもの",
+          "pattern": "名詞 + that + seem + 形容詞",
+          "note": "seem + 形容詞で「〜に見える」。once は「かつて」"
+        },
+        {
+          "en": "are beginning to connect",
+          "ja": "つながり始めている",
+          "pattern": "be beginning to + 原形",
+          "note": "現在進行形で、変化が今まさに始まっていることを表す"
+        }
+      ]
+    },
+    {
+      "words": {
+        "the": {
+          "ja": "その",
+          "pos": "冠詞",
+          "lemma": "the",
+          "form": "定冠詞（the hand, the one, the order を特定）",
+          "note": "定冠詞（the hand, the one, the order を特定）"
+        },
+        "hand": {
+          "ja": "手",
+          "pos": "名詞",
+          "lemma": "hand",
+          "form": "単数（主語）",
+          "note": "単数（主語）"
+        },
+        "drawing": {
+          "ja": "引いている",
+          "pos": "動詞",
+          "lemma": "draw",
+          "form": "現在分詞（hand を後ろから修飾）",
+          "note": "現在分詞（hand を後ろから修飾）"
+        },
+        "this": {
+          "ja": "この",
+          "pos": "限定詞",
+          "lemma": "this",
+          "form": "指示形容詞（前文の一本の線）",
+          "note": "指示形容詞（前文の一本の線）"
+        },
+        "line": {
+          "ja": "線",
+          "pos": "名詞",
+          "lemma": "line",
+          "form": "単数",
+          "note": "単数"
+        },
+        "is": {
+          "ja": "〜である",
+          "pos": "動詞",
+          "lemma": "be",
+          "form": "現在形・三人称単数",
+          "note": "現在形・三人称単数"
+        },
+        "one": {
+          "ja": "もの（＝手）",
+          "pos": "代名詞",
+          "lemma": "one",
+          "form": "前の hand の繰り返しを避ける",
+          "note": "前の hand の繰り返しを避ける"
+        },
+        "deciding": {
+          "ja": "決めている",
+          "pos": "動詞",
+          "lemma": "decide",
+          "form": "現在分詞（one を後ろから修飾）",
+          "note": "現在分詞（one を後ろから修飾）"
+        },
+        "order": {
+          "ja": "順番",
+          "pos": "名詞",
+          "lemma": "order",
+          "form": "単数",
+          "note": "単数"
+        }
+      },
+      "phrases": [
+        {
+          "en": "The hand drawing this line",
+          "ja": "この線を引いている手",
+          "pattern": "名詞 + 現在分詞句",
+          "note": "drawing this line が hand を後ろから修飾する"
+        },
+        {
+          "en": "the one deciding the order",
+          "ja": "順番を決めている手",
+          "pattern": "the one + 現在分詞句",
+          "note": "one は hand の代わり。同じ形を主語と補語で繰り返す"
+        }
+      ]
+    },
+    {
+      "words": {
+        "perhaps": {
+          "ja": "もしかすると",
+          "pos": "副詞",
+          "lemma": "perhaps",
+          "form": "推量",
+          "note": "推量"
+        },
+        "waste": {
+          "ja": "無駄",
+          "pos": "名詞",
+          "lemma": "waste",
+          "form": "不可算（主語）",
+          "note": "不可算（主語）"
+        },
+        "is": {
+          "ja": "（受動態を作る）",
+          "pos": "助動詞",
+          "lemma": "be",
+          "form": "現在形・三人称単数（is born と is thrown の二か所で受動態）",
+          "note": "現在形・三人称単数（is born と is thrown の二か所で受動態）"
+        },
+        "born": {
+          "ja": "生まれる",
+          "pos": "動詞",
+          "lemma": "bear",
+          "form": "過去分詞（be born で「生まれる」）",
+          "note": "過去分詞（be born で「生まれる」）"
+        },
+        "is born": {
+          "ja": "生まれる",
+          "pos": "熟語・構文",
+          "lemma": "be born",
+          "form": "受動態の形の慣用表現（現在形）",
+          "note": "受動態の形の慣用表現（現在形）"
+        },
+        "not": {
+          "ja": "〜ではなく",
+          "pos": "副詞",
+          "lemma": "not",
+          "form": "not A but B の一部",
+          "note": "not A but B の一部"
+        },
+        "when": {
+          "ja": "〜するとき",
+          "pos": "接続詞",
+          "lemma": "when",
+          "form": "時（not when ..., but when ... の二か所）",
+          "note": "時（not when ..., but when ... の二か所）"
+        },
+        "something": {
+          "ja": "何か",
+          "pos": "代名詞",
+          "lemma": "something",
+          "form": "不定代名詞",
+          "note": "不定代名詞"
+        },
+        "thrown": {
+          "ja": "捨てられる",
+          "pos": "動詞",
+          "lemma": "throw",
+          "form": "過去分詞（受動態。thrown away の一部）",
+          "note": "過去分詞（受動態。thrown away の一部）"
+        },
+        "away": {
+          "ja": "去って（捨てて）",
+          "pos": "副詞",
+          "lemma": "away",
+          "form": "throw away の一部",
+          "note": "throw away の一部"
+        },
+        "thrown away": {
+          "ja": "捨てられる",
+          "pos": "熟語・構文",
+          "lemma": "throw away",
+          "form": "句動詞の過去分詞（受動態）",
+          "note": "句動詞の過去分詞（受動態）"
+        },
+        "but": {
+          "ja": "そうではなく",
+          "pos": "接続詞",
+          "lemma": "but",
+          "form": "not A but B の一部",
+          "note": "not A but B の一部"
+        },
+        "we": {
+          "ja": "私たち（作る人）",
+          "pos": "代名詞",
+          "lemma": "we",
+          "form": "一人称複数・主格（書き手を含む作り手一般）",
+          "note": "一人称複数・主格（書き手を含む作り手一般）"
+        },
+        "never": {
+          "ja": "決して〜ない",
+          "pos": "副詞",
+          "lemma": "never",
+          "form": "否定（決めないままでいる）",
+          "note": "否定（決めないままでいる）"
+        },
+        "decide": {
+          "ja": "決める",
+          "pos": "動詞",
+          "lemma": "decide",
+          "form": "現在形",
+          "note": "現在形"
+        },
+        "where": {
+          "ja": "どこへ",
+          "pos": "副詞",
+          "lemma": "where",
+          "form": "疑問副詞（名詞節を導き decide の目的語になる）",
+          "note": "疑問副詞（名詞節を導き decide の目的語になる）"
+        },
+        "it": {
+          "ja": "それ（＝その何か）",
+          "pos": "代名詞",
+          "lemma": "it",
+          "form": "三人称単数・主格",
+          "note": "三人称単数・主格"
+        },
+        "should": {
+          "ja": "〜すべき",
+          "pos": "助動詞",
+          "lemma": "should",
+          "form": "当然・望ましさ",
+          "note": "当然・望ましさ"
+        },
+        "lead": {
+          "ja": "つながっていく（行き着く）",
+          "pos": "動詞",
+          "lemma": "lead",
+          "form": "原形",
+          "note": "原形"
+        }
+      },
+      "phrases": [
+        {
+          "en": "not when something is thrown away, but when we never decide",
+          "ja": "何かが捨てられるときではなく、決めないときに",
+          "pattern": "not A but B",
+          "note": "A ではなく B。ここでは A と B に when 節を置いて時を対比する"
+        },
+        {
+          "en": "where it should lead",
+          "ja": "それがどこへつながっていくべきか",
+          "pattern": "where + 主語 + 動詞",
+          "note": "疑問詞で始まる名詞節（間接疑問）。語順は主語 + 動詞"
+        }
+      ]
+    }
   ]
 }

@@ -11635,6 +11635,185 @@
           "note": "in the frameがpageを後ろから修飾し、守る対象を特定する"
         }
       ]
+    },
+    "275": {
+      "sentence": "Finish the core system first, so that the screens you have already built will not go to waste later.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Finish",
+          "lemma": "finish",
+          "pos": "動詞",
+          "ja": "完成させよう（仕上げよう）",
+          "inflection": "原形（命令文）"
+        },
+        {
+          "index": 1,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（自分の開発の）",
+          "inflection": "定冠詞（いま作っている中心の仕組み）"
+        },
+        {
+          "index": 2,
+          "surface": "core",
+          "lemma": "core",
+          "pos": "名詞",
+          "ja": "中心の",
+          "inflection": "単数（system を修飾する名詞）"
+        },
+        {
+          "index": 3,
+          "surface": "system",
+          "lemma": "system",
+          "pos": "名詞",
+          "ja": "仕組み",
+          "inflection": "単数（finish の目的語）"
+        },
+        {
+          "index": 4,
+          "surface": "first",
+          "lemma": "first",
+          "pos": "副詞",
+          "ja": "まず（ほかより先に）",
+          "inflection": "順序の副詞"
+        },
+        {
+          "index": 5,
+          "surface": "so",
+          "lemma": "so",
+          "pos": "接続詞",
+          "ja": "〜するように（so that の一部）",
+          "inflection": "so that の一部（目的）"
+        },
+        {
+          "index": 6,
+          "surface": "that",
+          "lemma": "that",
+          "pos": "接続詞",
+          "ja": "〜するように（so that の一部）",
+          "inflection": "so that の一部（節を導く）"
+        },
+        {
+          "index": 7,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（すでにある）",
+          "inflection": "定冠詞（後ろの you have already built で限定された画面）"
+        },
+        {
+          "index": 8,
+          "surface": "screens",
+          "lemma": "screen",
+          "pos": "名詞",
+          "ja": "画面",
+          "inflection": "複数（so that 節の主語）"
+        },
+        {
+          "index": 9,
+          "surface": "you",
+          "lemma": "you",
+          "pos": "代名詞",
+          "ja": "あなた（作り手）",
+          "inflection": "二人称・主格（目的格の関係代名詞が省略された節の主語）"
+        },
+        {
+          "index": 10,
+          "surface": "have",
+          "lemma": "have",
+          "pos": "助動詞",
+          "ja": "（現在完了を作る）",
+          "inflection": "現在形（have built で現在完了）"
+        },
+        {
+          "index": 11,
+          "surface": "already",
+          "lemma": "already",
+          "pos": "副詞",
+          "ja": "すでに",
+          "inflection": "完了を表す（have と過去分詞の間）"
+        },
+        {
+          "index": 12,
+          "surface": "built",
+          "lemma": "build",
+          "pos": "動詞",
+          "ja": "作った",
+          "inflection": "過去分詞（build-built-built）"
+        },
+        {
+          "index": 13,
+          "surface": "will",
+          "lemma": "will",
+          "pos": "助動詞",
+          "ja": "〜ことになる",
+          "inflection": "未来（so that 節の結果）"
+        },
+        {
+          "index": 14,
+          "surface": "not",
+          "lemma": "not",
+          "pos": "副詞",
+          "ja": "〜ない",
+          "inflection": "否定（will not）"
+        },
+        {
+          "index": 15,
+          "surface": "go",
+          "lemma": "go",
+          "pos": "動詞",
+          "ja": "なる（go to waste の一部）",
+          "inflection": "原形（will の後）"
+        },
+        {
+          "index": 16,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "前置詞",
+          "ja": "〜に（go to waste の一部）",
+          "inflection": "状態への変化を表す"
+        },
+        {
+          "index": 17,
+          "surface": "waste",
+          "lemma": "waste",
+          "pos": "名詞",
+          "ja": "無駄",
+          "inflection": "不可算（go to waste の一部）"
+        },
+        {
+          "index": 18,
+          "surface": "later",
+          "lemma": "late",
+          "pos": "副詞",
+          "ja": "後で",
+          "inflection": "比較級由来の副詞（時）"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Finish the core system first",
+          "ja": "まず中心の仕組みを完成させる",
+          "note": "命令文。文末の first で「ほかより先に」という順番を示す"
+        },
+        {
+          "text": "so that the screens you have already built will not go to waste",
+          "ja": "すでに作った画面が無駄にならないように",
+          "note": "so that + 主語 + will＝〜するように（目的）。screens の後に that が省略"
+        },
+        {
+          "text": "go to waste",
+          "ja": "無駄になる",
+          "note": "熟語。go は「（ある状態に）なる」、waste は不可算で冠詞なし。go と to と waste の各語の訳だけでなく、まとまりで覚える"
+        },
+        {
+          "text": "you have already built",
+          "ja": "あなたがすでに作った",
+          "note": "現在完了（完了）。already は have と過去分詞の間"
+        }
+      ]
     }
   }
 }
