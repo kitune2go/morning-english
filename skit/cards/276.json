@@ -1,0 +1,76 @@
+{
+  "id": "card-276",
+  "title": "No.276 機械が来たら内面",
+  "scenes": [
+    {
+      "id": "276-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "わたしの内面、急に値上がりしました！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……機械が来たときだけ？　セール品じゃん！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "276-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "内面だよ〜！",
+            "急に大事〜！",
+            "いつから〜？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "これまでの値札も見せて！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "276-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "基準の一貫性、点検してくるね！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

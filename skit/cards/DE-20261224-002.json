@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261224-002",
+  "title": "比べる相手は人だった：測れないものの出番",
+  "scenes": [
+    {
+      "id": "de-1224-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "わたしの感情、測ってください！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……測れない？　じゃあ急に価値あり！？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "称賛の帳簿〜！",
+            "支払いの帳簿〜！",
+            "白紙〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "ほめ言葉では家賃は払えない！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "帳簿、二冊とも持ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

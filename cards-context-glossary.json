@@ -11814,6 +11814,209 @@
           "note": "現在完了（完了）。already は have と過去分詞の間"
         }
       ]
+    },
+    "276": {
+      "sentence": "If inner experience counts only when machines begin to produce results, then it has never been our real standard for judging people.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "If",
+          "lemma": "if",
+          "pos": "接続詞",
+          "ja": "もし〜なら",
+          "inflection": "条件の副詞節を導く"
+        },
+        {
+          "index": 1,
+          "surface": "inner",
+          "lemma": "inner",
+          "pos": "形容詞",
+          "ja": "内面の",
+          "inflection": "原級（experience を修飾）"
+        },
+        {
+          "index": 2,
+          "surface": "experience",
+          "lemma": "experience",
+          "pos": "名詞",
+          "ja": "経験",
+          "inflection": "不可算（if 節の主語）"
+        },
+        {
+          "index": 3,
+          "surface": "counts",
+          "lemma": "count",
+          "pos": "動詞",
+          "ja": "重んじられる（価値として数に入る）",
+          "inflection": "現在形・三人称単数（自動詞）"
+        },
+        {
+          "index": 4,
+          "surface": "only",
+          "lemma": "only",
+          "pos": "副詞",
+          "ja": "〜だけ",
+          "inflection": "限定（when 節の前に置く）"
+        },
+        {
+          "index": 5,
+          "surface": "when",
+          "lemma": "when",
+          "pos": "接続詞",
+          "ja": "〜するときに",
+          "inflection": "時の副詞節を導く"
+        },
+        {
+          "index": 6,
+          "surface": "machines",
+          "lemma": "machine",
+          "pos": "名詞",
+          "ja": "機械",
+          "inflection": "複数（when 節の主語）"
+        },
+        {
+          "index": 7,
+          "surface": "begin",
+          "lemma": "begin",
+          "pos": "動詞",
+          "ja": "始める",
+          "inflection": "現在形（複数の machines に一致）"
+        },
+        {
+          "index": 8,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "不定詞マーカー",
+          "ja": "〜すること（begin to の一部）",
+          "inflection": "to不定詞（begin to + 原形）"
+        },
+        {
+          "index": 9,
+          "surface": "produce",
+          "lemma": "produce",
+          "pos": "動詞",
+          "ja": "出す（生み出す）",
+          "inflection": "原形（to の後）"
+        },
+        {
+          "index": 10,
+          "surface": "results",
+          "lemma": "result",
+          "pos": "名詞",
+          "ja": "成果",
+          "inflection": "複数（produce の目的語）"
+        },
+        {
+          "index": 11,
+          "surface": "then",
+          "lemma": "then",
+          "pos": "副詞",
+          "ja": "それなら",
+          "inflection": "if 節の帰結を受ける"
+        },
+        {
+          "index": 12,
+          "surface": "it",
+          "lemma": "it",
+          "pos": "代名詞",
+          "ja": "それ（＝内面の経験）",
+          "inflection": "三人称単数・主格"
+        },
+        {
+          "index": 13,
+          "surface": "has",
+          "lemma": "have",
+          "pos": "助動詞",
+          "ja": "（現在完了を作る）",
+          "inflection": "現在形・三人称単数（has been）"
+        },
+        {
+          "index": 14,
+          "surface": "never",
+          "lemma": "never",
+          "pos": "副詞",
+          "ja": "一度も〜ない",
+          "inflection": "否定（has と過去分詞の間）"
+        },
+        {
+          "index": 15,
+          "surface": "been",
+          "lemma": "be",
+          "pos": "動詞",
+          "ja": "〜であった",
+          "inflection": "過去分詞（has never been で現在完了）"
+        },
+        {
+          "index": 16,
+          "surface": "our",
+          "lemma": "our",
+          "pos": "限定詞",
+          "ja": "私たちの",
+          "inflection": "所有格（一人称複数）"
+        },
+        {
+          "index": 17,
+          "surface": "real",
+          "lemma": "real",
+          "pos": "形容詞",
+          "ja": "本当の",
+          "inflection": "原級"
+        },
+        {
+          "index": 18,
+          "surface": "standard",
+          "lemma": "standard",
+          "pos": "名詞",
+          "ja": "基準",
+          "inflection": "単数（補語）"
+        },
+        {
+          "index": 19,
+          "surface": "for",
+          "lemma": "for",
+          "pos": "前置詞",
+          "ja": "〜するための",
+          "inflection": "用途・目的（for + 動名詞）"
+        },
+        {
+          "index": 20,
+          "surface": "judging",
+          "lemma": "judge",
+          "pos": "動名詞",
+          "ja": "評価すること",
+          "inflection": "judge の -ing 形（for の目的語）"
+        },
+        {
+          "index": 21,
+          "surface": "people",
+          "lemma": "person",
+          "pos": "名詞",
+          "ja": "人々",
+          "inflection": "複数（judging の目的語）"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "If inner experience counts",
+          "ja": "内面の経験が重んじられるなら",
+          "note": "count は自動詞で「重要である、価値として数に入る」。count と experience の個別の訳ではなく「重んじられる」とまとまりで読む"
+        },
+        {
+          "text": "only when machines begin to produce results",
+          "ja": "機械が成果を出し始めたときにだけ",
+          "note": "only when＝〜するときにだけ。begin to + 原形＝〜し始める"
+        },
+        {
+          "text": "then it has never been our real standard",
+          "ja": "それなら、それは一度も私たちの本当の基準ではなかった",
+          "note": "if ..., then ... の帰結。has never been は現在完了の否定で「これまで一度も〜ではない」"
+        },
+        {
+          "text": "for judging people",
+          "ja": "人を評価するための",
+          "note": "for + 動名詞で用途を示す。judge people＝人を評価する"
+        }
+      ]
     }
   }
 }

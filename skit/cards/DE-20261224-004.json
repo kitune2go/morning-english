@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261224-004",
+  "title": "比べる相手は人だった：比べていた相手",
+  "scenes": [
+    {
+      "id": "de-1224-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "比べないもん、地獄だから！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……って言いながら、ずっと横目で見てた！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "チラッ",
+            "チラチラ",
+            "並べちゃう〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "それでも頭は土台の段階！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "比べるのは明日の自分にする！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

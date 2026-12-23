@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261224-001",
+  "title": "比べる相手は人だった：髪のない頭",
+  "scenes": [
+    {
+      "id": "de-1224-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "イエローちゃん、立体になります！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……まだ髪がない！　つるつるだ！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "髪は後〜！",
+            "土台から〜！",
+            "一段ずつ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "二つ目の版、世間はまだ遠い……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ウィッグ探してくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

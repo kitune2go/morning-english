@@ -1,0 +1,237 @@
+[
+  {
+    "_no": 276,
+    "_generatedAt": "2026-12-24T02:40:00+09:00",
+    "sentence": "If inner experience counts only when machines begin to produce results, then it has never been our real standard for judging people.",
+    "phonetic": "イフ インナー イクスピアリエンス カウンツ オウンリー ウェン マシーンズ ビギン トゥ プロデュース リザルツ、ゼン イット ハズ ネヴァー ビーン アウア リアル スタンダード フォー ジャッジング ピープル。",
+    "japaneseTranslation": "機械が成果を出し始めたときにだけ内面の経験が重んじられるなら、それはこれまで一度も、人を評価する私たちの本当の基準ではなかったことになる。",
+    "theme": "人を成果で測ってきた社会が、機械が成果を出し始めたとたんに内面を持ち出すとき、その基準が本当に一貫しているかを条件文で問い直す",
+    "coreVerb": "count",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Inner experience counts.",
+        "translation": "内面の経験は重要だ。"
+      },
+      "phase2": {
+        "sentence": "Inner experience counts only when machines produce results.",
+        "translation": "内面の経験は、機械が成果を出すときにだけ重んじられる。",
+        "addedChunks": "only when machines produce results で「〜するときにだけ」という限定の時を加える"
+      },
+      "phase3": {
+        "sentence": "Inner experience suddenly counts when machines begin to produce results.",
+        "translation": "機械が成果を出し始めると、内面の経験が急に重んじられる。",
+        "connector": "when"
+      },
+      "phase4": {
+        "sentence": "Inner experience counts more when machines compete than when people compete with each other.",
+        "translation": "内面の経験は、人同士が競うときより、機械が競うときのほうが重んじられる。",
+        "comparison": "more ... than"
+      },
+      "phase5": {
+        "sentence": "If inner experience counts only when machines begin to produce results.",
+        "translation": "機械が成果を出し始めたときにだけ内面の経験が重んじられるなら。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "If inner experience counts",
+          "function": "接続",
+          "translation": "内面の経験が重んじられるなら"
+        },
+        {
+          "text": "only when machines begin to produce results,",
+          "function": "時間",
+          "translation": "機械が成果を出し始めたときにだけ"
+        },
+        {
+          "text": "then",
+          "function": "接続",
+          "translation": "それなら"
+        },
+        {
+          "text": "it has never been",
+          "function": "状態",
+          "translation": "それは一度も〜ではなかった"
+        },
+        {
+          "text": "our real standard",
+          "function": "内容",
+          "translation": "私たちの本当の基準"
+        },
+        {
+          "text": "for judging people.",
+          "function": "目的",
+          "translation": "人を評価するための"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "接続",
+          "name": "if ..., then ...（条件と帰結）",
+          "where": "If inner experience counts ..., then it has never been ...",
+          "explanation": "if 節で条件を示し、then で「それなら」と結論を受ける。then は省略できるが、置くと論理の流れがはっきりする。",
+          "rule": "If + 主語 + 動詞, then + 主語 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "自動詞 count「重要である」",
+          "where": "inner experience counts",
+          "explanation": "count は「数える」のほかに、自動詞で「重要である、価値として数に入る」。三人称単数なので counts。",
+          "rule": "主語 + count(s)"
+        },
+        {
+          "category": "修飾",
+          "name": "only when ...（限定の時）",
+          "where": "only when machines begin to produce results",
+          "explanation": "only を when 節の前に置き、「〜するときにだけ」とほかの場面を除く。",
+          "rule": "only + when + 主語 + 動詞"
+        },
+        {
+          "category": "時制",
+          "name": "現在完了（経験）の否定 has never been",
+          "where": "it has never been our real standard",
+          "explanation": "have + never + 過去分詞で「これまで一度も〜ではなかった」。過去から今までをまとめて否定する。",
+          "rule": "have / has + never + 過去分詞"
+        },
+        {
+          "category": "修飾",
+          "name": "for + 動名詞（用途・目的）",
+          "where": "our real standard for judging people",
+          "explanation": "前置詞 for の後には動名詞を置き、基準が何のためのものかを示す。",
+          "rule": "名詞 + for + -ing"
+        },
+        {
+          "category": "熟語",
+          "name": "begin to + 原形",
+          "where": "begin to produce results",
+          "explanation": "「〜し始める」。begin producing とも言える。",
+          "rule": "begin to + 動詞の原形"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "If inner experience count only when machines begin to produce results",
+          "correct": "If inner experience counts only when machines begin to produce results",
+          "why": "主語 inner experience は三人称単数なので、現在形の動詞に -s が必要。"
+        },
+        {
+          "wrong": "then it has never been our real standard for judge people",
+          "correct": "then it has never been our real standard for judging people",
+          "why": "前置詞 for の後は動詞の原形ではなく動名詞 judging にする。"
+        },
+        {
+          "wrong": "then it has not ever was our real standard",
+          "correct": "then it has never been our real standard",
+          "why": "現在完了は has + 過去分詞。be の過去分詞は been で、was は使えない。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "If feelings matter only once machines compete, they were never really our measure.",
+          "translation": "機械が競い始めたときにだけ感情が大事になるなら、それは本当は一度も私たちの物差しではなかった。"
+        },
+        {
+          "text": "A standard that appears only against machines is not a standard at all.",
+          "translation": "機械を相手にしたときにだけ現れる基準は、まったく基準ではない。"
+        },
+        {
+          "text": "Ask whether we valued inner life before machines started to compete.",
+          "translation": "機械が競い始める前に、私たちが内面を重んじていたかどうかを問おう。"
+        }
+      ],
+      "parseTree": "[If S(inner experience) V(counts) [only when S(machines) V(begin) O(to produce results)]], [then] S(it) V(has never been) C(our real standard) [for judging people]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "If inner experience counts only when machines begin to produce results",
+          "expanded": "because people have long been judged by their results alone",
+          "nuance": "人がこれまで成果だけで評価されてきたからこそ、という背景の理由。"
+        },
+        {
+          "original": "then it has never been our real standard",
+          "expanded": "since a real standard would apply to everyone, not only against machines",
+          "nuance": "本当の基準なら機械が相手のときだけでなく誰にでも当てはまるはずだから、という理由。"
+        },
+        {
+          "original": "for judging people",
+          "expanded": "including writers whose books did not sell and workers who were never promoted",
+          "nuance": "売れなかった作家や昇進しなかった労働者も含めて、と評価の対象を広げる。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "If inner experience is valued only when machines produce results, people have never really been judged by it.",
+          "translation": "機械が成果を出すときにだけ内面の経験が重んじられるなら、人は一度もそれで本当に評価されてこなかったことになる。",
+          "note": "value と judge を受け身にして、評価される側の人を主語に置く。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The sudden importance of inner experience in the age of machines shows that it was never our real standard.",
+          "translation": "機械の時代に内面の経験が急に重要になったことは、それが一度も本当の基準ではなかったことを示している。",
+          "note": "条件節を名詞句 The sudden importance of ... にまとめて主語にする。"
+        },
+        {
+          "type": "疑問文",
+          "sentence": "If inner experience counts only against machines, was it ever our real standard?",
+          "translation": "内面の経験が機械を相手にしたときにだけ重んじられるなら、それは一度でも私たちの本当の基準だったのだろうか。",
+          "note": "結論を断定せず、ever を使った疑問文で読み手に問い返す。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "count",
+            "alternatives": [
+              "matter",
+              "carry weight"
+            ],
+            "nuance": "count は「価値として数に入る」、matter は「大事である」、carry weight は「（判断に）影響力を持つ」。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "条件と帰結",
+            "sentence": "If a rule applies only to the weak, then it is not a rule but a convenience.",
+            "translation": "あるルールが弱い者にだけ当てはまるなら、それはルールではなく都合だ。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Inner experience is praised more readily than it is paid for.",
+            "translation": "内面の経験は、それに支払いがされるよりもずっとたやすく称賛される。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If we truly valued inner experience, we would value it in every case, not only against machines.",
+            "translation": "もし本当に内面の経験を重んじているなら、機械が相手のときだけでなく、どの場面でもそれを重んじるはずだ。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the consistency of the standard, not the value of art, that is being questioned.",
+            "translation": "問われているのは、芸術の価値ではなく、基準の一貫性なのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Valued only against machines, never valued at all.",
+            "translation": "機械相手のときだけ重んじるなら、一度も重んじていない。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 8,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "if ..., then ... の条件と帰結で、限定の only when と現在完了の否定 has never been を組み合わせ、評価基準の一貫性を問う論旨を一文にまとめた。自動詞 count の「重要である」という語法は学習者に分かりにくいので、文法解説で補った。"
+    }
+  }
+]

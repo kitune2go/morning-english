@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261224-003",
+  "title": "比べる相手は人だった：本題は人の間に",
+  "scenes": [
+    {
+      "id": "de-1224-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "打倒AI！　勝負だ！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……え、本当の相手、となりの人？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "勝ち〜！",
+            "負け〜！",
+            "どっちも地獄〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "機械は入口だった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1224-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ルールブック読んでくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
