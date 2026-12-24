@@ -1,0 +1,237 @@
+[
+  {
+    "_no": 277,
+    "_generatedAt": "2026-12-25T02:40:00+09:00",
+    "sentence": "Old phones and spare hard drives can be linked into a small cluster, but a slow network often limits how much faster the whole system becomes.",
+    "phonetic": "オウルド フォウンズ アンド スペア ハード ドライヴズ キャン ビー リンクト イントゥ ア スモール クラスター、バット ア スロウ ネットワーク オーフン リミッツ ハウ マッチ ファスター ザ ホウル システム ビカムズ。",
+    "japaneseTranslation": "古いスマートフォンや余ったハードディスクは小さなクラスターにつなげられるが、ネットワークが遅いと、全体がどれだけ速くなるかが限られることが多い。",
+    "theme": "手元に余った古い機械をつないで計算機の集まりにするという発想と、その効果を通信の遅さが抑えてしまうという現実を、but と how much 節で対比する",
+    "coreVerb": "limit",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A slow network limits a cluster.",
+        "translation": "遅いネットワークはクラスターを制約する。"
+      },
+      "phase2": {
+        "sentence": "A slow network often limits how much faster a cluster becomes.",
+        "translation": "遅いネットワークは、クラスターがどれだけ速くなるかを制約することが多い。",
+        "addedChunks": "頻度の often と、目的語になる名詞節 how much faster a cluster becomes（どれだけ速くなるか）を加える"
+      },
+      "phase3": {
+        "sentence": "Old phones can be linked into a small cluster, but a slow network often limits its speed.",
+        "translation": "古いスマートフォンは小さなクラスターにつなげられるが、遅いネットワークがその速さを制約することが多い。",
+        "connector": "but"
+      },
+      "phase4": {
+        "sentence": "A cluster of old phones is often slower than one new computer.",
+        "translation": "古いスマートフォンのクラスターは、一台の新しいパソコンより遅いことが多い。",
+        "comparison": "slower than"
+      },
+      "phase5": {
+        "sentence": "Old phones and spare hard drives can be linked into a small cluster.",
+        "translation": "古いスマートフォンや余ったハードディスクは、小さなクラスターにつなげられる。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Old phones and spare hard drives",
+          "function": "対象",
+          "translation": "古いスマートフォンや余ったハードディスクは"
+        },
+        {
+          "text": "can be linked",
+          "function": "行動",
+          "translation": "つなぐことができる"
+        },
+        {
+          "text": "into a small cluster,",
+          "function": "結果",
+          "translation": "小さなクラスターへと"
+        },
+        {
+          "text": "but a slow network",
+          "function": "接続",
+          "translation": "しかし遅いネットワークは"
+        },
+        {
+          "text": "often limits",
+          "function": "行動",
+          "translation": "制約することが多い"
+        },
+        {
+          "text": "how much faster the whole system becomes.",
+          "function": "内容",
+          "translation": "全体の仕組みがどれだけ速くなるかを"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "態",
+          "name": "助動詞 + 受け身 can be + 過去分詞",
+          "where": "can be linked",
+          "explanation": "can be linked は「つながれることができる」。日本語では「つなげられる」と能動的に訳すと自然。",
+          "rule": "can + be + 過去分詞"
+        },
+        {
+          "category": "語法",
+          "name": "link A into B「A をつないで B にする」",
+          "where": "be linked into a small cluster",
+          "explanation": "into は変化の結果を表し、つないだ結果できるものを示す。受け身なので A が主語に出ている。",
+          "rule": "link A into B / A is linked into B"
+        },
+        {
+          "category": "接続",
+          "name": "but による対比",
+          "where": "..., but a slow network often limits ...",
+          "explanation": "前半で可能性を述べ、but の後で現実の制約を示す。コンマの後に but を置く。",
+          "rule": "節, but + 節"
+        },
+        {
+          "category": "修飾",
+          "name": "頻度の副詞 often の位置",
+          "where": "a slow network often limits",
+          "explanation": "often は一般動詞 limits の前に置く。「たいてい」ではなく「〜することが多い」という頻度。",
+          "rule": "主語 + often + 一般動詞"
+        },
+        {
+          "category": "構文",
+          "name": "how much + 比較級 の名詞節",
+          "where": "how much faster the whole system becomes",
+          "explanation": "how much faster は「どれだけ速く」。疑問詞節が limits の目的語になるので、語順は主語 + 動詞（the whole system becomes）の平叙文の順。",
+          "rule": "how much + 比較級 + 主語 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "become + 形容詞の比較級",
+          "where": "faster the whole system becomes",
+          "explanation": "become の補語 faster が how much と結びついて前に出ている。元の形は the whole system becomes much faster。",
+          "rule": "主語 + become + 形容詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "but a slow network often limits how much faster does the whole system become",
+          "correct": "but a slow network often limits how much faster the whole system becomes",
+          "why": "文の中に入った疑問詞節（間接疑問）は疑問文の語順にせず、主語 + 動詞の順にする。"
+        },
+        {
+          "wrong": "Old phones and spare hard drives can linked into a small cluster",
+          "correct": "Old phones and spare hard drives can be linked into a small cluster",
+          "why": "受け身は be + 過去分詞。助動詞 can の後には原形 be が必要。"
+        },
+        {
+          "wrong": "a slow network limits often how much faster the whole system becomes",
+          "correct": "a slow network often limits how much faster the whole system becomes",
+          "why": "頻度の副詞 often は一般動詞の前に置く。動詞と目的語の間には入れない。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "You can link old phones into a cluster, but a slow network may cancel most of the gain.",
+          "translation": "古いスマートフォンをクラスターにつなぐことはできるが、遅いネットワークが効果の大半を打ち消すかもしれない。"
+        },
+        {
+          "text": "Spare devices can work together, though the connection between them often becomes the bottleneck.",
+          "translation": "余った機器は協力して動けるが、機器どうしの接続がしばしばボトルネックになる。"
+        },
+        {
+          "text": "Connecting old machines is easy; making them much faster together is the hard part.",
+          "translation": "古い機械をつなぐのは簡単だが、まとめて大きく速くするのが難しいところだ。"
+        }
+      ],
+      "parseTree": "[S(Old phones and spare hard drives) V(can be linked) [into a small cluster]], [but] [S(a slow network) [often] V(limits) O(how much faster S(the whole system) V(becomes))]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "Old phones and spare hard drives can be linked into a small cluster",
+          "expanded": "because each device still has a processor and storage that can be shared",
+          "nuance": "どの機器にもまだ共有できる処理装置と記憶装置がある、という理由。"
+        },
+        {
+          "original": "but a slow network often limits",
+          "expanded": "since every task must wait while data travels between the devices",
+          "nuance": "機器のあいだをデータが移動する間、どの作業も待たされるから、という理由。"
+        },
+        {
+          "original": "how much faster the whole system becomes",
+          "expanded": "so adding more devices does not always make the work finish sooner",
+          "nuance": "だから機器を増やしても、作業が早く終わるとは限らない、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "能動態",
+          "sentence": "You can link old phones and spare hard drives into a small cluster, but a slow network often limits the gain.",
+          "translation": "古いスマートフォンや余ったハードディスクを小さなクラスターにつなぐことはできるが、遅いネットワークが効果を制約することが多い。",
+          "note": "受け身 can be linked を、総称の you を主語にした能動態に変える。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "The speed of the network often sets the limit on how much a small cluster of old devices can gain.",
+          "translation": "ネットワークの速さが、古い機器の小さなクラスターがどれだけ得をするかの上限を決めることが多い。",
+          "note": "動詞 limits を名詞 the limit にし、set the limit on で言い換える。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If the network is slow, linking old phones into a cluster will not make the whole system much faster.",
+          "translation": "ネットワークが遅ければ、古いスマートフォンをクラスターにつないでも、全体はあまり速くならない。",
+          "note": "but の対比を if の条件に置き換え、結果を否定で述べる。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "limit",
+            "alternatives": [
+              "restrict",
+              "cap"
+            ],
+            "nuance": "limit は「上限を設ける・制約する」、restrict は「（規則などで）制限する」、cap は「上限で頭打ちにする」。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "可能と制約の対比",
+            "sentence": "Anyone can join the project, but time often limits how much each person can do.",
+            "translation": "誰でもその計画に参加できるが、時間が一人ひとりにできることを制約することが多い。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A cluster is only as fast as its slowest connection.",
+            "translation": "クラスターは、いちばん遅い接続と同じ速さにしかならない。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the devices shared a fast network, the cluster could become much faster.",
+            "translation": "もし機器が速いネットワークを共有していれば、クラスターはずっと速くなりうるだろう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the network, not the number of devices, that decides the speed.",
+            "translation": "速さを決めるのは、機器の数ではなくネットワークなのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "More devices, not always more speed.",
+            "translation": "機器が増えても、速さが増えるとは限らない。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "前半で受け身の可能 can be linked into を使って発想を示し、but の後で often limits と how much + 比較級の間接疑問を組み合わせて現実の制約を述べた。間接疑問の語順（the whole system becomes）は学習者が誤りやすいので、誤り例と文法解説で補った。"
+    }
+  }
+]

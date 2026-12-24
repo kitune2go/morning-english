@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261225-004",
+  "title": "覚えている工房：引き出しの中の計算機",
+  "scenes": [
+    {
+      "id": "de-1225-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "引き出しの奥から古いスマホ発見！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……二台目もいた！　ディスクも！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1225-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "起きて〜！",
+            "つなぐよ〜！",
+            "七テラ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "半分冗談、半分本気……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1225-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "延長コード探してくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

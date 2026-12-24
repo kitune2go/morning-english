@@ -1,0 +1,76 @@
+{
+  "id": "card-277",
+  "title": "No.277 引き出しのクラスター",
+  "scenes": [
+    {
+      "id": "277-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "古いスマホ、つなげば最強のクラスター！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……回線が遅くて渋滞してる！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "277-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "つないだよ〜！",
+            "まだ〜？",
+            "遅い〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "速さは一番遅い線で決まるの……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "277-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "LANケース探してくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

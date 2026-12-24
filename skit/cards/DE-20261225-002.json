@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261225-002",
+  "title": "覚えている工房：早いほうの誘惑",
+  "scenes": [
+    {
+      "id": "de-1225-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "直接頼めば一瞬で終わる！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……で、何が残ったんだっけ？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1225-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "早い〜！",
+            "消えた〜！",
+            "足場〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "遅くても積み上げ派です……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1225-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "積み木を運んでくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
