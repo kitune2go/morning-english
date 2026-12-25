@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261226-004",
+  "title": "止まって見える：手を放したあとの目",
+  "scenes": [
+    {
+      "id": "de-1226-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "あとはAIに自走してもらう！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……でも誰か一人は見てないと！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "任せた〜！",
+            "止まった〜？",
+            "見てる〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "手は放しても、目は残す！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "見張り台にのぼってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

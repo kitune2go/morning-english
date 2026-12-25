@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261226-003",
+  "title": "止まって見える：数えられる余力",
+  "scenes": [
+    {
+      "id": "de-1226-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "寝てるあいだに働く手、無限！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……一日に使える分、決まってた！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "働く〜！",
+            "枠が〜！",
+            "足りない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "配り方を決めるのが自動化……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "電卓さがしてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

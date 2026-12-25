@@ -1,0 +1,242 @@
+[
+  {
+    "_no": 278,
+    "_generatedAt": "2026-12-26T02:40:00+09:00",
+    "sentence": "Before it writes a new script, the morning task checks whether today's file already exists, so that no day ever gets two scripts.",
+    "phonetic": "ビフォー イット ライツ ア ニュー スクリプト、ザ モーニング タスク チェックス ウェザー トゥデイズ ファイル オールレディ イグジスツ、ソウ ザット ノウ デイ エヴァー ゲッツ トゥー スクリプツ。",
+    "japaneseTranslation": "一日に台本が二本できることが決してないように、朝のタスクは新しい台本を書く前に、今日のファイルがすでにあるかどうかを確かめる。",
+    "theme": "毎朝動く定期タスクが、作業の前に当日分がすでにあるかを確かめ、同じ日の成果物が二重にできるのを防ぐ仕組みを、whether 節と目的の so that で述べる",
+    "coreVerb": "check",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "The task checks the file.",
+        "translation": "そのタスクはファイルを確かめる。"
+      },
+      "phase2": {
+        "sentence": "The morning task checks whether today's file already exists.",
+        "translation": "朝のタスクは、今日のファイルがすでにあるかどうかを確かめる。",
+        "addedChunks": "朝の morning と、目的語になる名詞節 whether today's file already exists（今日のファイルがすでにあるかどうか）を加える"
+      },
+      "phase3": {
+        "sentence": "The morning task checks the folder first, and it does nothing if today's file exists.",
+        "translation": "朝のタスクはまずフォルダーを確かめ、今日のファイルがあれば何もしない。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "Checking first costs less than writing the same script twice.",
+        "translation": "先に確かめるほうが、同じ台本を二度書くより手間がかからない。",
+        "comparison": "less than"
+      },
+      "phase5": {
+        "sentence": "Before it writes a new script, the morning task checks whether today's file already exists.",
+        "translation": "新しい台本を書く前に、朝のタスクは今日のファイルがすでにあるかどうかを確かめる。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Before it writes a new script,",
+          "function": "時間",
+          "translation": "新しい台本を書く前に"
+        },
+        {
+          "text": "the morning task",
+          "function": "対象",
+          "translation": "朝のタスクは"
+        },
+        {
+          "text": "checks",
+          "function": "行動",
+          "translation": "確かめる"
+        },
+        {
+          "text": "whether today's file already exists,",
+          "function": "内容",
+          "translation": "今日のファイルがすでにあるかどうかを"
+        },
+        {
+          "text": "so that no day",
+          "function": "目的",
+          "translation": "どの日も〜ないように"
+        },
+        {
+          "text": "ever gets two scripts.",
+          "function": "結果",
+          "translation": "台本を二本持つことが決して（ないように）"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "接続",
+          "name": "時の副詞節 before + 現在形",
+          "where": "Before it writes a new script",
+          "explanation": "before 節は主節より先に置くとコンマで区切る。習慣的な手順なので現在形 writes を使う。it は後ろの the morning task を指す（節が先に来るので代名詞が先に出る）。",
+          "rule": "Before + 主語 + 動詞, 主節"
+        },
+        {
+          "category": "構文",
+          "name": "whether 節（〜かどうか）が目的語",
+          "where": "checks whether today's file already exists",
+          "explanation": "check whether ... で「〜かどうかを確かめる」。whether 節は平叙文の語順（主語 + 動詞）。",
+          "rule": "check + whether + 主語 + 動詞"
+        },
+        {
+          "category": "修飾",
+          "name": "already の位置",
+          "where": "today's file already exists",
+          "explanation": "already は一般動詞 exists の前に置き、「すでに」そうなっていることを示す。",
+          "rule": "主語 + already + 一般動詞"
+        },
+        {
+          "category": "接続",
+          "name": "目的の so that",
+          "where": "so that no day ever gets two scripts",
+          "explanation": "so that + 節で「〜するように」。ここでは主節の確認の目的（重複を防ぐこと）を表す。",
+          "rule": "主節, so that + 主語 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "no + 名詞 + ever の強い否定",
+          "where": "no day ever gets two scripts",
+          "explanation": "no day が主語で文全体を否定し、ever が「決して」と否定を強める。not ... ever と同じ働き。",
+          "rule": "No + 名詞 + ever + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "名詞の所有格 today's",
+          "where": "today's file",
+          "explanation": "today's は「今日の」。日付や時を表す名詞は 's で所有格にして名詞を修飾できる（yesterday's news など）。",
+          "rule": "時の名詞's + 名詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "the morning task checks whether does today's file already exist",
+          "correct": "the morning task checks whether today's file already exists",
+          "why": "whether 節は文の一部（間接疑問）なので疑問文の語順にせず、主語 + 動詞の順にする。"
+        },
+        {
+          "wrong": "Before it will write a new script, the morning task checks",
+          "correct": "Before it writes a new script, the morning task checks",
+          "why": "時を表す副詞節（before 節）では、未来や習慣の内容でも will を使わず現在形にする。"
+        },
+        {
+          "wrong": "so that no day never gets two scripts",
+          "correct": "so that no day ever gets two scripts",
+          "why": "no と never を重ねると二重否定になる。no の後で否定を強めるには ever を使う。"
+        },
+        {
+          "wrong": "the morning task check whether today's file already exists",
+          "correct": "the morning task checks whether today's file already exists",
+          "why": "主語 the morning task は三人称単数なので、現在形の動詞に -s が必要。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "The morning task first looks for today's file and skips the work if it is already there.",
+          "translation": "朝のタスクはまず今日のファイルを探し、すでにあればその作業を飛ばす。"
+        },
+        {
+          "text": "To avoid making two scripts for one day, the task checks for today's file before it starts.",
+          "translation": "一日に台本を二本作らないように、そのタスクは始める前に今日のファイルを確かめる。"
+        },
+        {
+          "text": "If today's file already exists, the morning task leaves it alone and does nothing.",
+          "translation": "今日のファイルがすでにあれば、朝のタスクはそれに手を付けず、何もしない。"
+        }
+      ],
+      "parseTree": "[Before S(it) V(writes) O(a new script)], S(the morning task) V(checks) O(whether S(today's file) [already] V(exists)), [so that S(no day) [ever] V(gets) O(two scripts)]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "Before it writes a new script",
+          "expanded": "because another system may have written today's script already",
+          "nuance": "別の仕組みがすでに今日の台本を書いているかもしれないから、という理由。"
+        },
+        {
+          "original": "the morning task checks whether today's file already exists",
+          "expanded": "since the file name contains the date and is easy to look up",
+          "nuance": "ファイル名に日付が入っていて調べやすいから、という理由。"
+        },
+        {
+          "original": "so that no day ever gets two scripts",
+          "expanded": "so readers never see the same day's skit twice and no usage is wasted",
+          "nuance": "だから読む人が同じ日の寸劇を二度見ることがなく、利用枠も無駄にならない、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "Before a new script is written, the folder is checked for today's file.",
+          "translation": "新しい台本が書かれる前に、フォルダーに今日のファイルがあるかが確かめられる。",
+          "note": "動作主の the morning task を消し、確認される側を主語にした受け身にする。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "A quick check for today's file comes before any new script.",
+          "translation": "どの新しい台本よりも先に、今日のファイルの簡単な確認が来る。",
+          "note": "動詞 checks を名詞 a check にし、順序を comes before で表す。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If today's file is missing, the morning task writes a new script; if not, it stops.",
+          "translation": "今日のファイルがなければ朝のタスクは新しい台本を書き、あればそこで止まる。",
+          "note": "whether 節の二択を if 節の二つの場合に分けて書く。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "check",
+            "alternatives": [
+              "confirm",
+              "look for"
+            ],
+            "nuance": "check は「（あるかどうかを）確かめる」、confirm は「（正しいと）確認する」、look for は「探す」。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "作業の前の確認",
+            "sentence": "Before you leave, check whether the door is locked.",
+            "translation": "出かける前に、ドアに鍵がかかっているかどうかを確かめなさい。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Checking for a file takes far less time than writing the same script again.",
+            "translation": "ファイルを確かめるのは、同じ台本をもう一度書くよりずっと時間がかからない。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the task did not check first, two systems could publish the same day's skit.",
+            "translation": "もしそのタスクが先に確かめなければ、二つの仕組みが同じ日の寸劇を公開してしまうかもしれない。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the first check, not the writing, that keeps the record clean.",
+            "translation": "記録をきれいに保つのは、書くことではなく最初の確認なのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Check first, write once.",
+            "translation": "まず確かめ、書くのは一度だけ。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "before 節で手順の順序を示し、check whether の間接疑問で確認の中身を、so that と no ... ever で重複を防ぐ目的を述べた。間接疑問の語順と no と never の二重否定は誤りやすいので、誤り例で補った。"
+    }
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261226-001",
+  "title": "止まって見える：止まった朝",
+  "scenes": [
+    {
+      "id": "de-1226-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "今日の寸劇、届いてる？",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……棚が空っぽ！いつから！？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "二十四日から〜！",
+            "気づかなかった〜！",
+            "空っぽ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "止まってから気づくやつ……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "棚の前で見張ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

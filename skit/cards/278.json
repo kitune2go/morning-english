@@ -1,0 +1,76 @@
+{
+  "id": "card-278",
+  "title": "No.278 先に見てから書く",
+  "scenes": [
+    {
+      "id": "278-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "朝4時！今日の台本、書くぞー！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……もう置いてある！書かなくていい！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "278-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "書いた〜！",
+            "わたしも書いた〜！",
+            "二本ある〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "書く前に、まず見る……！",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "278-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "フォルダー確認してから寝る！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

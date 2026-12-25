@@ -12252,6 +12252,217 @@
           "note": "how much + 比較級の間接疑問。疑問文の語順にせず主語 + 動詞（the whole system becomes）の順。limits の目的語になる"
         }
       ]
+    },
+    "278": {
+      "sentence": "Before it writes a new script, the morning task checks whether today's file already exists, so that no day ever gets two scripts.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Before",
+          "lemma": "before",
+          "pos": "接続詞",
+          "ja": "〜する前に",
+          "inflection": "時の副詞節を導く（文頭）"
+        },
+        {
+          "index": 1,
+          "surface": "it",
+          "lemma": "it",
+          "pos": "代名詞",
+          "ja": "それ（＝後ろの the morning task）",
+          "inflection": "三人称単数・主格（節が先に来るため名詞より先に出る）"
+        },
+        {
+          "index": 2,
+          "surface": "writes",
+          "lemma": "write",
+          "pos": "動詞",
+          "ja": "書く",
+          "inflection": "現在形・三人称単数（時の節なので will を使わない）"
+        },
+        {
+          "index": 3,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの（新しく作る）",
+          "inflection": "不定冠詞（new script の前）"
+        },
+        {
+          "index": 4,
+          "surface": "new",
+          "lemma": "new",
+          "pos": "形容詞",
+          "ja": "新しい",
+          "inflection": "原級（script を修飾）"
+        },
+        {
+          "index": 5,
+          "surface": "script",
+          "lemma": "script",
+          "pos": "名詞",
+          "ja": "台本",
+          "inflection": "単数"
+        },
+        {
+          "index": 6,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（毎朝動く特定の）",
+          "inflection": "定冠詞（morning task の前）"
+        },
+        {
+          "index": 7,
+          "surface": "morning",
+          "lemma": "morning",
+          "pos": "名詞",
+          "ja": "朝の",
+          "inflection": "単数（task を修飾する名詞）"
+        },
+        {
+          "index": 8,
+          "surface": "task",
+          "lemma": "task",
+          "pos": "名詞",
+          "ja": "タスク（定期的に動く処理）",
+          "inflection": "単数（主節の主語）"
+        },
+        {
+          "index": 9,
+          "surface": "checks",
+          "lemma": "check",
+          "pos": "動詞",
+          "ja": "確かめる",
+          "inflection": "現在形・三人称単数（主語 the morning task）"
+        },
+        {
+          "index": 10,
+          "surface": "whether",
+          "lemma": "whether",
+          "pos": "接続詞",
+          "ja": "〜かどうか",
+          "inflection": "名詞節を導く（checks の目的語）"
+        },
+        {
+          "index": 11,
+          "surface": "today's",
+          "lemma": "today",
+          "pos": "名詞",
+          "ja": "今日の",
+          "inflection": "所有格（file を修飾）"
+        },
+        {
+          "index": 12,
+          "surface": "file",
+          "lemma": "file",
+          "pos": "名詞",
+          "ja": "ファイル",
+          "inflection": "単数（whether 節の主語）"
+        },
+        {
+          "index": 13,
+          "surface": "already",
+          "lemma": "already",
+          "pos": "副詞",
+          "ja": "すでに",
+          "inflection": "一般動詞 exists の前"
+        },
+        {
+          "index": 14,
+          "surface": "exists",
+          "lemma": "exist",
+          "pos": "動詞",
+          "ja": "ある（存在する）",
+          "inflection": "現在形・三人称単数（平叙文の語順）"
+        },
+        {
+          "index": 15,
+          "surface": "so",
+          "lemma": "so",
+          "pos": "接続詞",
+          "ja": "〜するように（so that の一部）",
+          "inflection": "so that で目的を表す"
+        },
+        {
+          "index": 16,
+          "surface": "that",
+          "lemma": "that",
+          "pos": "接続詞",
+          "ja": "〜するように（so that の一部）",
+          "inflection": "so that の一部（目的の節を導く）"
+        },
+        {
+          "index": 17,
+          "surface": "no",
+          "lemma": "no",
+          "pos": "限定詞",
+          "ja": "一つも〜ない",
+          "inflection": "day を修飾して節全体を否定する"
+        },
+        {
+          "index": 18,
+          "surface": "day",
+          "lemma": "day",
+          "pos": "名詞",
+          "ja": "日",
+          "inflection": "単数（so that 節の主語）"
+        },
+        {
+          "index": 19,
+          "surface": "ever",
+          "lemma": "ever",
+          "pos": "副詞",
+          "ja": "決して（〜ない）",
+          "inflection": "no と結んで否定を強める"
+        },
+        {
+          "index": 20,
+          "surface": "gets",
+          "lemma": "get",
+          "pos": "動詞",
+          "ja": "持つことになる（得る）",
+          "inflection": "現在形・三人称単数（主語 no day）"
+        },
+        {
+          "index": 21,
+          "surface": "two",
+          "lemma": "two",
+          "pos": "数詞",
+          "ja": "二本の",
+          "inflection": "基数（scripts を修飾）"
+        },
+        {
+          "index": 22,
+          "surface": "scripts",
+          "lemma": "script",
+          "pos": "名詞",
+          "ja": "台本",
+          "inflection": "複数"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Before it writes a new script",
+          "ja": "新しい台本を書く前に",
+          "note": "時の副詞節。it は主節の the morning task を前もって指す。時の節なので未来・習慣でも現在形"
+        },
+        {
+          "text": "checks whether today's file already exists",
+          "ja": "今日のファイルがすでにあるかどうかを確かめる",
+          "note": "check whether + 節。間接疑問なので主語 + 動詞の語順"
+        },
+        {
+          "text": "so that no day ever gets two scripts",
+          "ja": "一日に台本が二本できることが決してないように",
+          "note": "目的の so that。no day ... ever は「どの日も決して〜ない」という強い否定。so と that を別々に訳さず一つの接続表現として読む"
+        },
+        {
+          "text": "no day ever gets",
+          "ja": "どの日も決して〜を持たない",
+          "note": "no + 名詞が主語のとき、否定を強めるのは never ではなく ever（no と never の二重否定を避ける）"
+        }
+      ]
     }
   }
 }

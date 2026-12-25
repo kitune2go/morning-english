@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261226-002",
+  "title": "止まって見える：何もしない条件",
+  "scenes": [
+    {
+      "id": "de-1226-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "台本係、交代しまーす！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……もう置いてある日は、何もしない！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "書く〜！",
+            "あるよ〜！",
+            "書かない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "二人で同じ台本は書かないの！",
+          "style": "shout"
+        }
+      ]
+    },
+    {
+      "id": "de-1226-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "引き継ぎメモ貼ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
