@@ -12463,6 +12463,254 @@
           "note": "no + 名詞が主語のとき、否定を強めるのは never ではなく ever（no と never の二重否定を避ける）"
         }
       ]
+    },
+    "279": {
+      "sentence": "A tool should include a place where users can ask for changes while they work, because every problem they notice can become material for the next update.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "A",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの（道具一般を代表させる）",
+          "inflection": "不定冠詞（文頭の A tool）"
+        },
+        {
+          "index": 1,
+          "surface": "tool",
+          "lemma": "tool",
+          "pos": "名詞",
+          "ja": "道具",
+          "inflection": "単数（主節の主語）"
+        },
+        {
+          "index": 2,
+          "surface": "should",
+          "lemma": "should",
+          "pos": "助動詞",
+          "ja": "〜すべきだ",
+          "inflection": "法助動詞（提案・当然。後ろは原形）"
+        },
+        {
+          "index": 3,
+          "surface": "include",
+          "lemma": "include",
+          "pos": "動詞",
+          "ja": "含む（設けておく）",
+          "inflection": "原形（should のあと）"
+        },
+        {
+          "index": 4,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞（place を初めて話題に出す）"
+        },
+        {
+          "index": 5,
+          "surface": "place",
+          "lemma": "place",
+          "pos": "名詞",
+          "ja": "場所",
+          "inflection": "単数（include の目的語。関係副詞 where の先行詞）"
+        },
+        {
+          "index": 6,
+          "surface": "where",
+          "lemma": "where",
+          "pos": "関係副詞",
+          "ja": "（〜できる）場所",
+          "inflection": "先行詞 a place を説明する節を導く"
+        },
+        {
+          "index": 7,
+          "surface": "users",
+          "lemma": "user",
+          "pos": "名詞",
+          "ja": "使う人",
+          "inflection": "複数（where 節の主語）"
+        },
+        {
+          "index": 8,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "助動詞",
+          "ja": "〜できる",
+          "inflection": "法助動詞・現在形（可能）"
+        },
+        {
+          "index": 9,
+          "surface": "ask",
+          "lemma": "ask",
+          "pos": "動詞",
+          "ja": "頼む",
+          "inflection": "原形（ask for で「〜を求める」）"
+        },
+        {
+          "index": 10,
+          "surface": "for",
+          "lemma": "for",
+          "pos": "前置詞",
+          "ja": "〜を（求めて）",
+          "inflection": "ask for の一部（求める物を示す）"
+        },
+        {
+          "index": 11,
+          "surface": "changes",
+          "lemma": "change",
+          "pos": "名詞",
+          "ja": "変更",
+          "inflection": "複数（ask for の目的語）"
+        },
+        {
+          "index": 12,
+          "surface": "while",
+          "lemma": "while",
+          "pos": "接続詞",
+          "ja": "〜しながら",
+          "inflection": "時の副詞節を導く（同時に進む動作）"
+        },
+        {
+          "index": 13,
+          "surface": "they",
+          "lemma": "they",
+          "pos": "代名詞",
+          "ja": "彼ら（＝使う人たち）",
+          "inflection": "三人称複数・主格（users を指す）"
+        },
+        {
+          "index": 14,
+          "surface": "work",
+          "lemma": "work",
+          "pos": "動詞",
+          "ja": "作業する",
+          "inflection": "現在形・三人称複数（自動詞）"
+        },
+        {
+          "index": 15,
+          "surface": "because",
+          "lemma": "because",
+          "pos": "接続詞",
+          "ja": "なぜなら",
+          "inflection": "理由の副詞節を導く"
+        },
+        {
+          "index": 16,
+          "surface": "every",
+          "lemma": "every",
+          "pos": "限定詞",
+          "ja": "どの〜も（一つひとつ）",
+          "inflection": "単数名詞 problem の前"
+        },
+        {
+          "index": 17,
+          "surface": "problem",
+          "lemma": "problem",
+          "pos": "名詞",
+          "ja": "問題",
+          "inflection": "単数（because 節の主語。接触節の先行詞）"
+        },
+        {
+          "index": 18,
+          "surface": "they",
+          "lemma": "they",
+          "pos": "代名詞",
+          "ja": "彼ら（＝使う人たち）",
+          "inflection": "三人称複数・主格（接触節 they notice の主語）"
+        },
+        {
+          "index": 19,
+          "surface": "notice",
+          "lemma": "notice",
+          "pos": "動詞",
+          "ja": "気づく",
+          "inflection": "現在形・三人称複数（目的語は先行詞 problem）"
+        },
+        {
+          "index": 20,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "助動詞",
+          "ja": "〜しうる",
+          "inflection": "法助動詞・現在形（可能性）"
+        },
+        {
+          "index": 21,
+          "surface": "become",
+          "lemma": "become",
+          "pos": "動詞",
+          "ja": "〜になる",
+          "inflection": "原形（can のあと）"
+        },
+        {
+          "index": 22,
+          "surface": "material",
+          "lemma": "material",
+          "pos": "名詞",
+          "ja": "材料",
+          "inflection": "不可算名詞（無冠詞。become の補語）"
+        },
+        {
+          "index": 23,
+          "surface": "for",
+          "lemma": "for",
+          "pos": "前置詞",
+          "ja": "〜のための",
+          "inflection": "目的・用途を示す"
+        },
+        {
+          "index": 24,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（次に来る）",
+          "inflection": "定冠詞（next update の前）"
+        },
+        {
+          "index": 25,
+          "surface": "next",
+          "lemma": "next",
+          "pos": "形容詞",
+          "ja": "次の",
+          "inflection": "活用なし（update を修飾）"
+        },
+        {
+          "index": 26,
+          "surface": "update",
+          "lemma": "update",
+          "pos": "名詞",
+          "ja": "更新",
+          "inflection": "単数（for の目的語）"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "A tool should include a place where users can ask for changes",
+          "ja": "道具には、使う人が変更を頼める場所を設けるべきだ",
+          "note": "should で提案。a place を関係副詞 where 節が後ろから説明する"
+        },
+        {
+          "text": "ask for changes",
+          "ja": "変更を求める",
+          "note": "句動詞 ask for + 求める物。for を落とさない"
+        },
+        {
+          "text": "while they work",
+          "ja": "作業しながら",
+          "note": "while + 節で同時に進む動作。they は users を指す"
+        },
+        {
+          "text": "because every problem they notice can become material",
+          "ja": "気づいた問題の一つひとつが材料になりうるからだ",
+          "note": "理由の because 節。problem と they notice の間に that が省略された接触節。every + 単数名詞"
+        },
+        {
+          "text": "material for the next update",
+          "ja": "次の更新の材料",
+          "note": "material は不可算名詞で無冠詞。for は目的・用途"
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261227-004",
+  "title": "押せるだけのボタン：道具に窓口をつける",
+  "scenes": [
+    {
+      "id": "de-1227-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "道具にポストを付けた！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "「ここ足りない」って手紙、もう百通！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1227-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "投函〜！",
+            "わたしも投函〜！",
+            "ボタン動かない〜って書いた〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "守った約束の数で、道具は育つ……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1227-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "手紙をボタンに変えてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

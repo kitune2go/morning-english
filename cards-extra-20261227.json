@@ -1,0 +1,249 @@
+[
+  {
+    "_no": 279,
+    "_generatedAt": "2026-12-27T02:45:00+09:00",
+    "sentence": "A tool should include a place where users can ask for changes while they work, because every problem they notice can become material for the next update.",
+    "phonetic": "ア トゥール シュッド インクルード ア プレイス ウェア ユーザーズ キャン アスク フォー チェインジズ ワイル ゼイ ワーク、ビコーズ エヴリ プロブレム ゼイ ノウティス キャン ビカム マティアリアル フォー ザ ネクスト アップデイト。",
+    "japaneseTranslation": "道具には、使う人が作業しながら変更を頼める場所を設けるべきだ。気づいた問題の一つひとつが、次の更新の材料になりうるからだ。",
+    "theme": "道具そのものに、使いながら変更や追加を頼める窓口を付けておけば、使う人が気づいた不満がそのまま次の改修の材料になるという考えを、関係副詞 where と理由の because で述べる",
+    "coreVerb": "include",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Users ask for changes.",
+        "translation": "使う人は変更を求める。"
+      },
+      "phase2": {
+        "sentence": "Users can ask for changes while they work.",
+        "translation": "使う人は、作業しながら変更を求めることができる。",
+        "addedChunks": "可能を表す助動詞 can と、同時に進む動作を示す時の副詞節 while they work（作業しながら）を加える"
+      },
+      "phase3": {
+        "sentence": "The tool has a request window, and users can write in it while they work.",
+        "translation": "その道具には依頼の窓口があり、使う人は作業しながらそこに書き込める。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "Asking for a change while you work is easier than remembering the problem later.",
+        "translation": "作業しながら変更を頼むほうが、あとで問題を思い出すより簡単だ。",
+        "comparison": "easier than"
+      },
+      "phase5": {
+        "sentence": "A tool should include a place where users can ask for changes while they work.",
+        "translation": "道具には、使う人が作業しながら変更を頼める場所を設けるべきだ。",
+        "relativizer": "where"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A tool should include",
+          "function": "行動",
+          "translation": "道具は〜を含むべきだ"
+        },
+        {
+          "text": "a place where users can ask for changes",
+          "function": "対象",
+          "translation": "使う人が変更を頼める場所を"
+        },
+        {
+          "text": "while they work,",
+          "function": "時間",
+          "translation": "作業しながら"
+        },
+        {
+          "text": "because every problem they notice",
+          "function": "理由",
+          "translation": "なぜなら、気づいた問題の一つひとつが"
+        },
+        {
+          "text": "can become material",
+          "function": "結果",
+          "translation": "材料になりうる"
+        },
+        {
+          "text": "for the next update.",
+          "function": "目的",
+          "translation": "次の更新のための"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "修飾",
+          "name": "関係副詞 where",
+          "where": "a place where users can ask for changes",
+          "explanation": "where は場所を表す先行詞 a place を説明する節を導く。where のあとは主語 + 動詞がそろった完全な文になる（in which と言い換えられる）。",
+          "rule": "場所の名詞 + where + 主語 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "助動詞 should（〜すべきだ）",
+          "where": "A tool should include",
+          "explanation": "should は話し手の提案・当然そうあるべきだという判断を表す。後ろの動詞は原形 include。",
+          "rule": "主語 + should + 動詞の原形"
+        },
+        {
+          "category": "語法",
+          "name": "句動詞 ask for",
+          "where": "ask for changes",
+          "explanation": "ask for + 名詞で「〜を求める、頼む」。ask changes とは言わず、求める物の前に for を置く。",
+          "rule": "ask for + 求める物"
+        },
+        {
+          "category": "接続",
+          "name": "同時を表す while",
+          "where": "while they work",
+          "explanation": "while + 節で「〜しているあいだに」。作業と依頼が同時に進むことを表す。主節と同じく現在形を使う。",
+          "rule": "主節 + while + 主語 + 動詞"
+        },
+        {
+          "category": "接続",
+          "name": "理由の because",
+          "where": "because every problem they notice can become material",
+          "explanation": "because 節が主節の提案（窓口を設けるべきだ）の理由を述べる。コンマのあとに置くと、理由を補足として付け加える響きになる。",
+          "rule": "主節, because + 主語 + 動詞"
+        },
+        {
+          "category": "修飾",
+          "name": "関係代名詞の省略（接触節）",
+          "where": "every problem they notice",
+          "explanation": "problem と they notice の間に目的格の関係代名詞 that が省略されている。notice の目的語が先行詞 problem にあたる。",
+          "rule": "名詞 + (that) + 主語 + 他動詞"
+        },
+        {
+          "category": "語法",
+          "name": "every + 単数名詞",
+          "where": "every problem ... can become",
+          "explanation": "every のあとは単数名詞 problem。一つひとつを取り上げて「どの〜も」と言う。material は不可算名詞なので冠詞を付けない。",
+          "rule": "every + 単数名詞 + 動詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "a place which users can ask for changes",
+          "correct": "a place where users can ask for changes",
+          "why": "users can ask for changes は目的語が欠けていない完全な文なので、関係代名詞 which ではなく関係副詞 where を使う（in which なら可）。"
+        },
+        {
+          "wrong": "users can ask changes while they work",
+          "correct": "users can ask for changes while they work",
+          "why": "「〜を頼む、求める」の意味では ask for + 物 の形にする。ask changes では意味が通らない。"
+        },
+        {
+          "wrong": "because every problems they notice",
+          "correct": "because every problem they notice",
+          "why": "every は単数名詞と使う。複数にしたいなら all the problems にする。"
+        },
+        {
+          "wrong": "can become a material for the next update",
+          "correct": "can become material for the next update",
+          "why": "「材料、素材」の意味の material はここでは不可算名詞として扱い、a を付けない。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Give the tool a window for requests, so users can write down problems as soon as they find them.",
+          "translation": "道具に依頼の窓口を付けて、使う人が問題を見つけたらすぐ書き留められるようにしよう。"
+        },
+        {
+          "text": "If users can request changes inside the tool, the problems they notice will shape the next version.",
+          "translation": "使う人が道具の中で変更を頼めれば、彼らが気づいた問題が次の版の形を決める。"
+        },
+        {
+          "text": "Every complaint written into the tool is a note for the next update.",
+          "translation": "道具に書き込まれた不満の一つひとつが、次の更新のためのメモになる。"
+        }
+      ],
+      "parseTree": "S(A tool) V(should include) O(a place [where S(users) V(can ask for) O(changes) [while S(they) V(work)]]), [because S(every problem [S(they) V(notice)]) V(can become) C(material) [for the next update]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "A tool should include a place where users can ask for changes",
+          "expanded": "because people forget small problems once they stop working",
+          "nuance": "作業をやめると、小さな問題は忘れてしまうから、という理由。"
+        },
+        {
+          "original": "while they work",
+          "expanded": "since the problem is clearest at the moment it gets in the way",
+          "nuance": "問題は作業の邪魔をしたその瞬間がいちばんはっきりしているから、という理由。"
+        },
+        {
+          "original": "every problem they notice can become material for the next update",
+          "expanded": "so the tool slowly changes to fit the way it is actually used",
+          "nuance": "だから道具は、実際の使われ方に合うように少しずつ変わっていく、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A place for requesting changes should be included in the tool.",
+          "translation": "変更を頼むための場所が、道具の中に含められるべきだ。",
+          "note": "目的語 a place を主語にし、should be included の受け身にする。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "A built-in request window turns everyday complaints into material for updates.",
+          "translation": "組み込まれた依頼の窓口は、日々の不満を更新の材料に変える。",
+          "note": "users can ask for changes を名詞句 a built-in request window にまとめ、turn A into B で結果を表す。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If users can ask for changes while they work, their problems will not be forgotten.",
+          "translation": "使う人が作業しながら変更を頼めるなら、彼らの問題は忘れられない。",
+          "note": "where 節の内容を if 節の条件にし、because 節の内容を結果の主節にする。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "include",
+            "alternatives": [
+              "provide",
+              "build in"
+            ],
+            "nuance": "include は「全体の一部として含む」、provide は「（必要なものを）用意する」、build in は「最初から組み込む」。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "場所の名詞 + where 節",
+            "sentence": "We need a room where people can talk without being disturbed.",
+            "translation": "人が邪魔されずに話せる部屋が必要だ。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A note written during the work is more useful than a memory recalled a week later.",
+            "translation": "作業中に書いたメモは、一週間後に思い出した記憶より役に立つ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the tool had no place for requests, most small problems would be lost.",
+            "translation": "もしその道具に依頼の場所がなければ、小さな問題のほとんどは失われてしまうだろう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the users, not the developers, who notice most problems first.",
+            "translation": "ほとんどの問題に最初に気づくのは、開発者ではなく使う人なのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Use it, note it, improve it.",
+            "translation": "使って、書き留めて、良くする。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "関係副詞 where で窓口となる場所を、while で作業と依頼の同時性を、because と接触節で提案の理由を示した。which と where の取り違え、ask for の for の脱落、不可算名詞 material への冠詞は誤りやすいので、誤り例で補った。"
+    }
+  }
+]

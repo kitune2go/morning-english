@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261227-001",
+  "title": "押せるだけのボタン：並んだボタン",
+  "scenes": [
+    {
+      "id": "de-1227-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "ボタンいっぱい！ぜんぶ押す！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……どれも何も起きない！飾り！？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1227-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "ぽちっ〜！",
+            "しーん〜！",
+            "もう一回ぽちっ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "押せるのに、押しがいがない……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1227-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ちゃんと動くボタンを探してくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

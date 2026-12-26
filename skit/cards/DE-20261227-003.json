@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261227-003",
+  "title": "押せるだけのボタン：どこからでも始まる一手",
+  "scenes": [
+    {
+      "id": "de-1227-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "絵がある日も！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "絵がない日も！……入口どこ！？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1227-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "絵はどこ〜！？",
+            "ファイルだけ〜！",
+            "部品に分けて〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "まず「何でできてる？」って聞けばいい……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1227-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "同じ入口を二つ作ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

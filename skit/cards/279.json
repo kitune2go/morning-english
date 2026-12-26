@@ -1,0 +1,76 @@
+{
+  "id": "card-279",
+  "title": "No.279 頼める窓口",
+  "scenes": [
+    {
+      "id": "279-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "使いながら「ここ直して」って書ける！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……書いた紙が次の改修になった！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "279-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "直して〜！",
+            "足して〜！",
+            "ボタン増やして〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "気づいた不満は、次の材料……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "279-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "窓口に一通出してから寝る！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
