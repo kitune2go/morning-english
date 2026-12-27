@@ -1,0 +1,237 @@
+[
+  {
+    "_no": 280,
+    "_generatedAt": "2026-12-28T02:45:00+09:00",
+    "sentence": "Start your year-end cleaning from the top of the room, because the dust you knock down will fall onto places you have not cleaned yet.",
+    "phonetic": "スタート ユア イヤーエンド クリーニング フロム ザ トップ オヴ ザ ルーム、ビコーズ ザ ダスト ユー ノック ダウン ウィル フォール オントゥ プレイスィズ ユー ハヴ ノット クリーンド イェット。",
+    "japaneseTranslation": "年末の大掃除は、部屋の上のほうから始めよう。払い落としたほこりは、まだ掃除していない場所に落ちるからだ。",
+    "theme": "年末の大掃除を部屋の高いところから始めれば、落ちたほこりはこれから掃除する場所に積もるだけで二度手間にならないという段取りを、命令文と理由の because、目的格の関係代名詞が省略された接触節で述べる",
+    "coreVerb": "start",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Start the cleaning.",
+        "translation": "掃除を始めよう。"
+      },
+      "phase2": {
+        "sentence": "Start the cleaning from the top of the room.",
+        "translation": "掃除は部屋の上のほうから始めよう。",
+        "addedChunks": "起点を表す前置詞句 from the top of the room（部屋の上のほうから）を加える"
+      },
+      "phase3": {
+        "sentence": "You knock the dust down, and it falls onto the floor.",
+        "translation": "ほこりを払い落とすと、それは床に落ちる。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "Cleaning from the top is faster than cleaning the floor first.",
+        "translation": "上から掃除するほうが、先に床を掃除するより早い。",
+        "comparison": "faster than"
+      },
+      "phase5": {
+        "sentence": "Start your year-end cleaning from the top of the room.",
+        "translation": "年末の大掃除は、部屋の上のほうから始めよう。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Start your year-end cleaning",
+          "function": "行動",
+          "translation": "年末の大掃除を始めよう"
+        },
+        {
+          "text": "from the top of the room,",
+          "function": "場所",
+          "translation": "部屋の上のほうから"
+        },
+        {
+          "text": "because the dust you knock down",
+          "function": "理由",
+          "translation": "なぜなら、払い落としたほこりは"
+        },
+        {
+          "text": "will fall onto places",
+          "function": "結果",
+          "translation": "場所の上に落ちるからだ"
+        },
+        {
+          "text": "you have not cleaned yet.",
+          "function": "修飾",
+          "translation": "まだ掃除していない"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "語法",
+          "name": "命令文（提案）",
+          "where": "Start your year-end cleaning",
+          "explanation": "主語を置かず動詞の原形 Start で始める命令文。ここでは強い命令ではなく「〜しよう、〜するといい」という段取りの提案。",
+          "rule": "動詞の原形 + 目的語 ..."
+        },
+        {
+          "category": "語法",
+          "name": "起点の from",
+          "where": "from the top of the room",
+          "explanation": "start A from B で「B から A を始める」。from は動作の出発点を示す。the top of the room は「部屋のいちばん上のほう（天井や棚の上など）」。",
+          "rule": "start + 名詞 + from + 起点"
+        },
+        {
+          "category": "修飾",
+          "name": "関係代名詞の省略（接触節）",
+          "where": "the dust you knock down / places you have not cleaned yet",
+          "explanation": "dust と you knock down、places と you have not cleaned の間に目的格の関係代名詞 that が省略されている。knock down と cleaned の目的語がそれぞれ先行詞にあたる。",
+          "rule": "名詞 + (that) + 主語 + 他動詞"
+        },
+        {
+          "category": "語法",
+          "name": "句動詞 knock down",
+          "where": "the dust you knock down",
+          "explanation": "knock down は「たたいて下へ落とす」。ここでは高い所のほこりを払い落とすこと。目的語が先行詞として前に出ているので、down が文中に取り残された形になる。",
+          "rule": "knock + 物 + down / knock down + 物"
+        },
+        {
+          "category": "時制",
+          "name": "現在完了の否定 + yet",
+          "where": "you have not cleaned yet",
+          "explanation": "have not + 過去分詞 + yet で「まだ〜していない」。今の時点でその場所の掃除が終わっていないことを表す。yet は否定文の文末に置く。",
+          "rule": "have not + 過去分詞 + yet"
+        },
+        {
+          "category": "時制",
+          "name": "予測の will",
+          "where": "will fall onto places",
+          "explanation": "will は、払い落とせば当然そうなるという予測を表す。onto は「〜の上へ」と移動して着く先を示す。",
+          "rule": "will + 動詞の原形 + onto + 場所"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Start your year-end cleaning from the bottom of the room",
+          "correct": "Start your year-end cleaning from the top of the room",
+          "why": "文法の誤りではないが、下から始めると落ちたほこりが掃除済みの場所に積もり、because 節の理由と矛盾する。"
+        },
+        {
+          "wrong": "the dust you knock",
+          "correct": "the dust you knock down",
+          "why": "「払い落とす」の意味では句動詞 knock down とし、down を落とさない。knock だけでは「たたく、ノックする」になる。"
+        },
+        {
+          "wrong": "places you have not cleaned already",
+          "correct": "places you have not cleaned yet",
+          "why": "否定文の「まだ〜ない」は yet を使う。already は主に肯定文で「もう〜した」。"
+        },
+        {
+          "wrong": "will fall on places you didn't clean yet",
+          "correct": "will fall onto places you have not cleaned yet",
+          "why": "今の時点で未完了であることは現在完了で表すのが基本。落ちて着く先の移動は onto がはっきりする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Clean the high shelves first and the floor last, so the dust has nowhere clean to land.",
+          "translation": "高い棚を先に、床を最後に掃除しよう。そうすれば、ほこりが落ちてもきれいな場所を汚さない。"
+        },
+        {
+          "text": "If you clean from the top down, you only have to sweep the floor once.",
+          "translation": "上から下へ掃除すれば、床を掃くのは一度で済む。"
+        },
+        {
+          "text": "Dust always falls, so let it fall on the parts you will clean next.",
+          "translation": "ほこりは必ず落ちるのだから、次に掃除する所に落とせばいい。"
+        }
+      ],
+      "parseTree": "[S(you)] V(Start) O(your year-end cleaning) [from the top of the room], [because S(the dust [S(you) V(knock down)]) V(will fall) [onto places [S(you) V(have not cleaned) [yet]]]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "Start your year-end cleaning from the top of the room",
+          "expanded": "so that you do not have to clean the same place twice",
+          "nuance": "同じ場所を二度掃除しなくて済むように、という目的。"
+        },
+        {
+          "original": "the dust you knock down",
+          "expanded": "because dust gathers on shelves and lamps all year",
+          "nuance": "一年のあいだに、ほこりは棚や照明の上にたまるから、という理由。"
+        },
+        {
+          "original": "will fall onto places you have not cleaned yet",
+          "expanded": "so the floor, which you clean last, collects everything at the end",
+          "nuance": "だから最後に掃除する床が、最後にすべてを受け止める、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "The dust that is knocked down will fall onto places that have not been cleaned yet.",
+          "translation": "払い落とされたほこりは、まだ掃除されていない場所に落ちる。",
+          "note": "you を消して is knocked down、have not been cleaned の受け身にする。関係代名詞 that は主格になるので省略できない。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Top-down cleaning keeps fallen dust away from finished areas.",
+          "translation": "上から下への掃除は、落ちたほこりを掃除済みの場所から遠ざける。",
+          "note": "from the top を top-down という形容詞にまとめ、keep A away from B で結果を表す。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If you start from the floor, the dust from above will make it dirty again.",
+          "translation": "床から始めると、上からのほこりでまた汚れてしまう。",
+          "note": "逆の手順を if 節の条件にし、起こる不都合を主節で述べる。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "knock down",
+            "alternatives": [
+              "brush off",
+              "dust off"
+            ],
+            "nuance": "knock down は「たたいて下へ落とす」、brush off は「ブラシや手で払い落とす」、dust off は「ほこりを払う」。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "名詞 + 接触節（that の省略）",
+            "sentence": "The book you lent me is on the shelf.",
+            "translation": "あなたが貸してくれた本は棚の上にある。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Wiping a shelf once is easier than sweeping the floor twice.",
+            "translation": "棚を一度拭くほうが、床を二度掃くより楽だ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If you cleaned the floor first, you would have to clean it again later.",
+            "translation": "もし先に床を掃除したら、あとでもう一度掃除しなければならないだろう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the floor that should be cleaned last.",
+            "translation": "最後に掃除すべきなのは床なのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Top first, floor last.",
+            "translation": "上が先、床は最後。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 9,
+      "comment": "命令文で段取りを提案し、because 節で理由を、二つの接触節でほこりと場所を後ろから説明した。knock down の down の脱落、否定文での already と yet の取り違え、現在完了を過去形にする誤りを誤り例で補った。"
+    }
+  }
+]

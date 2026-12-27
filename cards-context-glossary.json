@@ -12711,6 +12711,243 @@
           "note": "material は不可算名詞で無冠詞。for は目的・用途"
         }
       ]
+    },
+    "280": {
+      "sentence": "Start your year-end cleaning from the top of the room, because the dust you knock down will fall onto places you have not cleaned yet.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Start",
+          "lemma": "start",
+          "pos": "動詞",
+          "ja": "始める",
+          "inflection": "原形（主語のない命令文。ここでは段取りの提案）"
+        },
+        {
+          "index": 1,
+          "surface": "your",
+          "lemma": "you",
+          "pos": "代名詞",
+          "ja": "あなたの",
+          "inflection": "二人称・所有格（読み手自身の大掃除）"
+        },
+        {
+          "index": 2,
+          "surface": "year-end",
+          "lemma": "year-end",
+          "pos": "形容詞",
+          "ja": "年末の",
+          "inflection": "活用なし（名詞 year-end が cleaning を修飾。ハイフンで一語）"
+        },
+        {
+          "index": 3,
+          "surface": "cleaning",
+          "lemma": "cleaning",
+          "pos": "名詞",
+          "ja": "掃除（大掃除）",
+          "inflection": "単数（動名詞由来の名詞。Start の目的語）"
+        },
+        {
+          "index": 4,
+          "surface": "from",
+          "lemma": "from",
+          "pos": "前置詞",
+          "ja": "〜から",
+          "inflection": "活用なし（掃除を始める起点を示す）"
+        },
+        {
+          "index": 5,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（いちばん〜）",
+          "inflection": "定冠詞（部屋の中で一つに決まる最上部 top の前）"
+        },
+        {
+          "index": 6,
+          "surface": "top",
+          "lemma": "top",
+          "pos": "名詞",
+          "ja": "上のほう（最上部）",
+          "inflection": "単数（from の目的語）"
+        },
+        {
+          "index": 7,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "前置詞",
+          "ja": "〜の",
+          "inflection": "活用なし（the top of the room で部分と全体の関係）"
+        },
+        {
+          "index": 8,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その",
+          "inflection": "定冠詞（掃除する自分の部屋を指す）"
+        },
+        {
+          "index": 9,
+          "surface": "room",
+          "lemma": "room",
+          "pos": "名詞",
+          "ja": "部屋",
+          "inflection": "単数（of の目的語）"
+        },
+        {
+          "index": 10,
+          "surface": "because",
+          "lemma": "because",
+          "pos": "接続詞",
+          "ja": "なぜなら",
+          "inflection": "理由の副詞節を導く"
+        },
+        {
+          "index": 11,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その（〜する）",
+          "inflection": "定冠詞（接触節で限定される dust の前）"
+        },
+        {
+          "index": 12,
+          "surface": "dust",
+          "lemma": "dust",
+          "pos": "名詞",
+          "ja": "ほこり",
+          "inflection": "不可算名詞（because 節の主語。接触節の先行詞）"
+        },
+        {
+          "index": 13,
+          "surface": "you",
+          "lemma": "you",
+          "pos": "代名詞",
+          "ja": "あなた",
+          "inflection": "二人称・主格（接触節 you knock down の主語）"
+        },
+        {
+          "index": 14,
+          "surface": "knock",
+          "lemma": "knock",
+          "pos": "動詞",
+          "ja": "たたいて落とす",
+          "inflection": "現在形（knock down の一部。目的語は先行詞 dust）"
+        },
+        {
+          "index": 15,
+          "surface": "down",
+          "lemma": "down",
+          "pos": "副詞",
+          "ja": "下へ",
+          "inflection": "活用なし（knock down の一部。落ちる方向を示す）"
+        },
+        {
+          "index": 16,
+          "surface": "will",
+          "lemma": "will",
+          "pos": "助動詞",
+          "ja": "〜することになる",
+          "inflection": "法助動詞（当然そうなるという予測。後ろは原形）"
+        },
+        {
+          "index": 17,
+          "surface": "fall",
+          "lemma": "fall",
+          "pos": "動詞",
+          "ja": "落ちる",
+          "inflection": "原形（will のあと。自動詞）"
+        },
+        {
+          "index": 18,
+          "surface": "onto",
+          "lemma": "onto",
+          "pos": "前置詞",
+          "ja": "〜の上へ",
+          "inflection": "活用なし（移動して着く先を示す）"
+        },
+        {
+          "index": 19,
+          "surface": "places",
+          "lemma": "place",
+          "pos": "名詞",
+          "ja": "場所",
+          "inflection": "複数（onto の目的語。接触節の先行詞）"
+        },
+        {
+          "index": 20,
+          "surface": "you",
+          "lemma": "you",
+          "pos": "代名詞",
+          "ja": "あなた",
+          "inflection": "二人称・主格（接触節 you have not cleaned の主語）"
+        },
+        {
+          "index": 21,
+          "surface": "have",
+          "lemma": "have",
+          "pos": "助動詞",
+          "ja": "（まだ〜して）いない",
+          "inflection": "現在形（have not ＋過去分詞で現在完了の否定）"
+        },
+        {
+          "index": 22,
+          "surface": "not",
+          "lemma": "not",
+          "pos": "副詞",
+          "ja": "〜ない",
+          "inflection": "否定（have not cleaned を打ち消す）"
+        },
+        {
+          "index": 23,
+          "surface": "cleaned",
+          "lemma": "clean",
+          "pos": "動詞",
+          "ja": "掃除した",
+          "inflection": "過去分詞（現在完了 have cleaned。目的語は先行詞 places）"
+        },
+        {
+          "index": 24,
+          "surface": "yet",
+          "lemma": "yet",
+          "pos": "副詞",
+          "ja": "まだ",
+          "inflection": "活用なし（否定文の文末で「まだ〜ない」）"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "Start your year-end cleaning from the top of the room",
+          "ja": "年末の大掃除は部屋の上のほうから始めよう",
+          "note": "命令文で段取りを提案。start A from B で「B から A を始める」"
+        },
+        {
+          "text": "year-end cleaning",
+          "ja": "年末の大掃除",
+          "note": "year-end（年末の）が cleaning を修飾する。ハイフンで一語の形容詞のように働く"
+        },
+        {
+          "text": "the top of the room",
+          "ja": "部屋の上のほう",
+          "note": "the top of + 名詞で「〜の最上部」。棚の上や照明など高い所"
+        },
+        {
+          "text": "the dust you knock down",
+          "ja": "払い落としたほこり",
+          "note": "dust と you の間に that が省略された接触節。knock down は「たたいて下へ落とす」句動詞"
+        },
+        {
+          "text": "will fall onto places",
+          "ja": "場所の上に落ちる",
+          "note": "予測の will。onto は移動して上に着く先"
+        },
+        {
+          "text": "you have not cleaned yet",
+          "ja": "まだ掃除していない",
+          "note": "現在完了の否定 + yet。places を後ろから説明する接触節"
+        }
+      ]
     }
   }
 }

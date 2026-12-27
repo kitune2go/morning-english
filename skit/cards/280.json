@@ -1,0 +1,76 @@
+{
+  "id": "card-280",
+  "title": "No.280 上から大掃除",
+  "scenes": [
+    {
+      "id": "280-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "大掃除！床からピカピカにする！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……棚をはたいたら、床がまたほこりだらけ！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "280-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "はたいて〜！",
+            "ふわ〜！",
+            "床にどさっ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "上から始めればよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "280-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "天井から順番にやり直してくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
