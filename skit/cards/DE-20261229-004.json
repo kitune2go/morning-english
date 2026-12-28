@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261229-004",
+  "title": "保留の棚：見習いの画面",
+  "scenes": [
+    {
+      "id": "de-1229-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "見習いくん、仕分けして！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……案だけ山ほど出てきた！押すの私！？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "これどう〜？",
+            "こっちは〜？",
+            "ぜんぶ案〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "押したやつだけ残るんだって……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "見習いくんにお茶いれてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

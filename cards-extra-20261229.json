@@ -1,0 +1,254 @@
+[
+  {
+    "_no": 281,
+    "_generatedAt": "2026-12-29T02:50:00+09:00",
+    "sentence": "In the Game of Life, whether a cell survives depends on how many of its eight neighbors are alive, yet such simple rules can produce patterns that travel across the board.",
+    "phonetic": "イン ザ ゲイム オヴ ライフ、ウェザー ア セル サヴァイヴズ ディペンズ オン ハウ メニー オヴ イッツ エイト ネイバーズ アー アライヴ、イェット サッチ シンプル ルールズ キャン プロデュース パターンズ ザット トラヴェル アクロス ザ ボード。",
+    "japaneseTranslation": "ライフゲームでは、あるマスが生き残るかどうかは周りの八つのマスのうちいくつが生きているかで決まるが、そんな単純な規則から、盤面を横切って進んでいく模様が生まれることがある。",
+    "theme": "ライフゲームでは各マスの生死が周りの八マスのうち生きているマスの数で決まるだけなのに、その単純な規則から盤面を移動していく模様が生まれることを、whether 節の主語、how many の間接疑問、逆接の yet、主格の関係代名詞 that で述べる",
+    "coreVerb": "depend",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A cell survives.",
+        "translation": "マスが生き残る。"
+      },
+      "phase2": {
+        "sentence": "A cell survives in the Game of Life.",
+        "translation": "ライフゲームでは、マスが生き残る。",
+        "addedChunks": "場面を表す前置詞句 in the Game of Life（ライフゲームでは）を加える"
+      },
+      "phase3": {
+        "sentence": "A cell has eight neighbors, and some of them are alive.",
+        "translation": "マスには八つの隣のマスがあり、そのうちいくつかは生きている。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "A cell with three living neighbors has a better chance than a cell with only one.",
+        "translation": "生きている隣が三つあるマスは、一つしかないマスより生き残りやすい。",
+        "comparison": "better than"
+      },
+      "phase5": {
+        "sentence": "In the Game of Life, whether a cell survives depends on how many of its eight neighbors are alive.",
+        "translation": "ライフゲームでは、あるマスが生き残るかどうかは、周りの八つのマスのうちいくつが生きているかで決まる。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "In the Game of Life,",
+          "function": "場所",
+          "translation": "ライフゲームでは"
+        },
+        {
+          "text": "whether a cell survives",
+          "function": "内容",
+          "translation": "あるマスが生き残るかどうかは"
+        },
+        {
+          "text": "depends on how many of its eight neighbors are alive,",
+          "function": "理由",
+          "translation": "周りの八つのマスのうちいくつが生きているかで決まる"
+        },
+        {
+          "text": "yet such simple rules",
+          "function": "接続",
+          "translation": "それなのに、そんな単純な規則が"
+        },
+        {
+          "text": "can produce patterns",
+          "function": "結果",
+          "translation": "模様を生み出すことがある"
+        },
+        {
+          "text": "that travel across the board.",
+          "function": "修飾",
+          "translation": "盤面を横切って進んでいく"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "語法",
+          "name": "whether 節の主語",
+          "where": "whether a cell survives depends on ...",
+          "explanation": "whether 節「〜かどうか」が名詞節として文の主語になる。名詞節は単数扱いなので動詞は depends と三人称単数になる。主語の位置では if は使えない。",
+          "rule": "Whether + 主語 + 動詞 + 単数動詞 ..."
+        },
+        {
+          "category": "語法",
+          "name": "depend on + 間接疑問",
+          "where": "depends on how many of its eight neighbors are alive",
+          "explanation": "depend on A で「A しだいだ、A で決まる」。A に how many 〜 の間接疑問を置ける。間接疑問の中は平叙文の語順（neighbors are alive）。",
+          "rule": "depend on + how many + (of 名詞) + 主語 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "how many of + 所有格 + 名詞",
+          "where": "how many of its eight neighbors",
+          "explanation": "how many of the/its + 複数名詞で「〜のうちいくつが」。its は a cell を指し、eight neighbors は周りを囲む八つのマス。",
+          "rule": "how many of + 限定詞 + 複数名詞"
+        },
+        {
+          "category": "接続",
+          "name": "逆接の yet",
+          "where": ", yet such simple rules",
+          "explanation": "yet は等位接続詞として「それなのに、それでも」。前の内容（規則が単純であること）から予想しにくい結果を後ろに置く。",
+          "rule": "節, yet 節"
+        },
+        {
+          "category": "語法",
+          "name": "such + 形容詞 + 複数名詞",
+          "where": "such simple rules",
+          "explanation": "such は「そのような」。複数名詞の前では such + 形容詞 + 名詞の語順で、a は付かない。前に述べた規則を指す。",
+          "rule": "such + 形容詞 + 複数名詞"
+        },
+        {
+          "category": "語法",
+          "name": "可能性の can",
+          "where": "can produce patterns",
+          "explanation": "can は能力ではなく「〜することがある」という可能性。いつもではないが、そうした模様が生まれ得ることを表す。",
+          "rule": "can + 動詞の原形"
+        },
+        {
+          "category": "修飾",
+          "name": "主格の関係代名詞 that",
+          "where": "patterns that travel across the board",
+          "explanation": "that は patterns を先行詞とする主格の関係代名詞。先行詞が複数なので動詞は travel（-s なし）。across は「〜を横切って」。",
+          "rule": "名詞 + that + 動詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "if a cell survives depends on how many of its eight neighbors are alive",
+          "correct": "whether a cell survives depends on how many of its eight neighbors are alive",
+          "why": "「〜かどうか」の名詞節を文の主語にするときは whether を使う。if 節は主語にできない。"
+        },
+        {
+          "wrong": "whether a cell survives depend on",
+          "correct": "whether a cell survives depends on",
+          "why": "whether 節の主語は単数扱いなので、動詞は三人称単数の depends にする。"
+        },
+        {
+          "wrong": "depends on how many of its eight neighbors alive are",
+          "correct": "depends on how many of its eight neighbors are alive",
+          "why": "間接疑問の中は平叙文の語順。主語 its eight neighbors のあとに are alive を続ける。"
+        },
+        {
+          "wrong": "such a simple rules",
+          "correct": "such simple rules",
+          "why": "複数名詞の前の such には a を付けない。単数なら such a simple rule。"
+        },
+        {
+          "wrong": "patterns that travels across the board",
+          "correct": "patterns that travel across the board",
+          "why": "関係代名詞 that の動詞は先行詞 patterns（複数）に一致させ、travel とする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Each cell in the Game of Life follows the same small rule, but together the cells can form moving shapes.",
+          "translation": "ライフゲームのマスはどれも同じ小さな規則に従うが、まとまると動く形を作ることがある。"
+        },
+        {
+          "text": "Whether a cell lives on is decided by its neighbors, and yet some patterns glide across the whole board.",
+          "translation": "マスが生き続けるかどうかは隣のマスで決まるのに、盤面全体を滑るように進む模様もある。"
+        },
+        {
+          "text": "The rules only count living neighbors, but the results can surprise the person who wrote them.",
+          "translation": "規則は生きている隣のマスを数えるだけなのに、その結果は規則を作った人さえ驚かせることがある。"
+        }
+      ],
+      "parseTree": "[In the Game of Life], S([whether S(a cell) V(survives)]) V(depends on) O([how many of its eight neighbors] V(are) C(alive)), [yet S(such simple rules) V(can produce) O(patterns [that V(travel) [across the board]])]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "whether a cell survives depends on how many of its eight neighbors are alive",
+          "expanded": "because a cell with too few or too many living neighbors dies in the next step",
+          "nuance": "生きている隣が少なすぎても多すぎても、次の段階でそのマスは死ぬから、という理由。"
+        },
+        {
+          "original": "such simple rules can produce patterns",
+          "expanded": "because every cell follows the same rule at the same time",
+          "nuance": "すべてのマスが同時に同じ規則に従うから、という理由。"
+        },
+        {
+          "original": "patterns that travel across the board",
+          "expanded": "so that a shape seems to move even though no single cell moves",
+          "nuance": "どのマスも動いていないのに、形が動いて見える、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "In the Game of Life, whether a cell survives is decided by the number of its living neighbors.",
+          "translation": "ライフゲームでは、マスが生き残るかどうかは、生きている隣のマスの数で決められる。",
+          "note": "depends on を is decided by の受け身にし、how many の間接疑問を the number of という名詞句にまとめた。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "A cell's survival in the Game of Life depends on the number of its living neighbors.",
+          "translation": "ライフゲームでのマスの生存は、生きている隣のマスの数しだいだ。",
+          "note": "whether a cell survives を a cell's survival という名詞句にした。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If a dead cell has exactly three living neighbors, it comes to life in the next step.",
+          "translation": "死んでいるマスの隣にちょうど三つの生きたマスがあれば、次の段階でそのマスは生き返る。",
+          "note": "規則の一つを if 節の条件と主節の結果で具体的に述べた。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "depend on",
+            "alternatives": [
+              "be decided by",
+              "rely on"
+            ],
+            "nuance": "depend on は「〜しだいで決まる」、be decided by は「〜によって決められる」、rely on は人が「〜に頼る」で、ここでは意味がずれる。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "Whether 節 + 単数動詞",
+            "sentence": "Whether the plan works depends on the weather.",
+            "translation": "その計画がうまくいくかどうかは天気しだいだ。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "The rules are much simpler than the patterns they create.",
+            "translation": "規則は、それが生み出す模様よりずっと単純だ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If a living cell had four living neighbors, it would die from crowding.",
+            "translation": "もし生きたマスの隣に四つの生きたマスがあれば、それは過密で死ぬだろう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the number of living neighbors that decides a cell's fate.",
+            "translation": "マスの運命を決めるのは、生きている隣のマスの数なのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Simple rules, moving patterns.",
+            "translation": "単純な規則、動く模様。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "whether 節を主語にして生死の決まり方を述べ、depend on のあとに how many の間接疑問を置いた。逆接の yet で規則の単純さと模様の動きを対比し、主格の that で模様を後ろから説明した。if 節を主語にする誤り、whether 節の単数一致、間接疑問の語順、such a の誤用、関係詞節の数の一致を誤り例で補った。"
+    }
+  }
+]

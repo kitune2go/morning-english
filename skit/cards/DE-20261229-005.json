@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261229-005",
+  "title": "保留の棚：規則は続く",
+  "scenes": [
+    {
+      "id": "de-1229-005-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "夜の工場、音楽つくって！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……誰も見てないのに、盤面がずっと鳴ってる！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-005-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "ぽん〜！",
+            "ぴん〜！",
+            "まだ続く〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "私は寝ても、規則は起きてる……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-005-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "記録帳に書いてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261229-003",
+  "title": "保留の棚：黙る相手",
+  "scenes": [
+    {
+      "id": "de-1229-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "相棒！続きやろう！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……返事がない！じゃあ別のことする！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "もしも〜し！",
+            "しーん〜！",
+            "ほかのことしよ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "待ってるあいだに扉あけちゃった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "黙らない相棒を探してくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

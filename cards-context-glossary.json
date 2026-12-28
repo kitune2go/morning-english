@@ -12948,6 +12948,291 @@
           "note": "現在完了の否定 + yet。places を後ろから説明する接触節"
         }
       ]
+    },
+    "281": {
+      "sentence": "In the Game of Life, whether a cell survives depends on how many of its eight neighbors are alive, yet such simple rules can produce patterns that travel across the board.",
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "In",
+          "lemma": "in",
+          "pos": "前置詞",
+          "ja": "〜では",
+          "inflection": "活用なし（場面・範囲を示す。In the Game of Life で「ライフゲームでは」）"
+        },
+        {
+          "index": 1,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "（固有の名前の一部）",
+          "inflection": "定冠詞（the Game of Life という遊びの名前の一部）"
+        },
+        {
+          "index": 2,
+          "surface": "Game",
+          "lemma": "game",
+          "pos": "名詞",
+          "ja": "ゲーム",
+          "inflection": "単数（固有名 the Game of Life の一部。大文字で始める）"
+        },
+        {
+          "index": 3,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "前置詞",
+          "ja": "〜の",
+          "inflection": "活用なし（the Game of Life の一部）"
+        },
+        {
+          "index": 4,
+          "surface": "Life",
+          "lemma": "life",
+          "pos": "名詞",
+          "ja": "生命",
+          "inflection": "単数（固有名 the Game of Life の一部）"
+        },
+        {
+          "index": 5,
+          "surface": "whether",
+          "lemma": "whether",
+          "pos": "接続詞",
+          "ja": "〜かどうか",
+          "inflection": "従属接続詞（名詞節を導き、その節が文の主語になる）"
+        },
+        {
+          "index": 6,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "ある一つの",
+          "inflection": "不定冠詞（どれでもよい一つのマス）"
+        },
+        {
+          "index": 7,
+          "surface": "cell",
+          "lemma": "cell",
+          "pos": "名詞",
+          "ja": "マス",
+          "inflection": "単数（盤面の一つ一つの升目。whether 節の主語）"
+        },
+        {
+          "index": 8,
+          "surface": "survives",
+          "lemma": "survive",
+          "pos": "動詞",
+          "ja": "生き残る",
+          "inflection": "現在形・三人称単数（次の段階でも生きていること）"
+        },
+        {
+          "index": 9,
+          "surface": "depends",
+          "lemma": "depend",
+          "pos": "動詞",
+          "ja": "（〜しだいで）決まる",
+          "inflection": "現在形・三人称単数（主語の whether 節は単数扱い。depends on の一部）"
+        },
+        {
+          "index": 10,
+          "surface": "on",
+          "lemma": "on",
+          "pos": "前置詞",
+          "ja": "〜に（よって）",
+          "inflection": "活用なし（depends on の一部。後ろに間接疑問）"
+        },
+        {
+          "index": 11,
+          "surface": "how",
+          "lemma": "how",
+          "pos": "副詞",
+          "ja": "どれだけ",
+          "inflection": "疑問副詞（how many で数を問う間接疑問を導く）"
+        },
+        {
+          "index": 12,
+          "surface": "many",
+          "lemma": "many",
+          "pos": "形容詞",
+          "ja": "多くの（いくつ）",
+          "inflection": "活用なし（how many で「いくつ」）"
+        },
+        {
+          "index": 13,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "前置詞",
+          "ja": "〜のうち",
+          "inflection": "活用なし（how many of で全体の中の部分を示す）"
+        },
+        {
+          "index": 14,
+          "surface": "its",
+          "lemma": "it",
+          "pos": "代名詞",
+          "ja": "その（マスの）",
+          "inflection": "三人称単数・所有格（a cell を指す）"
+        },
+        {
+          "index": 15,
+          "surface": "eight",
+          "lemma": "eight",
+          "pos": "数詞",
+          "ja": "八つの",
+          "inflection": "基数（周りを囲む八つ）"
+        },
+        {
+          "index": 16,
+          "surface": "neighbors",
+          "lemma": "neighbor",
+          "pos": "名詞",
+          "ja": "隣のマス",
+          "inflection": "複数（上下左右と斜めの八マス。間接疑問の主語）"
+        },
+        {
+          "index": 17,
+          "surface": "are",
+          "lemma": "be",
+          "pos": "動詞",
+          "ja": "〜である",
+          "inflection": "現在形・複数（主語 neighbors に一致。間接疑問なので平叙文の語順）"
+        },
+        {
+          "index": 18,
+          "surface": "alive",
+          "lemma": "alive",
+          "pos": "形容詞",
+          "ja": "生きている",
+          "inflection": "叙述用法のみの形容詞（are の補語）"
+        },
+        {
+          "index": 19,
+          "surface": "yet",
+          "lemma": "yet",
+          "pos": "接続詞",
+          "ja": "それなのに",
+          "inflection": "等位接続詞（予想に反する内容を導く逆接）"
+        },
+        {
+          "index": 20,
+          "surface": "such",
+          "lemma": "such",
+          "pos": "限定詞",
+          "ja": "そのような",
+          "inflection": "活用なし（such + 形容詞 + 複数名詞。前に述べた規則を指す）"
+        },
+        {
+          "index": 21,
+          "surface": "simple",
+          "lemma": "simple",
+          "pos": "形容詞",
+          "ja": "単純な",
+          "inflection": "原級（rules を修飾）"
+        },
+        {
+          "index": 22,
+          "surface": "rules",
+          "lemma": "rule",
+          "pos": "名詞",
+          "ja": "規則",
+          "inflection": "複数（後半の節の主語）"
+        },
+        {
+          "index": 23,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "助動詞",
+          "ja": "〜することがある",
+          "inflection": "法助動詞・現在形（可能性）"
+        },
+        {
+          "index": 24,
+          "surface": "produce",
+          "lemma": "produce",
+          "pos": "動詞",
+          "ja": "生み出す",
+          "inflection": "原形（can のあと）"
+        },
+        {
+          "index": 25,
+          "surface": "patterns",
+          "lemma": "pattern",
+          "pos": "名詞",
+          "ja": "模様",
+          "inflection": "複数（produce の目的語。関係詞節の先行詞）"
+        },
+        {
+          "index": 26,
+          "surface": "that",
+          "lemma": "that",
+          "pos": "関係代名詞",
+          "ja": "（〜する）",
+          "inflection": "主格の関係代名詞（先行詞 patterns）"
+        },
+        {
+          "index": 27,
+          "surface": "travel",
+          "lemma": "travel",
+          "pos": "動詞",
+          "ja": "進んでいく",
+          "inflection": "現在形・複数主語（that＝patterns に一致。形が盤面を移動すること）"
+        },
+        {
+          "index": 28,
+          "surface": "across",
+          "lemma": "across",
+          "pos": "前置詞",
+          "ja": "〜を横切って",
+          "inflection": "活用なし（移動の経路）"
+        },
+        {
+          "index": 29,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その",
+          "inflection": "定冠詞（ライフゲームの盤面を指す）"
+        },
+        {
+          "index": 30,
+          "surface": "board",
+          "lemma": "board",
+          "pos": "名詞",
+          "ja": "盤面",
+          "inflection": "単数（across の目的語）"
+        }
+      ],
+      "phrases": [
+        {
+          "text": "In the Game of Life",
+          "ja": "ライフゲームでは",
+          "note": "数学者コンウェイが考えた、マスの生と死をくり返す遊びの名前。the を含めて固有名として扱う"
+        },
+        {
+          "text": "whether a cell survives",
+          "ja": "あるマスが生き残るかどうか",
+          "note": "whether 節が名詞節として文の主語になる。主語の位置では if は使えない"
+        },
+        {
+          "text": "depends on how many of its eight neighbors are alive",
+          "ja": "周りの八つのマスのうちいくつが生きているかで決まる",
+          "note": "depend on + 間接疑問。how many of + 所有格 + 複数名詞で「〜のうちいくつ」"
+        },
+        {
+          "text": "yet such simple rules",
+          "ja": "それなのに、そんな単純な規則が",
+          "note": "逆接の yet。such + 形容詞 + 複数名詞には a を付けない"
+        },
+        {
+          "text": "can produce patterns",
+          "ja": "模様を生み出すことがある",
+          "note": "can は可能性「〜することがある」"
+        },
+        {
+          "text": "patterns that travel across the board",
+          "ja": "盤面を横切って進んでいく模様",
+          "note": "主格の関係代名詞 that。先行詞が複数なので travel"
+        }
+      ]
     }
   }
 }

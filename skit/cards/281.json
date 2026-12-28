@@ -1,0 +1,76 @@
+{
+  "id": "card-281",
+  "title": "No.281 ライフゲーム",
+  "scenes": [
+    {
+      "id": "281-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "マス目ぬりぬり！ぜんぶ生かす！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……ぎゅうぎゅうにしたら、みんな消えた！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "281-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "ぴこっ〜！",
+            "すすめ〜！",
+            "ぜんぶ消えた〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "三つがちょうどいいのか……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "281-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "グライダーを追いかけてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

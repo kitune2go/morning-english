@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261229-002",
+  "title": "保留の棚：保留という置き方",
+  "scenes": [
+    {
+      "id": "de-1229-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "思いつき、ぜんぶ棚にのせる！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……保留の札、ぜんぶに貼っちゃった！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "ほりゅう〜！",
+            "これもほりゅう〜！",
+            "すてないよ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "捨てないって、決めたんだもん……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1229-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "棚のほこりをはらってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
