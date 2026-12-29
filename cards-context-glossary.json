@@ -13233,6 +13233,230 @@
           "note": "主格の関係代名詞 that。先行詞が複数なので travel"
         }
       ]
+    },
+    "282": {
+      "sentence": "When conversations are sorted by topic from the start, the notes on each subject collect in one place and become easier to find later.",
+      "phrases": [
+        {
+          "text": "When conversations are sorted by topic",
+          "ja": "会話が話題ごとに分けられていると",
+          "note": "受動態の when 節。by + 無冠詞名詞で分ける基準を示す"
+        },
+        {
+          "text": "from the start",
+          "ja": "最初から",
+          "note": "副詞句。あとから分け直すのではないことを示す"
+        },
+        {
+          "text": "the notes on each subject",
+          "ja": "それぞれの話題についてのメモ",
+          "note": "on は主題「〜についての」。each + 単数名詞"
+        },
+        {
+          "text": "collect in one place",
+          "ja": "一か所に集まる",
+          "note": "自動詞の collect「（ものが）集まる」"
+        },
+        {
+          "text": "become easier to find later",
+          "ja": "あとで見つけやすくなる",
+          "note": "become + 比較級 + to 不定詞。主語が find の意味上の目的語"
+        }
+      ],
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "When",
+          "lemma": "when",
+          "pos": "接続詞",
+          "ja": "〜すると",
+          "inflection": "従属接続詞（時・一般的な条件の節を導く）"
+        },
+        {
+          "index": 1,
+          "surface": "conversations",
+          "lemma": "conversation",
+          "pos": "名詞",
+          "ja": "会話",
+          "inflection": "複数（AIとのやりとり一つ一つ）"
+        },
+        {
+          "index": 2,
+          "surface": "are",
+          "lemma": "be",
+          "pos": "助動詞",
+          "ja": "〜される",
+          "inflection": "現在形・複数（are sorted で受動態）"
+        },
+        {
+          "index": 3,
+          "surface": "sorted",
+          "lemma": "sort",
+          "pos": "動詞",
+          "ja": "分けられて",
+          "inflection": "過去分詞（are sorted で受動態。種類ごとに仕分ける）"
+        },
+        {
+          "index": 4,
+          "surface": "by",
+          "lemma": "by",
+          "pos": "前置詞",
+          "ja": "〜ごとに",
+          "inflection": "活用なし（by topic で分ける基準）"
+        },
+        {
+          "index": 5,
+          "surface": "topic",
+          "lemma": "topic",
+          "pos": "名詞",
+          "ja": "話題",
+          "inflection": "単数・無冠詞（by topic で「話題別に」）"
+        },
+        {
+          "index": 6,
+          "surface": "from",
+          "lemma": "from",
+          "pos": "前置詞",
+          "ja": "〜から",
+          "inflection": "活用なし（起点）"
+        },
+        {
+          "index": 7,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "（決まった言い方の定冠詞）",
+          "inflection": "定冠詞（from the start の一部）"
+        },
+        {
+          "index": 8,
+          "surface": "start",
+          "lemma": "start",
+          "pos": "名詞",
+          "ja": "最初",
+          "inflection": "単数（from the start で「最初から」）"
+        },
+        {
+          "index": 9,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その",
+          "inflection": "定冠詞（on each subject で限定された notes）"
+        },
+        {
+          "index": 10,
+          "surface": "notes",
+          "lemma": "note",
+          "pos": "名詞",
+          "ja": "メモ",
+          "inflection": "複数（主節の主語）"
+        },
+        {
+          "index": 11,
+          "surface": "on",
+          "lemma": "on",
+          "pos": "前置詞",
+          "ja": "〜についての",
+          "inflection": "活用なし（メモの主題を示す）"
+        },
+        {
+          "index": 12,
+          "surface": "each",
+          "lemma": "each",
+          "pos": "限定詞",
+          "ja": "それぞれの",
+          "inflection": "活用なし（単数名詞 subject を取る）"
+        },
+        {
+          "index": 13,
+          "surface": "subject",
+          "lemma": "subject",
+          "pos": "名詞",
+          "ja": "話題",
+          "inflection": "単数（each のあと）"
+        },
+        {
+          "index": 14,
+          "surface": "collect",
+          "lemma": "collect",
+          "pos": "動詞",
+          "ja": "集まる",
+          "inflection": "現在形・複数（自動詞。the notes に一致）"
+        },
+        {
+          "index": 15,
+          "surface": "in",
+          "lemma": "in",
+          "pos": "前置詞",
+          "ja": "〜に",
+          "inflection": "活用なし（場所）"
+        },
+        {
+          "index": 16,
+          "surface": "one",
+          "lemma": "one",
+          "pos": "数詞",
+          "ja": "一つの",
+          "inflection": "基数（one place で「一か所」）"
+        },
+        {
+          "index": 17,
+          "surface": "place",
+          "lemma": "place",
+          "pos": "名詞",
+          "ja": "場所",
+          "inflection": "単数"
+        },
+        {
+          "index": 18,
+          "surface": "and",
+          "lemma": "and",
+          "pos": "接続詞",
+          "ja": "そして",
+          "inflection": "等位接続詞（collect と become を並べる）"
+        },
+        {
+          "index": 19,
+          "surface": "become",
+          "lemma": "become",
+          "pos": "動詞",
+          "ja": "〜になる",
+          "inflection": "現在形・複数（the notes に一致。-s なし）"
+        },
+        {
+          "index": 20,
+          "surface": "easier",
+          "lemma": "easy",
+          "pos": "形容詞",
+          "ja": "より簡単な",
+          "inflection": "比較級（easy → easier。become の補語）"
+        },
+        {
+          "index": 21,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "不定詞マーカー",
+          "ja": "（不定詞を作る）",
+          "inflection": "活用なし（easier to find で「見つけやすい」）"
+        },
+        {
+          "index": 22,
+          "surface": "find",
+          "lemma": "find",
+          "pos": "動詞",
+          "ja": "見つける",
+          "inflection": "原形（to のあと。主語 the notes が意味上の目的語）"
+        },
+        {
+          "index": 23,
+          "surface": "later",
+          "lemma": "late",
+          "pos": "副詞",
+          "ja": "あとで",
+          "inflection": "比較級から来た副詞（「のちほど」）"
+        }
+      ]
     }
   }
 }

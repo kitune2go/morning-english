@@ -1,0 +1,76 @@
+{
+  "id": "card-282",
+  "title": "No.282 話題ごとに分ける",
+  "scenes": [
+    {
+      "id": "282-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "メモはぜんぶ一つの箱に入れちゃえ！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……どこに何があるか分からない！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "282-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "この話はこっち〜！",
+            "あの話はあっち〜！",
+            "箱が足りない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "最初に分けておけばよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "282-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "新しい箱をもらってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

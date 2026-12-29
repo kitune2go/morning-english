@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261230-002",
+  "title": "実績表は失敗で厚くなる：加工実績表",
+  "scenes": [
+    {
+      "id": "de-1230-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "失敗したこと、ぜんぶ書く！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……一行目「書くのを忘れた」！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "wobble"
+        }
+      ]
+    },
+    {
+      "id": "de-1230-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "なぜ失敗〜？",
+            "どう直した〜？",
+            "値はいくつ〜？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "自分の失敗がいちばんの教科書……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1230-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "続きを書きに行く！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

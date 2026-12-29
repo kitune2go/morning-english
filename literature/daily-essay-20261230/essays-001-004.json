@@ -1,0 +1,244 @@
+[
+  {
+    "id": "DE-20261230-001",
+    "sourceTitle": "『実績表は失敗で厚くなる』",
+    "workId": "daily-essay-20261230",
+    "mode": "essay-translation",
+    "chapter": 1,
+    "sentence": 1,
+    "title": "何を食わせるか",
+    "jp": "手元で動く小さなモデルを、職人として鍛えたいと思っている。最初の分野は3D生成に決めた。それなら専門的な情報を食わせていけばいい、と私は考えていた。会話を最初から話題ごとの入口に分け、資料をためられるようにしたかったのも、本当はそのためだった。けれど、集めた知識を積み上げていけば、それで職人になるのだろうか。多くを知っている者と、仕事ができる者は、同じではない。",
+    "translationLiteral": "I am thinking that I want to train a small model that runs at hand as a craftsman. I decided the first field to be 3D generation. Then it would be good to keep feeding it specialized information, I was thinking. That I had wanted to divide conversations into entrances by topic from the start and to make materials able to be stored was also, really, for that. But if one keeps piling up collected knowledge, does it become a craftsman with that? One who knows much and one who can do the work are not the same.",
+    "translationNatural": "I want to train a small model on my own machine to become a craftsman. I decided that its first field would be 3D generation. In that case, I thought, I should just keep feeding it specialized information. That was really why I had wanted to sort my conversations by topic from the start and to let materials pile up. But will a model become a craftsman just by piling up the knowledge it has gathered? Someone who knows a lot and someone who can do the work are not the same.",
+    "imageUrl": "",
+    "imageCaption": "資料の山の前に座る小さな職人",
+    "imagePrompt": "a tiny robot apprentice sitting in front of a tall pile of papers and books on a workbench at night, a small desktop computer glowing nearby, literary editorial illustration, muted colors, no readable text",
+    "chunks": [
+      {
+        "en": "I want to train a small model on my own machine to become a craftsman.",
+        "ja": "私は、自分の機械で動く小さなモデルを、職人になるように鍛えたい。"
+      },
+      {
+        "en": "I decided that its first field would be 3D generation.",
+        "ja": "私は、その最初の分野を3D生成にすると決めた。"
+      },
+      {
+        "en": "In that case, I thought, I should just keep feeding it specialized information.",
+        "ja": "それなら、と私は考えた、専門的な情報をただ食わせ続ければいい。"
+      },
+      {
+        "en": "That was really why I had wanted to sort my conversations by topic from the start and to let materials pile up.",
+        "ja": "本当はそれこそが、私が会話を最初から話題ごとに分け、資料がたまるようにしたかった理由だった。"
+      },
+      {
+        "en": "But will a model become a craftsman just by piling up the knowledge it has gathered?",
+        "ja": "しかし、モデルは、集めた知識を積み上げるだけで職人になるのだろうか。"
+      },
+      {
+        "en": "Someone who knows a lot and someone who can do the work are not the same.",
+        "ja": "多くを知っている人と、その仕事ができる人は、同じではない。"
+      }
+    ],
+    "grammar": [
+      "I want to train a small model ... to become a craftsman は train A to do「Aを〜するように鍛える」。to become 以下が鍛える目標。",
+      "I decided that its first field would be 3D generation は時制の一致。過去の決定の中で先のことを述べるので will が would になる。",
+      "I should just keep feeding it の keep + -ing は「〜し続ける」。I thought は文中に挟んだ挿入句。",
+      "That was really why I had wanted ... は That is why「だから〜」の過去形。had wanted は過去完了で、そう考えた時点より前からの望み。",
+      "let materials pile up は let + 目的語 + 原形「〜させておく」。to を付けない。",
+      "the knowledge it has gathered は目的格の関係代名詞が省略された接触節。"
+    ],
+    "translationNote": "「手元で動く」は on my own machine とし、「職人として鍛える」は鍛えた結果の姿を示す train ... to become a craftsman にした。「食わせる」はAIに資料を与えるたとえとして feed をそのまま使った。「入口に分け」は会話を話題ごとに仕分けることなので sort my conversations by topic from the start、「ためられるように」は let materials pile up。「それで職人になるのだろうか」は will a model become a craftsman just by ... と疑問文で残した。「者」は人に限らない含みを持たせるため someone で受けた。",
+    "readingPoint": "導入。手元の小さなモデルを3D生成の職人として鍛えたいと思い、専門的な情報を食わせればよいと考えていた。会話を話題ごとに分けて資料をためたかったのもそのためだった。だが、知識を積み上げるだけで職人になるのかという問いが立つ。",
+    "keywords": [
+      "職人",
+      "手元のモデル",
+      "3D生成",
+      "資料",
+      "知識"
+    ]
+  },
+  {
+    "id": "DE-20261230-002",
+    "sourceTitle": "『実績表は失敗で厚くなる』",
+    "workId": "daily-essay-20261230",
+    "mode": "essay-translation",
+    "chapter": 2,
+    "sentence": 1,
+    "title": "加工実績表",
+    "jp": "職人を育てる材料は、外から集めた知識ではない。自分の環境で重ねた実験の記録だ。何を作ろうとしたか。どの道具を使い、どの値を入れたか。なぜ失敗し、どう直して成功したか。旋盤の加工実績表と同じ考え方だ。そこには、どの教科書にも載らない、その機械とその条件でしか起きなかった出来事が残る。ためるべきものは、知識の山ではなく、この一行一行だった。",
+    "translationLiteral": "The material that raises a craftsman is not knowledge collected from outside. It is the record of experiments piled up in one's own environment. What one tried to make. Which tools one used, and which values one put in. Why it failed, and how one fixed it and succeeded. It is the same way of thinking as a lathe's machining record sheet. There, events that are in no textbook and that happened only with that machine and those conditions remain. What should be stored was not a mountain of knowledge, but each one of these lines.",
+    "translationNatural": "The material for raising a craftsman is not knowledge gathered from outside. It is the record of experiments repeated in my own environment. What was I trying to make? Which tools did I use, and which values did I enter? Why did it fail, and how did I fix it and finally succeed? It is the same idea as the machining record sheet used with a lathe. Such a sheet keeps events no textbook covers, events which happened only with that machine under those conditions. What I needed to store was not a mountain of knowledge but these entries, line by line.",
+    "imageUrl": "",
+    "imageCaption": "失敗の行が書き込まれた実績表",
+    "imagePrompt": "a worn paper record sheet clipped to a board beside a lathe in a quiet workshop, many handwritten lines with a few crossed out and corrected, warm lamp light, literary editorial illustration, no readable text",
+    "chunks": [
+      {
+        "en": "The material for raising a craftsman is not knowledge gathered from outside.",
+        "ja": "職人を育てるための材料は、外から集められた知識ではない。"
+      },
+      {
+        "en": "It is the record of experiments repeated in my own environment.",
+        "ja": "それは、私自身の環境でくり返された実験の記録だ。"
+      },
+      {
+        "en": "What was I trying to make? Which tools did I use, and which values did I enter?",
+        "ja": "私は何を作ろうとしていたのか。どの道具を使い、どの値を入れたのか。"
+      },
+      {
+        "en": "Why did it fail, and how did I fix it and finally succeed?",
+        "ja": "なぜそれは失敗し、私はどうやってそれを直して、最後に成功したのか。"
+      },
+      {
+        "en": "It is the same idea as the machining record sheet used with a lathe.",
+        "ja": "それは、旋盤で使われる加工実績表と同じ考え方だ。"
+      },
+      {
+        "en": "Such a sheet keeps events no textbook covers, events which happened only with that machine under those conditions.",
+        "ja": "そうした表は、どの教科書も扱わない出来事、つまりその機械でその条件のもとでしか起きなかった出来事を残す。"
+      },
+      {
+        "en": "What I needed to store was not a mountain of knowledge but these entries, line by line.",
+        "ja": "私がためる必要があったのは、知識の山ではなく、これらの記入、一行一行だった。"
+      }
+    ],
+    "grammar": [
+      "knowledge gathered from outside と experiments repeated in my own environment は、過去分詞が名詞を後ろから修飾する形。",
+      "What was I trying to make? は過去進行形の疑問文。Which tools did I use は which + 名詞「どの〜」。",
+      "how did I fix it and finally succeed は一つの did が fix と succeed の二つの動詞にかかる。",
+      "the same idea as ... は the same A as B「Bと同じA」。",
+      "events no textbook covers は目的格の関係代名詞が省略された接触節。no で「どの〜も…ない」と全否定する。",
+      "What I needed to store was not A but B は what 節を主語にした not A but B の構文。"
+    ],
+    "translationNote": "「材料」は material、「育てる」は raising とした。「重ねた実験」は何度も行った実験なので experiments repeated。「何を作ろうとしたか」以下の名詞句の列は、英語では疑問文として並べたほうが記録の項目らしく読めるので、自然訳では問いの形にした。「どの値を入れたか」は設定値の入力なので enter values。「加工実績表」は machining record sheet、「そこには…が残る」は表を主語にして Such a sheet keeps とした。「教科書に載らない」は no textbook covers。「一行一行」は line by line。",
+    "readingPoint": "展開。職人を育てる材料は外から集めた知識ではなく、自分の環境で重ねた実験の記録だと気づく。何を作ろうとし、どの道具と値を使い、なぜ失敗し、どう直したか。それは旋盤の加工実績表と同じ考え方で、ためるべきなのは知識の山ではなく記録の一行一行だった。",
+    "keywords": [
+      "実験の記録",
+      "加工実績表",
+      "旋盤",
+      "失敗の理由",
+      "一行一行"
+    ]
+  },
+  {
+    "id": "DE-20261230-003",
+    "sourceTitle": "『実績表は失敗で厚くなる』",
+    "workId": "daily-essay-20261230",
+    "mode": "essay-translation",
+    "chapter": 3,
+    "sentence": 1,
+    "title": "次の仕事で",
+    "jp": "では、職人が育ったかどうかは、何で測ればいいのか。私の基準は、多くを知っているかどうかではなく、前の失敗を次の作業で避けられるかどうかだ。そう決めると、失敗は捨てる屑ではなくなる。次の仕事のための材料になる。だから、失敗をたくさん起こせる場所が要る。クラウドの実験ノートを大量の実験の試験場にして、その結果で職人を育てる。そう考えると、少し面白くなってくる。",
+    "translationLiteral": "Then, by what should one measure whether a craftsman has grown? My standard is not whether it knows much, but whether it can avoid a previous failure in the next task. When I decide so, failure stops being scrap to throw away. It becomes material for the next work. That is why a place where many failures can be caused is needed. Making cloud experiment notebooks a testing ground for a large number of experiments, and raising the craftsman with those results. When I think so, it becomes a little interesting.",
+    "translationNatural": "Then how should I measure whether a craftsman has grown? My standard is not whether it knows a lot, but whether it can avoid an earlier failure in the next task. Once I decide that, failure is no longer scrap to be thrown away. It becomes material for the next job. That is why I need a place where failures can happen in large numbers. Cloud notebooks could become a testing ground for many experiments, and their results could raise the craftsman. Thinking of it that way makes it a little more interesting.",
+    "imageUrl": "",
+    "imageCaption": "削りくずを拾い集める小さな職人",
+    "imagePrompt": "a small robot craftsman gathering metal shavings from a workshop floor into a box labeled with blank tags, rows of glowing laptop screens in the background like test benches, literary editorial illustration, no readable text",
+    "chunks": [
+      {
+        "en": "Then how should I measure whether a craftsman has grown?",
+        "ja": "では、職人が育ったかどうかを、私はどう測るべきなのか。"
+      },
+      {
+        "en": "My standard is not whether it knows a lot, but whether it can avoid an earlier failure in the next task.",
+        "ja": "私の基準は、それが多くを知っているかどうかではなく、それが前の失敗を次の作業で避けられるかどうかだ。"
+      },
+      {
+        "en": "Once I decide that, failure is no longer scrap to be thrown away. It becomes material for the next job.",
+        "ja": "いったんそう決めると、失敗はもはや捨てられるべき屑ではない。それは次の仕事のための材料になる。"
+      },
+      {
+        "en": "That is why I need a place where failures can happen in large numbers.",
+        "ja": "だから私には、失敗がたくさん起こり得る場所が必要だ。"
+      },
+      {
+        "en": "Cloud notebooks could become a testing ground for many experiments, and their results could raise the craftsman.",
+        "ja": "クラウドのノートが多くの実験の試験場になり、その結果が職人を育てることもできるだろう。"
+      },
+      {
+        "en": "Thinking of it that way makes it a little more interesting.",
+        "ja": "そう考えると、少し面白くなる。"
+      }
+    ],
+    "grammar": [
+      "how should I measure whether a craftsman has grown は whether 節「〜かどうか」が measure の目的語になる名詞節。",
+      "not whether ..., but whether ... は not A but B を二つの whether 節で作った対比。",
+      "Once I decide that の once は接続詞で「いったん〜すると」。",
+      "no longer scrap to be thrown away は no longer「もはや〜ない」と、不定詞の受動態 to be thrown away が名詞を修飾する形。",
+      "a place where failures can happen は関係副詞 where。in large numbers で「大量に」。",
+      "could become / could raise の could は過去ではなく控えめな可能性。",
+      "Thinking of it that way makes it a little more interesting は動名詞句を主語にした make + 目的語 + 形容詞。"
+    ],
+    "translationNote": "「何で測ればいいのか」は方法を問うので how should I measure。「避けられたかどうか」は今後の作業にも当てはめる基準なので can avoid と現在形にした。「前の失敗」は an earlier failure。「捨てる屑」は捨てられる側なので scrap to be thrown away と受動態にした。「起こせる場所」は失敗が起きてよい場所という意味で a place where failures can happen。「試験場にして…育てる」は、まだ構想として語っているので could で控えめに訳した。「面白くなってくる」は a little more interesting と変化を比較級で表した。",
+    "readingPoint": "転換。成長の基準を、多くを知っているかではなく、前の失敗を次の作業で避けられるかに置く。そうすると失敗は捨てる屑ではなく次の仕事の材料になり、失敗を大量に起こせる場所が要るという考えが生まれる。",
+    "keywords": [
+      "成長の基準",
+      "前の失敗",
+      "次の作業",
+      "試験場",
+      "材料"
+    ]
+  },
+  {
+    "id": "DE-20261230-004",
+    "sourceTitle": "『実績表は失敗で厚くなる』",
+    "workId": "daily-essay-20261230",
+    "mode": "essay-translation",
+    "chapter": 4,
+    "sentence": 1,
+    "title": "三件だけ",
+    "jp": "同じ日、使い始めたばかりの常駐のAIに、私は最初「ガシガシ開発して」と頼んだ。けれど、その日のうちにその言葉を取り消し、調べる係だけを任せた。週に一度、多くても三件を、「試す」「保留」「不採用」の判定付きで表に書き足す。コードには触らせない。狭い持ち場から届く記録なら、私にも読める。育てた職人を結局どう使えばいいのかは、まだ分からない。ただ実績表はいつも、成功した行より、失敗した行で厚くなっていく。",
+    "translationLiteral": "On the same day, to a resident AI that I had just started using, I first asked, \"Develop hard.\" But within that day I took back those words and entrusted it only with the role of researching. Once a week, it adds at most three items to a table, with judgments of \"try,\" \"on hold,\" or \"rejected.\" I do not let it touch the code. If the records come from a narrow post, even I can read them. How I should in the end use the craftsman I raised, I do not know yet. But the record sheet always becomes thick with lines that failed rather than with lines that succeeded.",
+    "translationNatural": "On the same day, I first told a resident AI I had just started using to \"develop at full speed.\" But before the day was over, I took those words back and gave it only the job of researching. Every week, it adds at most three items to a table, each marked \"try,\" \"on hold,\" or \"rejected.\" It is not allowed to touch the code. Records that come from a narrow post are records that even I can read. I do not yet know how I will end up using the craftsman I raise. But a record sheet always grows thicker with lines of failure than with lines of success.",
+    "imageUrl": "",
+    "imageCaption": "三行だけ書き足された表",
+    "imagePrompt": "a small helper robot at a narrow desk adding exactly three short lines to a large ledger table once a week, a calendar on the wall, the rest of the workshop dark and quiet, literary editorial illustration, no readable text",
+    "chunks": [
+      {
+        "en": "On the same day, I first told a resident AI I had just started using to \"develop at full speed.\"",
+        "ja": "同じ日、私は使い始めたばかりの常駐のAIに、最初は「全速力で開発して」と言った。"
+      },
+      {
+        "en": "But before the day was over, I took those words back and gave it only the job of researching.",
+        "ja": "しかしその日が終わる前に、私はその言葉を取り消し、それに調べる仕事だけを与えた。"
+      },
+      {
+        "en": "Every week, it adds at most three items to a table, each marked \"try,\" \"on hold,\" or \"rejected.\"",
+        "ja": "毎週、それは多くても三件を表に書き足し、それぞれに「試す」「保留」「不採用」の印を付ける。"
+      },
+      {
+        "en": "It is not allowed to touch the code.",
+        "ja": "それはコードに触ることを許されていない。"
+      },
+      {
+        "en": "Records that come from a narrow post are records that even I can read.",
+        "ja": "狭い持ち場から届く記録は、私にさえ読める記録だ。"
+      },
+      {
+        "en": "I do not yet know how I will end up using the craftsman I raise.",
+        "ja": "私は、自分が育てる職人を最終的にどう使うことになるのか、まだ分からない。"
+      },
+      {
+        "en": "But a record sheet always grows thicker with lines of failure than with lines of success.",
+        "ja": "けれど実績表はいつも、成功の行よりも、失敗の行で厚くなっていく。"
+      }
+    ],
+    "grammar": [
+      "told a resident AI ... to develop は tell + 人 + to do「人に〜するよう言う」。a resident AI I had just started using は接触節。",
+      "before the day was over は be over「終わる」。took those words back は take A back「Aを取り消す」。",
+      "gave it only the job of researching は give + 人 + もの。of は同格で job の中身を示す。",
+      "each marked \"try,\" ... は独立分詞構文。at most は「多くても」。",
+      "It is not allowed to touch the code は allow A to do の受動態の否定。",
+      "how I will end up using the craftsman I raise は間接疑問と end up -ing「結局〜することになる」。",
+      "grows thicker with A than with B は比較級で、比べる二つをそろえて with をくり返す。"
+    ],
+    "translationNote": "「ガシガシ開発して」は勢いよく遠慮なく開発を進めることなので develop at full speed とし、本人の言葉であることを引用符で残した。「その日のうちに」は before the day was over。「調べる係だけを任せた」は gave it only the job of researching。「週に一度」は習慣として every week、判定の名前は引用符で try / on hold / rejected とした。「触らせない」は許可の受け身 It is not allowed to。「狭い持ち場から届く記録なら、私にも読める」は条件の含みを関係詞節で表し、「私にも」は even I。「結局」は end up。最後の比喩は自然訳でも省かず grows thicker with lines of failure than with lines of success と残した。",
+    "readingPoint": "余韻。同じ日、使い始めた常駐のAIへの「ガシガシ開発して」という頼みを取り消し、週に三件までの調べる係に絞った。持ち場を狭くすると記録は読めるものになる。育てた職人の使い道はまだ分からないが、実績表はいつも失敗の行で厚くなる。",
+    "keywords": [
+      "常駐のAI",
+      "調べる係",
+      "判定",
+      "持ち場",
+      "実績表"
+    ]
+  }
+]

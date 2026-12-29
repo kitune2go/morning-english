@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261230-001",
+  "title": "実績表は失敗で厚くなる：何を食わせるか",
+  "scenes": [
+    {
+      "id": "de-1230-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "職人ロボくんに、本をぜんぶ食べさせる！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……おなかいっぱいで、ネジ一本も締められない！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1230-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "もぐもぐ〜！",
+            "辞書おかわり〜！",
+            "知ってるけどできない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "食べるだけじゃダメなのか……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1230-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "やってみせて覚えさせる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

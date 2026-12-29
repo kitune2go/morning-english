@@ -1,0 +1,242 @@
+[
+  {
+    "_no": 282,
+    "_generatedAt": "2026-12-30T02:50:00+09:00",
+    "sentence": "When conversations are sorted by topic from the start, the notes on each subject collect in one place and become easier to find later.",
+    "phonetic": "ウェン カンヴァセイションズ アー ソーティッド バイ トピック フロム ザ スタート、ザ ノウツ オン イーチ サブジェクト コレクト イン ワン プレイス アンド ビカム イージアー トゥ ファインド レイター。",
+    "japaneseTranslation": "会話を最初から話題ごとに分けておくと、それぞれの話題についてのメモが一か所に集まり、あとで見つけやすくなる。",
+    "theme": "会話を最初から話題ごとに分けておけば、それぞれの話題のメモが一か所に集まり、あとで探しやすくなることを、受動態の when 節、等位接続詞 and で並べた二つの動詞、比較級 easier + to 不定詞で述べる",
+    "coreVerb": "collect",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "The notes collect.",
+        "translation": "メモが集まる。"
+      },
+      "phase2": {
+        "sentence": "The notes on each subject collect in one place.",
+        "translation": "それぞれの話題についてのメモが一か所に集まる。",
+        "addedChunks": "前置詞句 on each subject（それぞれの話題についての）と場所の in one place（一か所に）を加える"
+      },
+      "phase3": {
+        "sentence": "Conversations are sorted by topic, and the notes on each subject collect in one place.",
+        "translation": "会話は話題ごとに分けられ、それぞれの話題についてのメモは一か所に集まる。",
+        "connector": "and"
+      },
+      "phase4": {
+        "sentence": "Sorted notes are easier to find than notes scattered across many chats.",
+        "translation": "分けられたメモは、たくさんの会話に散らばったメモより見つけやすい。",
+        "comparison": "easier than"
+      },
+      "phase5": {
+        "sentence": "When conversations are sorted by topic from the start, the notes on each subject collect in one place.",
+        "translation": "会話を最初から話題ごとに分けておくと、それぞれの話題についてのメモが一か所に集まる。",
+        "relativizer": "none"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "When conversations are sorted by topic",
+          "function": "時間",
+          "translation": "会話が話題ごとに分けられていると"
+        },
+        {
+          "text": "from the start,",
+          "function": "時間",
+          "translation": "最初から"
+        },
+        {
+          "text": "the notes on each subject",
+          "function": "対象",
+          "translation": "それぞれの話題についてのメモが"
+        },
+        {
+          "text": "collect in one place",
+          "function": "結果",
+          "translation": "一か所に集まる"
+        },
+        {
+          "text": "and become easier to find later.",
+          "function": "結果",
+          "translation": "そしてあとで見つけやすくなる"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "語法",
+          "name": "受動態の when 節",
+          "where": "When conversations are sorted by topic",
+          "explanation": "be + 過去分詞の受動態。誰が分けるかより、会話が分けられた状態にあることを示す。when は「〜するとき・〜すると」で、ここでは条件に近い一般的な時を表す。",
+          "rule": "When + 主語 + be + 過去分詞, 主節"
+        },
+        {
+          "category": "語法",
+          "name": "by + 無冠詞名詞",
+          "where": "sorted by topic",
+          "explanation": "by topic で「話題ごとに」。分ける基準を示す by のあとの名詞は冠詞を付けない（by size, by date と同じ型）。",
+          "rule": "sort A by + 名詞"
+        },
+        {
+          "category": "語法",
+          "name": "自動詞の collect",
+          "where": "the notes on each subject collect in one place",
+          "explanation": "collect は「集める」だけでなく、自動詞で「（ものが）集まる、たまる」の意味がある。ここでは目的語を取らず、メモが主語になっている。",
+          "rule": "主語 + collect + 場所"
+        },
+        {
+          "category": "語法",
+          "name": "each + 単数名詞",
+          "where": "on each subject",
+          "explanation": "each は単数名詞を取り「それぞれの」。subjects としない。",
+          "rule": "each + 単数名詞"
+        },
+        {
+          "category": "接続",
+          "name": "and による動詞の並列",
+          "where": "collect in one place and become easier",
+          "explanation": "一つの主語 the notes に、collect と become の二つの動詞が and で並ぶ。become も主語に合わせて複数の形（-s なし）。",
+          "rule": "主語 + 動詞1 ... and 動詞2 ..."
+        },
+        {
+          "category": "比較",
+          "name": "比較級 + to 不定詞",
+          "where": "become easier to find later",
+          "explanation": "easy to find「見つけやすい」の比較級。主語 the notes が find の意味上の目的語になる。比べる相手（分けていないときより）は文脈から分かるので than は省いている。",
+          "rule": "become + 比較級 + to + 動詞の原形"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "When conversations sorted by topic",
+          "correct": "When conversations are sorted by topic",
+          "why": "会話は「分けられる」側なので受動態 be + 過去分詞にする。be 動詞を落とすと文にならない。"
+        },
+        {
+          "wrong": "the notes on each subjects",
+          "correct": "the notes on each subject",
+          "why": "each のあとの名詞は単数形にする。"
+        },
+        {
+          "wrong": "the notes on each subject collect in one place and becomes easier",
+          "correct": "the notes on each subject collect in one place and become easier",
+          "why": "become の主語は複数の the notes なので、三人称単数の -s は付けない。"
+        },
+        {
+          "wrong": "become easier to find them later",
+          "correct": "become easier to find later",
+          "why": "easy to find の型では主語が find の目的語を兼ねるので、them を重ねて置かない。"
+        },
+        {
+          "wrong": "sorted by the topic",
+          "correct": "sorted by topic",
+          "why": "分ける基準を示す by のあとは無冠詞の名詞にする。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "If you give each topic its own chat from the beginning, its notes stay together and are easy to look up.",
+          "translation": "最初から話題ごとに別の会話を用意すれば、そのメモはまとまったままで、調べやすい。"
+        },
+        {
+          "text": "Sorting chats by subject at the start keeps related notes in one place, so you can find them quickly later.",
+          "translation": "最初に会話を話題別に分けておくと、関連するメモが一か所にまとまり、あとですぐ見つけられる。"
+        },
+        {
+          "text": "Notes are hard to find when every subject is mixed into one long conversation.",
+          "translation": "あらゆる話題が一つの長い会話に混ざっていると、メモは見つけにくい。"
+        }
+      ],
+      "parseTree": "[When S(conversations) V(are sorted) [by topic] [from the start]], S(the notes [on each subject]) V(collect) [in one place] and V(become) C(easier [to find later])."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "When conversations are sorted by topic from the start",
+          "expanded": "because sorting them afterward takes much more time",
+          "nuance": "あとから分け直すほうがずっと手間がかかるから、という理由。"
+        },
+        {
+          "original": "the notes on each subject collect in one place",
+          "expanded": "because each new note goes into the room for its subject",
+          "nuance": "新しいメモが、その話題の部屋にそのまま入っていくから、という理由。"
+        },
+        {
+          "original": "become easier to find later",
+          "expanded": "so that you do not have to read every old chat again",
+          "nuance": "古い会話を全部読み直さなくて済む、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "能動態",
+          "sentence": "When you sort conversations by topic from the start, the notes on each subject collect in one place.",
+          "translation": "最初から会話を話題ごとに分けると、それぞれの話題のメモが一か所に集まる。",
+          "note": "受動態 are sorted を、you を主語にした能動態 you sort に言い換えた。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If conversations were not sorted by topic, the notes would be scattered everywhere.",
+          "translation": "もし会話が話題ごとに分けられていなければ、メモはあちこちに散らばってしまうだろう。",
+          "note": "仮定法過去で、分けなかった場合の結果を述べた。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Early sorting by topic brings the notes on each subject together.",
+          "translation": "早い段階で話題ごとに分けることが、それぞれの話題のメモを一つにまとめる。",
+          "note": "when 節を Early sorting という名詞句の主語にまとめた。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "collect",
+            "alternatives": [
+              "gather",
+              "pile up"
+            ],
+            "nuance": "collect と gather は「（自然に）集まる」、pile up は「積み重なってたまる」で、量が増えすぎる含みもある。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "When + 受動態, 主節",
+            "sentence": "When files are named by date, they are easy to sort.",
+            "translation": "ファイルに日付で名前を付けておくと、並べ替えやすい。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A short note in the right place is more useful than a long one lost in a crowd.",
+            "translation": "正しい場所にある短いメモは、人ごみに埋もれた長いメモより役に立つ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If every chat had a clear topic, you would rarely need to search.",
+            "translation": "もしどの会話にもはっきりした話題があれば、探す必要はめったにないだろう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is at the start, not at the end, that sorting saves the most time.",
+            "translation": "仕分けがいちばん時間を節約するのは、終わりではなく最初なのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Sort first, find later.",
+            "translation": "先に分ければ、あとで見つかる。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "受動態の when 節で会話が分けられた状態を条件として示し、主節では一つの主語に collect と become の二つの動詞を and で並べた。自動詞の collect「集まる」と、比較級 easier + to 不定詞で結果を述べた。be 動詞の脱落、each の後の複数形、主語との一致、to find のあとの目的語の重複、by のあとの冠詞を誤り例で補った。"
+    }
+  }
+]
