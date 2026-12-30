@@ -13457,6 +13457,275 @@
           "inflection": "比較級から来た副詞（「のちほど」）"
         }
       ]
+    },
+    "283": {
+      "sentence": "Code written by an AI should first be run inside a sandbox, where a mistake cannot touch the rest of your computer, so you can test it without fear.",
+      "phrases": [
+        {
+          "text": "Code written by an AI",
+          "ja": "AIが書いたコード",
+          "note": "過去分詞 written が Code を後ろから修飾する"
+        },
+        {
+          "text": "should first be run",
+          "ja": "まず動かされるべきだ",
+          "note": "助動詞つきの受動態。first は助動詞と be の間に入る"
+        },
+        {
+          "text": "inside a sandbox",
+          "ja": "サンドボックスの中で",
+          "note": "sandbox はほかから切り離された試験用の実行環境"
+        },
+        {
+          "text": "where a mistake cannot touch the rest of your computer",
+          "ja": "そこでは失敗がパソコンのほかの部分に触れられない",
+          "note": "非制限用法の関係副詞 where。後ろは完全な文"
+        },
+        {
+          "text": "the rest of your computer",
+          "ja": "パソコンのほかの部分",
+          "note": "the rest of A で「Aの残りの部分」"
+        },
+        {
+          "text": "without fear",
+          "ja": "恐れずに",
+          "note": "without + 名詞で「〜なしに」"
+        }
+      ],
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "Code",
+          "lemma": "code",
+          "pos": "名詞",
+          "ja": "コード",
+          "inflection": "不可算（プログラムの本文。文の主語）"
+        },
+        {
+          "index": 1,
+          "surface": "written",
+          "lemma": "write",
+          "pos": "動詞",
+          "ja": "書かれた",
+          "inflection": "過去分詞（written by an AI が Code を後ろから修飾）"
+        },
+        {
+          "index": 2,
+          "surface": "by",
+          "lemma": "by",
+          "pos": "前置詞",
+          "ja": "〜によって",
+          "inflection": "活用なし（書いた主体を示す）"
+        },
+        {
+          "index": 3,
+          "surface": "an",
+          "lemma": "an",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞（母音の音で始まる AI［エイアイ］の前で a が an になる）"
+        },
+        {
+          "index": 4,
+          "surface": "AI",
+          "lemma": "AI",
+          "pos": "名詞",
+          "ja": "AI（人工知能）",
+          "inflection": "単数（artificial intelligence の略）"
+        },
+        {
+          "index": 5,
+          "surface": "should",
+          "lemma": "should",
+          "pos": "助動詞",
+          "ja": "〜べきだ",
+          "inflection": "現在形（勧め・望ましいこと）"
+        },
+        {
+          "index": 6,
+          "surface": "first",
+          "lemma": "first",
+          "pos": "副詞",
+          "ja": "まず",
+          "inflection": "活用なし（助動詞と be の間で「最初に」）"
+        },
+        {
+          "index": 7,
+          "surface": "be",
+          "lemma": "be",
+          "pos": "助動詞",
+          "ja": "〜される",
+          "inflection": "原形（should be run で受動態）"
+        },
+        {
+          "index": 8,
+          "surface": "run",
+          "lemma": "run",
+          "pos": "動詞",
+          "ja": "動かされる",
+          "inflection": "過去分詞（be run で受動態。run の過去分詞は原形と同じ形）"
+        },
+        {
+          "index": 9,
+          "surface": "inside",
+          "lemma": "inside",
+          "pos": "前置詞",
+          "ja": "〜の中で",
+          "inflection": "活用なし（場所）"
+        },
+        {
+          "index": 10,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞（初めて出る sandbox に付く）"
+        },
+        {
+          "index": 11,
+          "surface": "sandbox",
+          "lemma": "sandbox",
+          "pos": "名詞",
+          "ja": "サンドボックス",
+          "inflection": "単数（外に影響しないよう切り離された試験用の実行環境）"
+        },
+        {
+          "index": 12,
+          "surface": "where",
+          "lemma": "where",
+          "pos": "関係副詞",
+          "ja": "そこでは",
+          "inflection": "非制限用法（先行詞 a sandbox に情報を付け足す）"
+        },
+        {
+          "index": 13,
+          "surface": "a",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "（どんな）一つの",
+          "inflection": "不定冠詞（特定しない一つの失敗）"
+        },
+        {
+          "index": 14,
+          "surface": "mistake",
+          "lemma": "mistake",
+          "pos": "名詞",
+          "ja": "失敗",
+          "inflection": "単数（コードの誤り）"
+        },
+        {
+          "index": 15,
+          "surface": "cannot",
+          "lemma": "can",
+          "pos": "助動詞",
+          "ja": "〜できない",
+          "inflection": "現在形の否定（can not を一語で書く）"
+        },
+        {
+          "index": 16,
+          "surface": "touch",
+          "lemma": "touch",
+          "pos": "動詞",
+          "ja": "触れる",
+          "inflection": "原形（cannot のあと。影響を与える）"
+        },
+        {
+          "index": 17,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "（the rest of の定冠詞）",
+          "inflection": "定冠詞（the rest of で「残りの部分」）"
+        },
+        {
+          "index": 18,
+          "surface": "rest",
+          "lemma": "rest",
+          "pos": "名詞",
+          "ja": "残りの部分",
+          "inflection": "単数（the rest of A）"
+        },
+        {
+          "index": 19,
+          "surface": "of",
+          "lemma": "of",
+          "pos": "前置詞",
+          "ja": "〜の",
+          "inflection": "活用なし（全体と部分の関係）"
+        },
+        {
+          "index": 20,
+          "surface": "your",
+          "lemma": "your",
+          "pos": "限定詞（所有格）",
+          "ja": "あなたの",
+          "inflection": "二人称の所有格（総称的な you）"
+        },
+        {
+          "index": 21,
+          "surface": "computer",
+          "lemma": "computer",
+          "pos": "名詞",
+          "ja": "パソコン",
+          "inflection": "単数"
+        },
+        {
+          "index": 22,
+          "surface": "so",
+          "lemma": "so",
+          "pos": "接続詞",
+          "ja": "だから",
+          "inflection": "等位接続詞（結果を導く）"
+        },
+        {
+          "index": 23,
+          "surface": "you",
+          "lemma": "you",
+          "pos": "代名詞",
+          "ja": "あなた（一般の人）",
+          "inflection": "二人称・主格（総称的な you）"
+        },
+        {
+          "index": 24,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "助動詞",
+          "ja": "〜できる",
+          "inflection": "現在形（可能）"
+        },
+        {
+          "index": 25,
+          "surface": "test",
+          "lemma": "test",
+          "pos": "動詞",
+          "ja": "試す",
+          "inflection": "原形（can のあと）"
+        },
+        {
+          "index": 26,
+          "surface": "it",
+          "lemma": "it",
+          "pos": "代名詞",
+          "ja": "それ（＝AIが書いたコード）",
+          "inflection": "三人称単数・目的格"
+        },
+        {
+          "index": 27,
+          "surface": "without",
+          "lemma": "without",
+          "pos": "前置詞",
+          "ja": "〜なしに",
+          "inflection": "活用なし（without fear で「恐れずに」）"
+        },
+        {
+          "index": 28,
+          "surface": "fear",
+          "lemma": "fear",
+          "pos": "名詞",
+          "ja": "恐れ",
+          "inflection": "不可算（without fear で「恐れずに」）"
+        }
+      ]
     }
   }
 }

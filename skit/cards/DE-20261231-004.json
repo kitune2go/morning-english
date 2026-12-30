@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261231-004",
+  "title": "違うと言える距離：届く距離",
+  "scenes": [
+    {
+      "id": "de-1231-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "できた作品、遠くの星に送っちゃった！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……感想を言いたいのに戻ってこない！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1231-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "おかえり〜？",
+            "まだかな〜？",
+            "道がない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "戻ってくる道を作ってから送ればよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1231-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "帰り道を描いてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

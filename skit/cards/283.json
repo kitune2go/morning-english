@@ -1,0 +1,76 @@
+{
+  "id": "card-283",
+  "title": "No.283 砂場で先に試す",
+  "scenes": [
+    {
+      "id": "283-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "AIのコード、いきなり本番で動かしちゃえ！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……パソコンのデータがぜんぶ踊り出した！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "283-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "砂場で遊ぼ〜！",
+            "壊しても平気〜！",
+            "外には出さない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "先に砂場で試せばよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "283-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "砂場をもう一つ作ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

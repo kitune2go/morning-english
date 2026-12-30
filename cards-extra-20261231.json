@@ -1,0 +1,242 @@
+[
+  {
+    "_no": 283,
+    "_generatedAt": "2026-12-31T02:50:00+09:00",
+    "sentence": "Code written by an AI should first be run inside a sandbox, where a mistake cannot touch the rest of your computer, so you can test it without fear.",
+    "phonetic": "コウド リトゥン バイ アン エイアイ シュッド ファースト ビー ラン インサイド ア サンドボックス、ウェア ア ミステイク キャノット タッチ ザ レスト オヴ ユア コンピューター、ソウ ユー キャン テスト イット ウィザウト フィア。",
+    "japaneseTranslation": "AIが書いたコードは、まずサンドボックスの中で動かすべきだ。そこでは失敗してもパソコンのほかの部分に触れられないので、恐れずに試せる。",
+    "theme": "AIが書いたコードは、失敗してもパソコンのほかの部分に影響しないサンドボックスの中でまず動かせば、恐れずに試せることを、過去分詞の後置修飾、助動詞つきの受動態 should be run、非制限用法の関係副詞 where、結果の so で述べる",
+    "coreVerb": "run",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "Code should be run.",
+        "translation": "コードは動かされるべきだ。"
+      },
+      "phase2": {
+        "sentence": "Code written by an AI should first be run inside a sandbox.",
+        "translation": "AIが書いたコードは、まずサンドボックスの中で動かされるべきだ。",
+        "addedChunks": "過去分詞句 written by an AI（AIによって書かれた）、副詞 first（まず）、場所の inside a sandbox（サンドボックスの中で）を加える"
+      },
+      "phase3": {
+        "sentence": "Code written by an AI should first be run inside a sandbox, so you can test it without fear.",
+        "translation": "AIが書いたコードは、まずサンドボックスの中で動かすべきだ。だから恐れずに試せる。",
+        "connector": "so"
+      },
+      "phase4": {
+        "sentence": "A sandbox is a safer place than your real computer for testing new code.",
+        "translation": "新しいコードを試すには、サンドボックスは本物のパソコンより安全な場所だ。",
+        "comparison": "safer than"
+      },
+      "phase5": {
+        "sentence": "Code written by an AI should first be run inside a sandbox, where a mistake cannot touch the rest of your computer.",
+        "translation": "AIが書いたコードは、まずサンドボックスの中で動かすべきだ。そこでは失敗がパソコンのほかの部分に触れることはできない。",
+        "relativizer": "where"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "Code written by an AI",
+          "function": "対象",
+          "translation": "AIによって書かれたコードは"
+        },
+        {
+          "text": "should first be run",
+          "function": "行動",
+          "translation": "まず動かされるべきだ"
+        },
+        {
+          "text": "inside a sandbox,",
+          "function": "場所",
+          "translation": "サンドボックスの中で"
+        },
+        {
+          "text": "where a mistake cannot touch the rest of your computer,",
+          "function": "状態",
+          "translation": "そこでは失敗がパソコンのほかの部分に触れられない"
+        },
+        {
+          "text": "so you can test it without fear.",
+          "function": "結果",
+          "translation": "だから恐れずにそれを試せる"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "語法",
+          "name": "過去分詞の後置修飾",
+          "where": "Code written by an AI",
+          "explanation": "written by an AI が Code を後ろから説明する。「AIによって書かれたコード」。Code which is written by an AI の which is を省いた形と考えるとよい。",
+          "rule": "名詞 + 過去分詞 + by 〜"
+        },
+        {
+          "category": "語法",
+          "name": "助動詞つきの受動態",
+          "where": "should first be run",
+          "explanation": "should + be + 過去分詞で「〜されるべきだ」。run の過去分詞は原形と同じ run。first は助動詞と be の間に置いて「まず」。",
+          "rule": "should (+ 副詞) + be + 過去分詞"
+        },
+        {
+          "category": "関係詞",
+          "name": "非制限用法の関係副詞 where",
+          "where": "a sandbox, where a mistake cannot touch ...",
+          "explanation": "コンマのあとの where は「そしてそこでは」と、先行詞 a sandbox について情報を付け足す。where のあとは主語と動詞のそろった完全な文になる。",
+          "rule": "場所の名詞, where + 主語 + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "an + 母音の音で始まる語",
+          "where": "an AI",
+          "explanation": "AI は「エイアイ」と母音の音で始まるので、不定冠詞は a ではなく an を使う。綴りではなく発音で決まる。",
+          "rule": "an + 母音の音で始まる語"
+        },
+        {
+          "category": "語法",
+          "name": "the rest of",
+          "where": "the rest of your computer",
+          "explanation": "the rest of A で「Aの残りの部分」。ここではサンドボックスの外にあるパソコンのほかの部分を指す。",
+          "rule": "the rest of + 名詞"
+        },
+        {
+          "category": "接続",
+          "name": "結果の so",
+          "where": "so you can test it without fear",
+          "explanation": "コンマのあとの so は「だから」。前の内容（失敗が外に及ばない）の結果として何ができるかを述べる。",
+          "rule": "原因, so + 結果"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "Code written by a AI",
+          "correct": "Code written by an AI",
+          "why": "AI は母音の音「エイ」で始まるので、不定冠詞は an にする。"
+        },
+        {
+          "wrong": "should first be ran inside a sandbox",
+          "correct": "should first be run inside a sandbox",
+          "why": "受動態には過去分詞を使う。run の過去分詞は run で、ran は過去形。"
+        },
+        {
+          "wrong": "a sandbox, which a mistake cannot touch the rest of your computer",
+          "correct": "a sandbox, where a mistake cannot touch the rest of your computer",
+          "why": "後ろが主語・動詞・目的語のそろった完全な文なので、関係代名詞 which ではなく関係副詞 where を使う。"
+        },
+        {
+          "wrong": "a mistake cannot touches the rest",
+          "correct": "a mistake cannot touch the rest",
+          "why": "助動詞 cannot のあとの動詞は原形にする。"
+        },
+        {
+          "wrong": "the rest of the your computer",
+          "correct": "the rest of your computer",
+          "why": "所有格 your と冠詞 the は並べて使わない。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Test AI-written code in a sandbox first, so that any mistake stays inside it.",
+          "translation": "AIが書いたコードはまずサンドボックスで試そう。そうすればどんな失敗もその中にとどまる。"
+        },
+        {
+          "text": "Before you run code from an AI on your real files, try it in an isolated box.",
+          "translation": "AIのコードを本物のファイルで動かす前に、切り離された箱の中で試そう。"
+        },
+        {
+          "text": "A sandbox lets you test code from an AI safely, because errors cannot escape from it.",
+          "translation": "サンドボックスなら、エラーが外に漏れないので、AIのコードを安全に試せる。"
+        }
+      ],
+      "parseTree": "S(Code [written by an AI]) V(should [first] be run) [inside a sandbox], [where S(a mistake) V(cannot touch) O(the rest [of your computer])], [so S(you) V(can test) O(it) [without fear]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "Code written by an AI should first be run inside a sandbox",
+          "expanded": "because nobody has checked every line of it yet",
+          "nuance": "まだ誰も一行ずつ確かめていないから、という理由。"
+        },
+        {
+          "original": "where a mistake cannot touch the rest of your computer",
+          "expanded": "because the sandbox has no access to your real files",
+          "nuance": "サンドボックスは本物のファイルに触れる権限を持たないから、という理由。"
+        },
+        {
+          "original": "so you can test it without fear",
+          "expanded": "and you can simply throw the sandbox away if something goes wrong",
+          "nuance": "何かおかしくなっても、サンドボックスごと捨てればよい、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "能動態",
+          "sentence": "You should first run code written by an AI inside a sandbox.",
+          "translation": "AIが書いたコードは、まずサンドボックスの中で動かすべきだ。",
+          "note": "受動態 should be run を、you を主語にした能動態 you should run に言い換えた。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If you ran the code directly on your computer, a single mistake could damage your files.",
+          "translation": "もしそのコードを直接パソコンで動かしたら、たった一つの失敗がファイルを壊すかもしれない。",
+          "note": "仮定法過去で、サンドボックスを使わなかった場合を述べた。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Running AI-written code in a sandbox first keeps your computer safe.",
+          "translation": "AIが書いたコードを最初にサンドボックスで動かすことが、パソコンを安全に保つ。",
+          "note": "動名詞句 Running ... を主語にまとめた。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "sandbox",
+            "alternatives": [
+              "isolated environment",
+              "test environment"
+            ],
+            "nuance": "sandbox は「砂場」から来た言い方で、外に影響しない遊び場のイメージ。isolated environment は「隔離された環境」と硬い表現、test environment は試験用であることを強調する。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "名詞 + 過去分詞 + by 〜",
+            "sentence": "A program written by a beginner may still be useful.",
+            "translation": "初心者が書いたプログラムでも役に立つことがある。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "Testing in a sandbox is slower than running code directly, but it is far safer.",
+            "translation": "サンドボックスで試すのは直接動かすより遅いが、ずっと安全だ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the code breaks something, only the sandbox will be affected.",
+            "translation": "もしコードが何かを壊しても、影響を受けるのはサンドボックスだけだ。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is inside the sandbox, not on your real computer, that new code should run first.",
+            "translation": "新しいコードが最初に動くべきなのは、本物のパソコンではなく、サンドボックスの中なのだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Box it first, then trust it.",
+            "translation": "まず箱に入れ、それから信じる。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "過去分詞の後置修飾で「AIが書いたコード」を主語にまとめ、助動詞つき受動態 should first be run で勧めを述べた。コンマ付きの関係副詞 where でサンドボックスの性質を補足し、結果の so で「恐れずに試せる」につないだ。an AI の冠詞、run の過去分詞、which と where の区別、助動詞のあとの原形、所有格と冠詞の重複を誤り例で補った。"
+    }
+  }
+]

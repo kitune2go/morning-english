@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261231-002",
+  "title": "違うと言える距離：閉じた箱",
+  "scenes": [
+    {
+      "id": "de-1231-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "ぜんぶ雲の上に飛ばしちゃえ〜！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……雲が遠すぎて声が届かない！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1231-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "おーい〜！",
+            "聞こえる〜？",
+            "勝手に進んでる〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "手の届く箱に入れておけばよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1231-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "箱を机に持って帰る！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

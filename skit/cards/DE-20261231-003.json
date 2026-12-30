@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20261231-003",
+  "title": "違うと言える距離：戻ってこない結果",
+  "scenes": [
+    {
+      "id": "de-1231-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "終わった宿題、ぜんぶ風に飛ばしたよ！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……どれが終わったか分からなくなった！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-1231-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "こっちにも一枚〜！",
+            "あっちにも一枚〜！",
+            "チェック欄が白い〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "ちゃんと一覧に戻せばよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-1231-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "一枚ずつ拾ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}
