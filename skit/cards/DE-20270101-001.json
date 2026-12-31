@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270101-001",
+  "title": "線のない星図：三十六人の会社",
+  "scenes": [
+    {
+      "id": "de-0101-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "AIの社員、三十六人そろいました！ 全員わたし！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……三十六人で同時に返事したら、うるさすぎた！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "社員一号〜！",
+            "社員二号〜！",
+            "社員三十六号〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "一人ずつ星座に並べればよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "星図の端っこで光ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

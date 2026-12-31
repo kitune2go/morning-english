@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270101-004",
+  "title": "線のない星図：星を結ぶ線",
+  "scenes": [
+    {
+      "id": "de-0101-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "星と星、ぜんぶ線でつないじゃえ！ えいっ！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……つなぎすぎて、ただの毛糸玉になった！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "線〜！",
+            "もっと線〜！",
+            "からまった〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "なぜつなぐのか、先に決めればよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "一本ずつほどいてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270101-002",
+  "title": "線のない星図：何が残っているか",
+  "scenes": [
+    {
+      "id": "de-0101-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "秘書のピンクです！ 残ってるお仕事、読み上げます！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……あれ、何が残ってたか、わたしが忘れた！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "えっと〜！",
+            "なんだっけ〜！",
+            "たしか大事〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "秘書が先にメモを取ればよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "メモ帳を買ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

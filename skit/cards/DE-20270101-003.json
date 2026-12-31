@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270101-003",
+  "title": "線のない星図：なぜを置いてきた",
+  "scenes": [
+    {
+      "id": "de-0101-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "指示文できた！ 理由？ それは会話の中に置いてきた！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……会話、どこに置いたか分からなくなった！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "なぜ〜？",
+            "どうして〜？",
+            "会話どこ〜？"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "指示文の下に、なぜを一行書けばよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0101-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "置いてきた理由を拾いに行く！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

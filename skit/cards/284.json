@@ -1,0 +1,76 @@
+{
+  "id": "card-284",
+  "title": "No.284 理由を書いておく",
+  "scenes": [
+    {
+      "id": "284-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "このプルリクエスト、誰が開いたんだっけ？",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……開いたの、わたしだった！ 理由ぜんぜん覚えてない！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "284-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "なんでだっけ〜？",
+            "たぶん大事〜！",
+            "メモがない〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "一行でいいから、なぜを書いておけばよかった……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "284-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "今から理由を書いてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

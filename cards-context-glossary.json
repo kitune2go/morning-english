@@ -13726,6 +13726,238 @@
           "inflection": "不可算（without fear で「恐れずに」）"
         }
       ]
+    },
+    "284": {
+      "sentence": "A pull request that records why it was opened can be picked up again weeks later, even by someone who never saw the original conversation.",
+      "phrases": [
+        {
+          "text": "pull request",
+          "ja": "プルリクエスト",
+          "note": "pull request はコードの変更を取り込んでほしいと依頼する仕組み。二語で一つの名詞"
+        },
+        {
+          "text": "that records why it was opened",
+          "ja": "なぜ開かれたのかを書き残した",
+          "note": "主格の関係代名詞 that のあとに、間接疑問 why it was opened が records の目的語として続く"
+        },
+        {
+          "text": "can be picked up again",
+          "ja": "もう一度取りかかることができる",
+          "note": "句動詞 pick up（中断したものを再開する）の助動詞つき受動態。up を pick と別々に訳さない"
+        },
+        {
+          "text": "weeks later",
+          "ja": "何週間もあとに",
+          "note": "期間を表す名詞 + later で「〜後に」"
+        },
+        {
+          "text": "even by someone who never saw the original conversation",
+          "ja": "もとの会話を一度も見なかった人によってでさえ",
+          "note": "even が動作主 by someone を強め、who 節がその人を説明する"
+        }
+      ],
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "A",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞（初めて話題にするプルリクエスト一般）"
+        },
+        {
+          "index": 1,
+          "surface": "pull",
+          "lemma": "pull",
+          "pos": "名詞",
+          "ja": "プル",
+          "inflection": "単数（pull request の一部。変更を取り込んでもらう依頼）"
+        },
+        {
+          "index": 2,
+          "surface": "request",
+          "lemma": "request",
+          "pos": "名詞",
+          "ja": "リクエスト",
+          "inflection": "単数（pull request で「プルリクエスト」。文の主語）"
+        },
+        {
+          "index": 3,
+          "surface": "that",
+          "lemma": "that",
+          "pos": "関係代名詞",
+          "ja": "〜する",
+          "inflection": "主格（A pull request を受け、records の主語になる）"
+        },
+        {
+          "index": 4,
+          "surface": "records",
+          "lemma": "record",
+          "pos": "動詞",
+          "ja": "書き残す",
+          "inflection": "現在形・三人称単数（先行詞 A pull request に合わせて -s）"
+        },
+        {
+          "index": 5,
+          "surface": "why",
+          "lemma": "why",
+          "pos": "副詞",
+          "ja": "なぜ",
+          "inflection": "疑問副詞（間接疑問 why it was opened を導く）"
+        },
+        {
+          "index": 6,
+          "surface": "it",
+          "lemma": "it",
+          "pos": "代名詞",
+          "ja": "それ（＝そのプルリクエスト）",
+          "inflection": "三人称単数・主格"
+        },
+        {
+          "index": 7,
+          "surface": "was",
+          "lemma": "be",
+          "pos": "助動詞",
+          "ja": "（受動態を作る）",
+          "inflection": "過去形・三人称単数（was opened で受動態）"
+        },
+        {
+          "index": 8,
+          "surface": "opened",
+          "lemma": "open",
+          "pos": "動詞",
+          "ja": "開かれた",
+          "inflection": "過去分詞（was opened で「開かれた」）"
+        },
+        {
+          "index": 9,
+          "surface": "can",
+          "lemma": "can",
+          "pos": "助動詞",
+          "ja": "〜できる",
+          "inflection": "現在形（可能）"
+        },
+        {
+          "index": 10,
+          "surface": "be",
+          "lemma": "be",
+          "pos": "助動詞",
+          "ja": "（受動態を作る）",
+          "inflection": "原形（can be picked up で受動態）"
+        },
+        {
+          "index": 11,
+          "surface": "picked",
+          "lemma": "pick",
+          "pos": "動詞",
+          "ja": "取りかかられる",
+          "inflection": "過去分詞（picked up で「再び手に取られる」）"
+        },
+        {
+          "index": 12,
+          "surface": "up",
+          "lemma": "up",
+          "pos": "副詞",
+          "ja": "（pick up の一部）",
+          "inflection": "活用なし（pick と組んで「中断したものに再び取りかかる」）"
+        },
+        {
+          "index": 13,
+          "surface": "again",
+          "lemma": "again",
+          "pos": "副詞",
+          "ja": "もう一度",
+          "inflection": "活用なし"
+        },
+        {
+          "index": 14,
+          "surface": "weeks",
+          "lemma": "week",
+          "pos": "名詞",
+          "ja": "何週間も",
+          "inflection": "複数（weeks later で「何週間もあとに」）"
+        },
+        {
+          "index": 15,
+          "surface": "later",
+          "lemma": "later",
+          "pos": "副詞",
+          "ja": "あとに",
+          "inflection": "活用なし（期間 + later で「〜後に」。もとは late の比較級）"
+        },
+        {
+          "index": 16,
+          "surface": "even",
+          "lemma": "even",
+          "pos": "副詞",
+          "ja": "〜でさえ",
+          "inflection": "活用なし（by someone 以下を強める）"
+        },
+        {
+          "index": 17,
+          "surface": "by",
+          "lemma": "by",
+          "pos": "前置詞",
+          "ja": "〜によって",
+          "inflection": "活用なし（受動態の動作主を示す）"
+        },
+        {
+          "index": 18,
+          "surface": "someone",
+          "lemma": "someone",
+          "pos": "代名詞",
+          "ja": "誰か",
+          "inflection": "単数扱い（who 節で説明される人）"
+        },
+        {
+          "index": 19,
+          "surface": "who",
+          "lemma": "who",
+          "pos": "関係代名詞",
+          "ja": "〜した",
+          "inflection": "主格（someone を受け、saw の主語になる）"
+        },
+        {
+          "index": 20,
+          "surface": "never",
+          "lemma": "never",
+          "pos": "副詞",
+          "ja": "一度も〜ない",
+          "inflection": "活用なし（過去形 saw を否定する）"
+        },
+        {
+          "index": 21,
+          "surface": "saw",
+          "lemma": "see",
+          "pos": "動詞",
+          "ja": "見た",
+          "inflection": "過去形（不規則変化 see → saw）"
+        },
+        {
+          "index": 22,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その",
+          "inflection": "定冠詞（プルリクエストが生まれたときの特定の会話）"
+        },
+        {
+          "index": 23,
+          "surface": "original",
+          "lemma": "original",
+          "pos": "形容詞",
+          "ja": "もとの",
+          "inflection": "原級（最初の、元になった）"
+        },
+        {
+          "index": 24,
+          "surface": "conversation",
+          "lemma": "conversation",
+          "pos": "名詞",
+          "ja": "会話",
+          "inflection": "単数（プルリクエストが生まれたときのAIとの会話）"
+        }
+      ]
     }
   }
 }

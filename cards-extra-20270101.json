@@ -1,0 +1,248 @@
+[
+  {
+    "_no": 284,
+    "_generatedAt": "2027-01-01T02:50:00+09:00",
+    "sentence": "A pull request that records why it was opened can be picked up again weeks later, even by someone who never saw the original conversation.",
+    "phonetic": "ア プル リクエスト ザット リコーズ ワイ イット ワズ オウプンド キャン ビー ピックト アップ アゲン ウィークス レイター、イーヴン バイ サムワン フー ネヴァー ソー ジ オリジナル カンヴァセイション。",
+    "japaneseTranslation": "なぜ開かれたのかを書き残したプルリクエストは、何週間もあとでも、もとの会話を一度も見ていない人でさえ、もう一度取りかかることができる。",
+    "theme": "プルリクエストに「なぜ開いたのか」を書き残しておけば、何週間たっても、もとの会話を知らない人でも作業を引き継げることを、主格の関係代名詞 that、間接疑問の受動態、助動詞つきの受動態の句動詞 can be picked up、even による強調、主格の関係代名詞 who で述べる",
+    "coreVerb": "pick up",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A pull request can be picked up.",
+        "translation": "プルリクエストは取りかかり直すことができる。"
+      },
+      "phase2": {
+        "sentence": "A pull request can be picked up again weeks later.",
+        "translation": "プルリクエストは、何週間もあとにもう一度取りかかることができる。",
+        "addedChunks": "副詞 again（もう一度）と、時を表す weeks later（何週間もあとに）を加える"
+      },
+      "phase3": {
+        "sentence": "A pull request can be picked up again weeks later because it records why it was opened.",
+        "translation": "プルリクエストは、なぜ開かれたのかを書き残しているので、何週間もあとにもう一度取りかかることができる。",
+        "connector": "because"
+      },
+      "phase4": {
+        "sentence": "A note about why a change was made is more useful than a list of what was changed.",
+        "translation": "なぜ変更したのかについてのメモは、何を変えたかの一覧より役に立つ。",
+        "comparison": "more useful than"
+      },
+      "phase5": {
+        "sentence": "A pull request that records why it was opened can be picked up again weeks later.",
+        "translation": "なぜ開かれたのかを書き残したプルリクエストは、何週間もあとにもう一度取りかかることができる。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A pull request",
+          "function": "対象",
+          "translation": "プルリクエストは"
+        },
+        {
+          "text": "that records why it was opened",
+          "function": "修飾",
+          "translation": "なぜ開かれたのかを書き残した"
+        },
+        {
+          "text": "can be picked up again",
+          "function": "行動",
+          "translation": "もう一度取りかかることができる"
+        },
+        {
+          "text": "weeks later,",
+          "function": "時間",
+          "translation": "何週間もあとに"
+        },
+        {
+          "text": "even by someone",
+          "function": "対象",
+          "translation": "誰かによってでさえ"
+        },
+        {
+          "text": "who never saw the original conversation.",
+          "function": "修飾",
+          "translation": "もとの会話を一度も見なかった"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "関係詞",
+          "name": "主格の関係代名詞 that",
+          "where": "A pull request that records why it was opened",
+          "explanation": "that が A pull request を受けて、records の主語になる。「なぜ開かれたのかを記録しているプルリクエスト」。先行詞が三人称単数なので records に -s が付く。",
+          "rule": "名詞 + that + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "間接疑問の受動態",
+          "where": "why it was opened",
+          "explanation": "why のあとは疑問文の語順ではなく「主語 + 動詞」の語順になる。was opened は受動態の過去形で「開かれた」。全体が records の目的語。",
+          "rule": "why + 主語 + be + 過去分詞"
+        },
+        {
+          "category": "語法",
+          "name": "助動詞つき受動態の句動詞",
+          "where": "can be picked up",
+          "explanation": "pick up（中断したものに再び取りかかる）を、can + be + 過去分詞の受動態にした。句動詞を受動態にしても up は動詞のすぐあとに残る。",
+          "rule": "can + be + 過去分詞 + 副詞"
+        },
+        {
+          "category": "語法",
+          "name": "時間 + later",
+          "where": "weeks later",
+          "explanation": "期間を表す名詞のあとに later を置いて「〜後に」。weeks と複数形にすると「何週間もあとに」。",
+          "rule": "期間 + later"
+        },
+        {
+          "category": "語法",
+          "name": "強調の even",
+          "where": "even by someone ...",
+          "explanation": "even は「〜でさえ」。受動態の動作主を示す by someone の前に置き、意外な人でもできることを強める。",
+          "rule": "even + 語句"
+        },
+        {
+          "category": "関係詞",
+          "name": "主格の関係代名詞 who",
+          "where": "someone who never saw the original conversation",
+          "explanation": "who が someone を受けて saw の主語になる。never は「一度も〜ない」で、過去形 saw の前に置く。",
+          "rule": "人 + who + (never) + 動詞"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "that records why was it opened",
+          "correct": "that records why it was opened",
+          "why": "文の中に入った疑問（間接疑問）は「主語 + 動詞」の語順に戻す。"
+        },
+        {
+          "wrong": "can be pick up again",
+          "correct": "can be picked up again",
+          "why": "受動態は be + 過去分詞なので、pick を picked にする。"
+        },
+        {
+          "wrong": "A pull request that record why",
+          "correct": "A pull request that records why",
+          "why": "先行詞 A pull request は三人称単数なので、関係詞節の動詞にも -s が付く。"
+        },
+        {
+          "wrong": "weeks after,",
+          "correct": "weeks later,",
+          "why": "「今から（その時から）〜後に」と副詞で言うときは later を使う。after は after + 名詞の形で使う。"
+        },
+        {
+          "wrong": "someone which never saw",
+          "correct": "someone who never saw",
+          "why": "先行詞が人（someone）なので、関係代名詞は which ではなく who を使う。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "If a pull request explains why it was opened, anyone can continue it weeks later.",
+          "translation": "プルリクエストがなぜ開かれたのかを説明していれば、誰でも何週間もあとに続きをやれる。"
+        },
+        {
+          "text": "Write down why you opened a pull request, so that someone new can pick it up later.",
+          "translation": "プルリクエストを開いた理由を書き留めておけば、新しく来た人でも後で引き継げる。"
+        },
+        {
+          "text": "A pull request without its reason is hard to resume, even for the person who opened it.",
+          "translation": "理由のないプルリクエストは、開いた本人にとってさえ再開しにくい。"
+        }
+      ],
+      "parseTree": "S(A pull request [that V(records) O(why it was opened)]) V(can be picked up) [again] [weeks later], [even by someone [who V(never saw) O(the original conversation)]]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "A pull request that records why it was opened",
+          "expanded": "because the reason is written in the pull request itself, not only in a chat",
+          "nuance": "理由がチャットの中だけでなく、プルリクエストそのものに書かれているから、という理由。"
+        },
+        {
+          "original": "can be picked up again weeks later",
+          "expanded": "because nobody has to rebuild the context from memory",
+          "nuance": "誰も記憶から文脈を組み立て直さなくてよいから、という理由。"
+        },
+        {
+          "original": "even by someone who never saw the original conversation",
+          "expanded": "so the work does not depend on one person remembering everything",
+          "nuance": "その結果、作業が一人の記憶に頼らなくなる、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "能動態",
+          "sentence": "Someone can pick up a pull request again weeks later if it records why it was opened.",
+          "translation": "なぜ開かれたのかが書いてあれば、プルリクエストは何週間もあとでも誰かが取りかかり直せる。",
+          "note": "受動態 can be picked up を、someone を主語にした能動態 can pick up にした。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If the pull request did not record its reason, even its author might forget why it existed.",
+          "translation": "もしプルリクエストが理由を記録していなければ、書いた本人でさえ、なぜそれがあるのかを忘れるかもしれない。",
+          "note": "仮定法過去で、理由を書かなかった場合を述べた。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Recording the reason for a pull request makes it easy to resume later.",
+          "translation": "プルリクエストの理由を記録しておくことが、あとで再開しやすくする。",
+          "note": "動名詞句 Recording the reason を主語にまとめた。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "pick up",
+            "alternatives": [
+              "resume",
+              "continue",
+              "take over"
+            ],
+            "nuance": "pick up は止まっていた作業をまた手に取るイメージで口語的。resume は「再開する」と硬め、continue は「続ける」で中断を意識しない。take over は他の人から引き継ぐことを強調する。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "名詞 + that + 動詞 + 間接疑問",
+            "sentence": "A note that explains how the tool works saves a lot of time.",
+            "translation": "その道具の動き方を説明したメモは、たくさんの時間を節約する。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "A short reason is more helpful than a long list of changes.",
+            "translation": "短い理由は、長い変更の一覧よりも役に立つ。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the reason is written down, the work can continue even after you forget.",
+            "translation": "理由が書き留めてあれば、あなたが忘れたあとでも作業は続けられる。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the reason, not the code, that people forget first.",
+            "translation": "人が最初に忘れるのは、コードではなく理由のほうだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Write the why, not just the what.",
+            "translation": "何をしたかだけでなく、なぜかを書け。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "主格の関係代名詞 that と間接疑問 why it was opened で「理由を書き残したプルリクエスト」を主語にまとめ、助動詞つき受動態の句動詞 can be picked up で再開できることを述べた。weeks later で時間の隔たりを、even by someone who ... で引き継ぐ人の意外さを強めた。間接疑問の語順、受動態の過去分詞、三単現の -s、later と after、who と which の区別を誤り例で補った。"
+    }
+  }
+]
