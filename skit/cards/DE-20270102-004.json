@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270102-004",
+  "title": "張りぼての裏側：裏へ回る手間",
+  "scenes": [
+    {
+      "id": "de-0102-004-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "正面から見たら、わたし完璧でしょ！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……後ろに回らないで！ 段ボールなの！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-004-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "正面だけ〜！",
+            "裏は見ないで〜！",
+            "張りぼて〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "裏まで作ってあるか、回って見るのが大事……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-004-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "裏側も作ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

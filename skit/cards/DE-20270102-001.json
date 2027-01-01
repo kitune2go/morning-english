@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270102-001",
+  "title": "張りぼての裏側：お話し係の秘書",
+  "scenes": [
+    {
+      "id": "de-0102-001-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "秘書のピンクです！ お話しなら任せて！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……追加？ それはわたしの係じゃないの！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-001-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "お話し係〜！",
+            "追加は無理〜！",
+            "でも声はいい〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "裏に回られたら、顔しかないのバレちゃう……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-001-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "手を生やしてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

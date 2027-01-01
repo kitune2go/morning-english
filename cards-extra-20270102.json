@@ -1,0 +1,248 @@
+[
+  {
+    "_no": 285,
+    "_generatedAt": "2027-01-02T02:50:00+09:00",
+    "sentence": "A model that looks perfect from the front may turn out to be an empty shell when you turn it around, so always check it from behind.",
+    "phonetic": "ア マドル ザット ルックス パーフィクト フロム ザ フラント メイ ターン アウト トゥ ビー アン エンプティ シェル ウェン ユー ターン イット アラウンド、ソウ オールウェイズ チェック イット フロム ビハインド。",
+    "japaneseTranslation": "正面からは完璧に見えるモデルも、向きを変えてみると中身のない張りぼてだと分かることがある。だから、必ず裏からも確かめよう。",
+    "theme": "正面から見て完璧な3Dモデルも、回してみると裏が空っぽの張りぼてかもしれないので、必ず裏からも確かめることを、主格の関係代名詞 that、look + 形容詞、推量の may と turn out to be、代名詞を挟む句動詞 turn it around、結果の so と頻度の副詞 always を伴う命令文で述べる",
+    "coreVerb": "turn out",
+    "generateLayer": {
+      "phase1": {
+        "sentence": "A model may turn out to be an empty shell.",
+        "translation": "モデルは、中身のない張りぼてだと分かるかもしれない。"
+      },
+      "phase2": {
+        "sentence": "A model may turn out to be an empty shell when you turn it around.",
+        "translation": "モデルは、向きを変えてみると、中身のない張りぼてだと分かるかもしれない。",
+        "addedChunks": "時を表す副詞節 when you turn it around（向きを変えると）を加える"
+      },
+      "phase3": {
+        "sentence": "A model may turn out to be an empty shell, so always check it from behind.",
+        "translation": "モデルは中身のない張りぼてかもしれない。だから、必ず裏から確かめよう。",
+        "connector": "so"
+      },
+      "phase4": {
+        "sentence": "The back of a model is harder to check than the front.",
+        "translation": "モデルの裏は、正面よりも確かめにくい。",
+        "comparison": "harder to check than"
+      },
+      "phase5": {
+        "sentence": "A model that looks perfect from the front may turn out to be an empty shell.",
+        "translation": "正面からは完璧に見えるモデルも、中身のない張りぼてだと分かることがある。",
+        "relativizer": "that"
+      }
+    },
+    "explainLayer": {
+      "chunks": [
+        {
+          "text": "A model",
+          "function": "対象",
+          "translation": "モデルは"
+        },
+        {
+          "text": "that looks perfect from the front",
+          "function": "修飾",
+          "translation": "正面からは完璧に見える"
+        },
+        {
+          "text": "may turn out to be an empty shell",
+          "function": "状態",
+          "translation": "中身のない張りぼてだと分かるかもしれない"
+        },
+        {
+          "text": "when you turn it around,",
+          "function": "時間",
+          "translation": "それの向きを変えると"
+        },
+        {
+          "text": "so always check it",
+          "function": "行動",
+          "translation": "だから必ずそれを確かめよう"
+        },
+        {
+          "text": "from behind.",
+          "function": "場所",
+          "translation": "裏から"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "category": "関係詞",
+          "name": "主格の関係代名詞 that",
+          "where": "A model that looks perfect from the front",
+          "explanation": "that が A model を受けて looks の主語になる。「正面からは完璧に見えるモデル」。先行詞が三人称単数なので looks に -s が付く。",
+          "rule": "名詞 + that + 動詞"
+        },
+        {
+          "category": "語法",
+          "name": "look + 形容詞",
+          "where": "looks perfect",
+          "explanation": "look のあとに形容詞を置くと「〜に見える」。perfectly（副詞）ではなく perfect（形容詞）を使う。",
+          "rule": "look + 形容詞"
+        },
+        {
+          "category": "助動詞",
+          "name": "推量の may と turn out to be",
+          "where": "may turn out to be an empty shell",
+          "explanation": "turn out to be は「（やってみたら）〜だと分かる」。may を付けて「〜だと分かるかもしれない」と可能性を示す。",
+          "rule": "may + turn out to be + 名詞"
+        },
+        {
+          "category": "語法",
+          "name": "代名詞を挟む句動詞",
+          "where": "turn it around",
+          "explanation": "turn around（向きを変える）の目的語が代名詞 it のときは、turn と around の間に置く。turn around it とは言わない。",
+          "rule": "動詞 + 代名詞 + 副詞"
+        },
+        {
+          "category": "接続",
+          "name": "結果の so",
+          "where": ", so always check it",
+          "explanation": "so は前の内容を理由として「だから〜」と結果を続ける。ここでは結果の部分が命令文になっている。",
+          "rule": "理由, so + 結果"
+        },
+        {
+          "category": "語法",
+          "name": "命令文と頻度の副詞 always",
+          "where": "always check it from behind",
+          "explanation": "主語のない命令文。頻度の副詞 always を動詞の前に置いて「いつも必ず〜しなさい」と強める。",
+          "rule": "always + 動詞の原形"
+        }
+      ],
+      "errors": [
+        {
+          "wrong": "A model that looks perfectly from the front",
+          "correct": "A model that looks perfect from the front",
+          "why": "look は「〜に見える」の意味では補語に形容詞をとる。副詞 perfectly ではなく形容詞 perfect。"
+        },
+        {
+          "wrong": "when you turn around it",
+          "correct": "when you turn it around",
+          "why": "句動詞の目的語が代名詞のときは、動詞と副詞の間に置く。"
+        },
+        {
+          "wrong": "A model that look perfect",
+          "correct": "A model that looks perfect",
+          "why": "先行詞 A model は三人称単数なので、関係詞節の動詞にも -s が付く。"
+        },
+        {
+          "wrong": "may turn out being an empty shell",
+          "correct": "may turn out to be an empty shell",
+          "why": "「〜だと分かる」は turn out to be の形で、to 不定詞を使う。"
+        },
+        {
+          "wrong": "a empty shell",
+          "correct": "an empty shell",
+          "why": "母音で始まる empty の前では a ではなく an を使う。"
+        }
+      ],
+      "variants": [
+        {
+          "text": "Something that looks finished from the front can be hollow at the back.",
+          "translation": "正面からは仕上がって見えるものも、裏は空っぽのことがある。"
+        },
+        {
+          "text": "Before you call a model done, turn it around and look at the back.",
+          "translation": "モデルを完成と呼ぶ前に、向きを変えて裏を見よう。"
+        },
+        {
+          "text": "A perfect front does not prove that the back was ever built.",
+          "translation": "完璧な正面は、裏が作られたことの証明にはならない。"
+        }
+      ],
+      "parseTree": "S(A model [that V(looks) C(perfect) [from the front]]) V(may turn out) C(to be an empty shell) [when you turn it around], [so] V(always check) O(it) [from behind]."
+    },
+    "expandLayer": {
+      "causalExpansion": [
+        {
+          "original": "A model that looks perfect from the front",
+          "expanded": "because most previews show a model only from the front",
+          "nuance": "確認用の画面の多くはモデルを正面からしか見せないから、という理由。"
+        },
+        {
+          "original": "may turn out to be an empty shell",
+          "expanded": "because the parts that no one looks at are easy to skip",
+          "nuance": "誰も見ない部分は省かれやすいから、という理由。"
+        },
+        {
+          "original": "so always check it from behind",
+          "expanded": "so that problems are found before the model is used",
+          "nuance": "その結果、モデルが使われる前に問題が見つかる、という結果。"
+        }
+      ],
+      "structuralShift": [
+        {
+          "type": "受動態",
+          "sentence": "A model that looks perfect from the front may be found to be an empty shell when it is turned around.",
+          "translation": "正面からは完璧に見えるモデルも、向きを変えられると張りぼてだと分かることがある。",
+          "note": "turn out to be を受動態の be found to be に、turn it around を is turned around にした。"
+        },
+        {
+          "type": "条件文",
+          "sentence": "If you never look at the back, you will not know whether the model is an empty shell.",
+          "translation": "裏を一度も見なければ、そのモデルが張りぼてかどうかは分からない。",
+          "note": "if 節で、裏を見なかった場合の結果を述べた。"
+        },
+        {
+          "type": "名詞化",
+          "sentence": "Checking a model from behind is the only way to find out whether it is solid.",
+          "translation": "モデルを裏から確かめることが、それが中まで作られているかを知る唯一の方法だ。",
+          "note": "動名詞句 Checking a model from behind を主語にまとめた。"
+        }
+      ],
+      "expressionNetwork": {
+        "vocabulary": [
+          {
+            "original": "turn out",
+            "alternatives": [
+              "prove",
+              "end up",
+              "be revealed"
+            ],
+            "nuance": "turn out to be は「やってみたら〜だと分かる」で口語的。prove to be は「〜だと判明する」と硬め。end up は「結局〜になる」で結果に至る過程を意識する。be revealed は隠れていたものが明らかになる感じ。"
+          }
+        ],
+        "sentencePatterns": [
+          {
+            "type": "名詞 + that + look + 形容詞",
+            "sentence": "A plan that looks simple on paper can be hard to carry out.",
+            "translation": "紙の上では簡単に見える計画も、実行するのは難しいことがある。"
+          }
+        ],
+        "comparison": [
+          {
+            "sentence": "The back of a model needs more care than the front.",
+            "translation": "モデルの裏は、正面よりも手間がかかる。"
+          }
+        ],
+        "conditional": [
+          {
+            "sentence": "If the back is empty, the model will look broken in a game.",
+            "translation": "裏が空っぽなら、そのモデルはゲームの中で壊れて見えるだろう。"
+          }
+        ],
+        "emphasis": [
+          {
+            "sentence": "It is the back, not the front, that shows how well a model was built.",
+            "translation": "モデルの作りのよさを示すのは、正面ではなく裏のほうだ。"
+          }
+        ],
+        "compression": [
+          {
+            "sentence": "Judge a model from every side.",
+            "translation": "モデルはあらゆる方向から判断せよ。"
+          }
+        ]
+      }
+    },
+    "scores": {
+      "naturalness": 9,
+      "clarity": 9,
+      "flexibility": 8,
+      "focus": 9,
+      "efficiency": 8,
+      "comment": "主格の関係代名詞 that と look + 形容詞で「正面からは完璧に見えるモデル」を主語にまとめ、推量の may と turn out to be で「張りぼてだと分かるかもしれない」と述べた。代名詞を挟む句動詞 turn it around と、結果の so に続く always つきの命令文で、裏から確かめることを勧めた。look の補語、句動詞の語順、三単現の -s、turn out to be の形、an の使い分けを誤り例で補った。"
+    }
+  }
+]

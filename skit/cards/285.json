@@ -1,0 +1,76 @@
+{
+  "id": "card-285",
+  "title": "No.285 裏から確かめる",
+  "scenes": [
+    {
+      "id": "285-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "このモデル、正面から見たら完璧！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "cat",
+          "act": "spin"
+        },
+        {
+          "who": "pink",
+          "say": "……ネコちゃんが回したら、裏がからっぽだった！",
+          "act": "shake"
+        }
+      ]
+    },
+    {
+      "id": "285-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "くるっと回して〜！",
+            "裏も見て〜！",
+            "からっぽ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "正面だけ見て、完成って言っちゃだめだね……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "285-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "裏側を作りに行ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

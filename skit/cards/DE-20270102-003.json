@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270102-003",
+  "title": "張りぼての裏側：形を言う言葉",
+  "scenes": [
+    {
+      "id": "de-0102-003-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "この形、こう、ぐいーんって感じで！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……数式で言って？ ぐいーんは数式じゃないの？",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-003-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "ぐいーん〜！",
+            "にゅっ〜！",
+            "ふわっ〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "言葉が足りないときは、先に聞き返してほしいな……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-003-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "ぐいーんの辞書を作ってくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

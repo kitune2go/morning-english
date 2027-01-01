@@ -1,0 +1,76 @@
+{
+  "id": "card-DE-20270102-002",
+  "title": "張りぼての裏側：中身だけ止まった画面",
+  "scenes": [
+    {
+      "id": "de-0102-002-open",
+      "when": {
+        "trigger": "cardOpen"
+      },
+      "steps": [
+        {
+          "enter": "pink",
+          "at": "textRight"
+        },
+        {
+          "who": "pink",
+          "say": "見て見て、画面ぴかぴか！",
+          "act": "hop"
+        },
+        {
+          "enter": "cat",
+          "at": "textLeft"
+        },
+        {
+          "who": "pink",
+          "say": "……あれ、中身が先週のまま！",
+          "act": "shake"
+        },
+        {
+          "who": "cat",
+          "act": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-002-idle",
+      "when": {
+        "trigger": "idle",
+        "after": 10
+      },
+      "steps": [
+        {
+          "swarm": "pink",
+          "count": 5,
+          "every": 0.2,
+          "at": "screen",
+          "say": [
+            "同期して〜！",
+            "フォルダが開く〜！",
+            "窓がいっぱい〜！"
+          ]
+        },
+        {
+          "who": "pink",
+          "say": "表だけ磨いても、裏の時計は止まったまま……",
+          "style": "whisper"
+        }
+      ]
+    },
+    {
+      "id": "de-0102-002-dismiss",
+      "when": {
+        "trigger": "dismiss"
+      },
+      "steps": [
+        {
+          "who": "pink",
+          "say": "裏のネジを巻いてくる！"
+        },
+        {
+          "exit": "all"
+        }
+      ]
+    }
+  ]
+}

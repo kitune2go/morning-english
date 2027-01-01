@@ -13958,6 +13958,254 @@
           "inflection": "単数（プルリクエストが生まれたときのAIとの会話）"
         }
       ]
+    },
+    "285": {
+      "sentence": "A model that looks perfect from the front may turn out to be an empty shell when you turn it around, so always check it from behind.",
+      "phrases": [
+        {
+          "text": "that looks perfect from the front",
+          "ja": "正面からは完璧に見える",
+          "note": "主格の関係代名詞 that のあとに look + 形容詞（〜に見える）が続き、A model を説明する"
+        },
+        {
+          "text": "may turn out to be an empty shell",
+          "ja": "中身のない張りぼてだと分かるかもしれない",
+          "note": "turn out to be は「やってみると〜だと分かる」。turn と out を別々に訳さない。may で可能性を示す"
+        },
+        {
+          "text": "empty shell",
+          "ja": "張りぼて",
+          "note": "外側だけで中身のないもの。二語で一つの意味"
+        },
+        {
+          "text": "turn it around",
+          "ja": "それの向きを変える",
+          "note": "句動詞 turn around の目的語が代名詞なので、turn と around の間に it を置く"
+        },
+        {
+          "text": "so always check it from behind",
+          "ja": "だから必ず裏から確かめよ",
+          "note": "結果の so のあとに、always を伴う命令文が続く。from behind は「裏から」"
+        }
+      ],
+      "tokens": [
+        {
+          "index": 0,
+          "surface": "A",
+          "lemma": "a",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞（モデル一般のうちの一つ。文の主語の一部）"
+        },
+        {
+          "index": 1,
+          "surface": "model",
+          "lemma": "model",
+          "pos": "名詞",
+          "ja": "モデル",
+          "inflection": "単数（3Dの立体モデル。文の主語）"
+        },
+        {
+          "index": 2,
+          "surface": "that",
+          "lemma": "that",
+          "pos": "関係代名詞",
+          "ja": "〜する",
+          "inflection": "主格（A model を受け、looks の主語になる）"
+        },
+        {
+          "index": 3,
+          "surface": "looks",
+          "lemma": "look",
+          "pos": "動詞",
+          "ja": "見える",
+          "inflection": "現在形・三人称単数（先行詞 A model に合わせて -s。look + 形容詞で「〜に見える」）"
+        },
+        {
+          "index": 4,
+          "surface": "perfect",
+          "lemma": "perfect",
+          "pos": "形容詞",
+          "ja": "完璧な",
+          "inflection": "原級（looks の補語）"
+        },
+        {
+          "index": 5,
+          "surface": "from",
+          "lemma": "from",
+          "pos": "前置詞",
+          "ja": "〜から",
+          "inflection": "活用なし（一つ目。見る位置 the front を示す）"
+        },
+        {
+          "index": 6,
+          "surface": "the",
+          "lemma": "the",
+          "pos": "冠詞",
+          "ja": "その",
+          "inflection": "定冠詞（the front で決まった側「正面」を指す）"
+        },
+        {
+          "index": 7,
+          "surface": "front",
+          "lemma": "front",
+          "pos": "名詞",
+          "ja": "正面",
+          "inflection": "単数"
+        },
+        {
+          "index": 8,
+          "surface": "may",
+          "lemma": "may",
+          "pos": "助動詞",
+          "ja": "〜かもしれない",
+          "inflection": "現在形（推量。可能性を示す）"
+        },
+        {
+          "index": 9,
+          "surface": "turn",
+          "lemma": "turn",
+          "pos": "動詞",
+          "ja": "（turn out の一部）",
+          "inflection": "原形（一つ目。may のあと。turn out to be で「〜だと分かる」）"
+        },
+        {
+          "index": 10,
+          "surface": "out",
+          "lemma": "out",
+          "pos": "副詞",
+          "ja": "（turn out の一部）",
+          "inflection": "活用なし（turn と組んで「結果として〜になる」）"
+        },
+        {
+          "index": 11,
+          "surface": "to",
+          "lemma": "to",
+          "pos": "不定詞",
+          "ja": "（不定詞を作る）",
+          "inflection": "不定詞の to（turn out to be の to）"
+        },
+        {
+          "index": 12,
+          "surface": "be",
+          "lemma": "be",
+          "pos": "動詞",
+          "ja": "〜である",
+          "inflection": "原形（to のあと）"
+        },
+        {
+          "index": 13,
+          "surface": "an",
+          "lemma": "an",
+          "pos": "冠詞",
+          "ja": "一つの",
+          "inflection": "不定冠詞（母音で始まる empty の前で an）"
+        },
+        {
+          "index": 14,
+          "surface": "empty",
+          "lemma": "empty",
+          "pos": "形容詞",
+          "ja": "中身のない",
+          "inflection": "原級（shell を修飾）"
+        },
+        {
+          "index": 15,
+          "surface": "shell",
+          "lemma": "shell",
+          "pos": "名詞",
+          "ja": "張りぼて",
+          "inflection": "単数（empty shell で「外側だけのもの」）"
+        },
+        {
+          "index": 16,
+          "surface": "when",
+          "lemma": "when",
+          "pos": "接続詞",
+          "ja": "〜すると",
+          "inflection": "活用なし（時を表す副詞節を導く）"
+        },
+        {
+          "index": 17,
+          "surface": "you",
+          "lemma": "you",
+          "pos": "代名詞",
+          "ja": "あなたが",
+          "inflection": "総称の you（モデルを確かめる人一般）・主格"
+        },
+        {
+          "index": 18,
+          "surface": "turn",
+          "lemma": "turn",
+          "pos": "動詞",
+          "ja": "向きを変える",
+          "inflection": "現在形（二つ目。turn it around で「ぐるりと回す」）"
+        },
+        {
+          "index": 19,
+          "surface": "it",
+          "lemma": "it",
+          "pos": "代名詞",
+          "ja": "それ（＝そのモデル）",
+          "inflection": "三人称単数・目的格（一つ目。turn と around の間に置く）"
+        },
+        {
+          "index": 20,
+          "surface": "around",
+          "lemma": "around",
+          "pos": "副詞",
+          "ja": "ぐるりと",
+          "inflection": "活用なし（turn around の一部）"
+        },
+        {
+          "index": 21,
+          "surface": "so",
+          "lemma": "so",
+          "pos": "接続詞",
+          "ja": "だから",
+          "inflection": "活用なし（前の内容を理由として結果を続ける）"
+        },
+        {
+          "index": 22,
+          "surface": "always",
+          "lemma": "always",
+          "pos": "副詞",
+          "ja": "必ず",
+          "inflection": "活用なし（頻度の副詞。check の前に置く）"
+        },
+        {
+          "index": 23,
+          "surface": "check",
+          "lemma": "check",
+          "pos": "動詞",
+          "ja": "確かめよ",
+          "inflection": "原形（命令文）"
+        },
+        {
+          "index": 24,
+          "surface": "it",
+          "lemma": "it",
+          "pos": "代名詞",
+          "ja": "それ（＝そのモデル）",
+          "inflection": "三人称単数・目的格（二つ目。check の目的語）"
+        },
+        {
+          "index": 25,
+          "surface": "from",
+          "lemma": "from",
+          "pos": "前置詞",
+          "ja": "〜から",
+          "inflection": "活用なし（二つ目。見る位置 behind を示す）"
+        },
+        {
+          "index": 26,
+          "surface": "behind",
+          "lemma": "behind",
+          "pos": "副詞",
+          "ja": "裏",
+          "inflection": "活用なし（from behind で「裏から」。前置詞 from のあとで名詞の働き）"
+        }
+      ]
     }
   }
 }
